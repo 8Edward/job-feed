@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 65 дн."
+   "why": "висит 66 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -9783,7 +9783,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139309506 | МТС Банк. IT | Разработчик DWH и BI ЕХД | Москва |  | posted: 2026-11-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_441f98dc2d6c": {
   "source": "web",
@@ -16180,232 +16185,6 @@
   "source": "tg",
   "title": "Data Engineer"
  },
- "1002129026036_525428": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 525428,
-  "date": "2026-12-09T23:20:27+00:00",
-  "link": "https://t.me/revacancy_global/525428",
-  "text": "🟪 Data Solutions Engineer | 3 year(s) | Middle | IC\n▫️ FBS | Real estate software\n▫️ 90k - 135k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: php, sql, postgresql, mysql\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Solutions Engineer 3 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/fbs-data-solutions-engineer-733733",
-   "title": "Data Solutions Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "salary: $90,000 - 135,000 / yearly remote (u.s. candidates only) · full-time · engineering here at fbs, our software products drive our success. in fact, we're one of the top three vendors in the world for mls software and still growing. hiring the best and the brightest means we pay competitively, have strong healthcare benefits, provide a professional-yet-casual, resource-rich working environment (both local and remote) and enjoy the freedom to be individuals who work together towards common goals. your peers aren't co-workers, they're owners; fbs is 100% employee owned. that means each employee-owner earns company stock in addition to their salaries for maintaining the company's growth and success. fbs is looking for a software engineer to join our data solutions team, moving data between systems and building the reusable data structures and shared tooling our platforms depend on. this role suits someone with strong backend and sql skills who enjoys digging into unfamiliar data sources and cares about delivering data people can trust. our stack is primarily php, but we care more about how you approach data problems than which language you've used. we're hiring at the mid or senior level; title and pay will reflect your experience. what you'll do move data between systems: analyze sources, design transformations, and build reliable, repeatable pipelines in php and sql build and maintain integrations with partner systems and third-party apis design reusable data structures and shared tooling that make future data work faster and less error-prone plan and run large-scale data changes safely in production, with clear verification and rollback steps investigate data quality issues, tracing a problem from what a customer sees back to its source own outcomes of your work, including any escalations that may involve time after normal working hours partner with customer-facing teams to clarify requirements and explain trade-offs in plain language what you'll need to be successful 3+ years of professional backend development (5+ for senior), with strong object-oriented skills in any language and a willingness to work primarily in php strong sql (we use db2, postgresql and mysql), including safe bulk updates against large tables experience moving and transforming data between systems: etl, migrations, imports or api integrations comfort in both greenfield projects and long-established codebases: learning existing code quickly, improving it safely, and knowing when to build something new a habit of verifying data rather than assuming it: reconciliation queries, spot checks and automated tests daily, hands-on use of ai coding tools such as claude code, github copilot or cursor, with the judgment to review, test and correct what they produce git-based workflows and code review clear communication with non-engineers, and comfort owning a deliverable with a customer date attached nice to have real estate or mls data experience, including standards such as reso"
-  },
-  "archived": true
- },
- "1002129026036_525465": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 525465,
-  "date": "2026-12-09T23:33:46+00:00",
-  "link": "https://t.me/revacancy_global/525465",
-  "text": "🟪 Senior Data Platform Engineer | 5 year(s) | Senior | IC\n▫️ Red Cell Partners | Technology\n▫️ 135k - 170k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, pytest, playwright, cypress, selenium, typescript, jmeter, k6\nTags: #purple #it #remote #qa_general\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Platform Engineer 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/red-cell-partners-senior-data-platform-engineer-733772",
-   "title": "Senior Data Platform Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: senior data platform engineer location: remote, usa about us red cell partners is an incubation firm building and investing in rapidly scalable technology-led companies that are bringing revolutionary advancements to market in three distinct practice areas: healthcare, cyber, and national security. united by a shared sense of duty and deep belief in the power of innovation, red cell is developing powerful tools and solutions to address our nation’s most pressing problems. about defcon ai resilience in the face of disruption. defcon ai is an insights company that leverages artificial intelligence, mathematical optimization, data analytics, and software engineering for resilient optimization of complex systems. in today’s dynamically changing world, defcon ai’s technology aligns outcomes with operational goals, better decision making, and empowers customers to anticipate assess, and mitigate the impacts of disruptions. about the role as qa engineer you will own quality for an ai-enabled decision-support system: the test plan, the automated coverage, and the evidence that what was delivered is what was specified. product defines the acceptance criteria. you build the executable version of it , and you hold engineering, platform, and everyone else delivering the work accountable to it. this role sits on the product side of the organization, not the engineering side. you will report through the product lead and take direction from product, while working with engineering and platform every day. a tester embedded in engineering tends to verify what was built, because the implementation is what they see. this role verifies what was specified. a test suite written from the code will pass while still missing what the customer asked for. that reporting line does not lower the engineering bar. you will write code and build real automation rather than managing test cases, and you will need enough fluency in the application code to test it well. as the first dedicated quality engineering hire you are establishing the approach rather than inheriting one, so we want someone with a clear point of view on how testing should work. we build with current tooling and expect the same, including ai assistance in our own engineering practice. this is a fully remote role with occasional travel (up to 25%) to defcon ai hq, customer sites, and vendor facilities as required. key responsibilities test strategy and acceptance criteria own the system test plan covering functional, integration, performance, and load testing, and maintain it as a formal deliverable translate the acceptance criteria set by product into executable tests review acceptance criteria with product before development begins, and identify requirements that are ambiguous or not verifiable as written hold engineering, platform, and partner teams accountable to the acceptance criteria, and define what evidence must exist before a change is considered complete work alongside the engineering team day to"
-  },
-  "archived": true
- },
- "1002129026036_525498": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 525498,
-  "date": "2026-12-09T23:44:06+00:00",
-  "link": "https://t.me/revacancy_global/525498",
-  "text": "🟪 Data Engineering Manager | 8 year(s) | Senior | Lead\n▫️ All Your BI | Data Analytics / Business Intelligence\n▫️ 92k - 105k EUR Annually\n▫️ Europe | Rotterdam, Berlin, Amsterdam, Utrecht, The Hague, London\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: azure, mssql, databricks, azure_devops, git, python, sql\nTags: #purple #it #remote #se_management\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineering Manager 8 year(s) Senior Lead",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/all-your-bi-data-engineering-manager-733811",
-   "title": "Data Engineering Manager",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium"
-   ],
-   "countries": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium",
-    "Bulgaria",
-    "Switzerland",
-    "Cyprus",
-    "Czech Republic",
-    "Germany",
-    "Denmark",
-    "Estonia",
-    "Spain",
-    "Finland",
-    "Faroe Islands",
-    "France",
-    "United Kingdom",
-    "Georgia",
-    "Guernsey",
-    "Gibraltar",
-    "Greece",
-    "Croatia",
-    "Hungary",
-    "Ireland",
-    "Isle of Man",
-    "Iceland",
-    "Italy",
-    "Jersey",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Latvia",
-    "Monaco",
-    "Montenegro",
-    "North Macedonia",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Sweden",
-    "Slovenia",
-    "Svalbard and Jan Mayen",
-    "Slovakia",
-    "San Marino",
-    "Ukraine",
-    "Holy See"
-   ],
-   "text": "maybe you call yourself a lead data engineer, engineering manager, pipeline whisperer, senior unblocker-in-chief… or maybe you just call yourself sam. whatever title you use, you'll become the captain and technical owner of one of our data engineering teams, around 7 engineers. roughly half your time goes to people, setting direction, hiring, coaching and growing the team. the other half stays hands-on, reviewing designs and code, guiding technical decisions and taking on the hardest problems yourself. this is a leadership role, not a ticket-distribution role. we're looking for someone who leads a team, questions why things are done the way they are, and leaves the team stronger than they found it. what you get a salary between €92,000 – €105,000 per year, including holiday allowance, based on your experience. we use salary zones, so the range may be lower elsewhere in europe. if you are applying from outside of the netherlands, the salary range will be shared before your first interview. €5,000 a year for your own growth, with a real say in how you spend it. 25 vacation days + the option to buy up to 10 more + local public holidays + the option of a sabbatical up to 4 months. two trips abroad a year with the whole team + occasional drinks and team outings. €500 home-office budget and a great laptop. a well-earned \"hey, well done buddy!\", so now and then. fully remote, from anywhere in europe, ideally within a couple of hours of cet, so the team overlaps. we get everyone together in person a few times a year; the rest of your week is yours to shape. benefits across the eu: the perks above are aybi's and go to everyone, everywhere. statutory benefits (pension, health, social security, leave, sick pay, notice) follow the hire's country via their local contract or eor. about us all your bi is a remote-first data agency based in rotterdam. since 2019 we've grown from a boutique consultancy into an international data team of more than 60 data heroes spread across europe. we deliver managed bi services for logistics and industrial companies, helping reduce data waste and move businesses forward. we live for the wow moment, that sparkle in users' eyes when they gain new insights and discover opportunities. what the job looks like lead and grow your team, set team and personal objectives linked to what we deliver, and hold regular 1:1s, feedback conversations and performance reviews. create a growth plan for every engineer, develop future team leads from within, and spread knowledge so nothing depends on one person. help build the team, and shape how we hire and onboard technical roles. staff the work together with project managers: they decide what gets done and when, you decide who does it and how they grow. stay hands-on: review designs and code, solve the hardest problems and unblock the team. challenge how we work: ask why we do things, automate what's repetitive, and build reusable templates and ai-powered ways of working that make the whole team f"
-  },
-  "archived": true
- },
- "1002129026036_525556": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 525556,
-  "date": "2026-12-09T23:56:06+00:00",
-  "link": "https://t.me/revacancy_global/525556",
-  "text": "🟨 Cloud DataOps Engineer – Managed Services | 4 year(s) | Middle | IC\n▫️ Ollion | Information Technology\n▫️ United States of America | Fort Lauderdale\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: azure, databricks, terraform, aws, azure_devops, github\nTags: #yellow #it #remote #devops\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Cloud DataOps Engineer – Managed Services 4 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ollion-cloud-dataops-engineer-managed-services-733871",
-   "title": "Cloud DataOps Engineer – Managed Services",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "as a cloud dataops engineer – managed services at ollion, you are the hands-on technical engineer for our clients’ production environments, with depth in microsoft azure and dataops, plus working knowledge of aws. you will operate, secure, and improve client cloud and data platforms, resolve technical escalations, and raise the technical bar for the managed services team. most of your time is spent directly on client delivery. this role is remote within the united states, with one or two client trips a year. azure dataops & pipelines build, run, and troubleshoot data pipelines, with a focus on azure data factory and databricks, and exposure to aws data services such as glue. automate ci/cd, data quality checks, and monitoring for data workloads. resolve pipeline failures and performance problems quickly, with clear root-cause follow-up. partner with the database administration team on database-backed data platforms (azure sql, sql server, postgresql), including backup validation, performance triage, and access controls. azure operations & engineering operate, monitor, and optimize client azure environments and support client aws workloads across compute, networking, storage, identity (entra id and aws iam), and security. build and maintain infrastructure as code (terraform, bicep, cloudformation) and ci/cd pipelines for repeatable, auditable change. implement observability, alerting, backup, and disaster recovery standards across client workloads. reduce technical debt by auditing environments and remediating performance, cost, and security gaps. escalation, on-call & client partnership serve as a hands-on technical escalation point for clients and the delivery team during incidents. take part in the on-call rotation (one week at a time, about one week in five, monday noon to the following monday 11:59 a.m.): respond to alerts and incidents, restore service, and document follow-up actions. partner with client technical leads, communicating calmly and clearly during high-pressure situations. team enablement & automation document runbooks and standard operating procedures, and pair with other engineers to share knowledge. use ai-assisted tooling and scripting to speed up incident triage, root-cause analysis, and routine operations. qualifications what you bring 4+ years of hands-on experience in cloud engineering, devops, or data platform operations, with at least 3 years in production azure environments and working knowledge of aws. strong azure fundamentals (virtual machines, virtual networks, storage, entra id, azure monitor, security and governance controls) and working knowledge of the aws equivalents (ec2, vpc, iam, cloudwatch). hands-on dataops experience in azure: building and supporting pipelines with azure data factory and/or databricks, including ci/cd and monitoring. working familiarity with relational databases (sql server, azure sql, postgresql), enough to partner with a dedicated database administration team. infrastructure as code e"
-  },
-  "archived": true
- },
- "1002129026036_525844": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 525844,
-  "date": "2026-12-10T00:53:07+00:00",
-  "link": "https://t.me/revacancy_global/525844",
-  "text": "🟥 Senior DevOps Engineer – Cloud & Data Platforms | 5 year(s) | Senior | IC\n▫️ Juvare | Software (SaaS) for emergency management and healthcare\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: aws, terraform, gitlab, github, python, bash, databricks\nTags: #red #it #remote #devops\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior DevOps Engineer – Cloud & Data Platforms 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/juvare-senior-devops-engineer-cloud-data-platforms-734186",
-   "title": "Senior DevOps Engineer – Cloud & Data Platforms",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: senior devops engineer – cloud & data platforms location: remote juvare is a saas company focused on operational resilience, critical incident management, and mission coordination. our products serve state and local government, federal civilian and defense agencies, public and private healthcare organizations, and critical infrastructure operators. our portfolio includes webeoc nexus, the unified command platform, juvare exchange, juvare ai, healthsuite, crisistrack, and related workflow, intelligence, communications, and recovery solutions. position overview we are seeking a senior devops engineer with strong hands-on experience in aws, data lake infrastructure, ci/cd, terraform and ai-driven automation. this role supports our existing saas platforms across commercial aws and aws govcloud (fedramp and il5). it will also help build, run, and scale our next-generation data lake and ai platforms. key responsibilities deploy, administer and maintain data lake infrastructure and end-to-end data pipelines. design, build and improve ci/cd pipelines for application, infrastructure and data platform and ai model deployments. build and standardize reusable terraform modules and infrastructure as code (iac). use ai, scripting and automation to reduce manual work and improve operational efficiency. build self-healing mechanisms, automated error handling and proactive monitoring. apply security best practices, including vulnerability scanning, credential rotation, rbac and secrets management. troubleshoot infrastructure, deployment and data pipeline issues in production and non-production environments. work with the software engineering, architecture and data engineering teams to support new product and platform capabilities. required qualifications (must have) 5+ years of experience in devops, cloud engineering or platform engineering. strong hands-on experience with aws infrastructure and services, including multi-account environments. experience administering data lakes and building end-to-end data pipelines with services such as aws s3, glue, athena, lake formation, emr or databricks. hands-on experience making a data lake observable (same data lake tools as above or comparable): monitoring ingestion and transformation pipelines, data freshness and quality, schema drift, and query cost and performance, alongside standard metrics, logs and tracing in datadog or a comparable platform. strong experience with terraform and infrastructure as code. experience building and maintaining ci/cd pipelines with gitlab, github actions or similar tools. proficiency in python, bash and yaml-based automation. practical experience using ai for engineering productivity, automation and troubleshooting. strong understanding of cloud security, networking, monitoring and access management. strong troubleshooting skills and the ability to learn and adopt new technologies independently. preferred qualifications (nice to have) mlops, dataops and ai/ml infrastructure. kuber"
-  },
-  "archived": true
- },
- "1002129026036_526147": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 526147,
-  "date": "2026-12-10T03:59:25+00:00",
-  "link": "https://t.me/revacancy_global/526147",
-  "text": "🟥 Senior Software Engineer, Data Platform | Senior | IC\n▫️ Zeta Global | Marketing Technology\n▫️ Czech Republic | Prague\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: spark, iceberg, airflow, aws, python, scala, java\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Software Engineer, Data Platform Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/zeta-global-senior-software-engineer-data-platform-734513",
-   "title": "Senior Software Engineer, Data Platform",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Czech Republic"
-   ],
-   "countries": [
-    "Czech Republic"
-   ],
-   "text": "title: senior software engineer, data platform location: prague who we are zeta global (nyse: zeta) is the ai-powered marketing cloud that leverages advanced artificial intelligence (ai) and trillions of consumer signals to make it easier for marketers to acquire, grow, and retain customers more efficiently. through the zeta marketing platform (zmp), our vision is to make sophisticated marketing simple by unifying identity, intelligence, and omnichannel activation into a single platform – powered by one of the industry’s largest proprietary databases and ai. our enterprise customers across multiple verticals are empowered to personalize experiences with consumers at an individual level across every channel, delivering better results for marketing programs. zeta was founded in 2007 by david a. steinberg and john sculley and is headquartered in new york city with offices around the world. to learn more, go to www.zetaglobal.com . about the team we build and maintain the platforms that power data work across zeta. our job is reliable, cost-efficient data processing that scales with the business, so engineers and analysts spend their time on business problems instead of infrastructure. we own three core layers: data orchestration — scheduling and operating batch workflows end to end batch compute — spark job submission, runtimes, cluster reliability, and cost/performance data lake / data foundations — iceberg lakehouse storage, metadata, quality, governance, lineage, and access when a data scientist runs a spark job or an analyst queries a dataset, they should not have to think about cluster provisioning, schema sync, or whether the data is healthy. that is the platform's job. scale: over 200 tb written daily; some jobs process more than 250 billion rows. the platform supports product, analytics, ml, and ai teams across the company. what you'll do build and operate production systems across orchestration, batch compute, and the data lake debug distributed failures across schedule → submit → cluster → storage/table format → consumer query, using logs, metrics, and evidence improve reliability and cost by fixing classes of problems in the platform (apis, frameworks, runtimes, table layout, orchestration plugins), not by adding more runbooks contribute to lakehouse adoption: iceberg tables, catalogs, compaction, schema evolution, and safe migrations improve metadata, data quality, governance, lineage, and access controls so teams can find data, trust it, and use it safely keep spark jobs and orchestration healthy under load: queue time, execution speed, retries, and on-call response partner with data engineers, data scientists, and product teams (including stakeholders in san francisco) on requirements, trade-offs, and platform ux mentor peers through code review, pairing, and clear written decisions join the on-call rotation and treat reliability and cost as part of the job what we're looking for minimum requirements strong background in distributed in"
-  },
-  "archived": true
- },
  "w_e23472cdc5fd": {
   "source": "web",
   "title": "Data Engineer (GMT +7)",
@@ -16419,46 +16198,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/140341321 | Джемтех | Data Engineer (GMT +7) | Новосибирск |  | posted: 2026-12-10",
   "status": "new",
   "fav": false
- },
- "w_55a30f8a28ff": {
-  "source": "web",
-  "title": "Data Quality Engineer в платформу данных",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "2ГИС",
-  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
-  "date": "2026-12-10T09:46:27.975207+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 54 дн."
-  },
-  "archived": true
- },
- "w_28c5e19813a3": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169529",
-  "date": "2026-12-09T16:27:17+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 44 дн."
-  },
-  "archived": true
  },
  "w_f2bbda4391a0": {
   "source": "web",
@@ -16491,254 +16230,6 @@
   "countries": [],
   "status": "new",
   "fav": false
- },
- "w_2478c816a03b": {
-  "source": "web",
-  "title": "Инженер данных в Финтех",
-  "company": "Яндекс",
-  "location": "",
-  "comp": "",
-  "site": "Яндекс",
-  "link": "https://yandex.ru/jobs/vacancies/inzhener-dannih-v-finteh-36637",
-  "date": "2026-10-27T08:44:06.927189+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://yandex.ru/jobs/vacancies/inzhener-dannih-v-finteh-36637 | Яндекс | Инженер данных в Финтех |  |  | posted: 2026-10-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 66 дн."
-  },
-  "archived": true
- },
- "w_6b08d42790c2": {
-  "source": "web",
-  "title": "Инженер по управляемым базам данных (Managed Database Engineer)",
-  "company": "Яндекс",
-  "location": "",
-  "comp": "",
-  "site": "Яндекс",
-  "link": "https://yandex.ru/jobs/vacancies/inzhener-po-upravlyaemim-bazam-dannih-managed-database-engineer-34495",
-  "date": "2026-09-25T13:12:48.820719+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://yandex.ru/jobs/vacancies/inzhener-po-upravlyaemim-bazam-dannih-managed-database-engineer-34495 | Яндекс | Инженер по управляемым базам данных (Managed Database Engineer) |  |  | posted: 2026-09-25",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
- "w_973f8fc86c31": {
-  "source": "web",
-  "title": "Старший дата-инженер / DWH-инженер",
-  "company": "VK · VK Музыка",
-  "location": "Удалённо · Санкт-Петербург",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/52801/",
-  "date": "2026-12-10T09:46:28.108318+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/52801/ | VK · VK Музыка | Старший дата-инженер / DWH-инженер | Удалённо · Санкт-Петербург |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 66 дн."
-  },
-  "archived": true
- },
- "w_1e403c0c21cf": {
-  "source": "web",
-  "title": "Старший инженер доступности баз данных",
-  "company": "VK · Дата-сервисы VK Tech",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/55034/",
-  "date": "2026-12-10T09:46:28.108318+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 51 дн."
-  },
-  "archived": true
- },
- "w_580e173d0091": {
-  "source": "web",
-  "title": "Data Engineer/Такси",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40730",
-  "date": "2026-12-10T09:46:28.108318+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 56 дн."
-  },
-  "archived": true
- },
- "w_3e1d7045d6d9": {
-  "source": "web",
-  "title": "Data Engineer/Такси",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40731",
-  "date": "2026-12-10T09:46:28.108318+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 56 дн."
-  },
-  "archived": true
- },
- "w_9f57fe706ad8": {
-  "source": "web",
-  "title": "Tech Lead Data Lakehouse Engineer в Корпоративное хранилище",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/39446",
-  "date": "2026-12-10T09:46:28.108318+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39446 | Wildberries (RWB) | Tech Lead Data Lakehouse Engineer в Корпоративное хранилище | Удалённо · Москва |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 63 дн."
-  },
-  "archived": true
- },
- "w_489e8e027e70": {
-  "source": "web",
-  "title": "Data Engineer (корпоративное хранилище)",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40344",
-  "date": "2026-12-10T09:46:28.118996+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40344 | Wildberries (RWB) | Data Engineer (корпоративное хранилище) | Москва |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 40 дн."
-  },
-  "archived": true
- },
- "w_657aecca2fa5": {
-  "source": "web",
-  "title": "Инженер данных",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/41213",
-  "date": "2026-12-10T09:46:28.118996+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/41213 | Wildberries (RWB) | Инженер данных | Москва |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 43 дн."
-  },
-  "archived": true
- },
- "w_50db5fa5e6b5": {
-  "source": "web",
-  "title": "Data Scientist / ML Engineer — Game AI в команду Disrupt",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer",
-  "date": "2026-11-17T09:02:28.026234+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer | Сбер | Data Scientist / ML Engineer — Game AI в команду Disrupt | Москва |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 66 дн."
-  },
-  "archived": true
- },
- "w_a80bda7de859": {
-  "source": "web",
-  "title": "Инженер данных",
-  "company": "ООО \"Марс\"",
-  "location": "Санкт-Петербург (м. Московская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/33974-inzhener-dannykh",
-  "date": "2026-11-16T09:02:06.645473+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/33974-inzhener-dannykh | ООО \"Марс\" | Инженер данных | Санкт-Петербург (м. Московская) |  | posted: 2026-11-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 66 дн."
-  },
-  "archived": true
- },
- "w_ab13e15e3437": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Usetech",
-  "location": "Маскат (Оман) · 300000–340000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36775-data-engineer",
-  "date": "2026-11-13T09:02:28.038003+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36775-data-engineer | Usetech | Data Engineer | Маскат (Оман) · 300000–340000 RUB |  | posted: 2026-11-13",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 56 дн."
-  },
-  "archived": true
  },
  "w_14a4ac5c61bd": {
   "source": "web",
@@ -16813,7 +16304,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 50 дн."
+  },
+  "archived": true
  },
  "w_87d7dded3da3": {
   "source": "web",
@@ -16827,7 +16323,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 55 дн."
+  },
+  "archived": true
  },
  "w_00fe6ed80716": {
   "source": "web",
@@ -16841,7 +16342,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_5ff6669f934c": {
   "source": "web",
@@ -16857,7 +16363,12 @@
   ],
   "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012 | Lamoda | Senior Big Data Engineer | Москва |  | posted: 2026-09-15",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 85 дн."
+  },
+  "archived": true
  },
  "w_855bd3423e9f": {
   "source": "web",
@@ -16871,7 +16382,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36145-senior-ml-engineer-data-scientist | X5 Tech | Senior ML Engineer / Data Scientist (Команда прогнозирования, направление Deep Learning) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-08",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_36cb8261fa39": {
   "source": "web",
@@ -16885,7 +16401,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm | X5 Tech | Data Scientist / ML Engineer (CVM) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_406cf48dcf37": {
   "source": "web",
@@ -16899,7 +16420,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37186-fullstack-engineer-prospect-data-solutions | Constructor.io | Fullstack Engineer - Prospect Data Solutions | Удалённо · Весь мир · 7500–10000 USD |  | posted: 2026-12-03",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_2b7e4fc88067": {
   "source": "web",
@@ -16913,7 +16439,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36746-senior-data-scientist-ml-engineer-antifrod | X5 Tech | Senior Data Scientist/ML Engineer (Антифрод) | Удалённо · Москва (м. Добрынинская), Москва, Россия |  | posted: 2026-12-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 57 дн."
+  },
+  "archived": true
  },
  "w_62604798b9bc": {
   "source": "web",
@@ -16927,7 +16458,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37155-senior-ml-engineer-data-scientist | X5 Tech | Senior ML Engineer / Data Scientist (Пополнение, направление RL) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 34 дн."
+  },
+  "archived": true
  },
  "w_2fa1afd9be39": {
   "source": "web",
@@ -16941,7 +16477,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37397-data-engineer-v-komandu-smt | 2ГИС | Data Engineer в команду SMT | Удалённо · Россия |  | posted: 2026-11-27",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_c375501b9374": {
   "source": "web",
@@ -16955,7 +16496,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36343-data-scientist-ml-engineer-v | Компания скрыта (Сфера iGaming) | Data Scientist / ML Engineer в NLP-направление ML-команды | Удалённо · Весь мир |  | posted: 2026-11-13",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_ad2dd31efc39": {
   "source": "web",
@@ -16971,7 +16517,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training | Сбер | Senior Data Engineer for VLM Training Data (GigaChat Vision) | Москва |  | posted: 2026-11-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_5c44639c7711": {
   "source": "web",
@@ -16987,7 +16538,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35274-ml-engineer-multimodal-gigachat-data | Сбер | ML Engineer (Multimodal GigaChat Data) | Москва |  | posted: 2026-11-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_0362ddb2c87c": {
   "source": "web",
@@ -17003,7 +16559,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts | Сбер | Data Engineer в команду GigaChat (TTS) | Москва |  | posted: 2026-11-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_c000c97cb0c1": {
   "source": "web",
@@ -17019,7 +16580,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35378-ml-engineer-asr-gigachat-data | Сбер | ML Engineer (ASR, GigaChat Data) | Москва |  | posted: 2026-11-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_b7d5b408ff39": {
   "source": "web",
@@ -17034,7 +16600,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2026-12-10",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 58 дн."
+  },
+  "archived": true
  },
  "w_6ef6e63c090f": {
   "source": "web",
@@ -17104,7 +16675,12 @@
    "Wallis and Futuna"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 38 дн."
+  },
+  "archived": true
  },
  "w_3b192290b510": {
   "source": "web",
@@ -17150,7 +16726,12 @@
    "Vietnam"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 34 дн."
+  },
+  "archived": true
  },
  "w_484b5b5c8f53": {
   "source": "web",
@@ -17165,7 +16746,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/bjak/jobs/data-privacy-security-engineer-6112460792?utm_source=api | Bjak | Data Privacy Security Engineer | Worldwide |  | posted: 2026-12-10",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_a065689e2d28": {
   "source": "web",
@@ -17180,6 +16766,640 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/jbhired/jobs/senior-data-engineer-9173046992?utm_source=api | JBHired | Senior Data Engineer | Thailand |  | posted: 2026-12-10",
   "countries": [
    "Thailand"
+  ],
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
+ },
+ "w_55a30f8a28ff": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
+  "date": "2026-12-10T11:26:17.173521+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_28c5e19813a3": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169529",
+  "date": "2026-12-09T16:27:17+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_2478c816a03b": {
+  "source": "web",
+  "title": "Инженер данных в Финтех",
+  "company": "Яндекс",
+  "location": "",
+  "comp": "",
+  "site": "Яндекс",
+  "link": "https://yandex.ru/jobs/vacancies/inzhener-dannih-v-finteh-36637",
+  "date": "2026-10-27T08:44:06.927189+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://yandex.ru/jobs/vacancies/inzhener-dannih-v-finteh-36637 | Яндекс | Инженер данных в Финтех |  |  | posted: 2026-10-27",
+  "status": "new",
+  "fav": false
+ },
+ "w_6b08d42790c2": {
+  "source": "web",
+  "title": "Инженер по управляемым базам данных (Managed Database Engineer)",
+  "company": "Яндекс",
+  "location": "",
+  "comp": "",
+  "site": "Яндекс",
+  "link": "https://yandex.ru/jobs/vacancies/inzhener-po-upravlyaemim-bazam-dannih-managed-database-engineer-34495",
+  "date": "2026-09-25T13:12:48.820719+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://yandex.ru/jobs/vacancies/inzhener-po-upravlyaemim-bazam-dannih-managed-database-engineer-34495 | Яндекс | Инженер по управляемым базам данных (Managed Database Engineer) |  |  | posted: 2026-09-25",
+  "status": "new",
+  "fav": false
+ },
+ "w_973f8fc86c31": {
+  "source": "web",
+  "title": "Старший дата-инженер / DWH-инженер",
+  "company": "VK · VK Музыка",
+  "location": "Удалённо · Санкт-Петербург",
+  "comp": "",
+  "site": "VK",
+  "link": "https://team.vk.company/vacancy/52801/",
+  "date": "2026-12-10T11:26:17.250062+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://team.vk.company/vacancy/52801/ | VK · VK Музыка | Старший дата-инженер / DWH-инженер | Удалённо · Санкт-Петербург |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_1e403c0c21cf": {
+  "source": "web",
+  "title": "Старший инженер доступности баз данных",
+  "company": "VK · Дата-сервисы VK Tech",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "VK",
+  "link": "https://team.vk.company/vacancy/55034/",
+  "date": "2026-12-10T11:26:17.250648+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_580e173d0091": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40730",
+  "date": "2026-12-10T11:26:17.252669+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_3e1d7045d6d9": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40731",
+  "date": "2026-12-10T11:26:17.253136+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_9f57fe706ad8": {
+  "source": "web",
+  "title": "Tech Lead Data Lakehouse Engineer в Корпоративное хранилище",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39446",
+  "date": "2026-12-10T11:26:17.253575+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39446 | Wildberries (RWB) | Tech Lead Data Lakehouse Engineer в Корпоративное хранилище | Удалённо · Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_489e8e027e70": {
+  "source": "web",
+  "title": "Data Engineer (корпоративное хранилище)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40344",
+  "date": "2026-12-10T11:26:17.255996+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40344 | Wildberries (RWB) | Data Engineer (корпоративное хранилище) | Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_657aecca2fa5": {
+  "source": "web",
+  "title": "Инженер данных",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/41213",
+  "date": "2026-12-10T11:26:17.257028+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/41213 | Wildberries (RWB) | Инженер данных | Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_50db5fa5e6b5": {
+  "source": "web",
+  "title": "Data Scientist / ML Engineer — Game AI в команду Disrupt",
+  "company": "Сбер",
+  "location": "Москва",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer",
+  "date": "2026-11-17T09:02:28.026234+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer | Сбер | Data Scientist / ML Engineer — Game AI в команду Disrupt | Москва |  | posted: 2026-11-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_a80bda7de859": {
+  "source": "web",
+  "title": "Инженер данных",
+  "company": "ООО \"Марс\"",
+  "location": "Санкт-Петербург (м. Московская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/33974-inzhener-dannykh",
+  "date": "2026-11-16T09:02:06.645473+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/33974-inzhener-dannykh | ООО \"Марс\" | Инженер данных | Санкт-Петербург (м. Московская) |  | posted: 2026-11-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_ab13e15e3437": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Usetech",
+  "location": "Маскат (Оман) · 300000–340000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/36775-data-engineer",
+  "date": "2026-11-13T09:02:28.038003+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36775-data-engineer | Usetech | Data Engineer | Маскат (Оман) · 300000–340000 RUB |  | posted: 2026-11-13",
+  "status": "new",
+  "fav": false
+ },
+ "w_65894dc3a56a": {
+  "source": "web",
+  "title": "Senior Python Developer/Data Engineer",
+  "company": "MeGaDev",
+  "location": "",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/861949-senior-python-developer-data-engineer/",
+  "date": "2026-12-10T12:48:04.349088+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/861949-senior-python-developer-data-engineer/ | MeGaDev | Senior Python Developer/Data Engineer |  |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_5f444e00b78e": {
+  "source": "web",
+  "title": "Senior Data Engineer / Tech Lead",
+  "company": "MeGaDev",
+  "location": "",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/861943-senior-data-engineer-tech-lead/",
+  "date": "2026-12-10T12:30:27.064538+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/861943-senior-data-engineer-tech-lead/ | MeGaDev | Senior Data Engineer / Tech Lead |  |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_b552d96f6b2b": {
+  "source": "web",
+  "title": "Data Engineer (Adobe AEP)",
+  "company": "TechBiz Global",
+  "location": "Bangladesh, India, Pakistan, Philippines +1",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/techbiz-global/jobs/data-engineer-adobe-aep-7933835037?utm_source=api",
+  "date": "2026-12-10T11:26:17.279258+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/techbiz-global/jobs/data-engineer-adobe-aep-7933835037?utm_source=api | TechBiz Global | Data Engineer (Adobe AEP) | Bangladesh, India, Pakistan, Philippines +1 |  | posted: 2026-12-10",
+  "countries": [
+   "Bangladesh",
+   "India",
+   "Pakistan",
+   "Philippines",
+   "Thailand"
+  ],
+  "status": "new",
+  "fav": false
+ },
+ "w_7143f33fb422": {
+  "source": "web",
+  "title": "#111 - Data Engineer",
+  "company": "Lifted (an Upwork Company)",
+  "location": "Afghanistan, Albania, Algeria, American Samoa +198",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/111-data-engineer?utm_source=api",
+  "date": "2026-12-10T11:26:17.279695+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/lifted-an-upwork-company/jobs/111-data-engineer?utm_source=api | Lifted (an Upwork Company) | #111 - Data Engineer | Afghanistan, Albania, Algeria, American Samoa +198 |  | posted: 2026-12-10",
+  "countries": [
+   "Afghanistan",
+   "Albania",
+   "Algeria",
+   "American Samoa",
+   "Andorra",
+   "Angola",
+   "Antarctica",
+   "Armenia",
+   "Australia",
+   "Austria",
+   "Azerbaijan",
+   "Bahrain",
+   "Bangladesh",
+   "Belarus",
+   "Belgium",
+   "Benin",
+   "Bhutan",
+   "Bosnia and Herzegovina",
+   "Botswana",
+   "Bouvet Island",
+   "British Indian Ocean Territory",
+   "Brunei Darussalam",
+   "Bulgaria",
+   "Burkina Faso",
+   "Burundi",
+   "Cabo Verde",
+   "Cambodia",
+   "Cameroon",
+   "Central African Republic",
+   "Chad",
+   "China",
+   "Christmas Island",
+   "Cocos (Keeling) Islands",
+   "Comoros",
+   "Congo",
+   "Congo, The Democratic Republic of the",
+   "Cook Islands",
+   "Croatia",
+   "Curaçao",
+   "Cyprus",
+   "Czechia",
+   "Côte d'Ivoire",
+   "Denmark",
+   "Djibouti",
+   "Egypt",
+   "Equatorial Guinea",
+   "Eritrea",
+   "Estonia",
+   "Eswatini",
+   "Ethiopia",
+   "Faroe Islands",
+   "Fiji",
+   "Finland",
+   "France",
+   "French Guiana",
+   "French Polynesia",
+   "French Southern Territories",
+   "Gabon",
+   "Gambia",
+   "Georgia",
+   "Germany",
+   "Ghana",
+   "Gibraltar",
+   "Greece",
+   "Greenland",
+   "Guadeloupe",
+   "Guam",
+   "Guernsey",
+   "Guinea",
+   "Guinea-Bissau",
+   "Heard Island and McDonald Islands",
+   "Holy See (Vatican City State)",
+   "Hong Kong",
+   "Hungary",
+   "Iceland",
+   "India",
+   "Indonesia",
+   "Iran",
+   "Iraq",
+   "Ireland",
+   "Isle of Man",
+   "Israel",
+   "Italy",
+   "Japan",
+   "Jersey",
+   "Jordan",
+   "Kazakhstan",
+   "Kenya",
+   "Kiribati",
+   "Kosovo",
+   "Kuwait",
+   "Kyrgyzstan",
+   "Lao People's Democratic Republic",
+   "Latvia",
+   "Lebanon",
+   "Lesotho",
+   "Liberia",
+   "Libya",
+   "Liechtenstein",
+   "Lithuania",
+   "Luxembourg",
+   "Macao",
+   "Madagascar",
+   "Malawi",
+   "Malaysia",
+   "Maldives",
+   "Mali",
+   "Malta",
+   "Marshall Islands",
+   "Martinique",
+   "Mauritania",
+   "Mauritius",
+   "Mayotte",
+   "Micronesia, Federated States of",
+   "Moldova",
+   "Monaco",
+   "Mongolia",
+   "Montenegro",
+   "Morocco",
+   "Mozambique",
+   "Myanmar",
+   "Namibia",
+   "Nauru",
+   "Nepal",
+   "Netherlands",
+   "New Caledonia",
+   "New Zealand",
+   "Niger",
+   "Nigeria",
+   "Niue",
+   "Norfolk Island",
+   "North Macedonia",
+   "Northern Mariana Islands",
+   "Norway",
+   "Oman",
+   "Pakistan",
+   "Palau",
+   "Palestine, State of",
+   "Papua New Guinea",
+   "Philippines",
+   "Pitcairn",
+   "Poland",
+   "Portugal",
+   "Qatar",
+   "Romania",
+   "Russian Federation",
+   "Rwanda",
+   "Réunion",
+   "Saint Barthélemy",
+   "Saint Helena, Ascension and Tristan da Cunha",
+   "Saint Martin (French part)",
+   "Saint Pierre and Miquelon",
+   "Samoa",
+   "San Marino",
+   "Sao Tome and Principe",
+   "Saudi Arabia",
+   "Senegal",
+   "Serbia",
+   "Seychelles",
+   "Sierra Leone",
+   "Singapore",
+   "Sint Maarten (Dutch part)",
+   "Slovakia",
+   "Slovenia",
+   "Solomon Islands",
+   "Somalia",
+   "South Africa",
+   "South Korea",
+   "South Sudan",
+   "Spain",
+   "Sri Lanka",
+   "Sudan",
+   "Svalbard and Jan Mayen",
+   "Sweden",
+   "Switzerland",
+   "Syrian Arab Republic",
+   "Taiwan",
+   "Tajikistan",
+   "Tanzania",
+   "Thailand",
+   "Timor-Leste",
+   "Togo",
+   "Tokelau",
+   "Tonga",
+   "Tunisia",
+   "Turkey",
+   "Turkmenistan",
+   "Tuvalu",
+   "Uganda",
+   "Ukraine",
+   "United Arab Emirates",
+   "United Kingdom",
+   "United States Minor Outlying Islands",
+   "Uzbekistan",
+   "Vanuatu",
+   "Vietnam",
+   "Wallis and Futuna",
+   "Western Sahara",
+   "Yemen",
+   "Zambia",
+   "Zimbabwe",
+   "Åland Islands"
+  ],
+  "status": "new",
+  "fav": false
+ },
+ "w_65da37e76300": {
+  "source": "web",
+  "title": "Software Engineer, Distributed Data Systems (IN)",
+  "company": "Onehouse.ai",
+  "location": "American Samoa, Australia, Bangladesh, Bhutan +52",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/onehouse-ai/jobs/software-engineer-distributed-data-systems-in?utm_source=api",
+  "date": "2026-12-10T11:26:17.280148+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/onehouse-ai/jobs/software-engineer-distributed-data-systems-in?utm_source=api | Onehouse.ai | Software Engineer, Distributed Data Systems (IN) | American Samoa, Australia, Bangladesh, Bhutan +52 |  | posted: 2026-12-10",
+  "countries": [
+   "American Samoa",
+   "Australia",
+   "Bangladesh",
+   "Bhutan",
+   "British Indian Ocean Territory",
+   "Brunei Darussalam",
+   "Cambodia",
+   "Canada",
+   "China",
+   "Christmas Island",
+   "Cocos (Keeling) Islands",
+   "Fiji",
+   "French Polynesia",
+   "Guam",
+   "Hong Kong",
+   "India",
+   "Indonesia",
+   "Japan",
+   "Kiribati",
+   "Lao People's Democratic Republic",
+   "Macao",
+   "Malaysia",
+   "Maldives",
+   "Marshall Islands",
+   "Micronesia, Federated States of",
+   "Mongolia",
+   "Myanmar",
+   "Nauru",
+   "Nepal",
+   "New Caledonia",
+   "New Zealand",
+   "Niue",
+   "Norfolk Island",
+   "Northern Mariana Islands",
+   "Pakistan",
+   "Palau",
+   "Papua New Guinea",
+   "Philippines",
+   "Pitcairn",
+   "Russian Federation",
+   "Samoa",
+   "Singapore",
+   "Solomon Islands",
+   "South Korea",
+   "Sri Lanka",
+   "Taiwan",
+   "Thailand",
+   "Timor-Leste",
+   "Tokelau",
+   "Tonga",
+   "Tuvalu",
+   "United States",
+   "United States Minor Outlying Islands",
+   "Vanuatu",
+   "Vietnam",
+   "Wallis and Futuna"
+  ],
+  "status": "new",
+  "fav": false
+ },
+ "w_2848878ec8ca": {
+  "source": "web",
+  "title": "Senior Data Engineer (AWS & Confluent Data/AI Projects) | Remote",
+  "company": "TASQ Staffing Solutions",
+  "location": "American Samoa, Australia, Bangladesh, Bhutan +50",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-data-engineer-aws-confluent-data-ai-projects-remote?utm_source=api",
+  "date": "2026-12-10T11:26:17.281208+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-data-engineer-aws-confluent-data-ai-projects-remote?utm_source=api | TASQ Staffing Solutions | Senior Data Engineer (AWS & Confluent Data/AI Projects) / Remote | American Samoa, Australia, Bangladesh, Bhutan +50 |  | posted: 2026-12-10",
+  "countries": [
+   "American Samoa",
+   "Australia",
+   "Bangladesh",
+   "Bhutan",
+   "British Indian Ocean Territory",
+   "Brunei Darussalam",
+   "Cambodia",
+   "China",
+   "Christmas Island",
+   "Cocos (Keeling) Islands",
+   "Fiji",
+   "French Polynesia",
+   "Guam",
+   "Hong Kong",
+   "India",
+   "Indonesia",
+   "Japan",
+   "Kiribati",
+   "Lao People's Democratic Republic",
+   "Macao",
+   "Malaysia",
+   "Maldives",
+   "Marshall Islands",
+   "Micronesia, Federated States of",
+   "Mongolia",
+   "Myanmar",
+   "Nauru",
+   "Nepal",
+   "New Caledonia",
+   "New Zealand",
+   "Niue",
+   "Norfolk Island",
+   "Northern Mariana Islands",
+   "Pakistan",
+   "Palau",
+   "Papua New Guinea",
+   "Philippines",
+   "Pitcairn",
+   "Russian Federation",
+   "Samoa",
+   "Singapore",
+   "Solomon Islands",
+   "South Korea",
+   "Sri Lanka",
+   "Taiwan",
+   "Thailand",
+   "Timor-Leste",
+   "Tokelau",
+   "Tonga",
+   "Tuvalu",
+   "United States Minor Outlying Islands",
+   "Vanuatu",
+   "Vietnam",
+   "Wallis and Futuna"
   ],
   "status": "new",
   "fav": false
