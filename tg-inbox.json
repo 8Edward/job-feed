@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 67 дн."
+   "why": "висит 68 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -16209,81 +16209,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_527081": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 527081,
-  "date": "2026-12-10T17:06:26+00:00",
-  "link": "https://t.me/revacancy_global/527081",
-  "text": "🟥 Senior Data Engineer (m/f/d) | Senior | IC\n▫️ Talentsconnect | HR tech\n▫️ Germany | Cologne\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: postgresql, dbt, airflow, python, aws, s3, gitlab\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer (m/f/d) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/talentsconnect-senior-data-engineer-m-f-d-735681",
-   "title": "Senior Data Engineer (m/f/d)",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Germany"
-   ],
-   "countries": [
-    "Germany"
-   ],
-   "text": "location: cologne (hybrid) or remote within germany start date: 1 april 2027 or tbd employment: full time | permanent you want to decide how a data platform evolves, build it yourself and make it work for ai agents, not just dashboards? welcome to talentsconnect! we are an hr tech company from cologne. around 600 companies in the dach region, from mid-sized businesses to large corporations, use our jobshop, the chatagent for applications via whatsapp, and our ai products around hybrid resources such as the hyr advisor. your role: as senior data engineer (m/w/d) you join the unit that builds our ai products and you will work mainly on the hyr advisor, this is our ai agent for recruiting data. your job is to make the data platform behind it ready for agents, so the advisor answers more questions, faster and more reliably. around 10% of your time goes into keeping the existing pipelines running. the other 90% is new work: making the advisor answer questions that today still need a person. you report to jonathan, who leads our engineering, and set data priorities together with john, our cpo. our stack today is postgresql on aws, dbt, airflow, python and gitlab ci. the hyr advisor queries postgresql directly, and our customer dashboards are software we build ourselves. where we're heading: aws lambda for pipelines, s3 with athena for raw event data. you build the data layer our ai agents work from: metrics defined once and used everywhere, secure access per customer, and queries fast enough for an agent to answer within seconds. you work hands-on with llms: you decide what data and context the advisor needs, test how well it answers, and turn questions it can't answer yet into new capabilities. you shape the platform's next architecture: pipelines move from airflow to lightweight aws services such as lambda, raw event data (web analytics, application funnels) moves to low-cost storage such as s3 with athena. you keep the existing pipelines running and well tested, with automated tests in ci. you work with our product team and account managers to find the questions customers ask most, and make the advisor answer them. you've made architecture decisions for a data platform yourself, for example rebuilding or migrating a stack, beyond running an existing one. hands-on experience with llms or ai agents: you've built something where a model works with real data. strong sql and dbt, and postgresql performance tuning. hands-on aws experience, python, and a pipeline orchestrator such as airflow. you set direction on your own, make decisions and explain them to non-engineers. fluent english, german is a plus. what you get a data role with real impact: you set the direction of our data platform and build the foundation for an ai agent our customers already use. a setup that trusts you: remote-first, you work where you're most productive, anywhere in germany and, by arrangement, up to 3 months abroad. ai-first in everyday work: claude and agents are part of dail"
-  },
-  "archived": true
- },
- "1002129026036_527109": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 527109,
-  "date": "2026-12-10T17:24:03+00:00",
-  "link": "https://t.me/revacancy_global/527109",
-  "text": "🟪 AI Evaluation and Data Quality Engineer | 3 year(s) | Middle | IC\n▫️ CX 1 | Automotive\n▫️ 85.4k - 192.9k USD Annually\n▫️ United States of America | Redford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql\nTags: #purple #it #aiengineer\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "AI Evaluation and Data Quality Engineer 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cx-1-ai-evaluation-and-data-quality-engineer-735716",
-   "title": "AI Evaluation and Data Quality Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we made history and now we work to transform the future – for our customers, our communities and our families. you'll see your work on the road every day, helping people move freely and pursue their dreams. at ford, you can build more than vehicles. come build what matters. shape the future of manufacturing with atp at ford, we aren’t just building vehicles — we are redefining how the world moves. within the advanced industrial technology and platforms (atp) organization, we are the architects of ford’s next industrial revolution. our mission is clear: we build and scale industrial platforms, technologies, and capabilities that unlock ford firsts to drive sustained competitive advantage in manufacturing. driven by our vision to \"build once, scale everywhere,\" we bridge the gap between cutting-edge technology and global physical deployment. our guiding mantra is simple yet relentless: scale what matters, win what's next. if you are a high-tech builder, thinker, or innovator who thrives at the intersection of software, hardware, and massive scale, atp is where you belong. join us, and write the next chapter of industrial history. in this position... before an ai agent gives advice on a production line, we need proof that it is right, grounded, and safe. you will build that proof for air (agentic issue resolution), atp's ai system that helps plant teams investigate and fix production issues. ai agents take an issue, gather approved evidence from plant systems, connect it to what the plant already knows, and recommend a fix that a person reviews and approves. you will also run ai governance checks on the data and knowledge the agents rely on, so problems are caught before plants see them. this is a hands-on engineering role. you will: build and maintain the evaluation sets and tests for ai agents. find data quality problems early and get them fixed. give release decisions a clear, repeatable evidence base. what you'll do... evaluate the agents build versioned evaluation sets for priority plant workflows with manufacturing experts. define scoring for task completion, evidence support, accuracy, completeness, and safety. run evaluations on every change to agents, prompts, models, retrieval, tools, data, or ontology. test how agents behave when they are unsure, should escalate, or need approval. protect data quality find missing context, stale data, duplicates, weak provenance, and inconsistent labels. document lineage, evaluation coverage, known limits, and quality trends. support governance and release apply atp's ai governance requirements to agents before and after release. analyze failures and regressions and work with engineering on fixes. you'll have... bachelor's degree in computer science, data science, engineering, or a related field, or equivalent experience. 3+ years in software quality, data quality, test engineering, data analysis, or applied ai evaluation. python and sql for test automation and data analysis. ability to work with subject-"
-  }
- },
- "1002129026036_527117": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 527117,
-  "date": "2026-12-10T17:24:35+00:00",
-  "link": "https://t.me/revacancy_global/527117",
-  "text": "🟥 Senior Product Manager, Data Platform | 6 year(s) | Senior | IC\n▫️ Radiant | Nuclear energy\n▫️ United States of America | El Segundo\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #it_product_mgmt\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Product Manager, Data Platform 6 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/radiant-senior-product-manager-data-platform-735722",
-   "title": "Senior Product Manager, Data Platform",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about radiant radiant is an el segundo, ca-based company building the world's only mass-produced, transportable nuclear microreactors. the u.s. grid is under growing strain, with power demand accelerating, driving higher utility costs, rising carbon emissions, and interconnection backlogs. radiant has a solution, transportable, on-site power. our first reactor, kaleidos, is 1 megawatt: small enough to be factory-built, transported by land, sea, or air, and deployed wherever power is needed. 1 mw can power 1000 homes for five years. ship it back and we refuel for a 20 year operating life. we made energy a product that can be used for critical infrastructure like military bases, data centers, hospitals, and remote sites, as well as the commercial main street businesses that keep america running. founded in 2020, radiant is under contract to deliver power to the u.s. army, navy and air force and has signed pre-order agreements with equinix, with deployments beginning in 2028. about the role the senior product manager, data platform owns how radiant defines, builds, and measures its enterprise data and ai products. you will set the vision and roadmap, work with business teams and engineering to prioritize what we build, and set the standards and governance that make our data and ai products trustworthy. the result is data and ai that people across radiant can find, trust, and put to work quickly and safely. key responsibilities • set the vision, strategy, and roadmap for the enterprise data and ai product portfolio, aligned with business priorities and the executive sponsor. • work with business teams, including engineering and production, to prioritize what we build and how we build it, and track adoption and results. • own intake, consumer discovery, requirements, and success measures, building the business case and ranking requests on value, feasibility, and data readiness. • define the data product model, including ai assets, with a named owner and charter for each product, and publish products to the catalog with documentation and metadata, starting with a first set of pilots. • set standards for how enterprise data is defined, classified, accessed, and quality-checked, and for how ai systems may use it, including approved data sources, provenance, and usage rights, aligned with security, legal, privacy, and compliance. • partner with engineering to deliver the roadmap, owning the backlog, acceptance criteria, and definition of done, including automated quality, lineage, access controls, and ai evaluation and monitoring built into each data and ai product. • lead the cross-functional governance forum and stewardship model, including how ai use cases are reviewed and approved. • measure product quality and value, and report adoption, results, and governance health to the executive sponsor. qualifications required • 6+ years of experience owning data or analytics products end to end • experience defining product vision, roadmaps, and success measu"
-  }
- },
  "w_55a30f8a28ff": {
   "source": "web",
   "title": "Data Quality Engineer в платформу данных",
@@ -16298,7 +16223,12 @@
   ],
   "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 55 дн."
+  },
+  "archived": true
  },
  "w_28c5e19813a3": {
   "source": "web",
@@ -16312,7 +16242,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-09",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 45 дн."
+  },
+  "archived": true
  },
  "w_147472235115": {
   "source": "web",
@@ -16326,7 +16261,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171076 | Top Selection | Аналитик DWH | Удалённо · от 272 000 до 300 000 ₽ |  | posted: 2026-12-09",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_05f2dc4776ff": {
   "source": "web",
@@ -16340,7 +16280,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_872c05a3ba9b": {
   "source": "web",
@@ -16356,7 +16301,12 @@
   ],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_abf551a026fc": {
   "source": "web",
@@ -16370,7 +16320,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_87d7dded3da3": {
   "source": "web",
@@ -16384,7 +16339,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 55 дн."
+  },
+  "archived": true
  },
  "w_7f17bfd7a7ff": {
   "source": "web",
@@ -16398,7 +16358,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_00fe6ed80716": {
   "source": "web",
@@ -16412,7 +16377,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_5a5729af4668": {
   "source": "web",
@@ -16426,7 +16396,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-04",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 43 дн."
+  },
+  "archived": true
  },
  "w_763b2de695a9": {
   "source": "web",
@@ -16459,7 +16434,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 44 дн."
+  },
+  "archived": true
  },
  "w_855bd3423e9f": {
   "source": "web",
@@ -16473,7 +16453,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36145-senior-ml-engineer-data-scientist | X5 Tech | Senior ML Engineer / Data Scientist (Команда прогнозирования, направление Deep Learning) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-08",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_36cb8261fa39": {
   "source": "web",
@@ -16487,7 +16472,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm | X5 Tech | Data Scientist / ML Engineer (CVM) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_406cf48dcf37": {
   "source": "web",
@@ -16501,7 +16491,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37186-fullstack-engineer-prospect-data-solutions | Constructor.io | Fullstack Engineer - Prospect Data Solutions | Удалённо · Весь мир · 7500–10000 USD |  | posted: 2026-12-03",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 31 дн."
+  },
+  "archived": true
  },
  "w_720d72b699fb": {
   "source": "web",
@@ -16515,7 +16510,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-11-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_17e6b9cf5ce6": {
   "source": "web",
@@ -16529,7 +16529,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36321-bi-developer | Usetech | BI Developer | Оман · 200000–340000 RUB |  | posted: 2026-11-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_5f790b1b2618": {
   "source": "web",
@@ -16545,7 +16550,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34613-data-infrastructure-platform-tech-lead | Сбер | Data Infrastructure & Platform Tech Lead (GigaChat) | Москва (м. Кутузовская) |  | posted: 2026-11-25",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_c7f9133d9845": {
   "source": "web",
@@ -16559,7 +16569,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://djinni.co/jobs/848306-data-engineer/ | Commit Offshore | Data Engineer |  |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 63 дн."
+  },
+  "archived": true
  },
  "w_b7d5b408ff39": {
   "source": "web",
@@ -16574,7 +16589,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2026-12-10",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 59 дн."
+  },
+  "archived": true
  },
  "1002129026036_527156": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -16644,5 +16664,374 @@
    "countries": [],
    "text": "development and maintenance of bi applications (qlik sense, qlikview, and qlik nprinting). creation of reports and dashboards to address recurring and ad-hoc business needs. data modeling (data marts, physical and logical data models). participation in the design of bi solutions and data architecture. testing and validation of data components (unit testing, integration testing, and uat). performance optimization of etl processes, dashboards, and queries. monitoring data quality and identifying opportunities for improvement. providing user support and collaborating with business, dwh, and project teams. contributing to process automation and efficiency improvements, including through the use of ai tools use ai-powered tools and technologies ethically, in compliance with applicable laws, internal policies, data confidentiality requirements, and gdpr. contribute to an inclusive work environment where all team members feel comfortable sharing their ideas and opinions. support the onboarding and integration of new colleagues through collaboration and assistance (buddy system). act in accordance with internal standards, processes, and best practices established across the organization. benefits: full access to foreign language learning platform personalized access to tech learning platforms tailored workshops and training to sustain your growth medical insurance meal tickets monthly budget to allocate on flexible benefit platform access to 7 card services wellbeing activities and gatherings"
   }
+ },
+ "1002129026036_527264": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 527264,
+  "date": "2026-12-10T18:31:42+00:00",
+  "link": "https://t.me/revacancy_global/527264",
+  "text": "🟥 Senior Data Engineer | 6 year(s) | Senior | IC\n▫️ Calibrate People\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, databricks, microsoft_fabric, aws, azure, terraform, kubernetes\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1002129026036_527267": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 527267,
+  "date": "2026-12-10T18:31:43+00:00",
+  "link": "https://t.me/revacancy_global/527267",
+  "text": "🟨 Intermediate - Data Engineer | 3 year(s) | Middle | IC\n▫️ Calibrate People\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, databricks, microsoft_fabric, aws, azure, kafka\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Intermediate - Data Engineer 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1002129026036_527272": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 527272,
+  "date": "2026-12-10T18:31:51+00:00",
+  "link": "https://t.me/revacancy_global/527272",
+  "text": "🟩 Junior - Data Engineer | Junior | IC\n▫️ Calibrate People | Consulting\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, git\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Junior - Data Engineer Junior IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "w_4ed60acf5391": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Джетлин",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169350",
+  "date": "2026-12-10T10:43:52+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_e63ee5bb9b22": {
+  "source": "web",
+  "title": "Forward Deployed Engineer (Data) - Trabalho Remoto",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31245785",
+  "date": "2026-12-10T18:39:09.542000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31245785 | BairesDev | Forward Deployed Engineer (Data) - Trabalho Remoto | Удалённо · весь мир |  | posted: 2026-12-10",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_3a46e35d1c2e": {
+  "source": "web",
+  "title": "Forward Deployed Engineer (Data) - Trabalho Remoto",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31245717",
+  "date": "2026-12-10T18:38:43.326000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31245717 | BairesDev | Forward Deployed Engineer (Data) - Trabalho Remoto | Удалённо · весь мир |  | posted: 2026-12-10",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_096b846d4c07": {
+  "source": "web",
+  "title": "Data Engineer (Databricks) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31245278",
+  "date": "2026-12-10T18:32:42.832000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31245278 | BairesDev | Data Engineer (Databricks) - Remote Work | Удалённо · весь мир |  | posted: 2026-12-10",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_26ade59156b5": {
+  "source": "web",
+  "title": "Airflow Data Engineer (Python) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31245273",
+  "date": "2026-12-10T18:32:41.601000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31245273 | BairesDev | Airflow Data Engineer (Python) - Remote Work | Удалённо · весь мир |  | posted: 2026-12-10",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_e44347250922": {
+  "source": "web",
+  "title": "Forward Deployed Engineer (Data) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31245226",
+  "date": "2026-12-10T18:32:31.884000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31245226 | BairesDev | Forward Deployed Engineer (Data) - Remote Work | Удалённо · весь мир |  | posted: 2026-12-10",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_b1f23eef68e6": {
+  "source": "web",
+  "title": "Forward Deployed Engineer (Data) - Trabalho Remoto",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31245170",
+  "date": "2026-12-10T18:32:16.439000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31245170 | BairesDev | Forward Deployed Engineer (Data) - Trabalho Remoto | Удалённо · весь мир |  | posted: 2026-12-10",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_c2c0e75db2a6": {
+  "source": "web",
+  "title": "Analytics Engineer (Power BI & Microsoft Fabric) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31245162",
+  "date": "2026-12-10T18:32:13.382000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31245162 | BairesDev | Analytics Engineer (Power BI & Microsoft Fabric) - Remote Work | Удалённо · весь мир |  | posted: 2026-12-10",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_cb5182d79d07": {
+  "source": "web",
+  "title": "Analytics Engineer (Power BI & SAP) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31245146",
+  "date": "2026-12-10T18:32:07.743000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31245146 | BairesDev | Analytics Engineer (Power BI & SAP) - Remote Work | Удалённо · весь мир |  | posted: 2026-12-10",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_c7ea0dec61ce": {
+  "source": "web",
+  "title": "Analytics Engineer (Snowflake) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31243805",
+  "date": "2026-12-10T18:21:13.176000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31243805 | BairesDev | Analytics Engineer (Snowflake) - Remote Work | Удалённо · весь мир |  | posted: 2026-12-10",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_cc7fc1ea38b5": {
+  "source": "web",
+  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
+  "company": "ООО МТС Веб Сервисы",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/722771772289581355",
+  "date": "2026-12-10T18:52:49.470981+00:00",
+  "tags": [
+   "contract",
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_c465fab30a07": {
+  "source": "web",
+  "title": "PHP-разработчик Bitrix24",
+  "company": "ПАО МГТС",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/624857696176182816",
+  "date": "2026-12-10T18:52:49.477435+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_580e173d0091": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40730",
+  "date": "2026-12-10T18:52:49.479441+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_3e1d7045d6d9": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40731",
+  "date": "2026-12-10T18:52:49.479658+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_9f57fe706ad8": {
+  "source": "web",
+  "title": "Tech Lead Data Lakehouse Engineer в Корпоративное хранилище",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39446",
+  "date": "2026-12-10T18:52:49.480048+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39446 | Wildberries (RWB) | Tech Lead Data Lakehouse Engineer в Корпоративное хранилище | Удалённо · Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_489e8e027e70": {
+  "source": "web",
+  "title": "Data Engineer (корпоративное хранилище)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40344",
+  "date": "2026-12-10T18:52:49.483066+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40344 | Wildberries (RWB) | Data Engineer (корпоративное хранилище) | Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_657aecca2fa5": {
+  "source": "web",
+  "title": "Инженер данных",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/41213",
+  "date": "2026-12-10T18:52:49.484302+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/41213 | Wildberries (RWB) | Инженер данных | Москва |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_5ff6669f934c": {
+  "source": "web",
+  "title": "Senior Big Data Engineer",
+  "company": "Lamoda",
+  "location": "Москва",
+  "comp": "",
+  "site": "Lamoda",
+  "link": "https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012",
+  "date": "2026-09-15T14:46:21+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012 | Lamoda | Senior Big Data Engineer | Москва |  | posted: 2026-09-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_2b7e4fc88067": {
+  "source": "web",
+  "title": "Senior Data Scientist/ML Engineer (Антифрод)",
+  "company": "X5 Tech",
+  "location": "Удалённо · Москва (м. Добрынинская), Москва, Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/36746-senior-data-scientist-ml-engineer-antifrod",
+  "date": "2026-12-02T09:05:53.760005+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36746-senior-data-scientist-ml-engineer-antifrod | X5 Tech | Senior Data Scientist/ML Engineer (Антифрод) | Удалённо · Москва (м. Добрынинская), Москва, Россия |  | posted: 2026-12-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_62604798b9bc": {
+  "source": "web",
+  "title": "Senior ML Engineer / Data Scientist (Пополнение, направление RL)",
+  "company": "X5 Tech",
+  "location": "Удалённо · Москва (м. Добрынинская), Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37155-senior-ml-engineer-data-scientist",
+  "date": "2026-12-02T09:05:50.603117+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37155-senior-ml-engineer-data-scientist | X5 Tech | Senior ML Engineer / Data Scientist (Пополнение, направление RL) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-02",
+  "status": "new",
+  "fav": false
  }
 }
