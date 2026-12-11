@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 67 дн."
+   "why": "висит 68 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -16331,7 +16331,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_5a5729af4668": {
   "source": "web",
@@ -16345,7 +16350,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-04",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 43 дн."
+  },
+  "archived": true
  },
  "w_406cf48dcf37": {
   "source": "web",
@@ -16359,7 +16369,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37186-fullstack-engineer-prospect-data-solutions | Constructor.io | Fullstack Engineer - Prospect Data Solutions | Удалённо · Весь мир · 7500–10000 USD |  | posted: 2026-12-03",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 31 дн."
+  },
+  "archived": true
  },
  "w_2b7e4fc88067": {
   "source": "web",
@@ -16373,7 +16388,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36746-senior-data-scientist-ml-engineer-antifrod | X5 Tech | Senior Data Scientist/ML Engineer (Антифрод) | Удалённо · Москва (м. Добрынинская), Москва, Россия |  | posted: 2026-12-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 58 дн."
+  },
+  "archived": true
  },
  "w_62604798b9bc": {
   "source": "web",
@@ -16387,7 +16407,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37155-senior-ml-engineer-data-scientist | X5 Tech | Senior ML Engineer / Data Scientist (Пополнение, направление RL) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 35 дн."
+  },
+  "archived": true
  },
  "w_2fa1afd9be39": {
   "source": "web",
@@ -16401,7 +16426,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37397-data-engineer-v-komandu-smt | 2ГИС | Data Engineer в команду SMT | Удалённо · Россия |  | posted: 2026-11-27",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_720d72b699fb": {
   "source": "web",
@@ -16415,7 +16445,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-11-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_c375501b9374": {
   "source": "web",
@@ -16429,7 +16464,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36343-data-scientist-ml-engineer-v | Компания скрыта (Сфера iGaming) | Data Scientist / ML Engineer в NLP-направление ML-команды | Удалённо · Весь мир |  | posted: 2026-11-13",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_17e6b9cf5ce6": {
   "source": "web",
@@ -16443,7 +16483,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36321-bi-developer | Usetech | BI Developer | Оман · 200000–340000 RUB |  | posted: 2026-11-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_5f790b1b2618": {
   "source": "web",
@@ -16459,7 +16504,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34613-data-infrastructure-platform-tech-lead | Сбер | Data Infrastructure & Platform Tech Lead (GigaChat) | Москва (м. Кутузовская) |  | posted: 2026-11-25",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_ad2dd31efc39": {
   "source": "web",
@@ -16475,7 +16525,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training | Сбер | Senior Data Engineer for VLM Training Data (GigaChat Vision) | Москва |  | posted: 2026-11-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_5c44639c7711": {
   "source": "web",
@@ -16491,7 +16546,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35274-ml-engineer-multimodal-gigachat-data | Сбер | ML Engineer (Multimodal GigaChat Data) | Москва |  | posted: 2026-11-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_0362ddb2c87c": {
   "source": "web",
@@ -16507,7 +16567,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts | Сбер | Data Engineer в команду GigaChat (TTS) | Москва |  | posted: 2026-11-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_c000c97cb0c1": {
   "source": "web",
@@ -16523,7 +16588,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35378-ml-engineer-asr-gigachat-data | Сбер | ML Engineer (ASR, GigaChat Data) | Москва |  | posted: 2026-11-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_50db5fa5e6b5": {
   "source": "web",
@@ -16539,7 +16609,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer | Сбер | Data Scientist / ML Engineer — Game AI в команду Disrupt | Москва |  | posted: 2026-11-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_a80bda7de859": {
   "source": "web",
@@ -16553,7 +16628,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/33974-inzhener-dannykh | ООО \"Марс\" | Инженер данных | Санкт-Петербург (м. Московская) |  | posted: 2026-11-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_484e1a09abc7": {
   "source": "web",
@@ -16567,7 +16647,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36269-rukovoditel-razrabotki-dwh | МКБ | Руководитель разработки DWH | Москва (Деловой центр) |  | posted: 2026-11-15",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_ab13e15e3437": {
   "source": "web",
@@ -16581,7 +16666,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36775-data-engineer | Usetech | Data Engineer | Маскат (Оман) · 300000–340000 RUB |  | posted: 2026-11-13",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 57 дн."
+  },
+  "archived": true
  },
  "w_b7d5b408ff39": {
   "source": "web",
@@ -16596,7 +16686,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2026-12-11",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 59 дн."
+  },
+  "archived": true
  },
  "1001817966996_5379": {
   "chat": "Вакансии айти IT 💻",
@@ -16612,5 +16707,308 @@
   "fav": false,
   "source": "tg",
   "title": "Учитель информатики, программист"
+ },
+ "w_55a30f8a28ff": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
+  "date": "2026-12-11T08:59:45.223585+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_4ed60acf5391": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Джетлин",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169350",
+  "date": "2026-12-10T10:43:52+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_28c5e19813a3": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169529",
+  "date": "2026-12-09T16:27:17+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_147472235115": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 272 000 до 300 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171076",
+  "date": "2026-12-09T12:49:29+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171076 | Top Selection | Аналитик DWH | Удалённо · от 272 000 до 300 000 ₽ |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_05f2dc4776ff": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 200 000 до 250 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000170935",
+  "date": "2026-12-07T13:30:37+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_872c05a3ba9b": {
+  "source": "web",
+  "title": "Тимлид разработки в команду DWH",
+  "company": "Авито",
+  "location": "Удалённо · от 500 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168291",
+  "date": "2026-12-07T12:27:11+03:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_abf551a026fc": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 190 000 до 210 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171029",
+  "date": "2026-12-07T01:12:51+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_87d7dded3da3": {
+  "source": "web",
+  "title": "Data Analyst / Data Engineer (LLM/AI, Data)",
+  "company": "Top Selection",
+  "location": "Удалённо · от 240 000 до 250 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169259",
+  "date": "2026-12-05T23:30:18+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-05",
+  "status": "new",
+  "fav": false
+ },
+ "w_7f17bfd7a7ff": {
+  "source": "web",
+  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
+  "company": "Extyl",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169643",
+  "date": "2026-12-05T14:27:08+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-05",
+  "status": "new",
+  "fav": false
+ },
+ "w_cc7fc1ea38b5": {
+  "source": "web",
+  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
+  "company": "ООО МТС Веб Сервисы",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/722771772289581355",
+  "date": "2026-12-11T08:59:45.277793+00:00",
+  "tags": [
+   "contract",
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_c465fab30a07": {
+  "source": "web",
+  "title": "PHP-разработчик Bitrix24",
+  "company": "ПАО МГТС",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/624857696176182816",
+  "date": "2026-12-11T08:59:45.284285+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_2b4fbe2daabc": {
+  "source": "web",
+  "title": "SOC Engineer ETL",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40361",
+  "date": "2026-12-11T08:59:45.286075+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_580e173d0091": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40730",
+  "date": "2026-12-11T08:59:45.286422+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_3e1d7045d6d9": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40731",
+  "date": "2026-12-11T08:59:45.286624+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_9f57fe706ad8": {
+  "source": "web",
+  "title": "Tech Lead Data Lakehouse Engineer в Корпоративное хранилище",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39446",
+  "date": "2026-12-11T08:59:45.287015+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39446 | Wildberries (RWB) | Tech Lead Data Lakehouse Engineer в Корпоративное хранилище | Удалённо · Москва |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_489e8e027e70": {
+  "source": "web",
+  "title": "Data Engineer (корпоративное хранилище)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40344",
+  "date": "2026-12-11T08:59:45.290050+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40344 | Wildberries (RWB) | Data Engineer (корпоративное хранилище) | Москва |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_657aecca2fa5": {
+  "source": "web",
+  "title": "Инженер данных",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/41213",
+  "date": "2026-12-11T08:59:45.291238+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/41213 | Wildberries (RWB) | Инженер данных | Москва |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_5ff6669f934c": {
+  "source": "web",
+  "title": "Senior Big Data Engineer",
+  "company": "Lamoda",
+  "location": "Москва",
+  "comp": "",
+  "site": "Lamoda",
+  "link": "https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012",
+  "date": "2026-09-15T14:46:21+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012 | Lamoda | Senior Big Data Engineer | Москва |  | posted: 2026-09-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_52fcd1120c76": {
+  "source": "web",
+  "title": "ETL-разработчик",
+  "company": "Компания скрыта (ИТ-компания)",
+  "location": "Удалённо · Россия · 140000–160000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37547-etl-razrabotchik",
+  "date": "2026-12-11T08:27:14.203205+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37547-etl-razrabotchik | Компания скрыта (ИТ-компания) | ETL-разработчик | Удалённо · Россия · 140000–160000 RUB |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_855bd3423e9f": {
+  "source": "web",
+  "title": "Senior ML Engineer / Data Scientist (Команда прогнозирования, направление Deep Learning)",
+  "company": "X5 Tech",
+  "location": "Удалённо · Москва (м. Добрынинская), Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/36145-senior-ml-engineer-data-scientist",
+  "date": "2026-12-08T09:10:15.728728+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36145-senior-ml-engineer-data-scientist | X5 Tech | Senior ML Engineer / Data Scientist (Команда прогнозирования, направление Deep Learning) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-08",
+  "status": "new",
+  "fav": false
  }
 }
