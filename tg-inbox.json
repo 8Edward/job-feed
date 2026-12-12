@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_21438d9126b0": {
@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 66 дн."
+   "why": "висит 67 дн."
   }
  },
  "w_076b08a90289": {
@@ -16648,69 +16648,6 @@
   },
   "archived": true
  },
- "w_d1ecad65889a": {
-  "source": "web",
-  "title": "Разработчик хранилищ данных",
-  "company": "Сбер",
-  "location": "Москва (м. Ленинский проспект) · 140000–200000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh",
-  "date": "2026-11-21T09:02:00.723947+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh | Сбер | Разработчик хранилищ данных | Москва (м. Ленинский проспект) · 140000–200000 RUB |  | posted: 2026-11-21",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
- "w_c000c97cb0c1": {
-  "source": "web",
-  "title": "ML Engineer (ASR, GigaChat Data)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35378-ml-engineer-asr-gigachat-data",
-  "date": "2026-11-18T09:03:26.456966+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35378-ml-engineer-asr-gigachat-data | Сбер | ML Engineer (ASR, GigaChat Data) | Москва |  | posted: 2026-11-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
- "w_50db5fa5e6b5": {
-  "source": "web",
-  "title": "Data Scientist / ML Engineer — Game AI в команду Disrupt",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer",
-  "date": "2026-11-17T09:02:28.026234+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer | Сбер | Data Scientist / ML Engineer — Game AI в команду Disrupt | Москва |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
  "1001321264581_3473": {
   "chat": "Data Science Jobs",
   "chat_id": -1001321264581,
@@ -16736,7 +16673,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-11",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 44 дн."
+  },
+  "archived": true
  },
  "w_abf551a026fc": {
   "source": "web",
@@ -16750,7 +16692,31 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 68 дн."
+  },
+  "archived": true
+ },
+ "w_36cb8261fa39": {
+  "source": "web",
+  "title": "Data Scientist / ML Engineer (CVM)",
+  "company": "X5 Tech",
+  "location": "Удалённо · Москва (м. Добрынинская), Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm",
+  "date": "2026-12-07T06:02:04.290154+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm | X5 Tech | Data Scientist / ML Engineer (CVM) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-07",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 68 дн."
+  },
+  "archived": true
  },
  "w_87d7dded3da3": {
   "source": "web",
@@ -16794,6 +16760,21 @@
   "status": "new",
   "fav": false
  },
+ "w_9f69159f7b47": {
+  "source": "web",
+  "title": "#17 Senior MLOps Platform Engineer (Databricks)",
+  "company": "Muttdata",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31339453",
+  "date": "2026-12-12T07:58:47.851000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31339453 | Muttdata | #17 Senior MLOps Platform Engineer (Databricks) | Удалённо · весь мир |  | posted: 2026-12-12",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
  "w_5ff6669f934c": {
   "source": "web",
   "title": "Senior Big Data Engineer",
@@ -16807,20 +16788,6 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012 | Lamoda | Senior Big Data Engineer | Москва |  | posted: 2026-09-15",
-  "status": "new",
-  "fav": false
- },
- "w_36cb8261fa39": {
-  "source": "web",
-  "title": "Data Scientist / ML Engineer (CVM)",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (м. Добрынинская), Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm",
-  "date": "2026-12-07T06:02:04.290154+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm | X5 Tech | Data Scientist / ML Engineer (CVM) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-07",
   "status": "new",
   "fav": false
  },
@@ -16938,6 +16905,22 @@
   "status": "new",
   "fav": false
  },
+ "w_d1ecad65889a": {
+  "source": "web",
+  "title": "Разработчик хранилищ данных",
+  "company": "Сбер",
+  "location": "Москва (м. Ленинский проспект) · 140000–200000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh",
+  "date": "2026-11-21T09:02:00.723947+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh | Сбер | Разработчик хранилищ данных | Москва (м. Ленинский проспект) · 140000–200000 RUB |  | posted: 2026-11-21",
+  "status": "new",
+  "fav": false
+ },
  "w_ad2dd31efc39": {
   "source": "web",
   "title": "Senior Data Engineer for VLM Training Data (GigaChat Vision)",
@@ -16986,6 +16969,38 @@
   "status": "new",
   "fav": false
  },
+ "w_c000c97cb0c1": {
+  "source": "web",
+  "title": "ML Engineer (ASR, GigaChat Data)",
+  "company": "Сбер",
+  "location": "Москва",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35378-ml-engineer-asr-gigachat-data",
+  "date": "2026-11-18T09:03:26.456966+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35378-ml-engineer-asr-gigachat-data | Сбер | ML Engineer (ASR, GigaChat Data) | Москва |  | posted: 2026-11-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_50db5fa5e6b5": {
+  "source": "web",
+  "title": "Data Scientist / ML Engineer — Game AI в команду Disrupt",
+  "company": "Сбер",
+  "location": "Москва",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer",
+  "date": "2026-11-17T09:02:28.026234+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer | Сбер | Data Scientist / ML Engineer — Game AI в команду Disrupt | Москва |  | posted: 2026-11-17",
+  "status": "new",
+  "fav": false
+ },
  "w_a80bda7de859": {
   "source": "web",
   "title": "Инженер данных",
@@ -17000,18 +17015,17 @@
   "status": "new",
   "fav": false
  },
- "w_484e1a09abc7": {
-  "source": "web",
-  "title": "Руководитель разработки DWH",
-  "company": "МКБ",
-  "location": "Москва (Деловой центр)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36269-rukovoditel-razrabotki-dwh",
-  "date": "2026-11-15T09:00:59.338343+00:00",
+ "1001804835860_4483": {
+  "chat": "Connectable Jobs",
+  "chat_id": -1001804835860,
+  "msg_id": 4483,
+  "date": "2026-12-12T08:01:39+00:00",
+  "link": "https://t.me/zarubezhom_jobs/4483",
+  "text": "Data Engineer в Enterprise Software Company\n\nРебята активно ищут 🔥\n\n📍Лондон или Дубай (не помогают с релокацией, нужно уже быть на месте)\n💸£80,000–£100,000\n💎1+ год опыта, SQL, Databricks/Microsoft Fabric\n\nПозиция в бигтех компанию, которая занимается ERP-системами, управлением активами и промышленным AI 🚀\n\n🤝Узнать подробнее и откликнуться: тут\n\n🤝Ещё 150+ вакансий аналитиков в компаниях с русскоговорящими фаундерами / командами — в нашей рассылке",
   "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36269-rukovoditel-razrabotki-dwh | МКБ | Руководитель разработки DWH | Москва (Деловой центр) |  | posted: 2026-11-15",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer в Enterprise Software Company"
  }
 }
