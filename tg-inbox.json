@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -9094,20 +9094,6 @@
   "status": "new",
   "fav": false
  },
- "w_ee41ccebe7cd": {
-  "source": "web",
-  "title": "DWH-разработчик (MS SQL / SSIS / SSAS)",
-  "company": "Назаренко Дмитрий Денисович",
-  "location": "Фокино (Брянская область)",
-  "comp": "до 300 000 ₽",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139441759",
-  "date": "2026-11-12T17:20:00.885000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139441759 | Назаренко Дмитрий Денисович | DWH-разработчик (MS SQL / SSIS / SSAS) | Фокино (Брянская область) | до 300 000 ₽ | posted: 2026-11-12",
-  "status": "new",
-  "fav": false
- },
  "w_441f98dc2d6c": {
   "source": "web",
   "title": "QA специалист (ETL)",
@@ -16292,309 +16278,6 @@
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
  },
- "w_7f17bfd7a7ff": {
-  "source": "web",
-  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
-  "company": "Extyl",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169643",
-  "date": "2026-12-12T14:27:13+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
- "w_5ff6669f934c": {
-  "source": "web",
-  "title": "Senior Big Data Engineer",
-  "company": "Lamoda",
-  "location": "Москва",
-  "comp": "",
-  "site": "Lamoda",
-  "link": "https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012",
-  "date": "2026-09-15T14:46:21+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012 | Lamoda | Senior Big Data Engineer | Москва |  | posted: 2026-09-15",
-  "status": "new",
-  "fav": false
- },
- "w_406cf48dcf37": {
-  "source": "web",
-  "title": "Fullstack Engineer - Prospect Data Solutions",
-  "company": "Constructor.io",
-  "location": "Удалённо · Весь мир · 7500–10000 USD",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37186-fullstack-engineer-prospect-data-solutions",
-  "date": "2026-12-03T13:10:04.162686+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37186-fullstack-engineer-prospect-data-solutions | Constructor.io | Fullstack Engineer - Prospect Data Solutions | Удалённо · Весь мир · 7500–10000 USD |  | posted: 2026-12-03",
-  "status": "new",
-  "fav": false
- },
- "w_2b7e4fc88067": {
-  "source": "web",
-  "title": "Senior Data Scientist/ML Engineer (Антифрод)",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (м. Добрынинская), Москва, Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36746-senior-data-scientist-ml-engineer-antifrod",
-  "date": "2026-12-02T09:05:53.760005+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36746-senior-data-scientist-ml-engineer-antifrod | X5 Tech | Senior Data Scientist/ML Engineer (Антифрод) | Удалённо · Москва (м. Добрынинская), Москва, Россия |  | posted: 2026-12-02",
-  "status": "new",
-  "fav": false
- },
- "w_62604798b9bc": {
-  "source": "web",
-  "title": "Senior ML Engineer / Data Scientist (Пополнение, направление RL)",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (м. Добрынинская), Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37155-senior-ml-engineer-data-scientist",
-  "date": "2026-12-02T09:05:50.603117+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37155-senior-ml-engineer-data-scientist | X5 Tech | Senior ML Engineer / Data Scientist (Пополнение, направление RL) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-02",
-  "status": "new",
-  "fav": false
- },
- "w_2fa1afd9be39": {
-  "source": "web",
-  "title": "Data Engineer в команду SMT",
-  "company": "2ГИС",
-  "location": "Удалённо · Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37397-data-engineer-v-komandu-smt",
-  "date": "2026-11-27T10:25:18.510614+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37397-data-engineer-v-komandu-smt | 2ГИС | Data Engineer в команду SMT | Удалённо · Россия |  | posted: 2026-11-27",
-  "status": "new",
-  "fav": false
- },
- "w_720d72b699fb": {
-  "source": "web",
-  "title": "Аналитик DWH",
-  "company": "МКБ",
-  "location": "Удалённо · Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35836-analitik-dwh",
-  "date": "2026-11-16T09:02:06.504439+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-11-16",
-  "status": "new",
-  "fav": false
- },
- "w_c375501b9374": {
-  "source": "web",
-  "title": "Data Scientist / ML Engineer в NLP-направление ML-команды",
-  "company": "Компания скрыта (Сфера iGaming)",
-  "location": "Удалённо · Весь мир",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36343-data-scientist-ml-engineer-v",
-  "date": "2026-11-13T09:26:35.846347+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36343-data-scientist-ml-engineer-v | Компания скрыта (Сфера iGaming) | Data Scientist / ML Engineer в NLP-направление ML-команды | Удалённо · Весь мир |  | posted: 2026-11-13",
-  "status": "new",
-  "fav": false
- },
- "w_17e6b9cf5ce6": {
-  "source": "web",
-  "title": "BI Developer",
-  "company": "Usetech",
-  "location": "Оман · 200000–340000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36321-bi-developer",
-  "date": "2026-11-28T09:01:58.653298+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36321-bi-developer | Usetech | BI Developer | Оман · 200000–340000 RUB |  | posted: 2026-11-28",
-  "status": "new",
-  "fav": false
- },
- "w_5f790b1b2618": {
-  "source": "web",
-  "title": "Data Infrastructure & Platform Tech Lead (GigaChat)",
-  "company": "Сбер",
-  "location": "Москва (м. Кутузовская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34613-data-infrastructure-platform-tech-lead",
-  "date": "2026-11-25T09:03:02.658075+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34613-data-infrastructure-platform-tech-lead | Сбер | Data Infrastructure & Platform Tech Lead (GigaChat) | Москва (м. Кутузовская) |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false
- },
- "w_d1ecad65889a": {
-  "source": "web",
-  "title": "Разработчик хранилищ данных",
-  "company": "Сбер",
-  "location": "Москва (м. Ленинский проспект) · 140000–200000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh",
-  "date": "2026-11-21T09:02:00.723947+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh | Сбер | Разработчик хранилищ данных | Москва (м. Ленинский проспект) · 140000–200000 RUB |  | posted: 2026-11-21",
-  "status": "new",
-  "fav": false
- },
- "w_ad2dd31efc39": {
-  "source": "web",
-  "title": "Senior Data Engineer for VLM Training Data (GigaChat Vision)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training",
-  "date": "2026-11-21T09:01:56.083430+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training | Сбер | Senior Data Engineer for VLM Training Data (GigaChat Vision) | Москва |  | posted: 2026-11-21",
-  "status": "new",
-  "fav": false
- },
- "w_5c44639c7711": {
-  "source": "web",
-  "title": "ML Engineer (Multimodal GigaChat Data)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35274-ml-engineer-multimodal-gigachat-data",
-  "date": "2026-11-21T09:01:55.956229+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35274-ml-engineer-multimodal-gigachat-data | Сбер | ML Engineer (Multimodal GigaChat Data) | Москва |  | posted: 2026-11-21",
-  "status": "new",
-  "fav": false
- },
- "w_0362ddb2c87c": {
-  "source": "web",
-  "title": "Data Engineer в команду GigaChat (TTS)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts",
-  "date": "2026-11-21T09:01:54.651155+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts | Сбер | Data Engineer в команду GigaChat (TTS) | Москва |  | posted: 2026-11-21",
-  "status": "new",
-  "fav": false
- },
- "w_c000c97cb0c1": {
-  "source": "web",
-  "title": "ML Engineer (ASR, GigaChat Data)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35378-ml-engineer-asr-gigachat-data",
-  "date": "2026-11-18T09:03:26.456966+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35378-ml-engineer-asr-gigachat-data | Сбер | ML Engineer (ASR, GigaChat Data) | Москва |  | posted: 2026-11-18",
-  "status": "new",
-  "fav": false
- },
- "w_50db5fa5e6b5": {
-  "source": "web",
-  "title": "Data Scientist / ML Engineer — Game AI в команду Disrupt",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer",
-  "date": "2026-11-17T09:02:28.026234+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer | Сбер | Data Scientist / ML Engineer — Game AI в команду Disrupt | Москва |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false
- },
- "w_a80bda7de859": {
-  "source": "web",
-  "title": "Инженер данных",
-  "company": "ООО \"Марс\"",
-  "location": "Санкт-Петербург (м. Московская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/33974-inzhener-dannykh",
-  "date": "2026-11-16T09:02:06.645473+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/33974-inzhener-dannykh | ООО \"Марс\" | Инженер данных | Санкт-Петербург (м. Московская) |  | posted: 2026-11-16",
-  "status": "new",
-  "fav": false
- },
- "w_484e1a09abc7": {
-  "source": "web",
-  "title": "Руководитель разработки DWH",
-  "company": "МКБ",
-  "location": "Москва (Деловой центр)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36269-rukovoditel-razrabotki-dwh",
-  "date": "2026-11-15T09:00:59.338343+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36269-rukovoditel-razrabotki-dwh | МКБ | Руководитель разработки DWH | Москва (Деловой центр) |  | posted: 2026-11-15",
-  "status": "new",
-  "fav": false
- },
- "w_ab13e15e3437": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Usetech",
-  "location": "Маскат (Оман) · 300000–340000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36775-data-engineer",
-  "date": "2026-11-13T09:02:28.038003+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36775-data-engineer | Usetech | Data Engineer | Маскат (Оман) · 300000–340000 RUB |  | posted: 2026-11-13",
-  "status": "new",
-  "fav": false
- },
- "w_43448275879a": {
-  "source": "web",
-  "title": "Senior Big Data Engineer ( Azure)",
-  "company": "EPAM Systems",
-  "location": "Удалённо · UA",
-  "comp": "",
-  "site": "Djinni (IT, Украина и удалёнка)",
-  "link": "https://djinni.co/jobs/686400-senior-big-data-engineer-azure-/",
-  "date": "2026-12-11T16:28:06.663929+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://djinni.co/jobs/686400-senior-big-data-engineer-azure-/ | EPAM Systems | Senior Big Data Engineer ( Azure) | Удалённо · UA |  | posted: 2026-12-11",
-  "status": "new",
-  "fav": false
- },
  "w_d68e5c60653e": {
   "source": "web",
   "title": "Data Engineer",
@@ -16609,27 +16292,353 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_531751": {
+ "1002129026036_531766": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 531751,
-  "date": "2026-12-12T14:14:38+00:00",
-  "link": "https://t.me/revacancy_global/531751",
-  "text": "🟥 Analytics Engineer | Junior | IC\n▫️ Harris Blitzer Sports & Entertainment Career Center | Sports & Entertainment\n▫️ 95k - 105k USD Annually\n▫️ United States of America | Camden\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, snowflake, python, power_bi, tableau, fivetran, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "msg_id": 531766,
+  "date": "2026-12-12T14:34:43+00:00",
+  "link": "https://t.me/revacancy_global/531766",
+  "text": "🟪 Sr. Software Engineer, Data | 6 year(s) | Senior | IC\n▫️ MrBeast | Media and entertainment\n▫️ 178k - 223k USD Annually\n▫️ United States of America | San Mateo\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nTags: #purple #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Analytics Engineer Junior IC",
-  "archived": true,
+  "title": "Sr. Software Engineer, Data 6 year(s) Senior IC",
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/harris-blitzer-sports-entertainment-career-center-analytics-engineer-741072",
-   "title": "Analytics Engineer",
+   "url": "https://app.rvc.global/vacancy/view/mrbeast-sr-software-engineer-data-741091",
+   "title": "Sr. Software Engineer, Data",
    "mode": "",
    "remote": null,
    "only": [],
    "countries": [],
-   "text": "position overview: harris blitzer sports & entertainment is seeking an analytics engineer to join our data & analytics team and help build the trusted data products and analytical foundation that power reporting, decision-making, and emerging ai capabilities across our sports and entertainment businesses. this is a hands-on, early-career engineering role for someone who enjoys working at the intersection of data engineering, analytics, and business strategy. the analytics engineer will partner with analytics, sales, sponsorship, digital marketing, crm, and other business teams to transform complex data into reliable, reusable models, metrics, and reporting solutions. the role will play a key part in building and maintaining hbse's governed data foundation and semantic layers, ensuring that trusted organizational data can be consistently leveraged across reporting, self-service analytics, and ai-enabled applications. responsibilities include, but are not limited, to the below: develop, maintain, and monitor data integrations and pipelines supporting digital marketing, analytics, sponsorship, and crm teams, including secondary-market data, digital and social platforms, third-party vendors, apis, and file- or sftp-based data transfers. design and develop analytics-ready data models, dimensional models, views, metrics, and customer segments in snowflake to support reporting, self-service analytics, ai applications, and business decision-making. build and maintain reliable transformation workflows and reusable data models using sql, dbt, python, or similar technologies. partner with business stakeholders to identify key business questions, define kpis and business logic, and translate requirements into scalable data products and analytical solutions. develop and maintain dashboards, scorecards, and reporting solutions that provide actionable insights and kpi visibility for operational teams and executive leadership. own and evolve the governed data and semantic layer, including shared metrics, business definitions, relationships, and reusable analytical models that provide a trusted foundation for reporting, self-service analytics, and ai-enabled applications across the organization. implement data quality checks, testing, monitoring, and documentation to ensure analytical data products are accurate, reliable, and maintainable. contribute to data engineering and analytics development best practices, including version control, documentation, and deployment processes. qualifications: bachelor's degree in a quantitative, technical, or related field such as analytics, computer science, data science, statistics, mathematics, economics, engineering, or information systems, or equivalent practical experience. strong proficiency in sql and demonstrated experience transforming, joining, and modeling complex datasets. experience with data modeling and data warehousing concepts, including dimensional modeling and the development of analytics-ready datasets. expe"
+   "text": "title: sr. software engineer, data location: san mateo, ca about us beast industries is a multifaceted media and entertainment company founded by jimmy donaldson, popularly known as mrbeast, the most watched person in the world. renowned for revolutionizing digital content creation, beast industries encompasses a diverse portfolio of ventures that extend far beyond its origins on youtube. with a mission to entertain, inspire, and create significant social impact, beast industries operates across various domains including digital media, philanthropy, consumer products, and innovative business initiatives. at beast industries, we believe in the transformative power of digital media and its potential to entertain, educate, and effect positive change. our commitment to innovation, creativity, and philanthropy drives us to explore new frontiers, create unforgettable experiences, and build a legacy that inspires future generations. the opportunity we're doing an ai-first engineering rebuild for a company that already has an audience of 100m+ people. this is a zero-to-one build with no legacy constraints, so you get to design systems from scratch. you'll build the software, services, and privacy-safe data infrastructure that power products and ai across the mrbeast ecosystem. the product you'll design, build, and run the systems that help us understand our audience and power great experiences, directly and with partners. that means: build scalable services, apis, and batch and real-time pipelines that power analytics, reporting, ml, and operational decisions. hit 99.9%+ pipeline availability and cut data delivery latency on critical datasets. build privacy and security into how we collect, store, access, and use data. what you'll do design and implement backend services, apis, and distributed systems for ingesting, processing, and serving data. build batch and streaming workflows that support product features, analytics, and ai applications. design data models, schemas, storage systems, and interfaces that evolve with the business. optimize systems for performance, reliability, scalability, and cost. build automated tests, ci/cd pipelines, observability, and alerting to ship safely and operate confidently. partner with product, ai, and business teams to turn requirements into software and own delivery from design through production. establish engineering standards for code quality, system design, data quality, privacy, and security. troubleshoot production incidents and address root causes. who you are ai-native: you're already using ai in your workflow, and you understand how well-designed software and data systems enable ai and ml applications. platform builder: bachelor's degree and 6+ years designing and operating production software, with strong backend engineering, distributed systems, and data fundamentals. you're comfortable working across services, apis, and data processing systems. reliability + quality focused: you build maintainable, well-te"
+  }
+ },
+ "w_d228e0298dab": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "inDrive",
+  "location": "Cairo, Egypt · Hybrid",
+  "comp": "",
+  "site": "inDrive",
+  "link": "https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110",
+  "date": "2026-12-12T15:14:58.930516+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110 | inDrive | Senior Data Engineer | Cairo, Egypt · Hybrid |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_55a30f8a28ff": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
+  "date": "2026-12-12T15:14:58.933295+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_7f17bfd7a7ff": {
+  "source": "web",
+  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
+  "company": "Extyl",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169643",
+  "date": "2026-12-12T14:27:13+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_00fe6ed80716": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Top Selection",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000167921",
+  "date": "2026-12-12T11:27:23+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_5a5729af4668": {
+  "source": "web",
+  "title": "Senior Аналитик DWH / Аналитик данных",
+  "company": "Top Selection",
+  "location": "Удалённо · от 210 000 до 225 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169560",
+  "date": "2026-12-11T13:27:13+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_4ed60acf5391": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Джетлин",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169350",
+  "date": "2026-12-10T10:43:52+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_28c5e19813a3": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169529",
+  "date": "2026-12-09T16:27:17+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_147472235115": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 272 000 до 300 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171076",
+  "date": "2026-12-09T12:49:29+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171076 | Top Selection | Аналитик DWH | Удалённо · от 272 000 до 300 000 ₽ |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_05f2dc4776ff": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 200 000 до 250 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000170935",
+  "date": "2026-12-07T13:30:37+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_872c05a3ba9b": {
+  "source": "web",
+  "title": "Тимлид разработки в команду DWH",
+  "company": "Авито",
+  "location": "Удалённо · от 500 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168291",
+  "date": "2026-12-07T12:27:11+03:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_abf551a026fc": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 190 000 до 210 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171029",
+  "date": "2026-12-07T01:12:51+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_87d7dded3da3": {
+  "source": "web",
+  "title": "Data Analyst / Data Engineer (LLM/AI, Data)",
+  "company": "Top Selection",
+  "location": "Удалённо · от 240 000 до 250 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169259",
+  "date": "2026-12-05T23:30:18+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-05",
+  "status": "new",
+  "fav": false
+ },
+ "w_6df93e81309d": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "AgileFluent (работа за рубежом, удалёнка)",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31347884",
+  "date": "2026-12-12T13:35:53.473000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31347884 | AgileFluent (работа за рубежом, удалёнка) | Data Engineer | Удалённо · весь мир |  | posted: 2026-12-12",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_cc7fc1ea38b5": {
+  "source": "web",
+  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
+  "company": "ООО МТС Веб Сервисы",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/722771772289581355",
+  "date": "2026-12-12T15:14:58.994512+00:00",
+  "tags": [
+   "contract",
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_c465fab30a07": {
+  "source": "web",
+  "title": "PHP-разработчик Bitrix24",
+  "company": "ПАО МГТС",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/624857696176182816",
+  "date": "2026-12-12T15:14:59.001138+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_2b4fbe2daabc": {
+  "source": "web",
+  "title": "SOC Engineer ETL",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40361",
+  "date": "2026-12-12T15:14:59.002983+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_580e173d0091": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40730",
+  "date": "2026-12-12T15:14:59.003312+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_3e1d7045d6d9": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40731",
+  "date": "2026-12-12T15:14:59.003519+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_9f57fe706ad8": {
+  "source": "web",
+  "title": "Tech Lead Data Lakehouse Engineer в Корпоративное хранилище",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39446",
+  "date": "2026-12-12T15:14:59.003923+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39446 | Wildberries (RWB) | Tech Lead Data Lakehouse Engineer в Корпоративное хранилище | Удалённо · Москва |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_489e8e027e70": {
+  "source": "web",
+  "title": "Data Engineer (корпоративное хранилище)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40344",
+  "date": "2026-12-12T15:14:59.007022+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40344 | Wildberries (RWB) | Data Engineer (корпоративное хранилище) | Москва |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_531839": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 531839,
+  "date": "2026-12-12T15:25:27+00:00",
+  "link": "https://t.me/revacancy_global/531839",
+  "text": "🟥 Analytics Engineer - GTM | 5 year(s) | Senior | IC\n▫️ Baseten | AI infrastructure software\n▫️ United States of America | San Francisco, New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, sql, salesforce_cpq, stripe\nTags: #red #finance #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics Engineer - GTM 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/baseten-analytics-engineer-gtm-741174",
+   "title": "Analytics Engineer - GTM",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about baseten baseten brings inference, training, and execution together on one platform, thousands of companies rely on baseten to build and scale ai in production with the performance, reliability, and control they need to own their intelligence. with 99.99% uptime and safety built in – from controls designed to protect data and secure workloads to setting boundaries for agents – baseten powers the fastest growing companies in the world including canva, cognition, coinbase, datadog, and hubspot. founded in 2019 and based in san francisco, baseten is valued at $30 billion and has raised more than $5 billion from leading investors. the role we're hiring an analytics engineer to scale the data foundation behind baseten's revenue and usage reporting. this role sits at the intersection of finance and revenue operations. you'll connect contract terms, pricing and cpq data, product usage, metering, billing and invoices into an accurate view of customer revenue. working alongside finance systems, you'll translate new pricing and contract structures into durable data models and dashboards that give finance and revenue operations a trusted view of revenue. responsibilities build and maintain production-grade dbt models and dashboards that connect salesforce and cpq, contracts, orb and product usage data. create canonical marts for customers, products, contract terms, subscriptions, commitments, credits, billable usage, and invoices. reconcile metered product usage to billed revenue, invoice line items and contract terms. investigate gaps before they affect customers or financial reporting. partner with finance and revenue operations to define and govern metrics for bookings, contracted commitments, consumption, billed revenue, arr, ndr and expansion. support monthly close, revenue forecasting, and operating reviews with variance and trend analysis. document metric logic, source ownership, lineage, and exception handling. add tests and version control so revenue data stays reliable as systems change. requirements 5+ years of experience in analytics engineering, data analysis, revenue analytics or a related role, ideally at a high-growth b2b company. advanced sql and dbt skills, with a record of building production-grade models, tests, documentation, and lineage in a cloud data warehouse. hands-on experience with usage-based billing or metering platforms such as orb and payment platforms such as stripe. experience modeling usage-based commercial terms, including minimum commitments, prepaid credits, tiered or volume pricing, overages, custom rate cards, and contract changes. experience working with salesforce and cpq data, including products, price books, quotes, orders, amendments, and renewals. experience building dashboards and self-serve analytics in bi tools such as sigma or hex. nice to have strong product judgment and communication , with the ability to translate technical analysis into clear recommendations for product, engineering, and business pa"
   }
  }
 }
