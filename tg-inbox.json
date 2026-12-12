@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 68 дн."
+   "why": "висит 69 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -9027,20 +9027,6 @@
   "status": "new",
   "fav": false
  },
- "w_05d22c3f4ae2": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Aston",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139418830",
-  "date": "2026-11-12T12:11:06.550000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139418830 | Aston | Data Engineer | Москва |  | posted: 2026-11-12",
-  "status": "new",
-  "fav": false
- },
  "w_45ed83a85145": {
   "source": "web",
   "title": "BI Developer / Разработчик Power BI (DAX, SQL, SSAS Tabular)",
@@ -9178,20 +9164,6 @@
   "date": "2026-11-12T17:20:00.885000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139441759 | Назаренко Дмитрий Денисович | DWH-разработчик (MS SQL / SSIS / SSAS) | Фокино (Брянская область) | до 300 000 ₽ | posted: 2026-11-12",
-  "status": "new",
-  "fav": false
- },
- "w_cf1085527435": {
-  "source": "web",
-  "title": "DWH Analyst Senior (банк)",
-  "company": "Purecommit",
-  "location": "Абакан",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139417036",
-  "date": "2026-11-12T11:39:31.018000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139417036 | Purecommit | DWH Analyst Senior (банк) | Абакан |  | posted: 2026-11-12",
   "status": "new",
   "fav": false
  },
@@ -16718,6 +16690,48 @@
   },
   "archived": true
  },
+ "w_9f69159f7b47": {
+  "source": "web",
+  "title": "#17 Senior MLOps Platform Engineer (Databricks)",
+  "company": "Muttdata",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31339453",
+  "date": "2026-12-12T07:58:47.851000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31339453 | Muttdata | #17 Senior MLOps Platform Engineer (Databricks) | Удалённо · весь мир |  | posted: 2026-12-12",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "1001804835860_4483": {
+  "chat": "Connectable Jobs",
+  "chat_id": -1001804835860,
+  "msg_id": 4483,
+  "date": "2026-12-12T08:01:39+00:00",
+  "link": "https://t.me/zarubezhom_jobs/4483",
+  "text": "Data Engineer в Enterprise Software Company\n\nРебята активно ищут 🔥\n\n📍Лондон или Дубай (не помогают с релокацией, нужно уже быть на месте)\n💸£80,000–£100,000\n💎1+ год опыта, SQL, Databricks/Microsoft Fabric\n\nПозиция в бигтех компанию, которая занимается ERP-системами, управлением активами и промышленным AI 🚀\n\n🤝Узнать подробнее и откликнуться: тут\n\n🤝Ещё 150+ вакансий аналитиков в компаниях с русскоговорящими фаундерами / командами — в нашей рассылке",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer в Enterprise Software Company"
+ },
+ "w_00fe6ed80716": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Top Selection",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000167921",
+  "date": "2026-12-12T11:27:23+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
  "w_87d7dded3da3": {
   "source": "web",
   "title": "Data Analyst / Data Engineer (LLM/AI, Data)",
@@ -16743,35 +16757,6 @@
   "date": "2026-12-05T14:27:08+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-05",
-  "status": "new",
-  "fav": false
- },
- "w_00fe6ed80716": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Top Selection",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000167921",
-  "date": "2026-12-05T11:27:40+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-05",
-  "status": "new",
-  "fav": false
- },
- "w_9f69159f7b47": {
-  "source": "web",
-  "title": "#17 Senior MLOps Platform Engineer (Databricks)",
-  "company": "Muttdata",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/31339453",
-  "date": "2026-12-12T07:58:47.851000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31339453 | Muttdata | #17 Senior MLOps Platform Engineer (Databricks) | Удалённо · весь мир |  | posted: 2026-12-12",
-  "countries": [],
   "status": "new",
   "fav": false
  },
@@ -17015,17 +17000,34 @@
   "status": "new",
   "fav": false
  },
- "1001804835860_4483": {
-  "chat": "Connectable Jobs",
-  "chat_id": -1001804835860,
-  "msg_id": 4483,
-  "date": "2026-12-12T08:01:39+00:00",
-  "link": "https://t.me/zarubezhom_jobs/4483",
-  "text": "Data Engineer в Enterprise Software Company\n\nРебята активно ищут 🔥\n\n📍Лондон или Дубай (не помогают с релокацией, нужно уже быть на месте)\n💸£80,000–£100,000\n💎1+ год опыта, SQL, Databricks/Microsoft Fabric\n\nПозиция в бигтех компанию, которая занимается ERP-системами, управлением активами и промышленным AI 🚀\n\n🤝Узнать подробнее и откликнуться: тут\n\n🤝Ещё 150+ вакансий аналитиков в компаниях с русскоговорящими фаундерами / командами — в нашей рассылке",
+ "w_484e1a09abc7": {
+  "source": "web",
+  "title": "Руководитель разработки DWH",
+  "company": "МКБ",
+  "location": "Москва (Деловой центр)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/36269-rukovoditel-razrabotki-dwh",
+  "date": "2026-11-15T09:00:59.338343+00:00",
   "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36269-rukovoditel-razrabotki-dwh | МКБ | Руководитель разработки DWH | Москва (Деловой центр) |  | posted: 2026-11-15",
+  "status": "new",
+  "fav": false
+ },
+ "1001483488834_2883": {
+  "chat": "Data jobs — вакансии по data science, анализу данных, аналитике, искусственному интеллекту",
+  "chat_id": -1001483488834,
+  "msg_id": 2883,
+  "date": "2026-12-12T09:03:01+00:00",
+  "link": "https://t.me/datajob/2883",
+  "text": "💻 Senior-аналитик DWH\n272 000–300 000 ₽\nУдалённо, гражданство и местонахождение — РФ. Полная занятость, долгосрочный проект. Оформление только по ИП, не самозанятость и не ТК.\n\nTop Selection занимается подбором персонала и IT-аутстаффингом.\n\nТребования:\n— от 4 лет работы аналитиком корпоративного хранилища данных и опыт в банковской сфере\n— знание отчётности Банка России и методологии расчёта обязательных нормативов, включая 135-Ф, 220-И и компоненты Н1\n— SQL для сложных запросов, понимание ETL и опыт работы с Airflow\n— понимание архитектуры хранилища, опыт моделирования данных и проектирования интеграций\n— подготовка бизнес- и функциональных требований, описание процессов и чтение BPMN, EPC и UML\n— опыт самостоятельного ведения проекта или MVP в своей области аналитики\n\nПредстоит анализировать требования, проектировать интеграции, готовить документацию и схемы процессов, участвовать в тестировании и разбирать дефекты на третьей линии поддержки.\n\n➡️ Подробнее о вакансии на career.habr.com\n\n📍 Навигация: База знаний • Задачи • Собеседования",
+  "tags": [
+   "contract",
+   "remote"
+  ],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Data Engineer в Enterprise Software Company"
+  "title": "Senior-аналитик DWH"
  }
 }
