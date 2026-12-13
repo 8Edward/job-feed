@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 71 дн."
+   "why": "висит 72 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 70 дн."
+   "why": "висит 71 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 99 дн."
+   "why": "висит 100 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 68 дн."
+   "why": "висит 69 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -8907,34 +8907,6 @@
   "date": "2026-11-16T15:59:53.161000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139540992 | Арелаг консалт | Machine Learning Engineer/Data scientist | Минск |  | posted: 2026-11-16",
-  "status": "new",
-  "fav": false
- },
- "w_e3d0f331657b": {
-  "source": "web",
-  "title": "Data Engineer Middle",
-  "company": "Itransition",
-  "location": "Ташкент",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139483807",
-  "date": "2026-11-13T16:53:46.139000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139483807 | Itransition | Data Engineer Middle | Ташкент |  | posted: 2026-11-13",
-  "status": "new",
-  "fav": false
- },
- "w_45ed83a85145": {
-  "source": "web",
-  "title": "BI Developer / Разработчик Power BI (DAX, SQL, SSAS Tabular)",
-  "company": "ARK",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139485223",
-  "date": "2026-11-13T17:26:52.676000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139485223 | ARK | BI Developer / Разработчик Power BI (DAX, SQL, SSAS Tabular) | Москва |  | posted: 2026-11-13",
   "status": "new",
   "fav": false
  },
@@ -16380,7 +16352,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 57 дн."
+   "why": "висит 58 дн."
   },
   "archived": true
  },
@@ -16475,7 +16447,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 47 дн."
+   "why": "висит 48 дн."
   },
   "archived": true
  },
@@ -16598,7 +16570,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 46 дн."
+   "why": "висит 47 дн."
   },
   "archived": true
  },
@@ -16703,7 +16675,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 46 дн."
+   "why": "висит 47 дн."
   },
   "archived": true
  },
@@ -16741,9 +16713,43 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 59 дн."
+   "why": "висит 60 дн."
   },
   "archived": true
+ },
+ "w_43448275879a": {
+  "source": "web",
+  "title": "Senior Big Data Engineer ( Azure)",
+  "company": "EPAM Systems",
+  "location": "Удалённо · UA",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/686400-senior-big-data-engineer-azure-/",
+  "date": "2026-12-11T16:28:06.663929+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/686400-senior-big-data-engineer-azure-/ | EPAM Systems | Senior Big Data Engineer ( Azure) | Удалённо · UA |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 37 дн."
+  },
+  "archived": true
+ },
+ "1002074546081_814": {
+  "chat": "Data Engineer Jobs",
+  "chat_id": -1002074546081,
+  "msg_id": 814,
+  "date": "2026-12-13T13:46:23+00:00",
+  "link": "https://t.me/data_engineer_jobs/814",
+  "text": "🧠 Data Processing Engineer (BCI) | Lin Gang Laboratory\n\n📍 Шанхай, Китай · работа на месте · 2 позиции\n📅 Опубликовано 4 декабря 2026\n\nLin Gang Laboratory ищет инженеров для работы с данными нейроинтерфейсов: ЭЭГ, ЭКоГ и другими электрофизиологическими записями.\n\nЧто делать: строить пайплайны очистки и контроля качества сигналов, убирать артефакты, синхронизировать записи с событиями и готовить датасеты для обучения моделей.\n\nЧто нужно: профильное высшее образование, Python или MATLAB, Linux и Git. Опыт обработки электрофизиологических данных, знание NWB или BIDS будут плюсом.\n\n📩 Отклик: резюме на hr@lglab.ac.cn. В теме письма укажите имя и название позиции. Условия найма иностранных кандидатов и визовая поддержка в объявлении не указаны.\n\nПолное описание вакансии",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Processing Engineer (BCI) Lin Gang Laboratory"
  },
  "w_87d7dded3da3": {
   "source": "web",
@@ -17029,19 +17035,17 @@
   "status": "new",
   "fav": false
  },
- "w_43448275879a": {
+ "w_c7f9133d9845": {
   "source": "web",
-  "title": "Senior Big Data Engineer ( Azure)",
-  "company": "EPAM Systems",
-  "location": "Удалённо · UA",
+  "title": "Data Engineer",
+  "company": "Commit Offshore",
+  "location": "",
   "comp": "",
   "site": "Djinni (IT, Украина и удалёнка)",
-  "link": "https://djinni.co/jobs/686400-senior-big-data-engineer-azure-/",
-  "date": "2026-12-11T16:28:06.663929+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://djinni.co/jobs/686400-senior-big-data-engineer-azure-/ | EPAM Systems | Senior Big Data Engineer ( Azure) | Удалённо · UA |  | posted: 2026-12-11",
+  "link": "https://djinni.co/jobs/848306-data-engineer/",
+  "date": "2026-12-10T10:43:31.600077+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/848306-data-engineer/ | Commit Offshore | Data Engineer |  |  | posted: 2026-12-10",
   "status": "new",
   "fav": false
  }
