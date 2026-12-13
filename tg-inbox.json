@@ -16507,27 +16507,6 @@
   },
   "archived": true
  },
- "w_872c05a3ba9b": {
-  "source": "web",
-  "title": "Тимлид разработки в команду DWH",
-  "company": "Авито",
-  "location": "Удалённо · от 500 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168291",
-  "date": "2026-12-07T12:27:11+03:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 69 дн."
-  },
-  "archived": true
- },
  "w_cc7fc1ea38b5": {
   "source": "web",
   "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
@@ -16727,6 +16706,38 @@
   "date": "2026-12-13T00:00:00+00:00",
   "pipeline_line": "- [ ] https://nodesk.co/remote-jobs/-ura-senior-data-engineer-marketing/ | ŌURA | Senior Data Engineer, Marketing | posted: 2026-12-13",
   "tags": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_d2f8171183e0": {
+  "source": "web",
+  "title": "AI/ML & Data Engineering Specialist / Remote in Mexico",
+  "company": "GSB Solutions",
+  "location": "Mexico",
+  "comp": "",
+  "site": "Himalayas",
+  "link": "https://himalayas.app/companies/gsb-solutions/jobs/ai-ml-data-engineering-specialist-remote-in-mexico?utm_source=api",
+  "date": "2026-12-13T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://himalayas.app/companies/gsb-solutions/jobs/ai-ml-data-engineering-specialist-remote-in-mexico?utm_source=api | GSB Solutions | AI/ML & Data Engineering Specialist / Remote in Mexico | Mexico | posted: 2026-12-13",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false
+ },
+ "w_872c05a3ba9b": {
+  "source": "web",
+  "title": "Тимлид разработки в команду DWH",
+  "company": "Авито",
+  "location": "Удалённо · от 500 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168291",
+  "date": "2026-12-07T12:27:11+03:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-07",
   "status": "new",
   "fav": false
  },
@@ -17011,20 +17022,6 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer | Сбер | Data Scientist / ML Engineer — Game AI в команду Disrupt | Москва |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false
- },
- "w_a80bda7de859": {
-  "source": "web",
-  "title": "Инженер данных",
-  "company": "ООО \"Марс\"",
-  "location": "Санкт-Петербург (м. Московская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/33974-inzhener-dannykh",
-  "date": "2026-11-16T09:02:06.645473+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/33974-inzhener-dannykh | ООО \"Марс\" | Инженер данных | Санкт-Петербург (м. Московская) |  | posted: 2026-11-16",
   "status": "new",
   "fav": false
  }
