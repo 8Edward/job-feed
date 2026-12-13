@@ -1389,7 +1389,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 70 дн."
+   "why": "висит 71 дн."
   }
  },
  "w_968039711731": {
@@ -16723,25 +16723,6 @@
   },
   "archived": true
  },
- "w_36cb8261fa39": {
-  "source": "web",
-  "title": "Data Scientist / ML Engineer (CVM)",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (м. Добрынинская), Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm",
-  "date": "2026-12-07T06:02:04.290154+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm | X5 Tech | Data Scientist / ML Engineer (CVM) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 70 дн."
-  },
-  "archived": true
- },
  "w_ab13e15e3437": {
   "source": "web",
   "title": "Data Engineer",
@@ -16758,6 +16739,28 @@
   "reality": {
    "kind": "stale",
    "why": "висит 60 дн."
+  },
+  "archived": true
+ },
+ "w_ccffdb41e11f": {
+  "source": "web",
+  "title": "Principal Data Center Low Voltage Engineer",
+  "company": "Oracle",
+  "location": "Удалённо · только Thailand",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31370179",
+  "date": "2026-12-13T19:40:49.370000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31370179 | Oracle | Principal Data Center Low Voltage Engineer | Удалённо · только Thailand |  | posted: 2026-12-13",
+  "countries": [
+   "Thailand"
+  ],
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 44 дн."
   },
   "archived": true
  },
@@ -16789,23 +16792,6 @@
   "status": "new",
   "fav": false
  },
- "w_ccffdb41e11f": {
-  "source": "web",
-  "title": "Principal Data Center Low Voltage Engineer",
-  "company": "Oracle",
-  "location": "Удалённо · только Thailand",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/31370179",
-  "date": "2026-12-13T19:40:49.370000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31370179 | Oracle | Principal Data Center Low Voltage Engineer | Удалённо · только Thailand |  | posted: 2026-12-13",
-  "countries": [
-   "Thailand"
-  ],
-  "status": "new",
-  "fav": false
- },
  "w_5ff6669f934c": {
   "source": "web",
   "title": "Senior Big Data Engineer",
@@ -16819,6 +16805,20 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012 | Lamoda | Senior Big Data Engineer | Москва |  | posted: 2026-09-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_36cb8261fa39": {
+  "source": "web",
+  "title": "Data Scientist / ML Engineer (CVM)",
+  "company": "X5 Tech",
+  "location": "Удалённо · Москва (м. Добрынинская), Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm",
+  "date": "2026-12-07T06:02:04.290154+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm | X5 Tech | Data Scientist / ML Engineer (CVM) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-07",
   "status": "new",
   "fav": false
  },
