@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 68 дн."
+   "why": "висит 69 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -16359,25 +16359,6 @@
   },
   "archived": true
  },
- "w_36cb8261fa39": {
-  "source": "web",
-  "title": "Data Scientist / ML Engineer (CVM)",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (м. Добрынинская), Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm",
-  "date": "2026-12-07T06:02:04.290154+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm | X5 Tech | Data Scientist / ML Engineer (CVM) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 69 дн."
-  },
-  "archived": true
- },
  "w_d228e0298dab": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -16473,7 +16454,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 45 дн."
+   "why": "висит 46 дн."
   },
   "archived": true
  },
@@ -16741,6 +16722,21 @@
   },
   "archived": true
  },
+ "1001011903786_76545": {
+  "chat": "Хабр Карьера",
+  "chat_id": -1001011903786,
+  "msg_id": 76545,
+  "date": "2026-12-13T10:25:59+00:00",
+  "link": "https://t.me/habr_career/76545",
+  "text": "Свежие вакансии на Хабр Карьере.\n\nAI-Native Go engineer в Vital Partners. Можно удаленно. Москва. От 450 000 ₽.\n\nСистемный архитектор SDN в Базис. Можно удаленно. Москва. До 500 000 ₽.\n\nБизнес-аналитик в Aston. Можно удаленно. Москва. До 348 000 ₽.\n\nSenior data analyst в Top Selection. Можно удаленно. 195 000 — 210 000 ₽.\n\nAccount manager в HeadStart. Можно удаленно. Москва, Санкт-Петербург, Екатеринбург. 2000 — 3000 $.\n\nAutomation QA (Java) в ITK academy. Можно удаленно. Казань. До 120 000 ₽.\n\nJava-разработчик в СПЕЦПО. Санкт-Петербург. 150 000 — 180 000 ₽.\n\nScala-разработчик в SimbirSoft. Можно удаленно.\n\nGolang-разработчик в БЮРО 1440. Можно удаленно. Москва.\n\nBackend-разработчик BItrix/PHP в ИТ-компанию Лоция. Можно удаленно. Москва.\n\nБольше вакансий\n\n#development",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Свежие вакансии на Хабр Карьере."
+ },
  "w_abf551a026fc": {
   "source": "web",
   "title": "Аналитик DWH",
@@ -16782,6 +16778,20 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012 | Lamoda | Senior Big Data Engineer | Москва |  | posted: 2026-09-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_36cb8261fa39": {
+  "source": "web",
+  "title": "Data Scientist / ML Engineer (CVM)",
+  "company": "X5 Tech",
+  "location": "Удалённо · Москва (м. Добрынинская), Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm",
+  "date": "2026-12-07T06:02:04.290154+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35582-data-scientist-ml-engineer-cvm | X5 Tech | Data Scientist / ML Engineer (CVM) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-07",
   "status": "new",
   "fav": false
  },
@@ -17022,20 +17032,6 @@
   "date": "2026-11-15T09:00:59.338343+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36269-rukovoditel-razrabotki-dwh | МКБ | Руководитель разработки DWH | Москва (Деловой центр) |  | posted: 2026-11-15",
-  "status": "new",
-  "fav": false
- },
- "w_d61c2217b586": {
-  "source": "web",
-  "title": "Data/BI QA Engineer",
-  "company": "Usetech",
-  "location": "Москва (Достоевская) · 300000–340000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36796-data-bi-qa-engineer",
-  "date": "2026-11-14T09:00:57.575012+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36796-data-bi-qa-engineer | Usetech | Data/BI QA Engineer | Москва (Достоевская) · 300000–340000 RUB |  | posted: 2026-11-14",
   "status": "new",
   "fav": false
  }
