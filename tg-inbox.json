@@ -52,7 +52,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 71 дн."
+   "why": "висит 72 дн."
   },
   "archived": true
  },
@@ -16803,6 +16803,51 @@
   "status": "new",
   "fav": false
  },
+ "w_7a71c7e6d21a": {
+  "source": "web",
+  "title": "Environmental Engineering - AI Data Trainer",
+  "company": "Alignerr",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31377868",
+  "date": "2026-12-14T06:22:04.198000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31377868 | Alignerr | Environmental Engineering - AI Data Trainer | Удалённо · весь мир |  | posted: 2026-12-14",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_426fee2c01cf": {
+  "source": "web",
+  "title": "Environmental Engineering - AI Data Trainer",
+  "company": "Alignerr",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31377866",
+  "date": "2026-12-14T06:22:03.268000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31377866 | Alignerr | Environmental Engineering - AI Data Trainer | Удалённо · весь мир |  | posted: 2026-12-14",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_bd85d3c728ee": {
+  "source": "web",
+  "title": "Environmental Engineering - AI Data Trainer",
+  "company": "Alignerr",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31377864",
+  "date": "2026-12-14T06:21:57.635000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31377864 | Alignerr | Environmental Engineering - AI Data Trainer | Удалённо · весь мир |  | posted: 2026-12-14",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
  "w_5ff6669f934c": {
   "source": "web",
   "title": "Senior Big Data Engineer",
@@ -17010,52 +17055,6 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts | Сбер | Data Engineer в команду GigaChat (TTS) | Москва |  | posted: 2026-11-21",
-  "status": "new",
-  "fav": false
- },
- "w_c000c97cb0c1": {
-  "source": "web",
-  "title": "ML Engineer (ASR, GigaChat Data)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35378-ml-engineer-asr-gigachat-data",
-  "date": "2026-11-18T09:03:26.456966+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35378-ml-engineer-asr-gigachat-data | Сбер | ML Engineer (ASR, GigaChat Data) | Москва |  | posted: 2026-11-18",
-  "status": "new",
-  "fav": false
- },
- "w_50db5fa5e6b5": {
-  "source": "web",
-  "title": "Data Scientist / ML Engineer — Game AI в команду Disrupt",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer",
-  "date": "2026-11-17T09:02:28.026234+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35805-data-scientist-ml-engineer | Сбер | Data Scientist / ML Engineer — Game AI в команду Disrupt | Москва |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false
- },
- "w_a80bda7de859": {
-  "source": "web",
-  "title": "Инженер данных",
-  "company": "ООО \"Марс\"",
-  "location": "Санкт-Петербург (м. Московская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/33974-inzhener-dannykh",
-  "date": "2026-11-16T09:02:06.645473+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/33974-inzhener-dannykh | ООО \"Марс\" | Инженер данных | Санкт-Петербург (м. Московская) |  | posted: 2026-11-16",
   "status": "new",
   "fav": false
  }
