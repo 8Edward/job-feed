@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 69 дн."
+   "why": "висит 70 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -16607,25 +16607,6 @@
   },
   "archived": true
  },
- "w_ab13e15e3437": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Usetech",
-  "location": "Маскат (Оман) · 300000–340000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36775-data-engineer",
-  "date": "2026-12-13T09:10:18.239150+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36775-data-engineer | Usetech | Data Engineer | Маскат (Оман) · 300000–340000 RUB |  | posted: 2026-12-13",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 60 дн."
-  },
-  "archived": true
- },
  "w_7a71c7e6d21a": {
   "source": "web",
   "title": "Environmental Engineering - AI Data Trainer",
@@ -16703,7 +16684,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 51 дн."
+   "why": "висит 52 дн."
   },
   "archived": true
  },
@@ -16757,7 +16738,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 70 дн."
+  },
+  "archived": true
  },
  "w_7f17bfd7a7ff": {
   "source": "web",
@@ -16984,6 +16970,20 @@
   "date": "2026-11-16T09:02:06.504439+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-11-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_ab13e15e3437": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Usetech",
+  "location": "Маскат (Оман) · 300000–340000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/36775-data-engineer",
+  "date": "2026-12-13T09:10:18.239150+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36775-data-engineer | Usetech | Data Engineer | Маскат (Оман) · 300000–340000 RUB |  | posted: 2026-12-13",
   "status": "new",
   "fav": false
  },
