@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1209,7 +1209,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 72 дн."
+   "why": "висит 73 дн."
   }
  },
  "w_213481c5409b": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 70 дн."
+   "why": "висит 71 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 70 дн."
+   "why": "висит 71 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1481,7 +1481,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 72 дн."
+   "why": "висит 73 дн."
   }
  },
  "1002129026036_358704": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -16476,25 +16476,6 @@
   },
   "archived": true
  },
- "w_5a5729af4668": {
-  "source": "web",
-  "title": "Senior Аналитик DWH / Аналитик данных",
-  "company": "Top Selection",
-  "location": "Удалённо · от 210 000 до 225 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169560",
-  "date": "2026-12-11T13:27:13+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-11",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 46 дн."
-  },
-  "archived": true
- },
  "w_cc7fc1ea38b5": {
   "source": "web",
   "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
@@ -16745,6 +16726,39 @@
   "title": "С понедельником, коллеги",
   "archived": true
  },
+ "w_6d8d1b4e27f7": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Nebius",
+  "location": "",
+  "comp": "",
+  "site": "Arbeitnow",
+  "link": "https://www.arbeitnow.com/jobs/companies/nebius/senior-data-engineer-91168",
+  "date": "2026-12-14T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/nebius/senior-data-engineer-91168 | Nebius | Senior Data Engineer | posted: 2026-12-14",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 51 дн."
+  },
+  "archived": true
+ },
+ "w_5a5729af4668": {
+  "source": "web",
+  "title": "Senior Аналитик DWH / Аналитик данных",
+  "company": "Top Selection",
+  "location": "Удалённо · от 210 000 до 225 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169560",
+  "date": "2026-12-11T13:27:13+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
  "w_4ed60acf5391": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -16847,6 +16861,20 @@
   "status": "new",
   "fav": false
  },
+ "w_80d04fbf583e": {
+  "source": "web",
+  "title": "Senior DevOps Engineer",
+  "company": "Data Driven Lab",
+  "location": "Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37560-senior-devops-engineer",
+  "date": "2026-12-14T08:57:14.124354+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37560-senior-devops-engineer | Data Driven Lab | Senior DevOps Engineer | Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
  "w_855bd3423e9f": {
   "source": "web",
   "title": "Senior ML Engineer / Data Scientist (Команда прогнозирования, направление Deep Learning)",
@@ -16945,6 +16973,20 @@
   "status": "new",
   "fav": false
  },
+ "w_d61c2217b586": {
+  "source": "web",
+  "title": "Data/BI QA Engineer",
+  "company": "Usetech",
+  "location": "Москва (Достоевская) · 300000–340000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/36796-data-bi-qa-engineer",
+  "date": "2026-12-14T09:10:18.730251+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36796-data-bi-qa-engineer | Usetech | Data/BI QA Engineer | Москва (Достоевская) · 300000–340000 RUB |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
  "w_d64f723cae00": {
   "source": "web",
   "title": "Data Engineer (фулл-тайм офис, со знанием англ. яз.)",
@@ -16988,54 +17030,6 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34613-data-infrastructure-platform-tech-lead | Сбер | Data Infrastructure & Platform Tech Lead (GigaChat) | Москва (м. Кутузовская) |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false
- },
- "w_d1ecad65889a": {
-  "source": "web",
-  "title": "Разработчик хранилищ данных",
-  "company": "Сбер",
-  "location": "Москва (м. Ленинский проспект) · 140000–200000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh",
-  "date": "2026-11-21T09:02:00.723947+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh | Сбер | Разработчик хранилищ данных | Москва (м. Ленинский проспект) · 140000–200000 RUB |  | posted: 2026-11-21",
-  "status": "new",
-  "fav": false
- },
- "w_ad2dd31efc39": {
-  "source": "web",
-  "title": "Senior Data Engineer for VLM Training Data (GigaChat Vision)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training",
-  "date": "2026-11-21T09:01:56.083430+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training | Сбер | Senior Data Engineer for VLM Training Data (GigaChat Vision) | Москва |  | posted: 2026-11-21",
-  "status": "new",
-  "fav": false
- },
- "w_5c44639c7711": {
-  "source": "web",
-  "title": "ML Engineer (Multimodal GigaChat Data)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35274-ml-engineer-multimodal-gigachat-data",
-  "date": "2026-11-21T09:01:55.956229+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35274-ml-engineer-multimodal-gigachat-data | Сбер | ML Engineer (Multimodal GigaChat Data) | Москва |  | posted: 2026-11-21",
   "status": "new",
   "fav": false
  }
