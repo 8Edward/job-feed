@@ -16333,91 +16333,6 @@
   "status": "new",
   "fav": false
  },
- "w_8d8a41c23c29": {
-  "source": "web",
-  "title": "Аналитик данных в Направление Качества ПВЗ",
-  "company": "Ozon",
-  "location": "Москва",
-  "comp": "",
-  "site": "Ozon",
-  "link": "https://hh.ru/vacancy/137715265",
-  "date": "2026-12-15T04:48:29.205257+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/137715265 | Ozon | Аналитик данных в Направление Качества ПВЗ | Москва |  | posted: 2026-12-15",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 71 дн."
-  },
-  "archived": true
- },
- "w_16876032e5c9": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "ПАО МТС-Банк",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/724201952522534984",
-  "date": "2026-12-15T04:48:29.209742+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-15",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 39 дн."
-  },
-  "archived": true
- },
- "w_cc7fc1ea38b5": {
-  "source": "web",
-  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
-  "company": "ООО МТС Веб Сервисы",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/722771772289581355",
-  "date": "2026-12-15T04:48:29.237017+00:00",
-  "tags": [
-   "contract",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-15",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 45 дн."
-  },
-  "archived": true
- },
- "w_c465fab30a07": {
-  "source": "web",
-  "title": "PHP-разработчик Bitrix24",
-  "company": "ПАО МГТС",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/624857696176182816",
-  "date": "2026-12-15T04:48:29.249864+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-15",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 71 дн."
-  },
-  "archived": true
- },
  "w_2b4fbe2daabc": {
   "source": "web",
   "title": "SOC Engineer ETL",
@@ -16712,48 +16627,6 @@
   },
   "archived": true
  },
- "w_d7c9f067aef5": {
-  "source": "web",
-  "title": "Аналитик данных в закупки",
-  "company": "Lamoda",
-  "location": "Москва",
-  "comp": "",
-  "site": "Lamoda",
-  "link": "https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377",
-  "date": "2026-10-26T12:53:18+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377 | Lamoda | Аналитик данных в закупки | Москва |  | posted: 2026-10-26",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 49 дн."
-  },
-  "archived": true
- },
- "w_5ff6669f934c": {
-  "source": "web",
-  "title": "Senior Big Data Engineer",
-  "company": "Lamoda",
-  "location": "Москва",
-  "comp": "",
-  "site": "Lamoda",
-  "link": "https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012",
-  "date": "2026-09-15T14:46:21+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012 | Lamoda | Senior Big Data Engineer | Москва |  | posted: 2026-09-15",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 90 дн."
-  },
-  "archived": true
- },
  "w_d228e0298dab": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -16768,7 +16641,12 @@
   ],
   "pipeline_line": "- [ ] https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110 | inDrive | Senior Data Engineer | Cairo, Egypt · Hybrid |  | posted: 2026-12-15",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 71 дн."
+  },
+  "archived": true
  },
  "w_55a30f8a28ff": {
   "source": "web",
@@ -16784,7 +16662,96 @@
   ],
   "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-15",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 59 дн."
+  },
+  "archived": true
+ },
+ "w_a46d2db5da7d": {
+  "source": "web",
+  "title": "Аналитик данных (метрики курьерской доставки)",
+  "company": "Ozon",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/137540497",
+  "date": "2026-12-15T05:49:32.601769+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/137540497 | Ozon | Аналитик данных (метрики курьерской доставки) | Удалённо · Москва |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 71 дн."
+  },
+  "archived": true
+ },
+ "w_ce04388f2209": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/137527061",
+  "date": "2026-12-15T05:49:32.602531+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/137527061 | Ozon | Аналитик данных | Москва |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 71 дн."
+  },
+  "archived": true
+ },
+ "w_3db66a597bfc": {
+  "source": "web",
+  "title": "Аналитик данных, Ozon Select",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/139281759",
+  "date": "2026-12-15T05:49:32.602782+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 71 дн."
+  },
+  "archived": true
+ },
+ "w_00a8505f2e59": {
+  "source": "web",
+  "title": "Аналитик данных в Команду качества и потерь",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/137781629",
+  "date": "2026-12-15T05:49:32.602995+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/137781629 | Ozon | Аналитик данных в Команду качества и потерь | Москва |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 71 дн."
+  },
+  "archived": true
  },
  "w_87d7dded3da3": {
   "source": "web",
@@ -16984,67 +16951,100 @@
   "status": "new",
   "fav": false
  },
- "w_a46d2db5da7d": {
+ "w_8d8a41c23c29": {
   "source": "web",
-  "title": "Аналитик данных (метрики курьерской доставки)",
+  "title": "Аналитик данных в Направление Качества ПВЗ",
   "company": "Ozon",
-  "location": "Удалённо · Москва",
+  "location": "Москва",
   "comp": "",
   "site": "Ozon",
-  "link": "https://hh.ru/vacancy/137540497",
-  "date": "2026-12-15T05:49:32.601769+00:00",
+  "link": "https://hh.ru/vacancy/137715265",
+  "date": "2026-12-15T06:50:28.993028+00:00",
   "tags": [
    "ru-company"
   ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/137540497 | Ozon | Аналитик данных (метрики курьерской доставки) | Удалённо · Москва |  | posted: 2026-12-15",
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/137715265 | Ozon | Аналитик данных в Направление Качества ПВЗ | Москва |  | posted: 2026-12-15",
   "status": "new",
   "fav": false
  },
- "w_ce04388f2209": {
+ "w_16876032e5c9": {
   "source": "web",
   "title": "Аналитик данных",
-  "company": "Ozon",
+  "company": "ПАО МТС-Банк",
   "location": "Москва",
   "comp": "",
-  "site": "Ozon",
-  "link": "https://hh.ru/vacancy/137527061",
-  "date": "2026-12-15T05:49:32.602531+00:00",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/724201952522534984",
+  "date": "2026-12-15T06:50:28.997421+00:00",
   "tags": [
    "ru-company"
   ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/137527061 | Ozon | Аналитик данных | Москва |  | posted: 2026-12-15",
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-15",
   "status": "new",
   "fav": false
  },
- "w_3db66a597bfc": {
+ "w_cc7fc1ea38b5": {
   "source": "web",
-  "title": "Аналитик данных, Ozon Select",
-  "company": "Ozon",
+  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
+  "company": "ООО МТС Веб Сервисы",
   "location": "Москва",
   "comp": "",
-  "site": "Ozon",
-  "link": "https://hh.ru/vacancy/139281759",
-  "date": "2026-12-15T05:49:32.602782+00:00",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/722771772289581355",
+  "date": "2026-12-15T06:50:29.026360+00:00",
   "tags": [
+   "contract",
    "ru-company"
   ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-15",
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-15",
   "status": "new",
   "fav": false
  },
- "w_00a8505f2e59": {
+ "w_c465fab30a07": {
   "source": "web",
-  "title": "Аналитик данных в Команду качества и потерь",
-  "company": "Ozon",
+  "title": "PHP-разработчик Bitrix24",
+  "company": "ПАО МГТС",
   "location": "Москва",
   "comp": "",
-  "site": "Ozon",
-  "link": "https://hh.ru/vacancy/137781629",
-  "date": "2026-12-15T05:49:32.602995+00:00",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/624857696176182816",
+  "date": "2026-12-15T06:50:29.039855+00:00",
   "tags": [
    "ru-company"
   ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/137781629 | Ozon | Аналитик данных в Команду качества и потерь | Москва |  | posted: 2026-12-15",
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_d7c9f067aef5": {
+  "source": "web",
+  "title": "Аналитик данных в закупки",
+  "company": "Lamoda",
+  "location": "Москва",
+  "comp": "",
+  "site": "Lamoda",
+  "link": "https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377",
+  "date": "2026-10-26T12:53:18+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377 | Lamoda | Аналитик данных в закупки | Москва |  | posted: 2026-10-26",
+  "status": "new",
+  "fav": false
+ },
+ "w_5ff6669f934c": {
+  "source": "web",
+  "title": "Senior Big Data Engineer",
+  "company": "Lamoda",
+  "location": "Москва",
+  "comp": "",
+  "site": "Lamoda",
+  "link": "https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012",
+  "date": "2026-09-15T14:46:21+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/senior-big-data-engineer--3012 | Lamoda | Senior Big Data Engineer | Москва |  | posted: 2026-09-15",
   "status": "new",
   "fav": false
  }
