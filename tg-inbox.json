@@ -52,7 +52,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   },
   "archived": true
  },
@@ -9395,20 +9395,6 @@
   "status": "new",
   "fav": false
  },
- "w_cd5ed007b566": {
-  "source": "web",
-  "title": "Разработчик баз данных BI/DWH",
-  "company": "Монетка",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000151387",
-  "date": "2026-11-16T08:30:22+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000151387 | Монетка | Разработчик баз данных BI/DWH | Удалённо |  | posted: 2026-11-16",
-  "status": "new",
-  "fav": false
- },
  "w_678017b03e42": {
   "source": "web",
   "title": "Специалист по тестированию (ETL)",
@@ -15944,20 +15930,6 @@
   "status": "new",
   "fav": false
  },
- "w_7ff4d03e5564": {
-  "source": "web",
-  "title": "BI-аналитик",
-  "company": "Монетка",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168511",
-  "date": "2026-11-16T08:23:42+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168511 | Монетка | BI-аналитик | Удалённо |  | posted: 2026-11-16",
-  "status": "new",
-  "fav": false
- },
  "w_ad7fe82376b0": {
   "source": "web",
   "title": "Lead Data Engineer",
@@ -16206,21 +16178,6 @@
   "status": "new",
   "fav": false
  },
- "1003810034743_1864": {
-  "chat": "Аналитика Вакансии | Analytics Job",
-  "chat_id": -1003810034743,
-  "msg_id": 1864,
-  "date": "2026-12-15T19:00:39+00:00",
-  "link": "https://t.me/analytics_vacancies/1864",
-  "text": "#senior #data #remote\n\nSenior Data Analyst в Top Selection\n\n➡️ Необходимые скиллы:\n\n— Продвинутый SQL и Python\n— Анализ CRM-кампаний, воронок и A/B-тестов\n— Опыт с PostgreSQL, Greenplum, ClickHouse и инструментами мобильной аналитики\n\n➡️ Условия:\n\n— Формат работы: удаленный\n— Вилка: 195 000–210 000 ₽\n\n➡️ Отклик:\n\nСсылка на Хабр Карьера",
-  "tags": [
-   "remote"
-  ],
-  "status": "hidden",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Analyst в Top Selection"
- },
  "w_8dd99b096d30": {
   "source": "web",
   "title": "Mid-Senior Data Engineer - Snowflake, AWS and Python (EMEA Hours)",
@@ -16250,85 +16207,6 @@
   "countries": [],
   "status": "hidden",
   "fav": false
- },
- "w_30a371b8ad5e": {
-  "source": "web",
-  "title": "MLOps Platform Engineer Lead (Databricks)",
-  "company": "Muttdata",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/31508241",
-  "date": "2026-12-15T22:43:47.651000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31508241 | Muttdata | MLOps Platform Engineer Lead (Databricks) | Удалённо · весь мир |  | posted: 2026-12-15",
-  "countries": [],
-  "status": "hidden",
-  "fav": false
- },
- "w_6418043d92c6": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "LSEG",
-  "location": "Удалённо · только Thailand",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/31507034",
-  "date": "2026-12-15T22:25:09.329000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31507034 | LSEG | Senior Data Engineer | Удалённо · только Thailand |  | posted: 2026-12-15",
-  "countries": [
-   "Thailand"
-  ],
-  "status": "hidden",
-  "fav": false
- },
- "w_6aad7b477833": {
-  "source": "web",
-  "title": "Senior Data Engineer (Python/SQL)",
-  "company": "Truelogic",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/31505649",
-  "date": "2026-12-15T22:12:09.807000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31505649 | Truelogic | Senior Data Engineer (Python/SQL) | Удалённо · весь мир |  | posted: 2026-12-15",
-  "countries": [],
-  "status": "hidden",
-  "fav": false
- },
- "w_de7d1c2cee1d": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Halo Recruiting",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/31505647",
-  "date": "2026-12-15T22:12:08.595000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31505647 | Halo Recruiting | Data Engineer | Удалённо · весь мир |  | posted: 2026-12-15",
-  "countries": [],
-  "status": "hidden",
-  "fav": false,
-  "seen": "2026-12-16T05:46:28.439320+00:00",
-  "ai": {
-   "score": 3.3,
-   "verdict": "Должность в целевом списке, но описания нет и посредник неизвестен; оценка осторожная.",
-   "pros": [
-    "Data Engineer есть в списке ролей, которые ищет кандидат",
-    "Удалёнка по всему миру, так что UTC+7 и Таиланд не должны мешать",
-    "Есть основа для DE: Airflow, ETL из 10+ источников, Greenplum/PostgreSQL, контроль качества данных"
-   ],
-   "cons": [
-    "Полного текста вакансии нет: стек, уровень, язык и требования неизвестны",
-    "В резюме нет Spark, Kafka, облаков и dbt, а для DE их часто требуют",
-    "Halo Recruiting — посредник, работодатель не назван; «весь мир» может означать англоязычную команду"
-   ],
-   "at": "2026-12-16T05:46:37+00:00",
-   "thin": true
-  }
  },
  "w_a28b92099984": {
   "source": "web",
@@ -16382,6 +16260,523 @@
    "countries": [],
    "text": "about etched etched is building hardware for frontier intelligence. we co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. our first products are heavily focused on inference . backed by hundreds of millions from top-tier investors and staffed by leading engineers, etched is redefining the infrastructure layer for the fastest growing industry in history. job summary a row of brand-new racks has just powered on for the first time in a customer's datacenter. inside each one are chips built to do a single thing: run ai inference. the customer has planned a product launch around them. in a few days those racks will either be serving live inference traffic or be the reason the launch slipped. you are the engineer who decides which. this role is part of the forward deployed systems engineering team. your focus is the network those racks plug into, and it is never the same network twice. every customer has their own fabric, their own routing design, their own security rules, and a network team that has run it for years. you are the one who learns how it works, shows them how our racks fit into it, and tells them what will go wrong before it does. when traffic starts flowing, you are also the one who proves it. you bring up the links, tune the fabric for real inference load, and when packets go missing you find out whether it is the host, the nic, the optic or the switch. customer network engineers will trust our systems because they trust you. if you have run a datacenter fabric in production and want to work where new hardware meets real networks, this is the job. key responsibilities become the expert on the customer's network. learn their fabric, routing and overlay design, addressing, management networks and security policy, and how their team runs it. design the integration with them. run the network design review and settle the plan before racks ship: uplinks, ports and optics, addressing, mtu, rdma settings and redundancy. bring it up and make it fast. link bring-up, rdma configuration, congestion control and performance checks under real inference traffic. find the lost packets. debug across nics, optics and cabling, switches, drivers and the host stack, side by side with the customer's network team. turn custom requests into something we can ship. when a customer wants a different frontend nic or dpu, work out what it takes and hand engineering something they can build and test. leave them able to run it. write the integration guides, reference designs and runbooks customers use without us in the room. what your work could unlock a pod integrated into a customer's existing leaf-spine fabric and validated with link, rdma and failover tests capacity guidance drawn from real traffic through the top-of-rack switches under a saturated inference workload a packet loss problem traced to root cause across host, nic, optics and switch you may be a good fit if you h"
   }
+ },
+ "1002035118864_2956": {
+  "chat": "Data Вакансии",
+  "chat_id": -1002035118864,
+  "msg_id": 2956,
+  "date": "2026-12-15T08:09:20+00:00",
+  "link": "https://t.me/data_vacancy/2956",
+  "text": "🔎 Аналитик DWH\n\nСпециализация: BI-аналитик, аналитик данных\nУровень: middle\n\nКомпания: ГК Орбита\n🔌 Зарплаты: Не указано\n\n\n\nСсылка: https://hh.ru/vacancy/140464388?tech_source=api",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Аналитик DWH",
+  "orig": {
+   "fail": "HTTP Error 451: Unavailable For Legal Reasons"
+  }
+ },
+ "1002035118864_2957": {
+  "chat": "Data Вакансии",
+  "chat_id": -1002035118864,
+  "msg_id": 2957,
+  "date": "2026-12-15T10:09:44+00:00",
+  "link": "https://t.me/data_vacancy/2957",
+  "text": "🔎 Начальник отдела программного обеспечения и банковских систем (ДБО, Диасофт)\n\nСпециализация: BI-аналитик, аналитик данных\nУровень: senior\n\nКомпания: Сом\n🔌 Зарплаты: Не указано\n\n\n\nСсылка: https://hh.ru/vacancy/140464366?tech_source=api",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Начальник отдела программного обеспечения и банковских систем (ДБО, Диасофт)",
+  "orig": {
+   "fail": "HTTP Error 451: Unavailable For Legal Reasons"
+  }
+ },
+ "1002035118864_2958": {
+  "chat": "Data Вакансии",
+  "chat_id": -1002035118864,
+  "msg_id": 2958,
+  "date": "2026-12-15T12:08:33+00:00",
+  "link": "https://t.me/data_vacancy/2958",
+  "text": "🔎 Аналитик данных\n\nСпециализация: BI-аналитик, аналитик данных\nУровень: senior\n\nКомпания: ТЕХНОНИКОЛЬ\n🔌 Зарплаты: Не указано\n\nКлючевые навыки: \n 📍 Power BI, Визуализация данных, Формирование аналитической отчетности, Аналитическое мышление\n\nСсылка: https://hh.ru/vacancy/140463598?tech_source=api",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Аналитик данных",
+  "orig": {
+   "fail": "HTTP Error 451: Unavailable For Legal Reasons"
+  }
+ },
+ "1002035118864_2959": {
+  "chat": "Data Вакансии",
+  "chat_id": -1002035118864,
+  "msg_id": 2959,
+  "date": "2026-12-15T14:07:31+00:00",
+  "link": "https://t.me/data_vacancy/2959",
+  "text": "🔎 Аналитик финансовых данных (Data Analyst / SQL)\n\nСпециализация: BI-аналитик, аналитик данных\nУровень: middle\n\nКомпания: Управляющая Компания\n🔌 Зарплаты: Не указано\n\n\n\nСсылка: https://hh.ru/vacancy/140463314?tech_source=api",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Аналитик финансовых данных (Data Analyst / SQL)",
+  "orig": {
+   "fail": "HTTP Error 451: Unavailable For Legal Reasons"
+  }
+ },
+ "1002035118864_2960": {
+  "chat": "Data Вакансии",
+  "chat_id": -1002035118864,
+  "msg_id": 2960,
+  "date": "2026-12-15T16:11:31+00:00",
+  "link": "https://t.me/data_vacancy/2960",
+  "text": "🔎 Ведущий медиааналитик / Senior Media Analyst\n\nСпециализация: BI-аналитик, аналитик данных\nУровень: senior\n\nКомпания: Ex Libris\n🔌 Зарплаты: Не указано\n\nКлючевые навыки: \n 📍 Аналитика, Анализ данных, Аналитические исследования, Аналитическое мышление, Подготовка презентаций, Организаторские навыки, Деловая коммуникация\n\nСсылка: https://hh.ru/vacancy/140463219?tech_source=api",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Ведущий медиааналитик / Senior Media Analyst",
+  "orig": {
+   "fail": "HTTP Error 451: Unavailable For Legal Reasons"
+  }
+ },
+ "w_3db66a597bfc": {
+  "source": "web",
+  "title": "Аналитик данных, Ozon Select",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/139281759",
+  "date": "2026-12-16T06:08:45.059437+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
+ },
+ "w_c465fab30a07": {
+  "source": "web",
+  "title": "PHP-разработчик Bitrix24",
+  "company": "ПАО МГТС",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/624857696176182816",
+  "date": "2026-12-16T06:08:45.108922+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
+ },
+ "w_2b4fbe2daabc": {
+  "source": "web",
+  "title": "SOC Engineer ETL",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40361",
+  "date": "2026-12-16T06:08:45.112680+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 49 дн."
+  },
+  "archived": true
+ },
+ "w_580e173d0091": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40730",
+  "date": "2026-12-16T06:08:45.113186+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 62 дн."
+  },
+  "archived": true
+ },
+ "w_3e1d7045d6d9": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40731",
+  "date": "2026-12-16T06:08:45.113396+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 62 дн."
+  },
+  "archived": true
+ },
+ "w_6a7cfabf3cf3": {
+  "source": "web",
+  "title": "Аналитик данных Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/32795",
+  "date": "2026-12-16T06:08:45.113628+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/32795 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 56 дн."
+  },
+  "archived": true
+ },
+ "w_a4b0c033ec69": {
+  "source": "web",
+  "title": "Аналитик данных Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/41070",
+  "date": "2026-12-16T06:08:45.113862+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/41070 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 56 дн."
+  },
+  "archived": true
+ },
+ "w_9f57fe706ad8": {
+  "source": "web",
+  "title": "Tech Lead Data Lakehouse Engineer в Корпоративное хранилище",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39446",
+  "date": "2026-12-16T06:08:45.114433+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39446 | Wildberries (RWB) | Tech Lead Data Lakehouse Engineer в Корпоративное хранилище | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 68 дн."
+  },
+  "archived": true
+ },
+ "w_b40fe09c2f0e": {
+  "source": "web",
+  "title": "Data analyst (Внутренний контроль)",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40199",
+  "date": "2026-12-16T06:08:45.116773+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 53 дн."
+  },
+  "archived": true
+ },
+ "w_3c2887f71bb7": {
+  "source": "web",
+  "title": "Data Analyst в Сортировочный Центр",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39905",
+  "date": "2026-12-16T06:08:45.117195+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
+ },
+ "w_521a91fc41fd": {
+  "source": "web",
+  "title": "Data analyst в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36886",
+  "date": "2026-12-16T06:08:45.121039+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 40 дн."
+  },
+  "archived": true
+ },
+ "w_933f0d83abe3": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/41272",
+  "date": "2026-12-16T06:08:45.122632+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/41272 | Wildberries (RWB) | Аналитик данных | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 63 дн."
+  },
+  "archived": true
+ },
+ "w_489e8e027e70": {
+  "source": "web",
+  "title": "Data Engineer (корпоративное хранилище)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40344",
+  "date": "2026-12-16T06:08:45.124038+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40344 | Wildberries (RWB) | Data Engineer (корпоративное хранилище) | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 46 дн."
+  },
+  "archived": true
+ },
+ "w_657aecca2fa5": {
+  "source": "web",
+  "title": "Инженер данных",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/41213",
+  "date": "2026-12-16T06:08:45.126859+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/41213 | Wildberries (RWB) | Инженер данных | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 49 дн."
+  },
+  "archived": true
+ },
+ "w_63abde86c7d4": {
+  "source": "web",
+  "title": "Аналитик данных (BI)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40370",
+  "date": "2026-12-16T06:08:45.127272+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 63 дн."
+  },
+  "archived": true
+ },
+ "w_429f21d9e425": {
+  "source": "web",
+  "title": "BI-аналитик в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36877",
+  "date": "2026-12-16T06:08:45.127699+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
+ },
+ "1001454051708_1004": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1004,
+  "date": "2026-12-15T06:23:12+00:00",
+  "link": "https://t.me/dataeng_jobs/1004",
+  "text": "Analytics and AI Automation Lead\nHelloFresh\n📍 Hybrid · Sydney, New South Wales, Australia\n🧰 Spark · Databricks\nHelloFresh is hiring an Analytics and AI Automation Lead in Sydney on a hybrid, full-time basis. The role leads an analytics and AI automation team, delivers data self-service tools, semantic layer development, and AI-driven workflows, and partners with commercial, product, and operations stakeholders. Requirements include Python, PySpark, cloud-based data platforms, experimentation, and…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics and AI Automation Lead"
+ },
+ "1001454051708_1006": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1006,
+  "date": "2026-12-15T11:50:59+00:00",
+  "link": "https://t.me/dataeng_jobs/1006",
+  "text": "Data Engineer Hadoop / Spark\nSmart Santé Conseil\n🧰 Hadoop · Spark · Hive · Kafka\nSmart IT Conseil seeks a data engineer for a client project focused on a Finance and Risks data lake on Hadoop Cloudera. The role involves developing and maintaining Spark and Scala data processing jobs and evolving data supervision and governance components. The technical environment includes Hadoop, HDFS, Hive, HBase, Kafka, Ranger, Spark/Scala, Java, Control-M, Jenkins, XL Deploy/Release, and…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer Hadoop / Spark"
+ },
+ "1001454051708_1007": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1007,
+  "date": "2026-12-15T11:51:11+00:00",
+  "link": "https://t.me/dataeng_jobs/1007",
+  "text": "Data Engineering Lead\nqlub\n📍 Remote (India, Sri Lanka) · Hybrid · Bengaluru, India · Hyderabad, India · +4 locations\n🧰 BigQuery · dbt · Airflow · PostgreSQL\nqlub is hiring a Data Engineering Lead to run and evolve its GCP-based data platform, including ingestion, dbt modelling, Airflow orchestration, BigQuery optimisation, and ClickHouse serving. The role combines hands-on pipeline engineering with technical leadership, reliability, data quality, and stakeholder collaboration. It is remote or hybrid across Dubai, India, or Sri Lanka with regular…\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineering Lead"
+ },
+ "1001454051708_1008": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1008,
+  "date": "2026-12-16T03:11:25+00:00",
+  "link": "https://t.me/dataeng_jobs/1008",
+  "text": "Senior Data Engineer\nMotive\n📍 Remote (United States) · United States\n💰 US$150k–200k / year\n🧰 dbt · Airflow · Dagster · Snowflake\nMotive is hiring a Senior Data Engineer to own external partner data products, especially for insurance partnerships. The role designs and builds data models, pipelines, and reliable delivery systems for high-volume telematics data. It also improves data quality, monitoring, and external data-sharing standards.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer"
+ },
+ "1001454051708_1009": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1009,
+  "date": "2026-12-16T03:11:47+00:00",
+  "link": "https://t.me/dataeng_jobs/1009",
+  "text": "Senior Data Engineer - Product Engineering\nAvePoint\n📍 New York, NY, USA\n💰 US$140k–170k / year\n🧰 Microsoft Fabric · SQL · Spark · Git\nSenior Data Engineer at AvePoint building production Microsoft Fabric data capabilities for a customer-facing AI Trust Platform. The role covers ingestion, transformation, semantic modeling, deployment, observability, performance tuning, and data governance across customer environments. It requires 7+ years of data engineering or data platform experience and collaboration with product…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer - Product Engineering"
+ },
+ "w_d228e0298dab": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "inDrive",
+  "location": "Cairo, Egypt · Hybrid",
+  "comp": "",
+  "site": "inDrive",
+  "link": "https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110",
+  "date": "2026-12-16T06:23:40.091989+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110 | inDrive | Senior Data Engineer | Cairo, Egypt · Hybrid |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_55a30f8a28ff": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
+  "date": "2026-12-16T06:23:40.098413+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
  },
  "w_87d7dded3da3": {
   "source": "web",
@@ -16595,6 +16990,38 @@
   "status": "new",
   "fav": false
  },
+ "w_a46d2db5da7d": {
+  "source": "web",
+  "title": "Аналитик данных (метрики курьерской доставки)",
+  "company": "Ozon",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/137540497",
+  "date": "2026-12-16T06:23:40.208409+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/137540497 | Ozon | Аналитик данных (метрики курьерской доставки) | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_ce04388f2209": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/137527061",
+  "date": "2026-12-16T06:23:40.209325+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/137527061 | Ozon | Аналитик данных | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
  "w_00a8505f2e59": {
   "source": "web",
   "title": "Аналитик данных в Команду качества и потерь",
@@ -16603,61 +17030,12 @@
   "comp": "",
   "site": "Ozon",
   "link": "https://hh.ru/vacancy/137781629",
-  "date": "2026-12-16T05:06:57.508304+00:00",
+  "date": "2026-12-16T06:23:40.209582+00:00",
   "tags": [
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/137781629 | Ozon | Аналитик данных в Команду качества и потерь | Москва |  | posted: 2026-12-16",
-  "status": "hidden",
-  "fav": false
- },
- "w_8d8a41c23c29": {
-  "source": "web",
-  "title": "Аналитик данных в Направление Качества ПВЗ",
-  "company": "Ozon",
-  "location": "Москва",
-  "comp": "",
-  "site": "Ozon",
-  "link": "https://hh.ru/vacancy/137715265",
-  "date": "2026-12-16T05:06:57.508617+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/137715265 | Ozon | Аналитик данных в Направление Качества ПВЗ | Москва |  | posted: 2026-12-16",
-  "status": "hidden",
-  "fav": false
- },
- "w_16876032e5c9": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "ПАО МТС-Банк",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/724201952522534984",
-  "date": "2026-12-16T05:06:57.514286+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-16",
-  "status": "hidden",
-  "fav": false
- },
- "w_cc7fc1ea38b5": {
-  "source": "web",
-  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
-  "company": "ООО МТС Веб Сервисы",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/722771772289581355",
-  "date": "2026-12-16T05:06:57.542118+00:00",
-  "tags": [
-   "contract",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-16",
-  "status": "hidden",
+  "status": "new",
   "fav": false
  }
 }
