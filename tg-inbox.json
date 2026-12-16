@@ -16356,7 +16356,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 60 дн."
+  },
+  "archived": true
  },
  "w_05f2dc4776ff": {
   "source": "web",
@@ -16370,7 +16375,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_5eee22a900d5": {
   "source": "web",
@@ -16384,7 +16394,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171101 | Top Selection | Data Engineer | Удалённо · от 190 000 до 200 000 ₽ |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_abf551a026fc": {
   "source": "web",
@@ -16398,7 +16413,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_ddc14a35520b": {
   "source": "web",
@@ -16412,7 +16432,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168358 | ИТ-компания «Лоция» | Backend-разработчик BItrix/PHP (cтажер) | Удалённо |  | posted: 2026-12-13",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_7f17bfd7a7ff": {
   "source": "web",
@@ -16426,7 +16451,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-12",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_00fe6ed80716": {
   "source": "web",
@@ -16440,7 +16470,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-12",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_04cdd0953b0e": {
   "source": "web",
@@ -16454,7 +16489,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169850 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-12",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 48 дн."
+  },
+  "archived": true
  },
  "w_0f69b04780e8": {
   "source": "web",
@@ -16468,7 +16508,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169561 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-11",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 48 дн."
+  },
+  "archived": true
  },
  "w_5a5729af4668": {
   "source": "web",
@@ -16482,7 +16527,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-11",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 48 дн."
+  },
+  "archived": true
  },
  "w_4ed60acf5391": {
   "source": "web",
@@ -16496,7 +16546,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 56 дн."
+  },
+  "archived": true
  },
  "w_28c5e19813a3": {
   "source": "web",
@@ -16510,7 +16565,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-09",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 50 дн."
+  },
+  "archived": true
  },
  "w_147472235115": {
   "source": "web",
@@ -16524,7 +16584,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171076 | Top Selection | Аналитик DWH | Удалённо · от 272 000 до 300 000 ₽ |  | posted: 2026-12-09",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_2bc7268bec8d": {
   "source": "web",
@@ -16538,7 +16603,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167974 | Marfatech | BI Analyst (Tableau) | Удалённо |  | posted: 2026-12-09",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_872c05a3ba9b": {
   "source": "web",
@@ -16554,7 +16624,12 @@
   ],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_00a8505f2e59": {
   "source": "web",
@@ -16570,7 +16645,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/137781629 | Ozon | Аналитик данных в Команду качества и потерь | Москва |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_8d8a41c23c29": {
   "source": "web",
@@ -16586,7 +16666,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/137715265 | Ozon | Аналитик данных в Направление Качества ПВЗ | Москва |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_16876032e5c9": {
   "source": "web",
@@ -16602,7 +16687,12 @@
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 40 дн."
+  },
+  "archived": true
  },
  "w_cc7fc1ea38b5": {
   "source": "web",
@@ -16619,7 +16709,12 @@
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 46 дн."
+  },
+  "archived": true
  },
  "w_c465fab30a07": {
   "source": "web",
@@ -16634,6 +16729,331 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
+ },
+ "w_d228e0298dab": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "inDrive",
+  "location": "Cairo, Egypt · Hybrid",
+  "comp": "",
+  "site": "inDrive",
+  "link": "https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110",
+  "date": "2026-12-16T04:05:48.606913+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110 | inDrive | Senior Data Engineer | Cairo, Egypt · Hybrid |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_55a30f8a28ff": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
+  "date": "2026-12-16T04:05:48.613686+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_a46d2db5da7d": {
+  "source": "web",
+  "title": "Аналитик данных (метрики курьерской доставки)",
+  "company": "Ozon",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/137540497",
+  "date": "2026-12-16T04:05:48.678233+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/137540497 | Ozon | Аналитик данных (метрики курьерской доставки) | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_ce04388f2209": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/137527061",
+  "date": "2026-12-16T04:05:48.679017+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/137527061 | Ozon | Аналитик данных | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_3db66a597bfc": {
+  "source": "web",
+  "title": "Аналитик данных, Ozon Select",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/139281759",
+  "date": "2026-12-16T04:05:48.679236+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_2b4fbe2daabc": {
+  "source": "web",
+  "title": "SOC Engineer ETL",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40361",
+  "date": "2026-12-16T04:05:48.731659+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_580e173d0091": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40730",
+  "date": "2026-12-16T04:05:48.732341+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_3e1d7045d6d9": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40731",
+  "date": "2026-12-16T04:05:48.732588+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_6a7cfabf3cf3": {
+  "source": "web",
+  "title": "Аналитик данных Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/32795",
+  "date": "2026-12-16T04:05:48.732828+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/32795 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_a4b0c033ec69": {
+  "source": "web",
+  "title": "Аналитик данных Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/41070",
+  "date": "2026-12-16T04:05:48.733048+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/41070 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_9f57fe706ad8": {
+  "source": "web",
+  "title": "Tech Lead Data Lakehouse Engineer в Корпоративное хранилище",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39446",
+  "date": "2026-12-16T04:05:48.733625+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39446 | Wildberries (RWB) | Tech Lead Data Lakehouse Engineer в Корпоративное хранилище | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_b40fe09c2f0e": {
+  "source": "web",
+  "title": "Data analyst (Внутренний контроль)",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40199",
+  "date": "2026-12-16T04:05:48.735879+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_3c2887f71bb7": {
+  "source": "web",
+  "title": "Data Analyst в Сортировочный Центр",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39905",
+  "date": "2026-12-16T04:05:48.736296+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_521a91fc41fd": {
+  "source": "web",
+  "title": "Data analyst в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36886",
+  "date": "2026-12-16T04:05:48.739650+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_933f0d83abe3": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/41272",
+  "date": "2026-12-16T04:05:48.740195+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/41272 | Wildberries (RWB) | Аналитик данных | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_489e8e027e70": {
+  "source": "web",
+  "title": "Data Engineer (корпоративное хранилище)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40344",
+  "date": "2026-12-16T04:05:48.741514+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40344 | Wildberries (RWB) | Data Engineer (корпоративное хранилище) | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_657aecca2fa5": {
+  "source": "web",
+  "title": "Инженер данных",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/41213",
+  "date": "2026-12-16T04:05:48.744219+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/41213 | Wildberries (RWB) | Инженер данных | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_63abde86c7d4": {
+  "source": "web",
+  "title": "Аналитик данных (BI)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40370",
+  "date": "2026-12-16T04:05:48.744597+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_429f21d9e425": {
+  "source": "web",
+  "title": "BI-аналитик в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36877",
+  "date": "2026-12-16T04:05:48.745010+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_d7c9f067aef5": {
+  "source": "web",
+  "title": "Аналитик данных в закупки",
+  "company": "Lamoda",
+  "location": "Москва",
+  "comp": "",
+  "site": "Lamoda",
+  "link": "https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377",
+  "date": "2026-10-26T12:53:18+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377 | Lamoda | Аналитик данных в закупки | Москва |  | posted: 2026-10-26",
   "status": "new",
   "fav": false
  }
