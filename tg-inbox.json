@@ -1742,7 +1742,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 72 дн."
+   "why": "висит 73 дн."
   }
  },
  "w_74e769697eac": {
@@ -1788,7 +1788,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 72 дн."
+   "why": "висит 73 дн."
   }
  },
  "w_7b0d8976a3d8": {
@@ -16746,7 +16746,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/6219574 | Agoda (офис в Бангкоке) | Marketing Data Analyst (Bangkok Based, Relocation provided) | Bangkok |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_686c87ab66ba": {
   "source": "web",
@@ -16815,6 +16820,62 @@
   "date": "2026-12-15T15:41:02-05:00",
   "tags": [],
   "pipeline_line": "- [ ] https://www.fivetran.com/careers/job?gh_jid=8228837003 | Fivetran | Sales Development Representative, Spanish Speaker | IRL - Dublin (dbt) |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_ff144ab3d65b": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "SimbirSoft",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168887",
+  "date": "2026-12-13T14:27:25+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-13",
+  "status": "new",
+  "fav": false
+ },
+ "w_c07eec329ce6": {
+  "source": "web",
+  "title": "Sr. Analytics Engineer - R&D",
+  "company": "Fivetran",
+  "location": "PHL - Remote",
+  "comp": "",
+  "site": "Fivetran",
+  "link": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
+  "date": "2026-12-11T04:24:17-05:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.fivetran.com/careers/job?gh_jid=8221933003 | Fivetran | Sr. Analytics Engineer - R&D | PHL - Remote |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_9f714a696a33": {
+  "source": "web",
+  "title": "Senior Data Engineer, Marketing & GTM",
+  "company": "Amplitude",
+  "location": "San Francisco",
+  "comp": "",
+  "site": "Amplitude",
+  "link": "https://jobs.ashbyhq.com/amplitude/32a5b52c-9e3b-46e2-8c3f-a843fa21bd48",
+  "date": "2026-11-12T17:52:48.807000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/amplitude/32a5b52c-9e3b-46e2-8c3f-a843fa21bd48 | Amplitude | Senior Data Engineer, Marketing & GTM | San Francisco |  | posted: 2026-11-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_66e48c059f2f": {
+  "source": "web",
+  "title": "Senior Software Engineer (Data Pipeline Team)",
+  "company": "Amplitude",
+  "location": "San Francisco",
+  "comp": "",
+  "site": "Amplitude",
+  "link": "https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807",
+  "date": "2026-11-30T18:42:32.295000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807 | Amplitude | Senior Software Engineer (Data Pipeline Team) | San Francisco |  | posted: 2026-11-30",
   "status": "new",
   "fav": false
  }
