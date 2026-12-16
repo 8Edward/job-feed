@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 104 дн."
+   "why": "висит 105 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 72 дн."
+   "why": "висит 73 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 71 дн."
+   "why": "висит 72 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 70 дн."
+   "why": "висит 71 дн."
   }
  },
  "w_c8ed131fb149": {
@@ -8036,7 +8036,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139540992 | Арелаг консалт | Machine Learning Engineer/Data scientist | Минск |  | posted: 2026-11-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_538920f9a486": {
   "source": "web",
@@ -16608,7 +16613,12 @@
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117771376781832400 | @Remotely@mastodon.social | ⚡ Remote Senior Data Analyst at Tremendous. ✅ Apply here: https:// jobicy.com/jobs/152859-senior- data-analyst | mastodon.world |  | posted: 2026-12-12",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_ddc8746fa600": {
   "source": "web",
@@ -16694,7 +16704,12 @@
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4cteddb352c | @remote-work-app.bsky.social | Data Analyst II | Bluesky |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_eb9a3faa1ca2": {
   "source": "web",
@@ -16744,7 +16759,12 @@
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n3rnivhecz2o | @remote-work-app.bsky.social | Data Analyst - Remote | Bluesky |  | posted: 2026-12-03",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_58ef50945906": {
   "source": "web",
@@ -16849,5 +16869,321 @@
   "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n4ayxh5lyj2s | @remoteitjobs.bsky.social | Data Analytics Engineer | Bluesky |  | posted: 2026-12-09",
   "status": "new",
   "fav": false
+ },
+ "w_f2fd404a384a": {
+  "source": "web",
+  "title": "Data Analytics Engineer",
+  "company": "@remoteitjobs.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteitjobs.bsky.social/post/3n4ayxghxmb2s",
+  "date": "2026-12-09T18:35:56.494000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n4ayxghxmb2s | @remoteitjobs.bsky.social | Data Analytics Engineer | Bluesky |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_8597235e4b5f": {
+  "source": "web",
+  "title": "Staff People Analytics Engineer",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n4ahdmzxyq2u",
+  "date": "2026-12-09T13:20:38.662000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4ahdmzxyq2u | @remote-work-app.bsky.social | Staff People Analytics Engineer | Bluesky |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_f552cfe94370": {
+  "source": "web",
+  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
+  "company": "@remoteornothing.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n4246abwvg2a",
+  "date": "2026-12-07T00:44:47.648000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n4246abwvg2a | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-12-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_6c99ff91c09c": {
+  "source": "web",
+  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
+  "company": "@remoteornothing.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n3hv2n5i7u24",
+  "date": "2026-11-29T18:49:35.443000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n3hv2n5i7u24 | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_59f4dfc7323c": {
+  "source": "web",
+  "title": "Staff Analytics Engineer",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n3ey2qhswz2q",
+  "date": "2026-11-28T15:05:21.243000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n3ey2qhswz2q | @remote-work-app.bsky.social | Staff Analytics Engineer | Bluesky |  | posted: 2026-11-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_3b53088b249e": {
+  "source": "web",
+  "title": "Analytics Engineer, Data Management",
+  "company": "@remoteitjobs.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteitjobs.bsky.social/post/3n3bs4mrajb22",
+  "date": "2026-11-27T08:41:02.773000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n3bs4mrajb22 | @remoteitjobs.bsky.social | Analytics Engineer, Data Management | Bluesky |  | posted: 2026-11-27",
+  "status": "new",
+  "fav": false
+ },
+ "w_31cf30c789c2": {
+  "source": "web",
+  "title": "Lead Analytics Engineer",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n34bs6g2hk2r",
+  "date": "2026-11-25T04:05:33.649000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n34bs6g2hk2r | @remote-work-app.bsky.social | Lead Analytics Engineer | Bluesky |  | posted: 2026-11-25",
+  "status": "new",
+  "fav": false
+ },
+ "w_0dd2d266d205": {
+  "source": "web",
+  "title": "Analytics Engineer",
+  "company": "@remoteitjobs.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c",
+  "date": "2026-11-20T22:35:54.602000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c | @remoteitjobs.bsky.social | Analytics Engineer | Bluesky |  | posted: 2026-11-20",
+  "status": "new",
+  "fav": false
+ },
+ "w_93be7eb584c8": {
+  "source": "web",
+  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
+  "company": "@remoteornothing.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h",
+  "date": "2026-11-19T03:12:35.144000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_b8ef921e68a3": {
+  "source": "web",
+  "title": "Senior Analytics Engineer",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n2j5vuqqf52i",
+  "date": "2026-11-17T13:35:27.697000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n2j5vuqqf52i | @remote-work-app.bsky.social | Senior Analytics Engineer | Bluesky |  | posted: 2026-11-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_36fc37634224": {
+  "source": "web",
+  "title": "Data Analyst (Python) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · Chile",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4501477997",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4501477997 | BairesDev | Data Analyst (Python) - Remote Work | Удалённо · Chile |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_08e647ae1cf3": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Haystack",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4501404686",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4501404686 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_1574c6e6d673": {
+  "source": "web",
+  "title": "Data Analyst Senior, Gerencia Walmart Tech",
+  "company": "Walmart Chile",
+  "location": "Удалённо · Huechuraba, Santiago Metropolitan Region, Chile",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://cl.linkedin.com/jobs/view/data-analyst-senior-gerencia-walmart-tech-at-walmart-chile-4500451349",
+  "date": "2026-12-09T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-senior-gerencia-walmart-tech-at-walmart-chile-4500451349 | Walmart Chile | Data Analyst Senior, Gerencia Walmart Tech | Удалённо · Huechuraba, Santiago Metropolitan Region, Chile |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_388580fa02d8": {
+  "source": "web",
+  "title": "Business Intelligence / Data Analyst",
+  "company": "PrimeIT",
+  "location": "Удалённо · Lisbon Metropolitan Area",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://pt.linkedin.com/jobs/view/business-intelligence-data-analyst-at-primeit-4500750684",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://pt.linkedin.com/jobs/view/business-intelligence-data-analyst-at-primeit-4500750684 | PrimeIT | Business Intelligence / Data Analyst | Удалённо · Lisbon Metropolitan Area |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_973f8fc86c31": {
+  "source": "web",
+  "title": "Старший дата-инженер / DWH-инженер",
+  "company": "VK · VK Музыка",
+  "location": "Удалённо · Санкт-Петербург",
+  "comp": "",
+  "site": "VK",
+  "link": "https://team.vk.company/vacancy/52801/",
+  "date": "2026-12-16T13:27:52.981794+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://team.vk.company/vacancy/52801/ | VK · VK Музыка | Старший дата-инженер / DWH-инженер | Удалённо · Санкт-Петербург |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_1e403c0c21cf": {
+  "source": "web",
+  "title": "Старший инженер доступности баз данных",
+  "company": "VK · Дата-сервисы VK Tech",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "VK",
+  "link": "https://team.vk.company/vacancy/55034/",
+  "date": "2026-12-16T13:27:52.982038+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_ce782a70d332": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Х5",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1554161/data-engineer",
+  "date": "2026-12-16T13:27:52.982483+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554161/data-engineer | Х5 | Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_56b83ae03a24": {
+  "source": "web",
+  "title": "HR Data Engineer",
+  "company": "Логика молока",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1554148/hr-data-engineer",
+  "date": "2026-12-16T13:27:52.982672+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554148/hr-data-engineer | Логика молока | HR Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_14ad468b9dff": {
+  "source": "web",
+  "title": "Data Engineer (продукт CVM)",
+  "company": "МТС Банк",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1552432/data-engineer-produkt-cvm",
+  "date": "2026-12-16T13:27:52.982877+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1552432/data-engineer-produkt-cvm | МТС Банк | Data Engineer (продукт CVM) | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_9f43f48b4216": {
+  "source": "web",
+  "title": "Data Engineer (GMT +7)",
+  "company": "Джемтех",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1552611/data-engineer-gmt-7",
+  "date": "2026-12-16T13:27:52.983074+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1552611/data-engineer-gmt-7 | Джемтех | Data Engineer (GMT +7) | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "1001454051708_1018": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1018,
+  "date": "2026-12-16T13:31:56+00:00",
+  "link": "https://t.me/dataeng_jobs/1018",
+  "text": "Senior Marketing Analytics Engineer\nApify\n📍 Remote · Prague · Brno\n🧰 dbt · Tableau · Claude\nApify is hiring a Senior Marketing Analytics Engineer to own marketing measurement, tracking, attribution, and data quality. The role builds a Snowflake and dbt marketing data model, defines data contracts, and creates a semantic layer for agents and dashboards. It is a full-time position based in Prague or Brno with an option to work remotely.\n🔗 View the job",
+  "tags": [
+   "contract",
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Marketing Analytics Engineer"
  }
 }
