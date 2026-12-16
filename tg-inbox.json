@@ -2041,21 +2041,6 @@
   "status": "new",
   "fav": false
  },
- "1001137236002_11157": {
-  "chat": "Job for Analysts & Data Scientists",
-  "chat_id": -1001137236002,
-  "msg_id": 11157,
-  "date": "2026-11-13T17:44:58+00:00",
-  "link": "https://t.me/foranalysts/11157",
-  "text": "Data & Marketing Analyst\nA-Players is a company that develops advanced AI assistants and educational products that help people and companies achieve new heights in productivity, learning, and development.\nRemote work. Flexible schedule.\nJob description.\nMore details in Deny S.'s post on LinkedIn.",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data & Marketing Analyst"
- },
  "1002129026036_465440": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16591,7 +16576,12 @@
   ],
   "pipeline_line": "- [ ] https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110 | inDrive | Senior Data Engineer | Cairo, Egypt · Hybrid |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_55a30f8a28ff": {
   "source": "web",
@@ -16607,7 +16597,12 @@
   ],
   "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 61 дн."
+  },
+  "archived": true
  },
  "w_28c5e19813a3": {
   "source": "web",
@@ -16621,7 +16616,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 51 дн."
+  },
+  "archived": true
  },
  "w_147472235115": {
   "source": "web",
@@ -16635,7 +16635,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171076 | Top Selection | Аналитик DWH | Удалённо · от 272 000 до 300 000 ₽ |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_87d7dded3da3": {
   "source": "web",
@@ -16649,7 +16654,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 61 дн."
+  },
+  "archived": true
  },
  "w_05f2dc4776ff": {
   "source": "web",
@@ -16663,7 +16673,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_5eee22a900d5": {
   "source": "web",
@@ -16677,7 +16692,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171101 | Top Selection | Data Engineer | Удалённо · от 190 000 до 200 000 ₽ |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_abf551a026fc": {
   "source": "web",
@@ -16691,105 +16711,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
- },
- "w_ddc14a35520b": {
-  "source": "web",
-  "title": "Backend-разработчик BItrix/PHP (cтажер)",
-  "company": "ИТ-компания «Лоция»",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168358",
-  "date": "2026-12-13T10:27:58+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168358 | ИТ-компания «Лоция» | Backend-разработчик BItrix/PHP (cтажер) | Удалённо |  | posted: 2026-12-13",
-  "status": "new",
-  "fav": false
- },
- "w_7f17bfd7a7ff": {
-  "source": "web",
-  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
-  "company": "Extyl",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169643",
-  "date": "2026-12-12T14:27:13+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-12",
-  "status": "new",
-  "fav": false
- },
- "w_00fe6ed80716": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Top Selection",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000167921",
-  "date": "2026-12-12T11:27:23+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-12",
-  "status": "new",
-  "fav": false
- },
- "w_04cdd0953b0e": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169850",
-  "date": "2026-12-12T11:27:13+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169850 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-12",
-  "status": "new",
-  "fav": false
- },
- "w_0f69b04780e8": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169561",
-  "date": "2026-12-11T13:51:13+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169561 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-11",
-  "status": "new",
-  "fav": false
- },
- "w_5a5729af4668": {
-  "source": "web",
-  "title": "Senior Аналитик DWH / Аналитик данных",
-  "company": "Top Selection",
-  "location": "Удалённо · от 210 000 до 225 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169560",
-  "date": "2026-12-11T13:27:13+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-11",
-  "status": "new",
-  "fav": false
- },
- "w_4ed60acf5391": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "Джетлин",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169350",
-  "date": "2026-12-10T10:43:52+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_4f525d96391b": {
   "source": "web",
@@ -16805,5 +16732,180 @@
   "countries": [],
   "status": "new",
   "fav": false
+ },
+ "1002129026036_538341": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 538341,
+  "date": "2026-12-16T22:13:35+00:00",
+  "link": "https://t.me/revacancy_global/538341",
+  "text": "🟥 Lead Data Engineer | 5 year(s) | Senior | Lead\n▫️ FSAStore.com\n▫️ United States of America | Dallas\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, spark, azure, bigquery, airflow, power_bi\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Lead Data Engineer 5 year(s) Senior Lead",
+  "orig": {
+   "fail": "HTTP Error 403: Forbidden"
+  }
+ },
+ "w_872c05a3ba9b": {
+  "source": "web",
+  "title": "Тимлид разработки в команду DWH",
+  "company": "Авито",
+  "location": "Удалённо · от 500 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168291",
+  "date": "2026-12-16T12:27:11+03:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_2bc7268bec8d": {
+  "source": "web",
+  "title": "BI Analyst (Tableau)",
+  "company": "Marfatech",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000167974",
+  "date": "2026-12-16T11:37:44+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167974 | Marfatech | BI Analyst (Tableau) | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_538390": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 538390,
+  "date": "2026-12-16T22:40:59+00:00",
+  "link": "https://t.me/revacancy_global/538390",
+  "text": "🟨 Power BI Developer Consultant | Business Intelligence | On-site| Career at Mantu | 2 year(s) | Middle | IC\n▫️ Amaris Consulting | IT consulting\n▫️ Viet Nam | Ho Chi Minh City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, sql, dax, powerquery\nTags: #yellow #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Power BI Developer Consultant Business Intelligence On-site Career at Mantu 2 year(s) Midd",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/amaris-consulting-power-bi-developer-consultant-business-intelligence-on-site-career-at-mantu-748897",
+   "title": "Power BI Developer Consultant | Business Intelligence | On-site| Career at Mantu",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job description is this you? you turn complex data into clear, reliable reporting. as a power bi developer consultant at amaris consulting, part of mantu, you will design data models, build dashboards, and support business decision-making through accurate and accessible insights. requirements must have at least 2 years of hands-on experience in power bi development, business intelligence reporting, or data analytics projects. practical experience with power bi, sql, dax, power query, data modeling, and etl processes. experience gathering reporting requirements and translating kpis, dimensions, filters, and business rules into dashboard solutions. experience connecting to relational databases and reconciling data across multiple sources. experience preparing, validating, and deploying dashboards through power bi service, including scheduled refreshes and workspace management. nice-to-have bachelor’s degree in information systems, data science, or a related field. experience collaborating with qa or testing teams on defect analysis, peer testing, or regression testing. exposure to additional reporting environments or data sources, including excel, csv, or redlake. apply anyway research consistently shows that women are less likely to apply for a role unless they meet 100% of the listed requirements. if this role resonates with you and you meet most of the criteria, we encourage you to apply. at amaris consulting, we hire for drive, mindset, and potential as much as for credentials. what you’ll build why this role create trusted decision support: build dashboards and semantic models that help teams monitor performance and act on reliable information. own the reporting lifecycle: work from requirements gathering and data preparation through visualization, validation, deployment, and continuous improvement. grow your technical impact: strengthen your expertise across power bi, sql, dax, data modeling, and reporting governance in an international consulting environment. what you’ll do design, develop, and maintain interactive power bi dashboards and reports for business monitoring and kpi tracking. develop and optimize sql queries for data extraction, reconciliation, and transformation. build reliable data models, relationships, schemas, dax measures, calculated columns, and business calculations. transform, cleanse, and prepare data using power query and related etl processes. publish and maintain reports in power bi service, troubleshooting datasets, semantic models, workspaces, scheduled refreshes, and deployments. who are we amaris consulting, part of mantu, is an independent consulting company deploying technical and engineering expertise across 60+ countries. we work on the projects that challenge and move things forward. what we offer international mobility across 60+ countries. ai training from day one: from fundamentals to agentic ai. 75% of our leaders started at entry level; your starting point does not define your ceiling. a culture of intr"
+  }
+ },
+ "1002129026036_538391": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 538391,
+  "date": "2026-12-16T22:42:30+00:00",
+  "link": "https://t.me/revacancy_global/538391",
+  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Grimco | Wholesale sign supply manufacturing and distribution\n▫️ United States of America | Sunset Hills\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: mssql, snowflake, azure, dbt, git, power_bi\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/grimco-senior-data-engineer-748900",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "do you want to work for a company where the people are the purpose? grimco’s data engineering team is looking for people who want to be a vital part of our success story. your role will be pivotal in designing, building, and maintaining our data infrastructure. your expertise will be crucial in preparing data for advanced analytics and contributing to our mission of leveraging data to solve complex business problems. join us and be a key player in shaping the future of grimco. key responsibilities & duties: • design, develop, and optimize robust and scalable etl pipelines to collect, process, and transform large datasets from various sources. • develop and manage existing and future data warehousing solutions to ensure efficient data retrieval and analysis. • monitor and troubleshoot data pipelines to ensure data integrity, quality, and availability. • perform data profiling and analysis to identify data quality issues and implement solutions to address them. • stay updated with the latest trends and technologies in data engineering, machine learning, and big data work authorization: candidates must be authorized to work in the united states. grimco does not provide employment visa sponsorship (e.g., h-1b, o-1, tn) and will not do so in the future for this position. • 5+ years of experience in data engineering and/or data modeling. experience in kimball architecture strongly considered. • extensive experience with sql and database technology (sql server, snowflake, azure sql, db2 on iseries) • strong understanding of etl processes, data warehousing, data modeling concepts, and transformation tools such as dbt. • experience with git and common source control patterns (git flow) • experience with change data capture (cdc) replication • experience wrangling api data into tabular format (json, elk stack) • knowledge of data governance, data quality, and data security best practices. • familiarity with data visualization tools (pyramid analytics, power bi). • proficiency in python and/or c# desirable • familiarity with ssas and data cubes appreciated • experience with real-time data processing and streaming technologies considered, but not essential. • an existing portfolio of functioning data pipelines, applications, or other complex systems will be considered in lieu of formal qualifications. who are you? • you have outstanding communication skills. you can articulate complex ideas and restate them in simplified but accurate terms. • you consider multiple points of view and synthesize them for optimal business outcomes. • you would rather build a solution than complain about a problem. • you have demonstrated an ability to learn quickly but act carefully. • you work effectively in a fast-paced, collaborative environment. • you’d rather be in-office with your team than working from home. (but life happens, we understand!) • you are eager to listen, slow to speak, and resist premature optimization. • you strive for “yes,” and set realistic expectation"
+  }
+ },
+ "1002129026036_538394": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 538394,
+  "date": "2026-12-16T22:47:00+00:00",
+  "link": "https://t.me/revacancy_global/538394",
+  "text": "🟪 Architect, Data Engineering | 5 year(s) | Senior | IC\n▫️ MERGE | Marketing and technology agency\n▫️ 111.5k - 135k USD Annually\n▫️ United States of America | Atlanta, Boston, Chicago, Denver, Kansas City, Raleigh, St. Louis\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, dbt, databricks, airflow, kafka, spark, terraform\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Architect, Data Engineering 5 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/merge-architect-data-engineering-748903",
+   "title": "Architect, Data Engineering",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: architect, data engineering location: hybrid - atlanta, ga; boston, ma; chicago, il; denver, co; kansas city, mo; raleigh, nc; st. louis, mo/remote - u.s. based at merge, we are built different . we are a marketing and technology agency purpose-built for the intersection of health and wellness—where human impact matters most. by weaving storytelling through technology, we move beyond traditional engagement to whole human marketing. this approach recognizes that humans are multidimensional and complex, and uses ai to ensure every brand interaction feels natural, contextual, and relevant. this commitment to human-first innovation is what brings us together and propels us forward. we are united by our north star: to unite people and brands to empower healthier, happier lives. emerge to the top of your career at merge, we strive to create a superior work experience where talented and ambitious people grow. an experience that encourages people to think higher and feel deeper. an experience where people engage their minds and hearts to do the best work of their careers. as our architect, data engineering, you will… serve as a hands-on technical lead and strategic practitioner who designs, builds, and delivers unified, composable data ecosystems for merge clients and internal analytics and data science partners. operating at the intersection of client strategy and engineering execution, you will translate complex business needs into scalable, cloud-native data architectures—eliminating data friction while mentoring developers and upholding engineering excellence across engagements. what you'll do lead client solution design & delivery: own the end-to-end technical design, hands-on development, quality validation, and production delivery of client data architectures, data models, and pipelines across specific engagements. architect composable, modular pipelines: design and implement reusable, parameterized etl/elt/etlt workflows and resilient api/ipaas integrations (e.g., rest, oauth, dbt, databricks, apache airflow, kafka, spark) that minimize vendor lock-in across cloud environments (gcp preferred, aws, azure). design consumable data products & models: architect conceptual, logical, and physical data models (star, snowflake, data vault) and prepare clean, well-documented interfaces for downstream bi tools, analytics, and data science teams. implement data governance & privacy controls: build automated data quality checks (validity, completeness, timeliness, conformity), pii handling (masking, tokenization, encryption aligned with gdpr/ccpa), and metadata/lineage tracking within client platforms. optimize performance & cloud spend: tune sql queries, spark jobs, and cloud compute/storage configurations to meet client slas efficiently, and implement streaming or micro-batch patterns (e.g., lambda, kappa) where near real-time activation is required. automate & standardize engineering operations: implement ci/cd workflows, version control (git/github"
+  },
+  "archived": true
+ },
+ "1002129026036_538395": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 538395,
+  "date": "2026-12-16T22:47:00+00:00",
+  "link": "https://t.me/revacancy_global/538395",
+  "text": "🟪 Sr. Architect, Data Engineering | 8 year(s) | Senior | IC\n▫️ MERGE | Marketing and technology\n▫️ 115k - 152.5k USD Annually\n▫️ United States of America | Atlanta, Boston, Chicago, Denver, Kansas City, Raleigh, St. Louis\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: gcp, bigquery, snowflake, databricks, terraform, kubernetes, airflow, dbt\nTags: #purple #it #remote #solution_architect\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Sr. Architect, Data Engineering 8 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/merge-sr-architect-data-engineering-748904",
+   "title": "Sr. Architect, Data Engineering",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: sr. architect, data engineering location: hybrid - atlanta, ga; boston, ma; chicago, il; denver, co; kansas city, mo; raleigh, nc; st. louis, mo / remote - u.s. based at merge, we are built different . we are a marketing and technology agency purpose-built for the intersection of health and wellness—where human impact matters most. by weaving storytelling through technology, we move beyond traditional engagement to whole human marketing. this approach recognizes that humans are multidimensional and complex, and uses ai to ensure every brand interaction feels natural, contextual, and relevant. this commitment to human-first innovation is what brings us together and propels us forward. we are united by our north star: to unite people and brands to empower healthier, happier lives. emerge to the top of your career at merge, we strive to create a superior work experience where talented and ambitious people grow. an experience that encourages people to think higher and feel deeper. an experience where people engage their minds and hearts to do the best work of their careers. as our sr. architect, data engineering, you will… serve as a senior technical leader and subject-matter expert (sme) responsible for shaping the architectural vision, standards, and strategic execution of merge’s data engineering practice and flagship client ecosystems. you will lead high-complexity, multi-system engagements from executive discovery through delivery, guide design and engineering standards across teams, and co-develop scalable offerings—including data mesh, enterprise data governance, finops, conversational analytics, and applied ai-ready data foundations. what you'll do set solution vision & architectural strategy: guide strategy for solution design and engineering across engagements, creating vendor-agnostic, multi-cloud reference blueprints, semantic layers, and composable patterns that scale across merge’s client base. lead discovery & executive advisory: own high-stakes client discovery sessions, diagnose systemic data friction across fragmented enterprise ecosystems, and serve as the primary senior technical advisor driving stakeholder alignment and solution adoption. own multi-workstream delivery: lead end-to-end technical delivery accountability on complex, enterprise-scale programs and special initiatives, ensuring architectural integrity, sla adherence, and measurable business outcomes. establish enterprise data governance & mesh standards: architect formal, client-wide data governance frameworks (data owners/stewards/custodians, federated computational governance, enterprise data catalogs, lineage, and gdpr/ccpa compliance) and guide client transitions to modern data mesh architectures. drive practice-wide optimization & finops: lead performance benchmarking and finops strategies across data platforms (e.g., bigquery, snowflake, databricks), establishing cost visibility, chargeback/allocation models, and compute/storage optimization frameworks. st"
+  },
+  "archived": true
+ },
+ "1002129026036_538403": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 538403,
+  "date": "2026-12-16T22:53:32+00:00",
+  "link": "https://t.me/revacancy_global/538403",
+  "text": "🟥 Senior Data Engineer (LINUX Experience Strongly Preferred) - Anesthesiology Chairs Support | 5 year(s) | Senior | IC\n▫️ Mount Sinai Health System | Healthcare\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: oracle, postgresql, mysql, mongodb, python, scala, java, node_js\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (LINUX Experience Strongly Preferred) - Anesthesiology Chairs Support",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/mount-sinai-health-system-senior-data-engineer-linux-experience-strongly-preferred-anesthesiology-chairs-support-748914",
+   "title": "Senior Data Engineer (LINUX Experience Strongly Preferred) - Anesthesiology Chairs Support",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "the senior data engineer is an experienced technician who is responsible for data collection, movement, storage, transformation processing, and storage of big data. this individual works with both current etl/data warehousing and future big data/streaming/pipeline architectures. the focus is on choosing optimal solutions to use for these purposes, then implementing, maintaining, and monitoring them, always being mindful of the overarching goal of accelerating translational research and improving clinical care. alternately, this position may be used in the supply chain setting for which a high technical level of data expertise and advanced analytics are required. facilitates data collection from a variety of different sources, getting it in the right formats, assuring that it adheres to data quality standards, and assuring that downstream users can get that data quickly and with a common standard interface. ensures that data streams/pipelines are scalable, repeatable, and secure, and can serve multiple users within the institute. develops as a core member of an agile team, using agile tools and methodology. work closely with other team members including application developers, database developers, and data scientists. responsible for creating the infrastructure that provides insight from raw data and handles diverse sources of data seamlessly. enables big data and batch/real-time analytical solutions that leverage emerging technologies. additional responsibilities include developing prototypes and proof of concepts for the selected solutions, and implementing complex big data projects with a focus on collecting, parsing, and managing large sets of data using multiple platforms to allo translates business requirements into modern data pipeline solutions. create centralized documents and diagrams of all solutions. creates a data catalog store of all metadata. designs and implements monitoring, backup, and disaster recovery of data systems. approaches all relationships with a world-class customer service approach. maintains a customer-focused approach with users to provide solutions that are science/research-driven. responsible for the integrity and security of data in all forms of storage throughout the data architecture. works with other it professionals through mount sinai effectively. comply with the institutional review board and hipaa to follow all applicable policies and procedures. assists in the development of standards and procedures affecting data management, design and maintenance. documents all standards and procedures. provides presentations and training to other team members in the above. possesses an extremely flexible attitude. willing to work with multiple types of technologies and languages with an open mind and without technology bias. continuous interest in updating skill sets and knowledge of trends in the big data technology space. trains, mentors and offers input into hire/fire/performance on more junior data engineers. other "
+  }
  }
 }
