@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 92 дн."
+   "why": "висит 93 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 102 дн."
+   "why": "висит 103 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 71 дн."
+   "why": "висит 72 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -2040,457 +2040,6 @@
   "tags": [],
   "status": "new",
   "fav": false
- },
- "1002129026036_456398": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 456398,
-  "date": "2026-11-11T04:38:39+00:00",
-  "link": "https://t.me/revacancy_global/456398",
-  "text": "🟪 Principal Software Engineer - Simulation Data, Validation & Infrastructure | Senior | IC\n▫️ Caterpillar | Construction and mining equipment manufacturing\n▫️ 147.7k - 240.1k USD Annually\n▫️ United States of America | Irving\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: python, kubernetes, docker, terraform, helm, prometheus, grafana\nTags: #purple #it #relocation #it_infrastructure\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Principal Software Engineer - Simulation Data, Validation & Infrastructure Senior IC"
- },
- "1002129026036_456437": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 456437,
-  "date": "2026-11-11T04:43:09+00:00",
-  "link": "https://t.me/revacancy_global/456437",
-  "text": "⬜️ Data Analyst - Forecasting (all genders) | IC\n▫️ Zalando | Online fashion retail\n▫️ Germany | Berlin\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: python, sql, databricks, aws, github\nTags: #grey #operations #relocation #datascientist\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst - Forecasting (all genders) IC"
- },
- "1002129026036_456628": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 456628,
-  "date": "2026-11-11T04:59:25+00:00",
-  "link": "https://t.me/revacancy_global/456628",
-  "text": "🟪 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Keebo | Cloud data infrastructure software\n▫️ 170k - 200k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, dagster, airflow, temporal, snowflake, databricks, docker\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC"
- },
- "1002129026036_456686": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 456686,
-  "date": "2026-11-11T05:06:22+00:00",
-  "link": "https://t.me/revacancy_global/456686",
-  "text": "🟪 Senior Systems Analyst, Data Operations | 5 year(s) | Senior | IC\n▫️ Amylyx Pharmaceuticals | Biotechnology/Pharmaceuticals\n▫️ 138k - 155k USD Annually\n▫️ United States of America | Cambridge\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, power_bi, qlickview, python, sql, salesforce, netsuite\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Systems Analyst, Data Operations 5 year(s) Senior IC"
- },
- "1002129026036_456687": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 456687,
-  "date": "2026-11-11T05:06:52+00:00",
-  "link": "https://t.me/revacancy_global/456687",
-  "text": "🟥 Fraud Analytics Engineer | 5 year(s) | Middle | IC\n▫️ Experian | Information services\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, pyspark, polars, numpy, pandas, aws, airflow, bash\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Fraud Analytics Engineer 5 year(s) Middle IC"
- },
- "1002129026036_456698": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 456698,
-  "date": "2026-11-11T05:07:58+00:00",
-  "link": "https://t.me/revacancy_global/456698",
-  "text": "🟨 Data Engineer | 2 year(s) | Middle | IC\n▫️ Talan | IT services and consulting\n▫️ Warsaw\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 2 year(s) Middle IC"
- },
- "1002129026036_456709": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 456709,
-  "date": "2026-11-11T05:10:30+00:00",
-  "link": "https://t.me/revacancy_global/456709",
-  "text": "🟪 Software Engineer, Data Systems (Experienced or Senior) | Rocky Program | 3 year(s) | Senior | IC\n▫️ Boeing | Aerospace and Defense\n▫️ 126.6k - 232.3k USD Annually\n▫️ United States of America | Albuquerque, El Segundo\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: sql, python, java, c++, mongodb, spring, hibernate, aws\nTags: #purple #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Software Engineer, Data Systems (Experienced or Senior) Rocky Program 3 year(s) Senior IC"
- },
- "1002129026036_456711": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 456711,
-  "date": "2026-11-11T05:10:30+00:00",
-  "link": "https://t.me/revacancy_global/456711",
-  "text": "🟪 Satellite Data Systems Full-Stack Software Engineer (Experienced or Senior) | 3 year(s) | Senior | IC\n▫️ Boeing | Aerospace\n▫️ 126.6k - 213.9k USD Annually\n▫️ United States of America | El Segundo\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: java, springboot, hibernate, maven, sql\nTags: #purple #it #relocation #fullstack\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Satellite Data Systems Full-Stack Software Engineer (Experienced or Senior) 3 year(s) Seni"
- },
- "1002129026036_456759": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 456759,
-  "date": "2026-11-11T05:20:00+00:00",
-  "link": "https://t.me/revacancy_global/456759",
-  "text": "🟪 Senior Data Analyst, Pricing & Profitability Analytics | 3 year(s) | Senior | IC\n▫️ Wheels | Fleet Management\n▫️ 79.1k - 110.8k USD Annually\n▫️ United States of America | Schaumburg\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, mssql, tableau, python, alteryx, excel\nTags: #purple #finance #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Analyst, Pricing & Profitability Analytics 3 year(s) Senior IC"
- },
- "1002129026036_456780": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 456780,
-  "date": "2026-11-11T05:23:44+00:00",
-  "link": "https://t.me/revacancy_global/456780",
-  "text": "🟥 US-Data & Information Privacy Analyst I | Junior | IC\n▫️ R1 | Healthcare revenue cycle management\n▫️ 53.6k - 79.2k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #red #legal #remote #legal_compliance\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "US-Data & Information Privacy Analyst I Junior IC"
- },
- "1002129026036_457103": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 457103,
-  "date": "2026-11-11T05:58:11+00:00",
-  "link": "https://t.me/revacancy_global/457103",
-  "text": "🟪 Data Quality Engineer - Remote | 4 year(s) | Middle | IC\n▫️ Martin | Healthcare\n▫️ 99.9k - 123.4k USD Annually\n▫️ United States of America | Portland\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi\nTags: #purple #it #remote #qa_general\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Quality Engineer - Remote 4 year(s) Middle IC"
- },
- "1002129026036_457138": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 457138,
-  "date": "2026-11-11T06:03:09+00:00",
-  "link": "https://t.me/revacancy_global/457138",
-  "text": "🟪 Analytics Engineer | 3 year(s) | Middle | IC\n▫️ Ibotta | Performance marketing\n▫️ 113k - 132k USD Annually\n▫️ United States of America | Denver\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: sql, python, databricks, spark, airflow, dbt, looker, github\nTags: #purple #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer 3 year(s) Middle IC"
- },
- "1002129026036_457163": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 457163,
-  "date": "2026-11-11T06:06:20+00:00",
-  "link": "https://t.me/revacancy_global/457163",
-  "text": "🟥 Power BI Developer | IC\n▫️ Centific | Artificial Intelligence\n▫️ 85k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: power_bi, power_automate, power_platform, microsoft_fabric, sql, dax\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Power BI Developer IC"
- },
- "1002129026036_457275": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 457275,
-  "date": "2026-11-11T06:20:12+00:00",
-  "link": "https://t.me/revacancy_global/457275",
-  "text": "🟪 Data Engineer, Senior | 5 year(s) | Senior | IC\n▫️ Booz Allen | Government consulting\n▫️ 77.5k - 176k USD Annually\n▫️ United States of America | Huntsville\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, scala, spark, java\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer, Senior 5 year(s) Senior IC"
- },
- "1002129026036_457357": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 457357,
-  "date": "2026-11-11T07:02:08+00:00",
-  "link": "https://t.me/revacancy_global/457357",
-  "text": "🟨 Product Data Analyst | 2 year(s) | Middle | IC\n▫️ Hostinger | Web hosting\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, tableau, amplitude\nTags: #yellow #it #remote #productanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Product Data Analyst 2 year(s) Middle IC"
- },
- "1002129026036_457621": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 457621,
-  "date": "2026-11-11T09:29:11+00:00",
-  "link": "https://t.me/revacancy_global/457621",
-  "text": "🟪 Staff Data Engineer | 5 year(s) | Senior | IC\n▫️ JLL | Real estate services\n▫️ 141.9k - 206.2k USD Annually\n▫️ United States of America | Tampa, Charleston, Sherman, Richmond, Cranston, Baltimore, St. Louis, Chicago, Denver\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, databricks, pyspark, pandas, numpy, pytest, github\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Data Engineer 5 year(s) Senior IC"
- },
- "1002129026036_457679": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 457679,
-  "date": "2026-11-11T10:15:53+00:00",
-  "link": "https://t.me/revacancy_global/457679",
-  "text": "🟪 Senior Health Informatics Data Analyst | 5 year(s) | Senior | IC\n▫️ Wellth | Digital health\n▫️ 150k - 180k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, redshift, snowflake, tableau, power_bi, python\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Health Informatics Data Analyst 5 year(s) Senior IC"
- },
- "1002129026036_457708": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 457708,
-  "date": "2026-11-11T10:22:15+00:00",
-  "link": "https://t.me/revacancy_global/457708",
-  "text": "🟪 Senior Data Platform Engineer | 5 year(s) | Senior | IC\n▫️ Spoton | Restaurant technology (point-of-sale software)\n▫️ 130k - 173k USD Annually\n▫️ United States of America | Chicago\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, snowflake, python, airflow\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Platform Engineer 5 year(s) Senior IC"
- },
- "1002129026036_457812": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 457812,
-  "date": "2026-11-11T10:43:37+00:00",
-  "link": "https://t.me/revacancy_global/457812",
-  "text": "🟥 Senior Data Pipeline Engineer | Senior | IC\n▫️ Candid | Nonprofit / Social Sector Data\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Pipeline Engineer Senior IC"
- },
- "1002129026036_457886": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 457886,
-  "date": "2026-11-11T11:06:14+00:00",
-  "link": "https://t.me/revacancy_global/457886",
-  "text": "🟩 FBS Assoc Data Engineer | Junior | IC\n▫️ Capgemini | IT Services and Consulting\n▫️ France\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #green #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "FBS Assoc Data Engineer Junior IC"
- },
- "1002129026036_457973": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 457973,
-  "date": "2026-11-11T11:15:18+00:00",
-  "link": "https://t.me/revacancy_global/457973",
-  "text": "🟥 Senior Data Analyst | Senior | IC\n▫️ Analytical | Data and AI engineering services\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, databricks, snowflake\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Analyst Senior IC"
- },
- "1002129026036_458237": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 458237,
-  "date": "2026-11-11T13:31:34+00:00",
-  "link": "https://t.me/revacancy_global/458237",
-  "text": "⬜️ Mobile Application Developer\n▫️ BJAK | Financial services / insurance technology\n▫️ South Korea | Seoul\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #grey #it #remote #android\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Mobile Application Developer"
- },
- "1002129026036_458238": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 458238,
-  "date": "2026-11-11T13:31:34+00:00",
-  "link": "https://t.me/revacancy_global/458238",
-  "text": "🟨 Mobile Developer - AI Finance Agent | 3 year(s) | Middle | IC\n▫️ BJAK | Insurance and financial services\n▫️ South Korea | Seoul\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: kotlin, jetpack, android, coroutines, flow, sql, nosql\nTags: #yellow #it #remote #android\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Mobile Developer - AI Finance Agent 3 year(s) Middle IC"
- },
- "1002129026036_458254": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 458254,
-  "date": "2026-11-11T13:33:12+00:00",
-  "link": "https://t.me/revacancy_global/458254",
-  "text": "⬜️ Site Reliability Engineer - Data Platform | IC\n▫️ N26 | Fintech\n▫️ Germany | Barcelona, Berlin\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: aws, postgresql, docker, kubernetes, terraform, python, github, grafana\nTags: #grey #it #relocation #sre\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Site Reliability Engineer - Data Platform IC"
- },
- "1002129026036_458258": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 458258,
-  "date": "2026-11-11T13:43:44+00:00",
-  "link": "https://t.me/revacancy_global/458258",
-  "text": "🟨 Data Analyst | 2 year(s) | Middle | IC\n▫️ Everway | Technology\n▫️ United Kingdom\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, excel, python, r, tableau, power_bi, google_data_studio, databricks\nTags: #yellow #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst 2 year(s) Middle IC"
- },
- "1002129026036_458267": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 458267,
-  "date": "2026-11-11T13:47:52+00:00",
-  "link": "https://t.me/revacancy_global/458267",
-  "text": "🟥 Senior Data Engineer- People Analytics | 5 year(s) | Senior | IC\n▫️ SoFi | Financial services\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, dbt, airflow, snowflake, redshift, gitlab\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer- People Analytics 5 year(s) Senior IC"
- },
- "1002129026036_458275": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 458275,
-  "date": "2026-11-11T13:49:29+00:00",
-  "link": "https://t.me/revacancy_global/458275",
-  "text": "🟪 Entegral Data Analyst Sr. | 5 year(s) | Senior | IC\n▫️ Us-Erac\n▫️ 101.5k - 124.4k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, r, sas, tableau, power_bi, excel, bigquery\nTags: #purple #finance #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Entegral Data Analyst Sr. 5 year(s) Senior IC"
- },
- "1002129026036_458403": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 458403,
-  "date": "2026-11-11T14:35:44+00:00",
-  "link": "https://t.me/revacancy_global/458403",
-  "text": "🟪 Senior Data Quality / Integrity Engineer | 5 year(s) | Senior | IC\n▫️ Humana | Healthcare insurance\n▫️ 89k - 121.4k USD Annually\n▫️ United States of America | Louisville\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi, azure_devops\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Quality / Integrity Engineer 5 year(s) Senior IC"
- },
- "1002129026036_458405": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 458405,
-  "date": "2026-11-11T14:35:44+00:00",
-  "link": "https://t.me/revacancy_global/458405",
-  "text": "🟪 Senior Analyst, Hub Data & Analytics | 5 year(s) | Senior | IC\n▫️ Humana | Healthcare\n▫️ 97.9k - 133.5k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi, databricks\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Analyst, Hub Data & Analytics 5 year(s) Senior IC"
- },
- "1002129026036_458497": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 458497,
-  "date": "2026-11-11T15:22:34+00:00",
-  "link": "https://t.me/revacancy_global/458497",
-  "text": "🟥 Data Engineer, Application Software | 5 year(s) | Senior | IC\n▫️ Wayve AI | Autonomous driving\n▫️ Japan | Tokyo\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: python, sql, pyspark, airflow\nTags: #red #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer, Application Software 5 year(s) Senior IC"
- },
- "1001322005976_42402": {
-  "chat": "RemoteGeekjob",
-  "chat_id": -1001322005976,
-  "msg_id": 42402,
-  "date": "2026-11-11T15:58:56+00:00",
-  "link": "https://t.me/remotegeekjob/42402",
-  "text": "Technical Lead – Golang\nNearform is an independent team of data & AI experts, engineers, and designers who build intelligent digital solutions and capability at pace.\nRemote work (UK based). Flexible working hours.\nJob description on LinkedIn.\nMore details in Elena D'Angeli's post on LinkedIn.",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Technical Lead – Golang"
  },
  "1002129026036_458604": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -6291,20 +5840,6 @@
   "status": "new",
   "fav": false
  },
- "w_1558362cabc4": {
-  "source": "web",
-  "title": "Lead Data Analyst",
-  "company": "Финтехник",
-  "location": "Минск",
-  "comp": "350 000–450 000 ₽",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139545374",
-  "date": "2026-11-16T17:18:29.285000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139545374 | Финтехник | Lead Data Analyst | Минск | 350 000–450 000 ₽ | posted: 2026-11-16",
-  "status": "new",
-  "fav": false
- },
  "w_a76d38868eff": {
   "source": "web",
   "title": "Software/Data Engineer (Middle/Senior)",
@@ -8024,25 +7559,6 @@
   "status": "new",
   "fav": false
  },
- "w_9c49dd742aa7": {
-  "source": "web",
-  "title": "Machine Learning Engineer/Data scientist",
-  "company": "Арелаг консалт",
-  "location": "Минск",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139540992",
-  "date": "2026-11-16T15:59:53.161000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139540992 | Арелаг консалт | Machine Learning Engineer/Data scientist | Минск |  | posted: 2026-11-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_538920f9a486": {
   "source": "web",
   "title": "Аналитик DWH",
@@ -8775,20 +8291,6 @@
   "date": "2026-11-18T15:52:53.198000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139623443 | Альфа-Банк. Центральный офис | Старший инженер данных | Москва |  | posted: 2026-11-18",
-  "status": "new",
-  "fav": false
- },
- "w_75c9f5e22c47": {
-  "source": "web",
-  "title": "Главный инженер данных (PostgreSQL)",
-  "company": "Азиатско-Тихоокеанский Банк",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139544876",
-  "date": "2026-11-16T17:05:41.145000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139544876 | Азиатско-Тихоокеанский Банк | Главный инженер данных (PostgreSQL) | Москва |  | posted: 2026-11-16",
   "status": "new",
   "fav": false
  },
@@ -16593,33 +16095,6 @@
   "status": "new",
   "fav": false
  },
- "w_2dbddfd9ef72": {
-  "source": "web",
-  "title": "⚡ Remote Senior Data Analyst at Tremendous. ✅ Apply here: https:// jobicy.com/jobs/152859-senior- data-analyst",
-  "company": "@Remotely@mastodon.social",
-  "location": "mastodon.world",
-  "comp": "",
-  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
-  "link": "https://mastodon.social/@Remotely/117771376781832400",
-  "date": "2026-12-12T04:09:55+00:00",
-  "tags": [
-   "remote",
-   "hiring",
-   "dataanalyst",
-   "datajobs",
-   "remotejobs",
-   "remotework",
-   "dataengineering"
-  ],
-  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117771376781832400 | @Remotely@mastodon.social | ⚡ Remote Senior Data Analyst at Tremendous. ✅ Apply here: https:// jobicy.com/jobs/152859-senior- data-analyst | mastodon.world |  | posted: 2026-12-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 67 дн."
-  },
-  "archived": true
- },
  "w_ddc8746fa600": {
   "source": "web",
   "title": "⚡ Remote Staff Analytics Engineer at Pleo. ✅ Apply here: https:// jobicy.com/jobs/168324-staff-a nalytics-engineer-4",
@@ -16690,27 +16165,6 @@
   "status": "new",
   "fav": false
  },
- "w_30f56584734b": {
-  "source": "web",
-  "title": "Data Analyst II",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n4cteddb352c",
-  "date": "2026-12-10T12:01:06.449000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4cteddb352c | @remote-work-app.bsky.social | Data Analyst II | Bluesky |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 72 дн."
-  },
-  "archived": true
- },
  "w_eb9a3faa1ca2": {
   "source": "web",
   "title": "Data Analyst, Workforce Insights | Contractor | remote in North America Apply now:",
@@ -16744,27 +16198,6 @@
   "pipeline_line": "- [ ] https://bsky.app/profile/bentureio.bsky.social/post/3n45z2bxbw42p | @bentureio.bsky.social | Data Quality Analyst / Contractor / remote in US Apply now: | Bluesky |  | posted: 2026-12-08",
   "status": "new",
   "fav": false
- },
- "w_5fad8dc17b23": {
-  "source": "web",
-  "title": "Data Analyst - Remote",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n3rnivhecz2o",
-  "date": "2026-12-03T16:01:01.625000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n3rnivhecz2o | @remote-work-app.bsky.social | Data Analyst - Remote | Bluesky |  | posted: 2026-12-03",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 72 дн."
-  },
-  "archived": true
  },
  "w_58ef50945906": {
   "source": "web",
@@ -17024,36 +16457,6 @@
   "status": "new",
   "fav": false
  },
- "w_36fc37634224": {
-  "source": "web",
-  "title": "Data Analyst (Python) - Remote Work",
-  "company": "BairesDev",
-  "location": "Удалённо · Chile",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4501477997",
-  "date": "2026-12-15T00:00:00+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4501477997 | BairesDev | Data Analyst (Python) - Remote Work | Удалённо · Chile |  | posted: 2026-12-15",
-  "status": "new",
-  "fav": false
- },
- "w_08e647ae1cf3": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Haystack",
-  "location": "Удалённо · New York, NY",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4501404686",
-  "date": "2026-12-15T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4501404686 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-15",
-  "status": "new",
-  "fav": false
- },
  "w_1574c6e6d673": {
   "source": "web",
   "title": "Data Analyst Senior, Gerencia Walmart Tech",
@@ -17079,38 +16482,6 @@
   "date": "2026-12-15T00:00:00+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://pt.linkedin.com/jobs/view/business-intelligence-data-analyst-at-primeit-4500750684 | PrimeIT | Business Intelligence / Data Analyst | Удалённо · Lisbon Metropolitan Area |  | posted: 2026-12-15",
-  "status": "new",
-  "fav": false
- },
- "w_973f8fc86c31": {
-  "source": "web",
-  "title": "Старший дата-инженер / DWH-инженер",
-  "company": "VK · VK Музыка",
-  "location": "Удалённо · Санкт-Петербург",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/52801/",
-  "date": "2026-12-16T13:27:52.981794+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/52801/ | VK · VK Музыка | Старший дата-инженер / DWH-инженер | Удалённо · Санкт-Петербург |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false
- },
- "w_1e403c0c21cf": {
-  "source": "web",
-  "title": "Старший инженер доступности баз данных",
-  "company": "VK · Дата-сервисы VK Tech",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/55034/",
-  "date": "2026-12-16T13:27:52.982038+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-16",
   "status": "new",
   "fav": false
  },
@@ -17185,5 +16556,298 @@
   "fav": false,
   "source": "tg",
   "title": "Senior Marketing Analytics Engineer"
+ },
+ "1002035118864_2964": {
+  "chat": "Data Вакансии",
+  "chat_id": -1002035118864,
+  "msg_id": 2964,
+  "date": "2026-12-16T14:08:02+00:00",
+  "link": "https://t.me/data_vacancy/2964",
+  "text": "🔎 Data аналитик\n\nСпециализация: BI-аналитик, аналитик данных\nУровень: senior\n\nКомпания: Страховая компания Сбербанк страхование\n🔌 Зарплаты: Не указано\n\n\n\nСсылка: https://hh.ru/vacancy/140508763?tech_source=api",
+  "tags": [
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data аналитик",
+  "orig": {
+   "fail": "HTTP Error 451: Unavailable For Legal Reasons"
+  }
+ },
+ "w_9581b60a9b34": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Runello",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31558280",
+  "date": "2026-12-16T13:30:15.114000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31558280 | Runello | Data Engineer | Удалённо · весь мир |  | posted: 2026-12-16",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_ef81b337a867": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i",
+  "date": "2026-12-16T14:01:13.841000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_9ec124d72267": {
+  "source": "web",
+  "title": "Data Engineer (YandexCloud/Senior)",
+  "company": "ГЛОБАЛ ТРЕЙД СОЛЮШНС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1550269/data-engineer-yandexcloud-senior",
+  "date": "2026-12-16T14:27:27.192656+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1550269/data-engineer-yandexcloud-senior | ГЛОБАЛ ТРЕЙД СОЛЮШНС | Data Engineer (YandexCloud/Senior) | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_5f9f71fbde3d": {
+  "source": "web",
+  "title": "Data Engineer (МФО)",
+  "company": "Джемтех",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1549020/data-engineer-mfo",
+  "date": "2026-12-16T14:27:27.192876+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1549020/data-engineer-mfo | Джемтех | Data Engineer (МФО) | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_ef117257e955": {
+  "source": "web",
+  "title": "Инженер данных / Data Engineer в ОК",
+  "company": "VK",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1550076/inzhener-dannyx-data-engineer-v-ok",
+  "date": "2026-12-16T14:27:27.193069+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1550076/inzhener-dannyx-data-engineer-v-ok | VK | Инженер данных / Data Engineer в ОК | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_40ae3749c6de": {
+  "source": "web",
+  "title": "Senior Data Engineer / DWH",
+  "company": "Smartis",
+  "location": "Удалённо · от 300 000 до 350 000 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1544921/senior-data-engineer-dwh",
+  "date": "2026-12-16T14:27:27.193271+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1544921/senior-data-engineer-dwh | Smartis | Senior Data Engineer / DWH | Удалённо · от 300 000 до 350 000 руб. |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_41c6aa6f1863": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "START",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1547673/data-engineer",
+  "date": "2026-12-16T14:27:27.193475+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1547673/data-engineer | START | Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_b16c483b1af8": {
+  "source": "web",
+  "title": "Senior Data Engineer , MLплатформа (оффлайн-скоринг)",
+  "company": "Wildberries",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1545832/senior-data-engineer-mlplatforma-offlajn-skoring",
+  "date": "2026-12-16T14:27:27.193676+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1545832/senior-data-engineer-mlplatforma-offlajn-skoring | Wildberries | Senior Data Engineer , MLплатформа (оффлайн-скоринг) | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_0b8fd9c9cc8e": {
+  "source": "web",
+  "title": "Старший инженер данных / Senior Data Engineer",
+  "company": "FinFort",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1546847/starshij-inzhener-dannyx-senior-data-engineer",
+  "date": "2026-12-16T14:27:27.193898+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1546847/starshij-inzhener-dannyx-senior-data-engineer | FinFort | Старший инженер данных / Senior Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_73aae8561c2f": {
+  "source": "web",
+  "title": "Техлид команды данных / Lead Data Engineer",
+  "company": "FinFort",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1546852/texlid-komandy-dannyx-lead-data-engineer",
+  "date": "2026-12-16T14:27:27.194105+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1546852/texlid-komandy-dannyx-lead-data-engineer | FinFort | Техлид команды данных / Lead Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_76f758e67560": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "RedLab",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1544144/senior-data-engineer",
+  "date": "2026-12-16T14:27:27.194304+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1544144/senior-data-engineer | RedLab | Senior Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_65946cce0ce7": {
+  "source": "web",
+  "title": "Data engineer (РСХБ-Автоматизация)",
+  "company": "РСХБ-Интех",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1544193/data-engineer-rsxb-avtomatizacziya",
+  "date": "2026-12-16T14:27:27.194490+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1544193/data-engineer-rsxb-avtomatizacziya | РСХБ-Интех | Data engineer (РСХБ-Автоматизация) | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_d04c21793908": {
+  "source": "web",
+  "title": "Senior Data Engineer (маркетинг)",
+  "company": "Островок",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1543009/senior-data-engineer-marketing",
+  "date": "2026-12-16T14:27:27.194696+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1543009/senior-data-engineer-marketing | Островок | Senior Data Engineer (маркетинг) | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_a3437cbb611f": {
+  "source": "web",
+  "title": "Инженер данных ( Data Engineer )",
+  "company": "GO-TO-SPORT.RU",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1542899/inzhener-dannyx-data-engineer",
+  "date": "2026-12-16T14:27:27.194907+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1542899/inzhener-dannyx-data-engineer | GO-TO-SPORT.RU | Инженер данных ( Data Engineer ) | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_5ee254bf4367": {
+  "source": "web",
+  "title": "Senior/Tech Lead Data Engineer",
+  "company": "RDP.RU",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1528860/senior-tech-lead-data-engineer",
+  "date": "2026-12-16T14:27:27.195108+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1528860/senior-tech-lead-data-engineer | RDP.RU | Senior/Tech Lead Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_284e727828b3": {
+  "source": "web",
+  "title": "Инженер данных / Data Engineer",
+  "company": "ЭвоКом",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1533435/inzhener-dannyx-data-engineer",
+  "date": "2026-12-16T14:27:27.195298+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1533435/inzhener-dannyx-data-engineer | ЭвоКом | Инженер данных / Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_05959f5f6cd7": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "3Logic Group",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1511580/data-engineer",
+  "date": "2026-12-16T14:27:27.195489+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1511580/data-engineer | 3Logic Group | Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_70632961951c": {
+  "source": "web",
+  "title": "Дата инженер / Data engineer",
+  "company": "Альфа-Банк",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1503603/data-inzhener-data-engineer",
+  "date": "2026-12-16T14:27:27.195695+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1503603/data-inzhener-data-engineer | Альфа-Банк | Дата инженер / Data engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_3834cd6c7c68": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Sputnik8",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1552886/data-analyst",
+  "date": "2026-12-16T14:27:27.195905+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1552886/data-analyst | Sputnik8 | Data Analyst | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
  }
 }
