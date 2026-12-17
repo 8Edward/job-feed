@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 72 дн."
+   "why": "висит 73 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -14648,7 +14648,12 @@
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n2j5vuqqf52i | @remote-work-app.bsky.social | Senior Analytics Engineer | Bluesky |  | posted: 2026-11-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_1574c6e6d673": {
   "source": "web",
@@ -16428,29 +16433,6 @@
    "fail": "HTTP Error 451: Unavailable For Legal Reasons"
   }
  },
- "1002129026036_538903": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 538903,
-  "date": "2026-12-17T08:26:59+00:00",
-  "link": "https://t.me/revacancy_global/538903",
-  "text": "🟪 Sr. Data Engineer | Senior | IC\n▫️ Jackson Family Wines | Wine\n▫️ 98.2k - 135k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: ssis, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr. Data Engineer Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/jackson-family-wines-sr-data-engineer-749508",
-   "title": "Sr. Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "description position at jackson family enterprises at jackson family wines, success in this role means more than building technically sound data solutions. we want someone who takes ownership, understands the business need behind the work, and finds creative ways to deliver value. we're investing time to enhance our data warehouse and bi semantic layer with ai capabilities and continually seek more modern ways to deliver analytics. you'll collaborate across teams, challenge conventional approaches, and balance technical excellence with practicality. position summary: the senior data engineer designs, builds, optimizes, and supports our enterprise data platform and the pipelines that deliver trusted data across the data & analytics ecosystem. this role translates analytical requirements into scalable production solutions and owns the technical implementation of ingestion, etl/elt, dimensional models, data warehouses, data marts, lakehouse layers, and semantic structures across on-premise systems and our growing cloud environment. essential functions/duties: build and maintain production etl/elt pipelines (ssis, ssdt) integrating enterprise applications, databases, apis, files, and external sources, using incremental loading, change data capture, orchestration, and error handling. design and maintain data warehouses, data marts, and medallion (bronze/silver/gold) layers, including dimensional models with facts, dimensions, and slowly changing dimensions. develop advanced sql, stored procedures, and database objects; optimize performance through execution-plan analysis, indexing, and partitioning. deliver reusable, business-oriented data products for bi, analytics, data science, and ai, partnering with analysts and stakeholders on business definitions and grain. implement data-quality, reconciliation, metadata, lineage, and security controls (role-based access, encryption, masking) aligned with governance standards. establish monitoring, alerting, automated testing, source control, and ci/cd; troubleshoot failures and perform root-cause analysis for permanent fixes. leverage ai-assisted tools and automation to improve productivity and proactively detect issues. job requirements: essential skills, experience, and education master's degree in computer science or equivalent. strong experience with enterprise data warehouses, dimensional modeling, and layered or medallion architectures. proficient knowledge of semantic layers and data requirements for bi, analytics, data science, and ai. solid understanding of data quality, lineage, cataloging, security, and access control. experience with monitoring, observability, and production support for enterprise data solutions. expertise in agile/scrum, the full sdlc, code versioning and review, debugging, and technical documentation. excellent communication, facilitation, and presentation skills. strong planning, organizational, problem-solving, and analytical skills. availability for rotating after-hours escal"
-  }
- },
  "w_b1228192f171": {
   "source": "web",
   "title": "Senior BI Engineer (Power BI)",
@@ -16465,39 +16447,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_539034": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539034,
-  "date": "2026-12-17T09:30:32+00:00",
-  "link": "https://t.me/revacancy_global/539034",
-  "text": "🟥 Data Analyst - Supply Chain & AI Forecasting (m/f/d) | 1 year(s) | Junior | IC\n▫️ Zoi | AI consulting and implementation for manufacturing and retail enterprises\n▫️ 16k - 40k EUR Annually\n▫️ Barcelona, Lisbon, Ho Chi Minh City\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #red #supply_chain #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst - Supply Chain & AI Forecasting (m/f/d) 1 year(s) Junior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/zoi-data-analyst-supply-chain-ai-forecasting-m-f-d-749660",
-   "title": "Data Analyst - Supply Chain & AI Forecasting (m/f/d)",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Spain",
-    "Portugal",
-    "Viet Nam"
-   ],
-   "countries": [
-    "Spain",
-    "Portugal",
-    "Viet Nam"
-   ],
-   "text": "your brilliant future in tech is now welcome to the world of zoi! we transform manufacturing and retail enterprises through ai-first strategies that deliver measurable business value. we don't just advise: we implement, operate, and scale solutions that turn ai adoption into competitive advantage. we are expanding our european teams in lisbon and barcelona. we are also looking for support at our international locations in ho chi minh city. just choose your favorite zoi city! travel between our locations is possible. what you do conduct global statistical forecasts: partner with our central supply chain analytics team in germany to generate statistical forecasts for thousands of enterprise products sold worldwide. monitor and validate using ai: leverage innovative statistical tools and artificial intelligence (ai) to continuously monitor, validate, and improve forecast accuracy. optimize forecasting setups: regularly review tools and algorithms to refine our statistical forecasting framework while staying current with advancements in statistics- and ai-based forecasting. drive master data quality: collaborate with international sales subsidiaries to identify and resolve master data errors or missing information, directly improving supply chain efficiency and global delivery performance. who you are academic foundation: you hold a degree in statistics, data science, mathematics, economics, computer science, or a related field. relevant experience: you bring 1+ years of hands-on experience working with data in supply chain, manufacturing, business, or a related industry. technical toolkit: knowledge of sap, kinaxis maestro, or other supply chain planning software is a plus, as is familiarity with modern data analysis tools (such as python or r) and cloud-based data storage platforms (preferably in google workspace). analytical & collaborative mindset: you are a data enthusiast who can spot the big picture in large, unstructured datasets and communicate clearly to solve problems in an international environment. do you like to be surrounded by brilliant minds? awesome. at zoi, you become part of our community of tech enthusiasts and develop your full potential. create fresh ideas and shape the digital transformation of our enterprise customers sustainably. good work should be rewarded , which is why we offer various bonus models at our company time is wisdom , 20 % of your working time is available for experimenting and education skill yourself up, zoi can only be as good as you are. that’s why we value constant training and development be free thanks to our absolutely flexible working hours and work remotely from any of our locations leverage ai power with access to cutting-edge ai technologies, to automate tasks, gain insights, and innovate develop yourself with our individual certification and training plan family comes first , rely on our financial support for childcare refuel at our regular free friday lunch salary range : €16,000 – €40,000 / gro"
-  },
-  "archived": true
- },
  "w_0295373818cf": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -16511,48 +16460,6 @@
   "pipeline_line": "- [ ] https://djinni.co/jobs/857734-senior-data-engineer/ | Binariks | Senior Data Engineer | Удалённо · UA |  | posted: 2026-12-17",
   "status": "new",
   "fav": false
- },
- "w_973f8fc86c31": {
-  "source": "web",
-  "title": "Старший дата-инженер / DWH-инженер",
-  "company": "VK · VK Музыка",
-  "location": "Удалённо · Санкт-Петербург",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/52801/",
-  "date": "2026-12-17T09:39:43.612536+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/52801/ | VK · VK Музыка | Старший дата-инженер / DWH-инженер | Удалённо · Санкт-Петербург |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 73 дн."
-  },
-  "archived": true
- },
- "w_1e403c0c21cf": {
-  "source": "web",
-  "title": "Старший инженер доступности баз данных",
-  "company": "VK · Дата-сервисы VK Tech",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/55034/",
-  "date": "2026-12-17T09:39:43.612812+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 59 дн."
-  },
-  "archived": true
  },
  "1002035118864_2967": {
   "chat": "Data Вакансии",
@@ -16599,25 +16506,6 @@
   "countries": [],
   "status": "new",
   "fav": false
- },
- "w_06f8197b80ba": {
-  "source": "web",
-  "title": "Старший инженер данных",
-  "company": "Альфа-Банк",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1452234/starshij-inzhener-dannyx",
-  "date": "2026-12-17T10:40:20.517027+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1452234/starshij-inzhener-dannyx | Альфа-Банк | Старший инженер данных | Удалённо |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 50 дн."
-  },
-  "archived": true
  },
  "1002129026036_539226": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -16684,27 +16572,6 @@
   "source": "tg",
   "title": "Senior Data Engineer (Data Foundry) в Beamery"
  },
- "w_f7daf013ea3e": {
-  "source": "web",
-  "title": "Senior Data Engineer / Data Analyst",
-  "company": "Сбер",
-  "location": "Москва · 250000–350000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst",
-  "date": "2026-12-17T09:10:19.577405+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst | Сбер | Senior Data Engineer / Data Analyst | Москва · 250000–350000 RUB |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 73 дн."
-  },
-  "archived": true
- },
  "w_7c49b04fddf9": {
   "source": "web",
   "title": "Data analyst",
@@ -16734,7 +16601,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 61 дн."
+   "why": "висит 62 дн."
   },
   "archived": true
  },
@@ -17040,5 +16907,72 @@
   "pipeline_line": "- [ ] https://bsky.app/profile/francedevjobs.com/post/3n4uglhq7mh2c | @francedevjobs.com | Senior Analytics Engineer - Care & Shipping at Back Market Paris English is the main language at work | Bluesky |  | posted: 2026-12-17",
   "status": "new",
   "fav": false
+ },
+ "1001137236002_11290": {
+  "chat": "Job for Analysts & Data Scientists",
+  "chat_id": -1001137236002,
+  "msg_id": 11290,
+  "date": "2026-12-17T13:10:58+00:00",
+  "link": "https://t.me/foranalysts/11290",
+  "text": "Senior ML Engineer / Data Scientist (RecSys, Search)\nWisebits Group is a large international IT holding company working in multimedia, advertising, and mobile applications.\nRemote work or on-site (Limassol, Cyprus). Relocation support.\nJob description on LinkedIn.\nMore details in Anastasiia Melnikova's post on LinkedIn.",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior ML Engineer / Data Scientist (RecSys, Search)"
+ },
+ "1002129026036_539656": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 539656,
+  "date": "2026-12-17T13:26:04+00:00",
+  "link": "https://t.me/revacancy_global/539656",
+  "text": "🟥 Senior Power BI Developer | Senior | IC\n▫️ CDPROJEKTRED | Video games\n▫️ 17k - 23.4k PLN Monthly\n▫️ Poland | Warsaw\n\nOffice 🏢\nRequired languages: 🇵🇱 🇬🇧\n\nSkills: power_bi, dax, powerquery, snowflake, sql, git\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Power BI Developer Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cdprojektred-senior-power-bi-developer-750360",
+   "title": "Senior Power BI Developer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "at cd projekt red, we use data to help teams across the studio make better decisions. we're looking for a senior power bi developer who knows how to build more than just dashboards. someone who understands data, enjoys solving complex problems, and can design bi solutions that are reliable, efficient, and easy to maintain. you'll work with power bi and snowflake, help improve our bi architecture, and have a say in how we develop our reporting environment. why this role matters we're growing our bi environment, and there's plenty to improve and build. this isn't a role focused on delivering one report after another. you'll help us make better technical decisions, simplify existing solutions, and build a bi environment that works well as the studio's needs grow. responsibilities: design bi architecture, including semantic models, business logic, and reporting solutions. build and develop advanced power bi models, dashboards, and reports. define standards for data modeling, dax, power query, and data visualization. design solutions connecting power bi with snowflake and other business systems. improve the performance, reliability, and maintainability of our bi solutions. create technical documentation, architecture designs, and development standards. explore new bi technologies and recommend improvements to our reporting environment. take the technical lead on bi projects, making architectural decisions and reviewing solutions. mentor other developers and share knowledge across the team. strong hands-on experience with power bi, dax, and power query. excellent sql skills and a solid understanding of dimensional data modeling (star schema). experience with snowflake or other cloud data warehouses. experience designing, building, and optimizing complex semantic models. good understanding of data architecture and how data moves from source systems to reports. familiarity with git, code reviews, and development best practices. ability to work independently, challenge requirements, and make sound technical decisions. willingness to share knowledge and support other developers. setting bi development standards. experience with microsoft fabric, dbt, or ci/cd for power bi. fluency in both polish and english is required. working mode office-first: in-office in a hybrid or full-time capacity in warsaw, poland. health & well-being private medical healthcare — a selection of medical plans with dental care and unlimited rehabilitation (in poland) or an annual budget for medical expenses (for those outside poland). paid leave — from 20 to 26 days of holiday per year, plus paid sick leave. psychological and psychiatric care — free mental health support, well-being webinars, and various well-being initiatives. menstrual leave — one extra day off each month when experiencing period pain. sports & fitness — a sports card giving access to sporting and fitness facilities across the city (in poland) or gym membership reimbursement (outside poland). annual cancer preven"
+  }
+ },
+ "1002129026036_539712": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 539712,
+  "date": "2026-12-17T13:35:01+00:00",
+  "link": "https://t.me/revacancy_global/539712",
+  "text": "🟨 Contact Center Data Analyst (Salesforce Service Cloud) | 3 year(s) | Middle | IC\n▫️ Lifeway | Publishing\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: salesforce_service_cloud, aws, excel\nTags: #yellow #operations #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Contact Center Data Analyst (Salesforce Service Cloud) 3 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/lifeway-contact-center-data-analyst-salesforce-service-cloud-750419",
+   "title": "Contact Center Data Analyst (Salesforce Service Cloud)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "lifeway is seeking a contact center data analyst to administer the technology that connects churches and customers with our team, including salesforce service cloud voice, aws telephony, and calabrio workforce management. you'll turn contact center data into forecasts, dashboards, and insight that help leadership understand what's driving performance and set meaningful goals. this remote role is open anywhere in the u.s. and involves 2–4 trips a year to middle tennessee, plus 2–3 additional trips for project work or system implementations. why lifeway? lifeway is a place where you can bring your faith and work experience to join in the most important mission in the world: making disciples of jesus christ. whether you’re a creator or storyteller, data guru or problem-solver, or anywhere in between, if you’re passionate about serving the church, we have a place for you. lifeway has a strong work from anywhere (wfa) culture that is deeply focused on our mission and values. while headquartered in nashville, tn, many of our positions are remote-eligible and have autonomy and flexibility with work hours. we provide equipment and resources to ensure team members have access to a productive and ergonomic workspace. we believe building relationships and community is essential to how we work together, so lifeway hosts all-team meetings several times per year and provides travel for key team gatherings for remote-based team members. full-time employees are eligible for enrollment in our comprehensive benefits plans including healthcare, vacation and sick time, holiday pay, care days, 401(k) plan, maternity and parental leave, adoption assistance, mission trip time, and more. if this sounds like a place where you would be excited to serve the kingdom of god, we would love for you to join our team. learn more about our culture at team.lifeway.com/culture-code this is a remote position in the contiguous 48 u.s. states with occasional travel to nashville for in-person team gatherings. #li-remote live out lifeway’s mission and values, showing deep commitment to kingdom work administer, configure, and maintain service cloud voice and aws telephony to keep contact center operations reliable manage call queue setup, routing, and reporting to improve the customer and agent experience serve as the go-to contact for voice and queue issues, partnering with technical teams to resolve them build and maintain dashboards, spreadsheets, and pivot-table reports tracking team and individual performance produce quarter-end kpi and financial reporting that supports leadership decisions create and adjust volume forecasts for phone, chat, and email to guide staffing deliver ad hoc analysis and historical comparisons that help leadership set performance goals support scheduling, phone skills management, and system maintenance in calabrio evaluate and implement new telephony and workforce management tools limited travel: 2-4 times per year, typically overnight education bachelor's "
+  },
+  "archived": true
  }
 }
