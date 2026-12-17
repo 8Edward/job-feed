@@ -2013,25 +2013,6 @@
    "why": "висит 71 дн."
   }
  },
- "w_c8ed131fb149": {
-  "source": "web",
-  "title": "Analytics Engineer - Power Trading",
-  "company": "Ostrom",
-  "location": "Berlin / Remote",
-  "comp": "",
-  "site": "Arbeitnow",
-  "link": "https://www.arbeitnow.com/jobs/companies/ostrom/analytics-engineer-power-trading-berlin-243378",
-  "date": "2026-11-17T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/ostrom/analytics-engineer-power-trading-berlin-243378 | Ostrom | Analytics Engineer - Power Trading | Berlin / Remote | posted: 2026-11-17",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_a1701f2bc184": {
   "source": "web",
   "title": "Data Engineer",
@@ -15251,25 +15232,6 @@
   "status": "new",
   "fav": false
  },
- "w_05959f5f6cd7": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "3Logic Group",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1511580/data-engineer",
-  "date": "2026-12-16T14:27:27.195489+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1511580/data-engineer | 3Logic Group | Data Engineer | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "closed",
-   "why": "пропала с сайта"
-  },
-  "archived": true
- },
  "w_70632961951c": {
   "source": "web",
   "title": "Дата инженер / Data engineer",
@@ -16881,5 +16843,51 @@
   "tags": [],
   "status": "new",
   "fav": false
+ },
+ "1002129026036_538605": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 538605,
+  "date": "2026-12-17T01:25:48+00:00",
+  "link": "https://t.me/revacancy_global/538605",
+  "text": "🟥 Senior Backend Developer - Data Engineering | Senior | IC\n▫️ InventYOU AB\n▫️ Sweden | Stockholm\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, azure, databricks, airflow, dbt, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Backend Developer - Data Engineering Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/inventyou-ab-senior-backend-developer-data-engineering-749133",
+   "title": "Senior Backend Developer - Data Engineering",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we are looking for an experienced backend developer to join a team that develops data-driven solutions supporting business decision-making. you will develop and maintain reliable, scalable and efficient data products, working closely with other team members to build new solutions and improve existing data pipelines and infrastructure. key responsibilities design, develop and optimise data models and database schemas build and maintain data pipelines for data ingestion and transformation ensure data quality, consistency and performance develop and maintain data integrations set up and manage cloud-based data infrastructure apply devops practices, including git, ci/cd and automated deployments ensure compliance with data governance principles collaborate with team members to develop new data products and improve existing solutions requirements proven experience in data modelling, including dimensional modelling and normalisation sql development for data processing, transformation and optimisation python development for data processing and integration experience designing, developing and maintaining data pipelines, using orchestration tools such as azure data factory, databricks, apache airflow or dbt knowledge of database systems, data warehousing and distributed data processing experience with git and the implementation of ci/cd practices experience developing cloud-based data solutions on azure, aws or gcp experience in data quality assurance, troubleshooting and performance optimisation strong analytical thinking and problem-solving skills, with attention to detail and a quality-oriented approach ability to work independently and take ownership, with strong communication skills for both technical and non-technical stakeholders nice to have experience with infrastructure as code tools such as terraform experience with streaming or event-based data processing experience with data governance and data cataloguing practices relevant cloud data certifications (azure, aws or gcp) experience working in large, complex enterprise environments benefits why join inventyou work on challenging, data-intensive projects use modern cloud and data engineering technologies collaborate with experienced engineering and data professionals contribute to improving data engineering practices continue developing your career in data engineering"
+  }
+ },
+ "1002129026036_538624": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 538624,
+  "date": "2026-12-17T01:51:21+00:00",
+  "link": "https://t.me/revacancy_global/538624",
+  "text": "🟥 Senior Technical Delivery Manager | Databricks & Enterprise Data Platforms | 5 year(s) | Senior | Lead\n▫️ Matrix | Technology services and consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, spark, pyspark, azure, aws, gcp\nTags: #red #it #it_project_mgmt\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Technical Delivery Manager Databricks & Enterprise Data Platforms 5 year(s) Senior ",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/matrix-senior-technical-delivery-manager-databricks-enterprise-data-platforms-749159",
+   "title": "Senior Technical Delivery Manager | Databricks & Enterprise Data Platforms",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "senior technical delivery manager | databricks & enterprise data platforms position summary matrix global is seeking an experienced senior technical delivery manager to lead large-scale, enterprise-wide databricks implementations and complex data & ai transformation programs across multiple industry verticals, including financial services, cpg, retail, and construction . this is a senior technical leadership position requiring direct, proven experience planning and successfully delivering large-scale databricks implementations in enterprise environments . the ideal candidate will have a strong technical background in modern data platforms, particularly databricks, combined with extensive experience managing complex, multi-phase implementations involving multiple business units, technology teams, stakeholders, and geographic locations. we are looking for someone who can take ownership of an enterprise databricks implementation from initial planning and architecture discussions through migration, integration, deployment, and production adoption. this is not a traditional project management role. the successful candidate must understand databricks architecture, enterprise data ecosystems, and the technical complexities of implementing modern data platforms at scale. the role requires the ability to manage multiple large-scale engagements across different industry verticals while ensuring successful technical delivery, business alignment, and measurable client outcomes. key responsibilities 1. lead large-scale databricks implementations own and lead end-to-end databricks implementations for large enterprise clients, from discovery and solution planning through deployment and production. develop comprehensive implementation roadmaps covering architecture, infrastructure, data migration, integration, testing, deployment, and operational readiness. lead complex, multi-phase databricks transformation programs involving multiple business units, data sources, and enterprise systems. oversee the migration of legacy data platforms, traditional data warehouses, and existing data ecosystems to databricks. partner with solution architects and engineering teams to ensure scalable, secure, and cost-effective databricks implementations. manage implementation dependencies, technical risks, resource allocation, budgets, and delivery timelines. ensure successful integration of databricks with cloud infrastructure, enterprise applications, analytics platforms, and downstream business systems. drive platform adoption, performance optimization, and operational stability following implementation. 2. manage enterprise programs across multiple industry verticals lead complex data & ai implementation programs across financial services, cpg, retail, construction, and other enterprise industries . manage multiple client engagements and implementation workstreams simultaneously. understand industry-specific business requirements and translate them into scalable databricks impl"
+  }
  }
 }
