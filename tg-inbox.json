@@ -211,7 +211,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_09a0b196053c": {
@@ -245,7 +245,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_38ab9cd54244": {
@@ -2025,7 +2025,12 @@
   "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/ostrom/analytics-engineer-power-trading-berlin-243378 | Ostrom | Analytics Engineer - Power Trading | Berlin / Remote | posted: 2026-11-17",
   "tags": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_a1701f2bc184": {
   "source": "web",
@@ -15258,7 +15263,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1511580/data-engineer | 3Logic Group | Data Engineer | Удалённо |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_70632961951c": {
   "source": "web",
@@ -15286,7 +15296,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1552886/data-analyst | Sputnik8 | Data Analyst | Удалённо |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_c23a0b4c8c2e": {
   "source": "web",
@@ -15500,7 +15515,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1553778/data-etl-inzhener | ГК Орбита | Data/ETL инженер | Удалённо |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_1763f929273b": {
   "source": "web",
@@ -15650,7 +15670,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1541637/sistemnyj-analitik-dwh | DCloud | Системный аналитик DWH | Удалённо · от 190 000 до 190 000 руб. |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_6744e50ffa03": {
   "source": "web",
@@ -15664,7 +15689,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1541421/analitik-dwh-middle-senior-outstaff | Назаренко Дмитрий Денисович | Аналитик DWH (Middle+ / Senior) outstaff | Удалённо |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_94f3c25ef14c": {
   "source": "web",
@@ -16109,7 +16139,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554022/analitik-dannyx-v-upravlyayushhej-kompanii | Uniqbro | Аналитик данных в управляющей компании | Удалённо · от 100 000 до 100 000 руб. |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_380612819127": {
   "source": "web",
@@ -16260,7 +16295,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1544708/analitik-dannyx-e-commerce-marketplejsy | Эксперт | Аналитик данных (e-commerce / маркетплейсы) | Удалённо · от 120 000 до 120 000 руб. |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_572b2b8da19f": {
   "source": "web",
@@ -16360,7 +16400,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1541236/bi-analitik | Ventra | BI Аналитик | Удалённо |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_eb2510a186e5": {
   "source": "web",
@@ -16587,7 +16632,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/137540497 | Ozon | Аналитик данных (метрики курьерской доставки) | Удалённо · Москва |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_ce04388f2209": {
   "source": "web",
@@ -16603,7 +16653,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/137527061 | Ozon | Аналитик данных | Москва |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_00a8505f2e59": {
   "source": "web",
@@ -16619,7 +16674,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/137781629 | Ozon | Аналитик данных в Команду качества и потерь | Москва |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_a3498c5c5a2a": {
   "source": "web",
@@ -16661,7 +16721,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality | USETECH | ML Engineer / Data Scientist (Data Quality) | Удалённо |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 41 дн."
+  },
+  "archived": true
  },
  "w_e8d86253a278": {
   "source": "web",
