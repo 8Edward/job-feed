@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_82d342147843": {
@@ -2012,20 +2012,6 @@
    "kind": "stale",
    "why": "висит 71 дн."
   }
- },
- "w_a1701f2bc184": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Addepto",
-  "location": "",
-  "comp": "",
-  "site": "Remote OK",
-  "link": "https://remoteOK.com/remote-jobs/remote-data-engineer-addepto-1137714",
-  "date": "2026-11-17T10:34:51.157971+00:00",
-  "pipeline_line": "- [ ] https://remoteOK.com/remote-jobs/remote-data-engineer-addepto-1137714 | Addepto | Data Engineer",
-  "tags": [],
-  "status": "new",
-  "fav": false
  },
  "1002129026036_466095": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -4151,25 +4137,6 @@
   "status": "new",
   "fav": false
  },
- "w_a08d11dc2e61": {
-  "source": "web",
-  "title": "Senior Product Data Analyst FinTech / Продуктовый аналитик",
-  "company": "Devhunt",
-  "location": "Польша",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139569770",
-  "date": "2026-11-17T11:57:22.094000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139569770 | Devhunt | Senior Product Data Analyst FinTech / Продуктовый аналитик | Польша |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_a76d38868eff": {
   "source": "web",
   "title": "Software/Data Engineer (Middle/Senior)",
@@ -4271,25 +4238,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139386985 | Островок.Ostrovok!Tech | Data Quality Engineer/инженер по качеству данных | Санкт-Петербург |  | posted: 2026-11-17",
   "status": "new",
   "fav": false
- },
- "w_8cb5200fd802": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "ВсеИнструменты.ру",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139570067",
-  "date": "2026-11-17T12:04:21.602000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139570067 | ВсеИнструменты.ру | Data Engineer | Москва |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_ac236d2a18bf": {
   "source": "web",
@@ -5852,44 +5800,6 @@
   "status": "new",
   "fav": false
  },
- "w_815d97c2d00a": {
-  "source": "web",
-  "title": "Аналитик данных (Drinkit)",
-  "company": "Dodo Engineering",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169733",
-  "date": "2026-11-17T11:49:15+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169733 | Dodo Engineering | Аналитик данных (Drinkit) | Удалённо |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_9dbac7aa7077": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Dodo Engineering",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169734",
-  "date": "2026-11-17T11:49:09+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169734 | Dodo Engineering | Аналитик данных | Удалённо |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_538920f9a486": {
   "source": "web",
   "title": "Аналитик DWH",
@@ -5945,25 +5855,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139602898 | Бэнкс Софт Системс | Системный аналитик DWH / КХД | Москва |  | posted: 2026-11-18",
   "status": "new",
   "fav": false
- },
- "w_441f98dc2d6c": {
-  "source": "web",
-  "title": "QA специалист (ETL)",
-  "company": "DCloud",
-  "location": "Краснодар",
-  "comp": "160 000–190 000 ₽",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139571673",
-  "date": "2026-11-17T12:24:02.671000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139571673 | DCloud | QA специалист (ETL) | Краснодар | 160 000–190 000 ₽ | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_777a00ad2f8f": {
   "source": "web",
@@ -16206,20 +16097,6 @@
    "text": "about arondite arondite enables organisations to wield autonomy, data and ai at scale. we equip operators with the foundational software to orchestrate their mix of platforms and capabilities and take mission-critical decisions faster than their adversaries. we exist to ensure the uk and its allies out-think, out-pace and out-adapt those who seek to threaten our values and way of life. our technology is designed for deployment in the world’s most austere environments, and is relied upon by the world’s most demanding operators. we deploy alongside them, bringing our technical expertise wherever it is needed. you will join arondite at a pivotal moment in the company’s journey. we are ambitious, building for the long-term and backed by globally renowned investors including index ventures (anthropic, wiz, figma, revolut). our company is being built by exceptional people; people who find high-tempo and challenging work engaging and exciting and who consistently deliver outsized impact. you will collaborate with other brilliant minds to solve some of the world’s hardest and most important problems. you will have ownership and autonomy from day one. there is no corporate ladder at arondite. we hire the best people and give them extremely high levels of autonomy; the sky is the limit for an individual with the right ambition. if you are motivated by our mission and if you want to be part of an outstanding team, then we want to hear from you. about the role you will join the team that owns the data foundation of cobalt: the database layer every feature is built on, the replication engine that keeps independent installations in sync, and the access controls that decide who can see what. this is not a data engineering or analytics role. it is closer to building a database inside a product. everything in cobalt, from a tracked vehicle to an operational plan, is held in a single event-sourced data store that keeps the full history and provenance of every value, resolves conflicting reports from many sources, and streams changes to users in real time. cobalt runs at the edge, on networks that are slow, intermittent or absent, so each installation has its own database, and those databases must replicate to each other and converge correctly when they reconnect. and because the data is sensitive, access control is enforced in the data layer itself, down to individual values, not bolted on above it. the problems are hard and general: consistency, ordering, conflict resolution, schema evolution, and query performance under fine-grained access control. every other engineering team at arondite builds on what you ship. your responsibilities will include: designing and building cobalt’s core data store: an event-sourced database built on postgresql and rust, holding every object in the product with its full history, and streaming changes to users in real time evolving the replication protocol that keeps independent installations in sync across disconnected and unreliab"
   }
  },
- "w_686c87ab66ba": {
-  "source": "web",
-  "title": "Mid/Senior User Data Analyst",
-  "company": "Surfshark",
-  "location": "Vilnius",
-  "comp": "",
-  "site": "Surfshark",
-  "link": "https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6",
-  "date": "2026-11-17T10:05:37.105000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6 | Surfshark | Mid/Senior User Data Analyst | Vilnius |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false
- },
  "w_77637ef794f6": {
   "source": "web",
   "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
@@ -16531,57 +16408,6 @@
   "fav": false,
   "source": "tg",
   "title": "Data Engineer"
- },
- "w_3b192290b510": {
-  "source": "web",
-  "title": "Data Engineer (Remote, Freelance)",
-  "company": "In Marketing We Trust",
-  "location": "Afghanistan, Bangladesh, Bhutan, Brunei Darussalam +23",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/inmarketingwetrust-com/jobs/data-engineer-remote-freelance?utm_source=api",
-  "date": "2026-12-17T05:37:27.357860+00:00",
-  "tags": [
-   "part-time",
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/inmarketingwetrust-com/jobs/data-engineer-remote-freelance?utm_source=api | In Marketing We Trust | Data Engineer (Remote, Freelance) | Afghanistan, Bangladesh, Bhutan, Brunei Darussalam +23 |  | posted: 2026-12-17",
-  "countries": [
-   "Afghanistan",
-   "Bangladesh",
-   "Bhutan",
-   "Brunei Darussalam",
-   "Cambodia",
-   "China",
-   "Hong Kong",
-   "India",
-   "Indonesia",
-   "Iran",
-   "Japan",
-   "Lao People's Democratic Republic",
-   "Macao",
-   "Malaysia",
-   "Maldives",
-   "Mongolia",
-   "Myanmar",
-   "Nepal",
-   "Pakistan",
-   "Philippines",
-   "Singapore",
-   "South Korea",
-   "Sri Lanka",
-   "Taiwan",
-   "Thailand",
-   "Timor-Leste",
-   "Vietnam"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 41 дн."
-  },
-  "archived": true
  },
  "w_b7d5b408ff39": {
   "source": "web",
@@ -16945,48 +16771,6 @@
   },
   "archived": true
  },
- "w_61c1d3c4ab6a": {
-  "source": "web",
-  "title": "Senior / Staff Data Engineer (BI) – CEG Team",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/7529815",
-  "date": "2026-12-14T22:32:19-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/7529815 | Agoda (офис в Бангкоке) | Senior / Staff Data Engineer (BI) – CEG Team | Bangkok |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 70 дн."
-  },
-  "archived": true
- },
- "w_20e6c937716d": {
-  "source": "web",
-  "title": "Staff / Lead Data Engineer - Bidding (Bangkok based, relocation provided)",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/7282375",
-  "date": "2026-12-10T04:36:40-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/7282375 | Agoda (офис в Бангкоке) | Staff / Lead Data Engineer - Bidding (Bangkok based, relocation provided) | Bangkok |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 73 дн."
-  },
-  "archived": true
- },
  "w_a62932fed4d3": {
   "source": "web",
   "title": "Data Engineer",
@@ -17027,54 +16811,6 @@
   "date": "2026-12-17T06:02:15.488469+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37605-senior-data-engineer | X5 Tech | Senior Data Engineer | Удалённо · Россия |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 73 дн."
-  },
-  "archived": true
- },
- "w_2dbddfd9ef72": {
-  "source": "web",
-  "title": "⚡ Remote Senior Data Analyst at Tremendous. ✅ Apply here: https:// jobicy.com/jobs/152859-senior- data-analyst",
-  "company": "@Remotely@mastodon.social",
-  "location": "mastodon.world",
-  "comp": "",
-  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
-  "link": "https://mastodon.social/@Remotely/117771376781832400",
-  "date": "2026-12-12T04:09:55+00:00",
-  "tags": [
-   "remote",
-   "hiring",
-   "dataanalyst",
-   "datajobs",
-   "remotejobs",
-   "remotework",
-   "dataengineering"
-  ],
-  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117771376781832400 | @Remotely@mastodon.social | ⚡ Remote Senior Data Analyst at Tremendous. ✅ Apply here: https:// jobicy.com/jobs/152859-senior- data-analyst | mastodon.world |  | posted: 2026-12-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
- "w_30f56584734b": {
-  "source": "web",
-  "title": "Data Analyst II",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n4cteddb352c",
-  "date": "2026-12-10T12:01:06.449000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4cteddb352c | @remote-work-app.bsky.social | Data Analyst II | Bluesky |  | posted: 2026-12-10",
   "status": "new",
   "fav": false,
   "reality": {
@@ -17269,36 +17005,6 @@
   "status": "new",
   "fav": false
  },
- "w_36fc37634224": {
-  "source": "web",
-  "title": "Data Analyst (Python) - Remote Work",
-  "company": "BairesDev",
-  "location": "Удалённо · Chile",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4501477997",
-  "date": "2026-12-15T00:00:00+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4501477997 | BairesDev | Data Analyst (Python) - Remote Work | Удалённо · Chile |  | posted: 2026-12-15",
-  "status": "new",
-  "fav": false
- },
- "w_08e647ae1cf3": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Haystack",
-  "location": "Удалённо · New York, NY",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4501404686",
-  "date": "2026-12-15T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4501404686 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-15",
-  "status": "new",
-  "fav": false
- },
  "w_973f8fc86c31": {
   "source": "web",
   "title": "Старший дата-инженер / DWH-инженер",
@@ -17313,7 +17019,12 @@
   ],
   "pipeline_line": "- [ ] https://team.vk.company/vacancy/52801/ | VK · VK Музыка | Старший дата-инженер / DWH-инженер | Удалённо · Санкт-Петербург |  | posted: 2026-12-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_1e403c0c21cf": {
   "source": "web",
@@ -17329,6 +17040,166 @@
   ],
   "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-17",
   "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 58 дн."
+  },
+  "archived": true
+ },
+ "1002035118864_2967": {
+  "chat": "Data Вакансии",
+  "chat_id": -1002035118864,
+  "msg_id": 2967,
+  "date": "2026-12-17T10:11:51+00:00",
+  "link": "https://t.me/data_vacancy/2967",
+  "text": "🔎 Аналитик данных (Rambler&Co)\n\nСпециализация: BI-аналитик, аналитик данных\nУровень: middle\n\nКомпания: Rambler&Co\n🔌 Зарплаты: Не указано\n\n\n\nСсылка: https://hh.ru/vacancy/140571443?tech_source=api",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Аналитик данных (Rambler&Co)",
+  "orig": {
+   "fail": "HTTP Error 451: Unavailable For Legal Reasons"
+  }
+ },
+ "1001639682774_1397": {
+  "chat": "Dev Jobs - ✈️ вакансии за рубежом",
+  "chat_id": -1001639682774,
+  "msg_id": 1397,
+  "date": "2026-12-17T10:22:30+00:00",
+  "link": "https://t.me/opento_dev/1397",
+  "text": "#dwh #devops\nMayflower ищет DevOps Engineer (DWH)\nCyprus\n✈️ Помогают с релокацией.\n\nMayflower — технологическая компания: highload-продукты для миллионов пользователей. Сейчас компания усиливает команду DWH-инфраструктуры. Дата-платформа построена на Kubernetes, Airflow, Spark, Trino и Iceberg.\n\nЗадачи\n · Развивать и поддерживать Airflow и Spark на Kubernetes\n · Администрировать Trino: каталоги, доступы, производительность запросов\n · Поддерживать Iceberg Catalog и слой хранения lakehouse\n · Настраивать мониторинг и алерты в VictoriaMetrics, VictoriaLogs и Grafana\n · Писать Helm-чарты, пайплайны GitLab CI/CD и приложения Argo CD\n\nКого ищем\n · Опыт эксплуатации нагрузок в Kubernetes в продакшене\n · Понимание того, как Airflow, Spark и Trino устроены внутри\n · Уверенная работа с Helm-чартами и шаблонами\n · Опыт с CI/CD (лучше GitLab CI) и GitOps (Argo CD или аналог)\n · Автоматизация на Bash или Python\n\nУсловия\n · EU-контракт и рабочая виза Кипра на 3 года\n · Переезд с семьёй: перелёт и квартира на первый месяц\n · ДМС для всей семьи, provident fund\n · 50% оплаты школы и детского сада\n · Спорт и обучение за счёт компании\n · Офис в центре Лимасола, завтраки и обеды\n\nЧитать подробнее:\n👉 Откликнуться\n\nДругие вакансии компании:\n• Tax & Compliance Manager\n• Senior SEO Specialist\n• Team Lead",
+  "tags": [
+   "contract"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Mayflower ищет DevOps Engineer (DWH)"
+ },
+ "w_0d4ab7bc593f": {
+  "source": "web",
+  "title": "#19 Data Engineer Semi Senior - AWS",
+  "company": "Mutt Data",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31617909",
+  "date": "2026-12-17T10:33:31.679000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31617909 | Mutt Data | #19 Data Engineer Semi Senior - AWS | Удалённо · весь мир |  | posted: 2026-12-17",
+  "countries": [],
+  "status": "new",
   "fav": false
+ },
+ "w_f7402d6b0e1e": {
+  "source": "web",
+  "title": "FinOps Data Engineer",
+  "company": "Supabase",
+  "location": "Remote, Global",
+  "comp": "",
+  "site": "Тир B: удалённые компании (remoteintech, весь мир)",
+  "link": "https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
+  "date": "2026-10-14T16:54:28.658000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f | Supabase | FinOps Data Engineer | Remote, Global |  | posted: 2026-10-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_ef81b337a867": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i",
+  "date": "2026-12-16T14:01:13.841000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_06f8197b80ba": {
+  "source": "web",
+  "title": "Старший инженер данных",
+  "company": "Альфа-Банк",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1452234/starshij-inzhener-dannyx",
+  "date": "2026-12-17T10:40:20.517027+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1452234/starshij-inzhener-dannyx | Альфа-Банк | Старший инженер данных | Удалённо |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_539226": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 539226,
+  "date": "2026-12-17T10:43:28+00:00",
+  "link": "https://t.me/revacancy_global/539226",
+  "text": "🟪 LLM and Data Engineers: Interview on AI-Native Development | Senior | IC\n▫️ Terac | Artificial Intelligence\n▫️ from 110 USD Hourly\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #purple #research_and_development #remote #aiengineer\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "LLM and Data Engineers: Interview on AI-Native Development Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/terac-llm-and-data-engineers-interview-on-ai-native-development-749875",
+   "title": "LLM and Data Engineers: Interview on AI-Native Development",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "what we're researching we're running a paid study on how engineering teams build and scale ai-native software. we want to understand the technical challenges involved in processing complex documents like invoices and shipment evidence. your insights will help us evaluate current industry standards for large-scale data engineering. how it works you will participate in a remote, ai-moderated interview to discuss your technical background. we will ask you to walk through a recent large-scale ai project you helped build. you will describe your architecture choices, how you handle data validation, and your approach to integrating llms into production workflows. the conversation will focus on your hands-on experience and problem-solving strategies. who this is for we are looking for senior technical professionals with hands-on experience in ai-native development. we welcome llm engineers, data engineers, machine learning engineers, and ai architects. candidates should have a strong background in building large-scale systems and deploying models to production. what you'll do walk us through your experience building large-scale ai-native applications. describe your approach to processing and validating complex data. discuss the architectural trade-offs you make when deploying llms in production. share insights on current tooling and infrastructure for data engineering. who should apply professional experience as an llm engineer, data engineer, or similar role. hands-on background in large-scale ai-native development. comfortable discussing technical architecture and data pipelines. compensation $110 per hour ready to participate? start your paid interview now about terac terac is building the world's largest pool of vetted human experts for ai. researchers, ai labs, and product teams use terac to recruit, screen, and pay study participants across industries, languages, and skill sets."
+  },
+  "archived": true
+ },
+ "1002129026036_539236": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 539236,
+  "date": "2026-12-17T10:44:29+00:00",
+  "link": "https://t.me/revacancy_global/539236",
+  "text": "🟨 Data Analyst | 3 year(s) | Middle | IC\n▫️ Gypsy Collective\n▫️ Ukraine\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, tableau, dbt, postgresql, trino\nTags: #yellow #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/gypsy-collective-data-analyst-749885",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we're gypsy collective. the digital world is evolving faster than ever. new opportunities, new challenges, new ambitious goals. that’s why strong businesses need strong people. gypsy collective is an exclusive talent partner for selected brands. we help our partners attract exceptional talent by building long-term relationships and becoming deeply integrated into their business, culture, and growth ambitions. we are looking for a data analyst to turn complex data into actionable insights, drive data-informed decision-making, and improve the quality and consistency of business analytics. you will work closely with business stakeholders, product teams, and the data platform team to develop meaningful reports, optimize analytical processes, and ensure reliable data supports business growth. 📅 your adventures include: - analyze business performance, identify trends, anomalies, and growth opportunities, and provide actionable recommendations to stakeholders; - develop, maintain, and improve reports and dashboards that support business monitoring and decision-making; - translate business questions into measurable kpis, analytical frameworks, and meaningful insights; - validate analytical results, reconcile data with source systems, and ensure consistency across reports and dashboards; - standardize metric definitions and establish a consistent approach to business reporting; - write, optimize, and maintain complex sql queries, reusable datasets, and analytical aggregates; - collaborate with the data platform team on data modeling and analytical data preparation; - translate business requirements into analytical solutions and challenge assumptions with data-driven arguments; - communicate findings clearly to both technical and non-technical stakeholders; - establish analytical standards, improve documentation, and optimize reporting processes; - support and mentor other analysts, sharing best practices and contributing to the development of the analytics function. requirements 🧭 what makes you a great match: - 3+ years of experience in data analytics, business intelligence, or a similar role; - strong sql skills, including complex queries, query optimization, and working with large datasets; - hands-on experience with bi and data visualization tools, preferably tableau; - strong understanding of data modeling, business metrics, data quality, and statistical analysis; - experience translating business questions into measurable kpis and actionable business insights; - experience validating analytical results, reconciling data, and ensuring consistency across reporting solutions; - ability to build clear, business-oriented dashboards and communicate complex findings in an accessible way; - strong analytical thinking, attention to detail, and a structured approach to problem-solving; - excellent communication skills and the ability to collaborate with cross-functional teams; - ability to work independently, manage priorities, and take ownership of analytica"
+  }
+ },
+ "1001804835860_4508": {
+  "chat": "Connectable Jobs",
+  "chat_id": -1001804835860,
+  "msg_id": 4508,
+  "date": "2026-12-17T11:01:59+00:00",
+  "link": "https://t.me/zarubezhom_jobs/4508",
+  "text": "Senior Data Engineer (Data Foundry) в Beamery\n\n📍Лондон \n💸£85.5K – £115K\n💎Python, SQL, Prefect, Airflow, Dagster \n🚀Фаундеры – Абакар и Султан Саидовы, Майк Патерсон \n\nBeamery — разрабатывают платформу для HR-процессов на базе ИИ. Стартап стал «единорогом» в 2022 году и был оценен в $1 млрд. \n\nРазмер команды – 201-500 | Инвестиции – $50M (серия D)   \n\nУзнать подробнее и откликнуться: тут\n\n🤝Ещё 150+ вакансий аналитиков в компаниях с русскоговорящими фаундерами / командами — в нашей рассылке  \n\nБольше вакансий в компании: \n— Staff Data Engineer, Data Foundry\n— Senior Data Scientist",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (Data Foundry) в Beamery"
  }
 }
