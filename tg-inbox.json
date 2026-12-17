@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 97 дн."
+   "why": "висит 98 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 97 дн."
+   "why": "висит 98 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 97 дн."
+   "why": "висит 98 дн."
   }
  },
  "1002129026036_358300": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -16597,29 +16597,6 @@
   "source": "tg",
   "title": "Продуктовый аналитик. Персонализация и AI-агенты в Codex-IT"
  },
- "1002129026036_539981": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539981,
-  "date": "2026-12-17T15:35:10+00:00",
-  "link": "https://t.me/revacancy_global/539981",
-  "text": "🟥 Senior Full Stack Engineer - Data Services | 5 year(s) | Senior | IC\n▫️ Wix2 | Internet software\n▫️ 5000 - 8000 EUR Monthly\n▫️ Lithuania | Vilnius\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, scala, java, typescript, react, angularjs, vuejs, nextjs\nTags: #red #it #fullstack\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Full Stack Engineer - Data Services 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/wix2-senior-full-stack-engineer-data-services-750724",
-   "title": "Senior Full Stack Engineer - Data Services",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "every ai-powered data analysis or coding at wix depends on one thing: trustworthy, always-current data. you'll help build the agentic “org brain” that makes that possible - a company-wide context layer and data catalog that both engineers and ai agents rely on to understand what's true across wix. you'll join data services, a domain squad within wix's big data and analytics platform group, based in vilnius, focused on solving these problems and more at scale. in this role, you'll take end-to-end ownership of the platforms that power our context store and data catalogs, from data ingestion to agentic search and serving. you'll work hands-on across the full stack, partnering with cross-functional teams to keep pace with fast-evolving ai needs. in your day-to-day, you will: deliver innovative agentic and deterministic solutions for internal, data- and ai-driven use cases be hands-on across the stack, coding in python, scala, java & typescript to develop full stack data-oriented systems and pipelines work closely with other squads and teams across data infrastructure to align on architecture, data contracts, and shared tooling own the context store and data catalog end-to-end, from data modeling through the interfaces engineers and ai agents use to query them exceptional and highly motivated full stack engineer with at least 5 years of experience expertise in designing, building, and owning end-to-end production-grade services as well as web applications using modern web frameworks (react, angular, vue, next, etc.) hands-on experience integrating ai/llm capabilities into production systems, including agentic workflows, tool-calling, or mcp-based integrations experience collaborating with product managers, ux specialists, and stakeholders strong communication skills in english it's an advantage if you: have experience working with big data and/or data-oriented products have experience with building advanced rag/agentic search and/or building mcp servers as a product data services is a squad within data intelligence, made up of data oriented xengineers. we're behind the context store, data catalog, and data quality infrastructure that serve most of wix's roles, mainly xengineers and creators, along with their ai agents. we own the full stack: frontend, backend and data, while continuously deepening our ai fluency as a team. we value ownership, accountability, curiosity, and a willingness to dive into problems outside your comfort zone. we offer: discount stock purchasing plans (espp) health and personal accident insurance daily lunch and snacks at the office commuting allowance discounted phone operator services and compensation for a new phone free exercise classes and wellness activities online courses and professional development fun activities and team events salary range is 5000 - 8000 eur gross / month (total compensation, including rsus package)"
-  }
- },
  "1002129026036_540013": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16964,5 +16941,183 @@
    "text": "books change lives. data helps us get them to readers. which titles should we reprint, and how many? where should the next marketing dollar go? is that ebook priced right ?at sourcebooks, those answers are only as good as the data behind them. as director, analytics engineering, you'll own both ends of our data: how it's collected and how it's reported. you'll make sure raw sales, product, and market data arrives reliably. you'll work with our fabric data engineering team to shape it into well-modeled tables, and you'll turn those tables into trusted metrics and dashboards that people use. if you're a programmer at heart who loves clean data models, treats analytics code like software, and enjoys developing people, this role is for you. our dashboards run in power bi today, but power bi experience is welcome, not required. the location for this position can be hybrid or remote in new york or naperville, illinois or remote based in any of the following states: arizona, connecticut, illinois, louisiana, maryland, massachusetts, michigan, minnesota, montana, new jersey, new york, ohio, oregon, pennsylvania, tennessee, texas, virginia, washington d.c., and wisconsin. this is an exempt, salaried position with a range of $140,000 - $160,000. we determine starting pay based on a thorough evaluation of job-related factors, including geographic location, market conditions, relevant experience, training, and education. this process ensures a fair and competitive salary that aligns with both the company and the candidate's qualifications. what you'll do: lead and develop two analysts who collect our raw data from retailer portals, vendor and market reports, apis, and web sources, and help them grow their engineering skills. own data collection, and make it automated, scheduled, and monitored, with clean handoffs to our fabric data engineering team. design gold-layer tables and sql views with the fabric team, so the data matches how the business asks questions. own the reporting layer: semantic models, metric definitions, dashboards, access, and the standards that hold them together. bring order to more than 100 power bi reports by combining overlapping dashboards, retiring unused ones, and moving reports onto shared models. write production sql and python, review your team's code, and bring software engineering practices like git, testing, ci/cd, and reporting-as-code to analytics. make sure reporting ties back to sap and other source systems, and use ai and scripting to cut down on manual work. what you bring: a bachelor's degree in computer science, analytics, statistics, economics, or a related quantitative field. 7+ years of experience in analytics engineering, data engineering, business intelligence, or data-focused software development, including 2+ years leading people. advanced sql, including complex transformations, dimensional (star-schema) modeling, performance tuning, and data quality checks. strong python skills for data collection, pipelines, "
   },
   "archived": true
+ },
+ "1002129026036_540568": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 540568,
+  "date": "2026-12-17T19:39:14+00:00",
+  "link": "https://t.me/revacancy_global/540568",
+  "text": "🟪 Senior DevSecOps Engineer – Data Platform | Senior | IC\n▫️ Dalio Family Office | Family Office / Investment Management\n▫️ 140k - 210k USD Annually\n▫️ United States of America | Westport\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, microsoft_fabric, terraform, github, python, sql, restapi\nTags: #purple #it #devops\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior DevSecOps Engineer – Data Platform Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/dalio-family-office-senior-devsecops-engineer-data-platform-751392",
+   "title": "Senior DevSecOps Engineer – Data Platform",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: senior devsecops engineer – data platform location: westport, ct senior devsecops engineer – data platform dalio family office overview: the dalio family office (dfo) supports barbara and ray dalio and their family in their ventures, investments, and philanthropic efforts under dalio philanthropies, which includes oceanx, dalio education, endless network, and the beijing dalio foundation. the core of the dfo’s culture is built around meaningful work and meaningful relationships and the family’s commitment to giving back. the office is headquartered in westport, ct with regional offices in new york city, singapore, and abu dhabi. position summary: the senior devsecops engineer – data platform will play a key role in building, securing, and optimizing dalio family office’s microsoft fabric data platform. this hands-on role focuses on developing and managing ci/cd pipelines, infrastructure as code, system integrations, and automation solutions. working collaboratively across it, data governance, and cybersecurity, this individual will help strengthen data infrastructure, streamline workflows, and support emerging ai initiatives to improve operational efficiency and data-driven decision-making. day-to-day responsibilities would include a combination of the following: develop, maintain, and optimize ci/cd pipelines using github, azure, and microsoft fabric to ensure secure, reliable deployments. build and manage infrastructure as code using terraform or bicep, including environment configurations, security controls, and deployment automation. design and maintain system integrations using rest apis, python, and sql to support data movement and automated workflows. manage microsoft fabric deployments, including lakehouses, warehouses, semantic models, and workspace integrations. collaborate with it, cybersecurity, and data governance teams to troubleshoot platform issues, improve security, and support automation and emerging ai initiatives. the ideal candidate will possess the following knowledge, skills, attributes, and values: technical expertise : strong proficiency in azure devsecops, ci/cd pipelines, infrastructure as code, and microsoft fabric. programming & integration : advanced skills in python, sql, rest apis, and system integration to support automation and data workflows. security mindset: commitment to secure development practices, data integrity, access controls, and risk mitigation. problem-solving & adaptability: ability to troubleshoot complex technical challenges, improve processes, and adapt to evolving technologies. collaboration & accountability: strong communication skills, ownership mentality, and willingness to share knowledge across it, cybersecurity, and data governance teams. illustrative benefits: 100% company paid medical premiums 14 company paid holidays friday summer hours monthly community happy hours hybrid work environment free catered food services for in-office days generous pto offering casual dress code 150% "
+  }
+ },
+ "w_958ad7bb6378": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "ElevenLabs",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31646792",
+  "date": "2026-12-17T18:49:35.778000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31646792 | ElevenLabs | Data Engineer | Удалённо · весь мир |  | posted: 2026-12-17",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_b1fab8b97425": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Haystack",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502312547",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502312547 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_4355f5829bed": {
+  "source": "web",
+  "title": "FE søger Data Engineers og Senior Data Engineers som vil arbejde med data, der beskytter demokratiet",
+  "company": "Forsvarets Efterretningstjeneste (FE)",
+  "location": "Удалённо · Copenhagen, Capital Region of Denmark, Denmark",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://dk.linkedin.com/jobs/view/fe-s%C3%B8ger-data-engineers-og-senior-data-engineers-som-vil-arbejde-med-data-der-beskytter-demokratiet-at-forsvarets-efterretningstjeneste-fe-4503439863",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://dk.linkedin.com/jobs/view/fe-s%C3%B8ger-data-engineers-og-senior-data-engineers-som-vil-arbejde-med-data-der-beskytter-demokratiet-at-forsvarets-efterretningstjeneste-fe-4503439863 | Forsvarets Efterretningstjeneste (FE) | FE søger Data Engineers og Senior Data Engineers som vil arbejde med data, der beskytter demokratiet | Удалённо · Copenhagen, Capital Region of Denmark, Denmark |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_031da324bbc8": {
+  "source": "web",
+  "title": "Junior Microsoft Fabric & Azure Data Engineer",
+  "company": "Public Cloud Services - PCS",
+  "location": "Удалённо · Giza, Al Jizah, Egypt",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://eg.linkedin.com/jobs/view/junior-microsoft-fabric-azure-data-engineer-at-public-cloud-services-pcs-4500906684",
+  "date": "2026-12-13T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://eg.linkedin.com/jobs/view/junior-microsoft-fabric-azure-data-engineer-at-public-cloud-services-pcs-4500906684 | Public Cloud Services - PCS | Junior Microsoft Fabric & Azure Data Engineer | Удалённо · Giza, Al Jizah, Egypt |  | posted: 2026-12-13",
+  "status": "new",
+  "fav": false
+ },
+ "w_f8bca6bf5526": {
+  "source": "web",
+  "title": "Data Engineer II, Eva Trust Dev Team",
+  "company": "Amazon Web Services (AWS)",
+  "location": "Удалённо · Bellevue, WA",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-engineer-ii-eva-trust-dev-team-at-amazon-web-services-aws-4501080440",
+  "date": "2026-12-11T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-engineer-ii-eva-trust-dev-team-at-amazon-web-services-aws-4501080440 | Amazon Web Services (AWS) | Data Engineer II, Eva Trust Dev Team | Удалённо · Bellevue, WA |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_a01525d6a032": {
+  "source": "web",
+  "title": "Customer Analytics Engineer",
+  "company": "Grasshopper Bank",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/customer-analytics-engineer-at-grasshopper-bank-4500534652",
+  "date": "2026-12-12T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/customer-analytics-engineer-at-grasshopper-bank-4500534652 | Grasshopper Bank | Customer Analytics Engineer | Удалённо · New York, NY |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_c24c599717cd": {
+  "source": "web",
+  "title": "Analytics Engineer II",
+  "company": "EchoStar Corporation",
+  "location": "Удалённо · Englewood, CO",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/analytics-engineer-ii-at-echostar-corporation-4465160231",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/analytics-engineer-ii-at-echostar-corporation-4465160231 | EchoStar Corporation | Analytics Engineer II | Удалённо · Englewood, CO |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_c427b822d854": {
+  "source": "web",
+  "title": "Senior Associate - Analytics Engineer",
+  "company": "New York Life",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/senior-associate-analytics-engineer-at-new-york-life-4492493206",
+  "date": "2026-12-11T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-associate-analytics-engineer-at-new-york-life-4492493206 | New York Life | Senior Associate - Analytics Engineer | Удалённо · New York, NY |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_2c0f786f2f3d": {
+  "source": "web",
+  "title": "Analytics Engineer",
+  "company": "Epiroc",
+  "location": "Удалённо · Santiago, Santiago Metropolitan Region, Chile",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://cl.linkedin.com/jobs/view/analytics-engineer-at-epiroc-4469088000",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/analytics-engineer-at-epiroc-4469088000 | Epiroc | Analytics Engineer | Удалённо · Santiago, Santiago Metropolitan Region, Chile |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_e887c473a974": {
+  "source": "web",
+  "title": "Analytics Engineer - Fluent English",
+  "company": "Artefact",
+  "location": "Удалённо · Greater São Paulo Area",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://br.linkedin.com/jobs/view/analytics-engineer-fluent-english-at-artefact-4502783206",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://br.linkedin.com/jobs/view/analytics-engineer-fluent-english-at-artefact-4502783206 | Artefact | Analytics Engineer - Fluent English | Удалённо · Greater São Paulo Area |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_da4c51c20f6d": {
+  "source": "web",
+  "title": "Data Platform & Product Analytics Engineer",
+  "company": "Animoca Brands",
+  "location": "Удалённо · Hong Kong SAR",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://hk.linkedin.com/jobs/view/data-platform-product-analytics-engineer-at-animoca-brands-4502718794",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://hk.linkedin.com/jobs/view/data-platform-product-analytics-engineer-at-animoca-brands-4502718794 | Animoca Brands | Data Platform & Product Analytics Engineer | Удалённо · Hong Kong SAR |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
  }
 }
