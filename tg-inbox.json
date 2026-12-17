@@ -496,7 +496,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_f0cc4b56b0ab": {
@@ -975,7 +975,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_2488a2ab963c": {
@@ -1011,7 +1011,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_8456184ecd98": {
@@ -1047,7 +1047,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_b8e24b4bc5c6": {
@@ -1083,7 +1083,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_926accbe52d2": {
@@ -1130,7 +1130,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_fe72a8fe6731": {
@@ -16582,58 +16582,6 @@
    "fail": "HTTP Error 451: Unavailable For Legal Reasons"
   }
  },
- "1002129026036_539842": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539842,
-  "date": "2026-12-17T14:59:18+00:00",
-  "link": "https://t.me/revacancy_global/539842",
-  "text": "🟥 Senior Data Engineer | Senior | IC\n▫️ CreateFuture | IT consulting\n▫️ United Kingdom | Edinburgh, Leeds, Manchester, London\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, pyspark, snowflake, databricks, aws, redshift, ehr\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/createfuture-senior-data-engineer-750570",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United Kingdom"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "text": "title: senior data engineer location: united kingdom working at createfuture createfuture is an ai-native consulting partner where people do work that matters and are supported to do it well. we work alongside organisations such as paypal, adidas, natwest, fanduel and money saving expert, building digital products and services that make a difference while always putting people first. we’re a team of creators. we write code, shape delivery, build go-to-market strategies, develop ai solutions and create the practices that support our people. we work side by side with our clients, challenging what’s not working and helping them to build the future. our commitment to craft, quality, and culture has helped us scale to over 600 people in just a few years. createfuture is a great place to work-certified™ company and has won best workplaces uk multiple years in a row. join us on our journey. let’s create tomorrow, together, today. about the role and team: we are looking for a senior data engineer to join our data team, taking ownership of the design, delivery, and reliability of production data pipelines built on platforms like snowflake / databricks, python, and pyspark. you'll work with a high degree of autonomy, taking on the more complex and ambiguous data engineering challenges across client engagements, while mentoring junior engineers and helping to raise the bar on engineering practice. you'll collaborate closely with architects, product teams, and client stakeholders to translate data requirements into robust, maintainable solutions. what you'll be doing: take ownership of designing, building, and maintaining scalable, production-ready data pipelines using aws data services (e.g., aws glue, emr, s3, redshift, athena), python, and pyspark, with minimal supervision make sound technical decisions on pipeline architecture, data modelling, and tooling, weighing up trade-offs in performance, cost, and maintainability mentor and support junior and mid-level data engineers, reviewing code and sharing knowledge to raise the standard of delivery across the team own and continuously improve ci/cd pipelines for data engineering workflows, ensuring reliable, repeatable deployments troubleshoot and resolve complex issues in live data pipelines, acting as a point of escalation for the wider team partner with cross-functional teams and client stakeholders to understand data requirements and shape them into technical solutions we'd love to talk to you if you: have designed and operated production data pipelines on a modern cloud data platform, aws (glue, emr, redshift, s3/lake formation), databricks, snowflake or comparable, and can talk about which of those decisions would travel to a different one, and which wouldn't. have owned orchestration in production, dependency design, retries, slas, and the observability that tells you a pipeline failed before the client does. have landed data from awkward sources: apis, cdc off operational databases, files that change"
-  },
-  "archived": true
- },
- "1002129026036_539858": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539858,
-  "date": "2026-12-17T15:02:57+00:00",
-  "link": "https://t.me/revacancy_global/539858",
-  "text": "🟥 Data Analyst | 1 year(s) | Junior | IC\n▫️ Strive Health | Healthcare\n▫️ 70k - 83k USD Annually\n▫️ United States of America | Denver\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, excel, powerpoint\nTags: #red #operations #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst 1 year(s) Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/strive-health-data-analyst-750588",
-   "title": "Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: data analyst location: denver, co how you’ll make an impact at strive health, patients come first. we’re on a mission to transform chronic conditions by identifying risk earlier, coordinating thoughtful care, and supporting people through every stage of their health journey. our work reduces emergency visits, improves outcomes, and helps patients live fuller lives. you’ll work alongside passionate strivers who care deeply about making an impact, show up for one another as one team, and find ways to elevate the everyday. if you’re looking for meaningful work where your contributions truly matter, you’ll feel right at home at strive! benefits & perks hybrid-remote flexibility – work from home while fulfilling in-person needs at the office, clinic, or patient home visits. comprehensive benefits – medical, dental, and vision insurance, employee assistance programs, employer-paid and voluntary life and disability insurance, plus health and flexible spending accounts. financial & retirement support – competitive compensation with a performance-based bonus program, 401k with employer match, and financial wellness resources. time off & leave – paid holidays, vacation time, sick time, and paid birthgiving, bonding, sabbatical, and living donor leaves. wellness & growth – family forming services through maven maternity at no cost and physical wellness perks, mental health support, and an annual professional development stipend. to learn more about our offerings, click here . what you'll do the data analyst (partner analytics) is a highly visible role that will support key analytical initiatives for our stakeholders. you will be an early member of an experienced and passionate team and will play a key role in defining the future of the organization. the associate's primary focus will be collaborating with your general manager and other team members to understand complex business decisions and using data driven insights to advance operational and clinical performance. this position is also a key point of contact between the technology team and the client. from documenting new data requirements to ensuring data integrity, you oversee the data lifecycle from start to finish. essential functions research, hypothesize and develop analytical approaches for identifying, analyzing, and interpreting trends or patterns in complex data sets, particularly in healthcare claims & lab data. collaborate with team members from engineering, clinical, and operational functions to identify data driven opportunities to add value to existing and potential partners. perform ad-hoc analysis for internal and external stakeholders. utilize data visualization and storytelling techniques to clearly communicate outcomes and insights to executive and clinical leaders. identify, communicate, and lead the resolution of data gaps that impede the fulfilment of operational reporting and oversight. meet in person with internal and/or external stakeholders to facilitate team and busines"
-  }
- },
  "1003810034743_1880": {
   "chat": "Аналитика Вакансии | Analytics Job",
   "chat_id": -1003810034743,
@@ -16984,6 +16932,51 @@
    "only": [],
    "countries": [],
    "text": "the new york city department of correction (doc) is an integral part of the city’s evolving criminal justice system, participating in reform initiatives and strategies aimed to move the city towards a smaller jail system without compromising public safety. the doc is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers, and people in our custody. importantly, safe jails enable doc to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. the doc operates facilities and court commands across the five boroughs with more than 7,500 diverse professionals and knowledgeable experts. the it division (itd) is seeking a data engineering developer to design, build and maintain the data pipelines, databases and integrations that help doc become a modern digital agency. the ideal candidate combines strong technical skills with a disciplined approach to data quality and security, and can turn fragmented legacy data into trusted, accessible information. you will work with architects, developers, product owners and business users to make sure every solution fit doc's operational needs and strategic vision. responsibilities include but are not limited to: -design, build and maintain data pipelines and integrations that move data reliably between doc's operational systems, enterprise applications and analytics platforms. -lead data migration, conversion and consolidation work for doc's legacy system modernization, making sure data is accurate and complete and that systems keep running during the transition. -design scalable database structures and data platforms that bring operational data together and support future growth, application development and enterprise analytics. -develop data services and interfaces that supply doc's web and mobile applications and share data securely with internal and external partners. -turn business needs into reports, dashboards and data products that give doc leadership and staff timely, actionable information. -set and enforce data standards for security, access control, auditing, data quality and documentation, and work with architects, developers and business users to apply them across projects. note: the following types of experience are not acceptable: superficial use of preprogrammed software without complex programming, design, implementation or management of the product; use of word processing packages; use of a handheld calculator; primarily the entering or updating of data in a system; the operation of data processing hardware or consoles. it automation and monitoring e - 95712 1. a baccalaureate degree in computer science, engineering or a related field from an accredited college and four years of satisfactory full-time experience related to it automation engineering, monitoring engineering, management of infrastructure; or 2. eight years of satisfactory full-time experience related to it automation engineering, monit"
+  }
+ },
+ "w_d10864cadce3": {
+  "source": "web",
+  "title": "⚡ Remote Associate Quality Analyst – Generative AI Data Quality at Welo Global. ✅ Apply here: https:// jobicy.com/jobs/169593-associa…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117802752637039159",
+  "date": "2026-12-17T17:09:13+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117802752637039159 | @Remotely@mastodon.social | ⚡ Remote Associate Quality Analyst – Generative AI Data Quality at Welo Global. ✅ Apply here: https:// jobicy.com/jobs/169593-associa… | mastodon.world |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_540322": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 540322,
+  "date": "2026-12-17T17:45:11+00:00",
+  "link": "https://t.me/revacancy_global/540322",
+  "text": "🟪 Data Engineer (N4) | 4 year(s) | Senior | IC\n▫️ Legato | Cybersecurity\n▫️ 210k - 230k USD Annually\n▫️ United States of America | Annapolis Junction, Linthicum Heights\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, aws, pyspark\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer (N4) 4 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/legato-data-engineer-n4-751117",
+   "title": "Data Engineer (N4)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "security clearance required: ts/sci w/ full scope polygraph salary range: $210,000–$230,000, depending on education and experience. we are seeking: a data engineer to support the development, maintenance, and deployment of analytics solutions for an enterprise-level cybersecurity application. the ideal candidate will have a strong background in analytics development, python programming, data ingestion, data processing, and automation. this individual will support the modernization of system security evaluation and authorization processes through automation, continuous monitoring, streamlined approvals, and data-driven insights. the data engineer will collaborate with an agile development team to develop and deploy new functionality while ensuring data accuracy, integrity, and reliable delivery to end users. position responsibilities: develop, maintain, and operate data analytics solutions using python, aws lambda, apache pig, and pyspark. support the development and deployment of new functionality for enterprise-level cybersecurity applications. review data ingestion tickets and collaborate with developers on code reviews and merge requests. support data ingestion, processing, transformation, validation, and delivery activities. monitor daily data operations and troubleshoot data processing and delivery issues. validate incoming data to ensure accuracy, completeness, and integrity. identify and resolve data quality issues to ensure reliable data delivery to end users. support the development and enhancement of automated cybersecurity capabilities. contribute to the modernization of system security evaluation and authorization processes. collaborate with developers and technical teams within an agile/scrum development environment. our minimum requirements for this role: strong background in analytics development. strong python programming and software development experience. experience developing, maintaining, and supporting data analytics solutions. experience supporting data ingestion, processing, validation, and delivery. experience monitoring data operations and troubleshooting data quality and integrity issues. ability to collaborate with developers on code reviews, merge requests, and the deployment of new functionality. strong analytical, technical troubleshooting, and problem-solving skills. candidates must meet one of the following education and experience requirements: high school diploma or ged and twelve (12) years of relevant experience. associate's degree and ten (10) years of relevant experience. bachelor's degree and eight (8) years of relevant experience. master's degree and six (6) years of relevant experience. doctorate degree and four (4) years of relevant experience. all experience and education must be in a technical field directly related to the position. all diplomas, ged certificates, and degrees must be from accredited institutions. desired qualifications: familiarity with apache pig and pyspark. experience developing aws"
   }
  }
 }
