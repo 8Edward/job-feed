@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 93 дн."
+   "why": "висит 94 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 103 дн."
+   "why": "висит 104 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 72 дн."
+   "why": "висит 73 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -14634,27 +14634,6 @@
   "status": "new",
   "fav": false
  },
- "w_b8ef921e68a3": {
-  "source": "web",
-  "title": "Senior Analytics Engineer",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n2j5vuqqf52i",
-  "date": "2026-11-17T13:35:27.697000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n2j5vuqqf52i | @remote-work-app.bsky.social | Senior Analytics Engineer | Bluesky |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_1574c6e6d673": {
   "source": "web",
   "title": "Data Analyst Senior, Gerencia Walmart Tech",
@@ -16507,58 +16486,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_539226": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539226,
-  "date": "2026-12-17T10:43:28+00:00",
-  "link": "https://t.me/revacancy_global/539226",
-  "text": "🟪 LLM and Data Engineers: Interview on AI-Native Development | Senior | IC\n▫️ Terac | Artificial Intelligence\n▫️ from 110 USD Hourly\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #purple #research_and_development #remote #aiengineer\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "LLM and Data Engineers: Interview on AI-Native Development Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/terac-llm-and-data-engineers-interview-on-ai-native-development-749875",
-   "title": "LLM and Data Engineers: Interview on AI-Native Development",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "what we're researching we're running a paid study on how engineering teams build and scale ai-native software. we want to understand the technical challenges involved in processing complex documents like invoices and shipment evidence. your insights will help us evaluate current industry standards for large-scale data engineering. how it works you will participate in a remote, ai-moderated interview to discuss your technical background. we will ask you to walk through a recent large-scale ai project you helped build. you will describe your architecture choices, how you handle data validation, and your approach to integrating llms into production workflows. the conversation will focus on your hands-on experience and problem-solving strategies. who this is for we are looking for senior technical professionals with hands-on experience in ai-native development. we welcome llm engineers, data engineers, machine learning engineers, and ai architects. candidates should have a strong background in building large-scale systems and deploying models to production. what you'll do walk us through your experience building large-scale ai-native applications. describe your approach to processing and validating complex data. discuss the architectural trade-offs you make when deploying llms in production. share insights on current tooling and infrastructure for data engineering. who should apply professional experience as an llm engineer, data engineer, or similar role. hands-on background in large-scale ai-native development. comfortable discussing technical architecture and data pipelines. compensation $110 per hour ready to participate? start your paid interview now about terac terac is building the world's largest pool of vetted human experts for ai. researchers, ai labs, and product teams use terac to recruit, screen, and pay study participants across industries, languages, and skill sets."
-  },
-  "archived": true
- },
- "1002129026036_539236": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539236,
-  "date": "2026-12-17T10:44:29+00:00",
-  "link": "https://t.me/revacancy_global/539236",
-  "text": "🟨 Data Analyst | 3 year(s) | Middle | IC\n▫️ Gypsy Collective\n▫️ Ukraine\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, tableau, dbt, postgresql, trino\nTags: #yellow #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/gypsy-collective-data-analyst-749885",
-   "title": "Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we're gypsy collective. the digital world is evolving faster than ever. new opportunities, new challenges, new ambitious goals. that’s why strong businesses need strong people. gypsy collective is an exclusive talent partner for selected brands. we help our partners attract exceptional talent by building long-term relationships and becoming deeply integrated into their business, culture, and growth ambitions. we are looking for a data analyst to turn complex data into actionable insights, drive data-informed decision-making, and improve the quality and consistency of business analytics. you will work closely with business stakeholders, product teams, and the data platform team to develop meaningful reports, optimize analytical processes, and ensure reliable data supports business growth. 📅 your adventures include: - analyze business performance, identify trends, anomalies, and growth opportunities, and provide actionable recommendations to stakeholders; - develop, maintain, and improve reports and dashboards that support business monitoring and decision-making; - translate business questions into measurable kpis, analytical frameworks, and meaningful insights; - validate analytical results, reconcile data with source systems, and ensure consistency across reports and dashboards; - standardize metric definitions and establish a consistent approach to business reporting; - write, optimize, and maintain complex sql queries, reusable datasets, and analytical aggregates; - collaborate with the data platform team on data modeling and analytical data preparation; - translate business requirements into analytical solutions and challenge assumptions with data-driven arguments; - communicate findings clearly to both technical and non-technical stakeholders; - establish analytical standards, improve documentation, and optimize reporting processes; - support and mentor other analysts, sharing best practices and contributing to the development of the analytics function. requirements 🧭 what makes you a great match: - 3+ years of experience in data analytics, business intelligence, or a similar role; - strong sql skills, including complex queries, query optimization, and working with large datasets; - hands-on experience with bi and data visualization tools, preferably tableau; - strong understanding of data modeling, business metrics, data quality, and statistical analysis; - experience translating business questions into measurable kpis and actionable business insights; - experience validating analytical results, reconciling data, and ensuring consistency across reporting solutions; - ability to build clear, business-oriented dashboards and communicate complex findings in an accessible way; - strong analytical thinking, attention to detail, and a structured approach to problem-solving; - excellent communication skills and the ability to collaborate with cross-functional teams; - ability to work independently, manage priorities, and take ownership of analytica"
-  }
- },
  "1001804835860_4508": {
   "chat": "Connectable Jobs",
   "chat_id": -1001804835860,
@@ -16604,75 +16531,6 @@
    "why": "висит 62 дн."
   },
   "archived": true
- },
- "1002129026036_539312": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539312,
-  "date": "2026-12-17T11:35:23+00:00",
-  "link": "https://t.me/revacancy_global/539312",
-  "text": "⬜️ Public Cloud Data Engineer (f/m) | IC\n▫️ BoschGroup | Automotive and industrial technology\n▫️ Poland | Łódź\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, azure, gcp, aws, python, sql\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Public Cloud Data Engineer (f/m) IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/boschgroup-public-cloud-data-engineer-f-m-749974",
-   "title": "Public Cloud Data Engineer (f/m)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "as a cloud data engineer, you will build and maintain robust data platforms centered on databricks, azure, gcp, and aws. as ai-assisted development (\"vibe coding\") streamlines routine programming, a deep understanding of the business and the meaning behind the data is essential. you will combine your core python and sql expertise with emerging genai technologies (like genie) to solve complex challenges and deliver actionable business insights. key responsibilities: design and optimize enterprise-grade data platforms, prioritizing architecture across databricks, azure, gcp, and aws . develop and manage complex etl/elt pipelines and data integrations using advanced python and sql . serve as the primary technical contact for critical security, financial, and compliance data. oversee end-to-end data modeling, bi reporting, and data quality across multi-cloud environments. actively integrate genai capabilities into data workflows to accelerate engineering tasks. required qualifications bachelor’s or master’s degree in it, computer science, or a related quantitative field. primary tech stack: expert-level proficiency in databricks, azure, gcp, aws, python, and sql . solid practical experience managing data models, data lakes/warehouses, and ensuring cloud security. familiarity with leveraging genai and tools like genie to enhance development. fluent english, with a strong analytical mindset to clearly translate raw data into business value. additional skills that will make you successful in the role strong team collaboration and communication skills. independent and solution-oriented working style. ability to work in cross-functional and international teams. high level of ownership and accountability. continuous learning mindset and passion for technology. bosch’s culture of innovation and digital transformation offers you a fantastic platform to grow your skills and enhance your network. we are dedicated to building a warm, open, transparent, and inclusive work environment for all. work likeabosch: employment contract competitive salary + annual bonus hybrid work with flexible working hours referral bonus program copyright costs for it employees grow likeabosch: complex environment of working, professional support and possibility to share knowledge and best practices ongoing development opportunities in a multinational environment broad access to professional trainings (incl. language courses), conferences and webinars live likeabosch: private medical care and life insurance cafeteria system with multiple benefits (incl. multisport, shopping vouchers, cinema tickets, etc.) prepaid lunch card number of benefits for families (for instance summer camps for kids) non-working day on the 31st of december"
-  }
- },
- "1002129026036_539313": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539313,
-  "date": "2026-12-17T11:35:23+00:00",
-  "link": "https://t.me/revacancy_global/539313",
-  "text": "🟨 Data Engineer | 3 year(s) | Middle | IC\n▫️ BoschGroup | Automotive\n▫️ Serbia | Belgrade\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, azure_devops, databricks, python, spark\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/boschgroup-data-engineer-749975",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "► develop a cloud native solution for transformation and distribution of product data ► consolidate data exports in specific file formats for different users (internal application, online dealers, sales) ► analyse and understand different data source formats in order to harmonize the structure ► develop test plans, implement automated tests ► communicate with application owners status of exports, reporting of progress ► working in an agile environment ► 3+ years of experience on relevant position here with hands on experience in data integration projects ► university degree in computer science area or comparable working experience ► experience in developing azure cloud native applications (data factory, logic apps, azure devops) ► experience in designing and developing data transformation processes (databricks, python, spark) ► good understanding of software development processes and tools ► familiar with different file formats (xml, json, etc.) ► problem solver attitude, good team player, willing to learn and improve skills further ► fluent oral and written communication skills in english ► high initiative and ability to work independently ► international mobility occasionally (max 10%) as a plus: ► familiar with microsoft office – excel ► familiar with agile frameworks ► familiar with data model building and structuring #likeabosch benefits: your work-life balance is valuable to us, so we offer you: 22 - 27 days days of annual leave , because work-life balance is essential to us flexible working hours our hybrid program is designed to combine working from office and from home, offering flexibility and a balanced approach your health and well-being is important to us, so we have you covered: medical subscription for annual health check ups paid private health insurance mental health and well-being initiatives we believe in a life-long learning approach, supporting your growth through: technical and soft skills training, according to the needs of your role and career path a mentorship program and personalized development plans local and global career development programs opportunities to attend conferences, that align with your professional goals you will be part of a product company . you will contribute to developing end-to-end products that are delivered to global oems. on top of these, we are offering: office restaurant (when working in office) with lunch discounts annual bonus referral bonus are you our new colleague? get ready to work #likea bosch ! simply complete the contact form and submit your cv in pdf format and in english ."
-  }
- },
- "1002129026036_539317": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539317,
-  "date": "2026-12-17T11:35:54+00:00",
-  "link": "https://t.me/revacancy_global/539317",
-  "text": "⬜️ Data Engineer – Cybersecurity & AI (F/M) | IC\n▫️ BoschGroup | Engineering and technology\n▫️ Poland | Warsaw\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, mssql, restapi\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer – Cybersecurity & AI (F/M) IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/boschgroup-data-engineer-cybersecurity-ai-f-m-749978",
-   "title": "Data Engineer – Cybersecurity & AI (F/M)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "join our global cybersecurity organization and shape the data foundation behind security operations and intelligent automation across the bosch group. combining end-to-end data architecture with hands-on pipeline engineering and modern ai tooling, you will turn complex multi-source data into reliable, actionable insights. tasks: design, build, and continuously modernize scalable data architectures, database structures, and data processing solutions with a strong focus on reliability, efficiency, and maintainability; develop and optimize end-to-end data integration workflows, including etl/elt pipelines, database procedures, and automated data streams across diverse enterprise systems; build and maintain data analytics and enrichment capabilities that elevate data quality, enable cross-source aggregation, and power global cybersecurity processes and use cases; identify and implement practical ai opportunities across data analysis, data processing, and operational automation; integrate ai coding assistants and ai agents into everyday software engineering workflows across the sdlc—supporting development, refactoring, automated testing, and documentation; co-shape the evolution of our data engineering stack, storage technologies, and architectural standards, promoting reusable and scalable patterns across the team. proven professional experience in data engineering, combining strong hands-on development skills with the ability to design end-to-end data architectures, define data models, and make pragmatic technology choices; strong programming skills in python paired with advanced sql expertise—including stored procedures, query optimization, and practical experience with ms sql; hands-on experience designing, building, and optimizing etl/elt workflows, automated data pipelines, and system integrations (including rest apis) across complex datasets and multiple sources; solid working knowledge of diverse data storage ecosystems—spanning relational and non-relational (nosql) databases, data warehouses, and cloud data platforms; practical experience using ai coding assistants and/or ai agents in software development, along with a good understanding of ai use cases in data analytics and automation; foundational understanding of cybersecurity concepts and security-related data, backed by strong curiosity to deepen expertise in this domain; analytical, business- and process-oriented mindset—able to see the bigger picture, understand operational workflows, and take end-to-end ownership from concept to execution; fluent command of english (written and spoken). nice to have: practical familiarity with modern data paradigms such as medallion architecture and data lakehouse, including evaluating their fit for specific business and security use cases; prior experience working with security telemetry, log pipelines, or enterprise cybersecurity platforms. benefits: we would like to offer you a number of amenities for you and your loved ones. work: contract of empl"
-  }
  },
  "1002129026036_539330": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -16972,6 +16830,136 @@
     "United States of America"
    ],
    "text": "lifeway is seeking a contact center data analyst to administer the technology that connects churches and customers with our team, including salesforce service cloud voice, aws telephony, and calabrio workforce management. you'll turn contact center data into forecasts, dashboards, and insight that help leadership understand what's driving performance and set meaningful goals. this remote role is open anywhere in the u.s. and involves 2–4 trips a year to middle tennessee, plus 2–3 additional trips for project work or system implementations. why lifeway? lifeway is a place where you can bring your faith and work experience to join in the most important mission in the world: making disciples of jesus christ. whether you’re a creator or storyteller, data guru or problem-solver, or anywhere in between, if you’re passionate about serving the church, we have a place for you. lifeway has a strong work from anywhere (wfa) culture that is deeply focused on our mission and values. while headquartered in nashville, tn, many of our positions are remote-eligible and have autonomy and flexibility with work hours. we provide equipment and resources to ensure team members have access to a productive and ergonomic workspace. we believe building relationships and community is essential to how we work together, so lifeway hosts all-team meetings several times per year and provides travel for key team gatherings for remote-based team members. full-time employees are eligible for enrollment in our comprehensive benefits plans including healthcare, vacation and sick time, holiday pay, care days, 401(k) plan, maternity and parental leave, adoption assistance, mission trip time, and more. if this sounds like a place where you would be excited to serve the kingdom of god, we would love for you to join our team. learn more about our culture at team.lifeway.com/culture-code this is a remote position in the contiguous 48 u.s. states with occasional travel to nashville for in-person team gatherings. #li-remote live out lifeway’s mission and values, showing deep commitment to kingdom work administer, configure, and maintain service cloud voice and aws telephony to keep contact center operations reliable manage call queue setup, routing, and reporting to improve the customer and agent experience serve as the go-to contact for voice and queue issues, partnering with technical teams to resolve them build and maintain dashboards, spreadsheets, and pivot-table reports tracking team and individual performance produce quarter-end kpi and financial reporting that supports leadership decisions create and adjust volume forecasts for phone, chat, and email to guide staffing deliver ad hoc analysis and historical comparisons that help leadership set performance goals support scheduling, phone skills management, and system maintenance in calabrio evaluate and implement new telephony and workforce management tools limited travel: 2-4 times per year, typically overnight education bachelor's "
+  },
+  "archived": true
+ },
+ "1002035118864_2969": {
+  "chat": "Data Вакансии",
+  "chat_id": -1002035118864,
+  "msg_id": 2969,
+  "date": "2026-12-17T14:07:07+00:00",
+  "link": "https://t.me/data_vacancy/2969",
+  "text": "🔎 Инженер разметки данных\n\nСпециализация: Дата-сайентист\nУровень: senior\n\nКомпания: СберПраво\n🔌 Зарплаты: Не указано\n\n\n\nСсылка: https://hh.ru/vacancy/140545638?tech_source=api",
+  "tags": [
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Инженер разметки данных",
+  "orig": {
+   "fail": "HTTP Error 451: Unavailable For Legal Reasons"
+  }
+ },
+ "w_b8ef921e68a3": {
+  "source": "web",
+  "title": "Senior Analytics Engineer",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n2j5vuqqf52i",
+  "date": "2026-11-17T13:35:27.697000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n2j5vuqqf52i | @remote-work-app.bsky.social | Senior Analytics Engineer | Bluesky |  | posted: 2026-11-17",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_539842": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 539842,
+  "date": "2026-12-17T14:59:18+00:00",
+  "link": "https://t.me/revacancy_global/539842",
+  "text": "🟥 Senior Data Engineer | Senior | IC\n▫️ CreateFuture | IT consulting\n▫️ United Kingdom | Edinburgh, Leeds, Manchester, London\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, pyspark, snowflake, databricks, aws, redshift, ehr\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/createfuture-senior-data-engineer-750570",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United Kingdom"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "text": "title: senior data engineer location: united kingdom working at createfuture createfuture is an ai-native consulting partner where people do work that matters and are supported to do it well. we work alongside organisations such as paypal, adidas, natwest, fanduel and money saving expert, building digital products and services that make a difference while always putting people first. we’re a team of creators. we write code, shape delivery, build go-to-market strategies, develop ai solutions and create the practices that support our people. we work side by side with our clients, challenging what’s not working and helping them to build the future. our commitment to craft, quality, and culture has helped us scale to over 600 people in just a few years. createfuture is a great place to work-certified™ company and has won best workplaces uk multiple years in a row. join us on our journey. let’s create tomorrow, together, today. about the role and team: we are looking for a senior data engineer to join our data team, taking ownership of the design, delivery, and reliability of production data pipelines built on platforms like snowflake / databricks, python, and pyspark. you'll work with a high degree of autonomy, taking on the more complex and ambiguous data engineering challenges across client engagements, while mentoring junior engineers and helping to raise the bar on engineering practice. you'll collaborate closely with architects, product teams, and client stakeholders to translate data requirements into robust, maintainable solutions. what you'll be doing: take ownership of designing, building, and maintaining scalable, production-ready data pipelines using aws data services (e.g., aws glue, emr, s3, redshift, athena), python, and pyspark, with minimal supervision make sound technical decisions on pipeline architecture, data modelling, and tooling, weighing up trade-offs in performance, cost, and maintainability mentor and support junior and mid-level data engineers, reviewing code and sharing knowledge to raise the standard of delivery across the team own and continuously improve ci/cd pipelines for data engineering workflows, ensuring reliable, repeatable deployments troubleshoot and resolve complex issues in live data pipelines, acting as a point of escalation for the wider team partner with cross-functional teams and client stakeholders to understand data requirements and shape them into technical solutions we'd love to talk to you if you: have designed and operated production data pipelines on a modern cloud data platform, aws (glue, emr, redshift, s3/lake formation), databricks, snowflake or comparable, and can talk about which of those decisions would travel to a different one, and which wouldn't. have owned orchestration in production, dependency design, retries, slas, and the observability that tells you a pipeline failed before the client does. have landed data from awkward sources: apis, cdc off operational databases, files that change"
+  },
+  "archived": true
+ },
+ "1002129026036_539858": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 539858,
+  "date": "2026-12-17T15:02:57+00:00",
+  "link": "https://t.me/revacancy_global/539858",
+  "text": "🟥 Data Analyst | 1 year(s) | Junior | IC\n▫️ Strive Health | Healthcare\n▫️ 70k - 83k USD Annually\n▫️ United States of America | Denver\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, excel, powerpoint\nTags: #red #operations #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst 1 year(s) Junior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/strive-health-data-analyst-750588",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: data analyst location: denver, co how you’ll make an impact at strive health, patients come first. we’re on a mission to transform chronic conditions by identifying risk earlier, coordinating thoughtful care, and supporting people through every stage of their health journey. our work reduces emergency visits, improves outcomes, and helps patients live fuller lives. you’ll work alongside passionate strivers who care deeply about making an impact, show up for one another as one team, and find ways to elevate the everyday. if you’re looking for meaningful work where your contributions truly matter, you’ll feel right at home at strive! benefits & perks hybrid-remote flexibility – work from home while fulfilling in-person needs at the office, clinic, or patient home visits. comprehensive benefits – medical, dental, and vision insurance, employee assistance programs, employer-paid and voluntary life and disability insurance, plus health and flexible spending accounts. financial & retirement support – competitive compensation with a performance-based bonus program, 401k with employer match, and financial wellness resources. time off & leave – paid holidays, vacation time, sick time, and paid birthgiving, bonding, sabbatical, and living donor leaves. wellness & growth – family forming services through maven maternity at no cost and physical wellness perks, mental health support, and an annual professional development stipend. to learn more about our offerings, click here . what you'll do the data analyst (partner analytics) is a highly visible role that will support key analytical initiatives for our stakeholders. you will be an early member of an experienced and passionate team and will play a key role in defining the future of the organization. the associate's primary focus will be collaborating with your general manager and other team members to understand complex business decisions and using data driven insights to advance operational and clinical performance. this position is also a key point of contact between the technology team and the client. from documenting new data requirements to ensuring data integrity, you oversee the data lifecycle from start to finish. essential functions research, hypothesize and develop analytical approaches for identifying, analyzing, and interpreting trends or patterns in complex data sets, particularly in healthcare claims & lab data. collaborate with team members from engineering, clinical, and operational functions to identify data driven opportunities to add value to existing and potential partners. perform ad-hoc analysis for internal and external stakeholders. utilize data visualization and storytelling techniques to clearly communicate outcomes and insights to executive and clinical leaders. identify, communicate, and lead the resolution of data gaps that impede the fulfilment of operational reporting and oversight. meet in person with internal and/or external stakeholders to facilitate team and busines"
+  }
+ },
+ "1003810034743_1880": {
+  "chat": "Аналитика Вакансии | Analytics Job",
+  "chat_id": -1003810034743,
+  "msg_id": 1880,
+  "date": "2026-12-17T15:03:01+00:00",
+  "link": "https://t.me/analytics_vacancies/1880",
+  "text": "#middle #product #remote\n\nПродуктовый аналитик. Персонализация и AI-агенты в Codex-IT\n\n➡️ Необходимые скиллы:\n\n— Продуктовые метрики, воронки и когорты\n— Статистика A/B-тестов\n— SQL с оконными функциями и CTE, Python с pandas или Polars\n— Git, Airflow и опыт работы с AI-агентами\n\n➡️ Будет плюсом:\n\n— Опыт в ритейле, e-commerce или рекомендательных системах\n— Знание причинного анализа и uplift\n\n➡️ Условия:\n\n— Формат работы: удаленный\n— Вилка: 150 000–170 000 ₽\n\n➡️ Отклик:\n\nСсылка на сайт компании",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Продуктовый аналитик. Персонализация и AI-агенты в Codex-IT"
+ },
+ "1002129026036_539875": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 539875,
+  "date": "2026-12-17T15:06:35+00:00",
+  "link": "https://t.me/revacancy_global/539875",
+  "text": "⬜️ BI Developer\n▫️ Sparksoft Corporation | Information Technology\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: power_bi, azure, tsql, python, github\nTags: #grey #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "BI Developer",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/sparksoft-corporation-bi-developer-750599",
+   "title": "BI Developer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: bi developer location: remote/hybrid if local to maryland join us at sparksoft, where we're not just another tech company—we're a catalyst for change. our mission isn't just to offer it solutions; it's to revolutionize the way you work. here, passion isn't just a buzzword; it's the fuel behind groundbreaking ideas and transformative technologies. we serve a wide range of government clients, delivering impact that's felt across the nation. our true strength lies in our people. they're the problem-solvers and innovators consistently delivering extraordinary outcomes. with sparksoft, you're not stepping into a routine job; you're joining a team committed to innovation and excellence. our innovation extends beyond just delivering projects. through our specialized innovation centers, we continuously refine our methods, ensuring we remain industry leaders. we are sparksoft! role & responsibilities: utilize power bi to creatively display complex data in a manner that can be digested by a wide audience requirements gathering, research to develop insightful conclusions and generate solutions to address user needs fielding requests from stakeholders, clarifying requirements, and responding with data that meets the end-users need. perform advanced data analytics to make recommendations on improvements migration of data/pipeline creation to get data from database/file system to data warehouse ensure data accuracy, performance, usability, and functionality requirements of bi platform participate in the full software development life cycle, including solution design, development, code review, source code control, testing, deployment design and develop reports and etl process to/from data warehouse using sql stored procedures strong analytical, problem-solving, time management and organizational skills proven ability to work effectively in a fast-paced environment. required experience: experience with power bi development expertise with azure cloud, azure data factory experience with etl design and development experience integrating ai into data pipelines or bi platforms experience with python scripting using libraries like requests, pandas, numpy, plotly, and streamlit experience with t-sql including complex queries, database/data warehouse design and stored procedure/functions development experience with github. design and develop reports and etl process to/from data warehouse using sql stored procedures. u.s. citizenship is required for this position to meet federal government contractual requirements. must be able to pass federal background investigation that grants access to government systems. preferred experience: experience with ai tools such as claude code experience with snowflake cloud data warehouse development education & certifications: bachelor’s degree in computer science, information systems, engineering, or a related field; an associate degree with two additional years of relevant experience; or a high school diploma/ged with four addit"
   },
   "archived": true
  }
