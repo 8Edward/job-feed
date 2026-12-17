@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 72 дн."
+   "why": "висит 73 дн."
   }
  },
  "w_983610b51830": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 71 дн."
+   "why": "висит 72 дн."
   }
  },
  "w_076b08a90289": {
@@ -7937,7 +7937,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139562513 | МКК Корона | Аналитик данных | Новосибирск |  | posted: 2026-11-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_b7abb8c4ef76": {
   "source": "web",
@@ -17033,7 +17038,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37605-senior-data-engineer | X5 Tech | Senior Data Engineer | Удалённо · Россия |  | posted: 2026-12-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_c35bf1c4cfd9": {
   "source": "web",
@@ -17047,7 +17057,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobgether.com/offer/6a9671020875ca77c4b6218a-data-bi-analyst-1099 | Palmetto Technology Group (PTG) | Data & BI Analyst (1099) | Full Remote · Anywhere · Full time |  | posted: 2026-09-01",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 107 дн."
+  },
+  "archived": true
  },
  "w_172bf7c51950": {
   "source": "web",
@@ -17070,7 +17085,12 @@
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@nearskill/117575790542958881 | @nearskill | Dayforce is hiring a Data Analyst for its WorkWell research Contract, fully remote, pay discussed at screening ✅ Building Power BI… | mastodon.social |  | posted: 2026-11-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 39 дн."
+  },
+  "archived": true
  },
  "w_2dbddfd9ef72": {
   "source": "web",
@@ -17092,7 +17112,12 @@
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117771376781832400 | @Remotely@mastodon.social | ⚡ Remote Senior Data Analyst at Tremendous. ✅ Apply here: https:// jobicy.com/jobs/152859-senior- data-analyst | mastodon.world |  | posted: 2026-12-12",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_30f56584734b": {
   "source": "web",
@@ -17108,7 +17133,12 @@
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4cteddb352c | @remote-work-app.bsky.social | Data Analyst II | Bluesky |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_5fad8dc17b23": {
   "source": "web",
@@ -17124,7 +17154,12 @@
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n3rnivhecz2o | @remote-work-app.bsky.social | Data Analyst - Remote | Bluesky |  | posted: 2026-12-03",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "1001654483967_20593": {
   "chat": "CY IT HR Vacancy",
@@ -17193,5 +17228,21 @@
    "countries": [],
    "text": "data engineer the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need an experienced data engineer like you to help our clients find answers in their data to impact important missions, from fraud detection to cancer research to national intelligence. as a data engineer at booz allen, you’ll help build advanced technology solutions and implement data engineering activities on some of the most mission-driven projects in the industry. you’ll deploy and develop pipelines and platforms that organize and make disparate data meaningful. here, you’ll work with and guide a multi-disciplinary team of analysts, data engineers, developers, and data consumers in a fast-paced and agile environment. you’ll use your experience in analytical exploration and data examination while you manage the assessment, design, building, and maintenance of scalable platforms for your clients. work with us to use data for good. join us. the world can’t wait. you have: 3+ years of experience designing cloud-native data platforms in amazon web services (aws) 2+ years of experience designing scalable data lake, warehouse, and analytics solutions 2+ years of experience with cloud migration and modernization efforts 2+ years of experience with data pipelines, including data acquisition, data prep, and database architecture experience with data engineering projects supporting data science, ai/ml implementations, and business intelligence dashboards experience with non-relational and semi-relational databases experience creating software for retrieving, parsing, and processing structured and unstructured data experience with team lead functions, creating solutions within a collaborative and cross-functional team environment ts/sci clearance with a polygraph bachelor's degree nice if you have: experience with pyspark and spark ecosystems such as databricks and emr experience evaluating data analytic or science technologies and platforms experience going through an a&a process or leading modifications experience with cloud architecture, and evaluating and selecting cloud analytics architectures experience with data marts and data warehouses, and creating, managing, and troubleshooting complex operational data flows experience with source code management and integration such as github experience designing, developing, deploying, or testing in aws experience with scripting languages such as python and sql experience with apis development aws architecture certifications such as solution architect certification clearance: applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; ts/sci clearance with polygraph is required. compensation at booz a"
   }
+ },
+ "1001454051708_1022": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1022,
+  "date": "2026-12-17T07:35:33+00:00",
+  "link": "https://t.me/dataeng_jobs/1022",
+  "text": "Senior Architect, Machine Learning – Identity, Fraud & Risk\nTwilio\n📍 Remote (United States) · United States\n💰 US$282.2k–415.1k / year\n🧰 large language models · Kafka · Flink · Spark\nTwilio is hiring a remote, US-eligible Senior Architect, Machine Learning for Identity, Fraud, and Risk. The role defines fraud and identity ML strategy, helps shape a shared ML platform, and sets standards for data quality, lineage, model governance, and production monitoring. It also mentors data scientists and ML engineers and reviews model design, experimentation, and critical platform paths.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Architect, Machine Learning – Identity, Fraud & Risk",
+  "archived": true
  }
 }
