@@ -16597,87 +16597,6 @@
   "source": "tg",
   "title": "Продуктовый аналитик. Персонализация и AI-агенты в Codex-IT"
  },
- "1002129026036_539875": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539875,
-  "date": "2026-12-17T15:06:35+00:00",
-  "link": "https://t.me/revacancy_global/539875",
-  "text": "⬜️ BI Developer\n▫️ Sparksoft Corporation | Information Technology\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: power_bi, azure, tsql, python, github\nTags: #grey #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "BI Developer",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/sparksoft-corporation-bi-developer-750599",
-   "title": "BI Developer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: bi developer location: remote/hybrid if local to maryland join us at sparksoft, where we're not just another tech company—we're a catalyst for change. our mission isn't just to offer it solutions; it's to revolutionize the way you work. here, passion isn't just a buzzword; it's the fuel behind groundbreaking ideas and transformative technologies. we serve a wide range of government clients, delivering impact that's felt across the nation. our true strength lies in our people. they're the problem-solvers and innovators consistently delivering extraordinary outcomes. with sparksoft, you're not stepping into a routine job; you're joining a team committed to innovation and excellence. our innovation extends beyond just delivering projects. through our specialized innovation centers, we continuously refine our methods, ensuring we remain industry leaders. we are sparksoft! role & responsibilities: utilize power bi to creatively display complex data in a manner that can be digested by a wide audience requirements gathering, research to develop insightful conclusions and generate solutions to address user needs fielding requests from stakeholders, clarifying requirements, and responding with data that meets the end-users need. perform advanced data analytics to make recommendations on improvements migration of data/pipeline creation to get data from database/file system to data warehouse ensure data accuracy, performance, usability, and functionality requirements of bi platform participate in the full software development life cycle, including solution design, development, code review, source code control, testing, deployment design and develop reports and etl process to/from data warehouse using sql stored procedures strong analytical, problem-solving, time management and organizational skills proven ability to work effectively in a fast-paced environment. required experience: experience with power bi development expertise with azure cloud, azure data factory experience with etl design and development experience integrating ai into data pipelines or bi platforms experience with python scripting using libraries like requests, pandas, numpy, plotly, and streamlit experience with t-sql including complex queries, database/data warehouse design and stored procedure/functions development experience with github. design and develop reports and etl process to/from data warehouse using sql stored procedures. u.s. citizenship is required for this position to meet federal government contractual requirements. must be able to pass federal background investigation that grants access to government systems. preferred experience: experience with ai tools such as claude code experience with snowflake cloud data warehouse development education & certifications: bachelor’s degree in computer science, information systems, engineering, or a related field; an associate degree with two additional years of relevant experience; or a high school diploma/ged with four addit"
-  },
-  "archived": true
- },
- "1002129026036_539918": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539918,
-  "date": "2026-12-17T15:18:18+00:00",
-  "link": "https://t.me/revacancy_global/539918",
-  "text": "🟪 Data Analyst II (GRC & Compliance Reporting) | 5 year(s) | Senior | IC\n▫️ Electrosoft | Information Technology Services\n▫️ 115k - 135k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi, excel, servicenow\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst II (GRC & Compliance Reporting) 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/electrosoft-data-analyst-ii-grc-compliance-reporting-750655",
-   "title": "Data Analyst II (GRC & Compliance Reporting)",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: data analyst ii (grc & compliance reporting) location: remote electrosoft services, llc is an award-winning company that provides comprehensive technology-based solutions and services to federal customers. while cybersecurity is our specialty, we also focus on icam, zero trust, digital engineering and transformation, and enterprise ai and intelligent automation. we always seek to delight our customers, so we retain highly qualified employees and offer them meaningful work, growth opportunities, and work-life balance. what sets us apart from all other contractors is the sense of teamwork our employees feel – and the knowledge that outstanding effort is recognized and rewarded. the camaraderie we share emanates from lunch & learn sessions where we explore new ideas together, fun group activities ranging from escape rooms to miniature golf, and much, much more. if we’ve described you and your dream workplace, please apply and share in the many benefits and opportunities we offer. data analyst ii (grc & compliance reporting) core responsibilities and duties: reporting & dashboard development: design, build, and maintain dashboards and metrics reports using sql, excel, power bi, and rsa archer-native reporting tools to track fisma cio metrics, system/application inventory health, and poa&m status updates. data quality & assurance: conduct routine quality assurance reviews of grc platform record sets to identify and resolve duplicates, gaps, or inconsistencies across environments. lead data validation and cleanup efforts during operating division (opdiv) onboarding and use case enhancements. cross-system reconciliation: perform cross-system data comparisons between the grc platform, internal applications, and external federal systems (e.g., hsdw, cyberscope) to ensure full alignment with compliance reporting standards. technical troubleshooting & integrations: investigate complex calculated fields, iviews, sub-forms, and advanced reports to diagnose issues and implement corrective actions. perform basic api diagnostics and support pre-defined data feed integrations (e.g., hsdw, eanow, active directory) under developer guidance. audit & compliance support: ensure the accuracy and timeliness of data supporting fisma audits, authority to operate (ato) reviews, and senior leadership briefings. support data mapping and metrics exports aligned with oscal standards for audit and reporting automation. stakeholder collaboration & documentation: partner with developers, business analysts, and federal stakeholders to define business rules, reporting logic, and export templates. track data issues in servicenow and maintain comprehensive documentation of data integrity processes and validation checklists. additional duties support data validation and cleanup projects during opdiv onboarding or use case enhancements. coordinate with developers, business analysts, and federal stakeholders to interpret data needs and support continuous reporting improvements. a"
-  },
-  "archived": true
- },
- "1002129026036_539954": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 539954,
-  "date": "2026-12-17T15:24:29+00:00",
-  "link": "https://t.me/revacancy_global/539954",
-  "text": "🟪 Senior Product Manager, Data Platform | 7 year(s) | Senior | IC\n▫️ Rent the Runway | Fashion rental and retail\n▫️ 138k - 173k USD Annually\n▫️ United States of America | Brooklyn\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: jira\nTags: #purple #it #it_product_mgmt\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Product Manager, Data Platform 7 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rent-the-runway-senior-product-manager-data-platform-750692",
-   "title": "Senior Product Manager, Data Platform",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: senior product manager, data platform location: brooklyn, ny (rent the runway hq) senior product manager, data platform about us rent the runway (rtr) is transforming the way we get dressed by pioneering the world’s first closet in the cloud. founded in 2009, rtr has disrupted the $2.4 trillion fashion industry by inspiring women with a more joyful, sustainable and financially-savvy way to feel their best every day. as the ultimate destination for circular fashion, the brand now offers infinite points of access to its shared closet via a fully customizable subscription to fashion, one-time rental or ownership. rtr offers designer apparel and accessories from hundreds of brand partners and has built in-house proprietary technology and a one-of-a-kind reverse logistics operation. rtr has been named to cnbc’s \"disruptor 50\" five times in ten years, and has been placed on fast company’s most innovative companies list multiple times. about the job rent the runway is becoming an ai-native company, where how we build products, run the business, and serve our members depends on trusted, governed data. as senior product manager for the data platform, you will own a unified roadmap that brings together strategic company initiatives, business data requests, and foundational platform work. sitting at the intersection of the business and engineering, you will translate complex analytical needs into clear technical requirements and ensure everything we ship is adopted. this role is central to our company strategy, directly enabling our teams and ai tools to make smarter, faster decisions. reporting to the vp of product management, the data platform product team partners closely with data engineering, business intelligence, analytics, and architecture to power data and ai across the entire organization. what you’ll do own and maintain one unified data platform roadmap in jira, balancing strategic company initiatives, business analytics requests, and core infrastructure work. partner with engineering leadership to prioritize the backlog, allocate capacity between new features and foundational stability, and communicate trade-offs to stakeholders. scope data requirements early for upcoming company initiatives and ensure event tracking and data pipelines are ready at launch. translate requests from business intelligence, analytics, and product squads into clear engineering requirements, defining the data models, delivery mechanisms, and acceptance criteria. sequence platform work that allows ai tools and agents to safely read and act on governed company data. define success metrics and drift-monitoring thresholds for production ai and machine learning models alongside business owners, prioritizing retraining or fixes when performance dips. co-own service levels for job reliability and data freshness with engineering, driving plans to resolve recurring pipeline failures. place data catalog, access control, and data quality tooling on the roadmap so the platf"
-  }
- },
  "1002129026036_539981": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16978,5 +16897,72 @@
    "countries": [],
    "text": "security clearance required: ts/sci w/ full scope polygraph salary range: $210,000–$230,000, depending on education and experience. we are seeking: a data engineer to support the development, maintenance, and deployment of analytics solutions for an enterprise-level cybersecurity application. the ideal candidate will have a strong background in analytics development, python programming, data ingestion, data processing, and automation. this individual will support the modernization of system security evaluation and authorization processes through automation, continuous monitoring, streamlined approvals, and data-driven insights. the data engineer will collaborate with an agile development team to develop and deploy new functionality while ensuring data accuracy, integrity, and reliable delivery to end users. position responsibilities: develop, maintain, and operate data analytics solutions using python, aws lambda, apache pig, and pyspark. support the development and deployment of new functionality for enterprise-level cybersecurity applications. review data ingestion tickets and collaborate with developers on code reviews and merge requests. support data ingestion, processing, transformation, validation, and delivery activities. monitor daily data operations and troubleshoot data processing and delivery issues. validate incoming data to ensure accuracy, completeness, and integrity. identify and resolve data quality issues to ensure reliable data delivery to end users. support the development and enhancement of automated cybersecurity capabilities. contribute to the modernization of system security evaluation and authorization processes. collaborate with developers and technical teams within an agile/scrum development environment. our minimum requirements for this role: strong background in analytics development. strong python programming and software development experience. experience developing, maintaining, and supporting data analytics solutions. experience supporting data ingestion, processing, validation, and delivery. experience monitoring data operations and troubleshooting data quality and integrity issues. ability to collaborate with developers on code reviews, merge requests, and the deployment of new functionality. strong analytical, technical troubleshooting, and problem-solving skills. candidates must meet one of the following education and experience requirements: high school diploma or ged and twelve (12) years of relevant experience. associate's degree and ten (10) years of relevant experience. bachelor's degree and eight (8) years of relevant experience. master's degree and six (6) years of relevant experience. doctorate degree and four (4) years of relevant experience. all experience and education must be in a technical field directly related to the position. all diplomas, ged certificates, and degrees must be from accredited institutions. desired qualifications: familiarity with apache pig and pyspark. experience developing aws"
   }
+ },
+ "w_daba2a87b03b": {
+  "source": "web",
+  "title": "Инженер данных",
+  "company": "Ozon",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/136967546",
+  "date": "2026-12-17T18:44:09.670398+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/136967546 | Ozon | Инженер данных | Удалённо · Москва |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_e4f15147548b": {
+  "source": "web",
+  "title": "⚡ Remote Senior Data Analyst, RevOps (GTM) at Keyfactor, Inc.. ✅ Apply here: https:// jobicy.com/jobs/169613-senior- data-analyst-revops-gtm",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117803109497857241",
+  "date": "2026-12-17T18:39:58+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117803109497857241 | @Remotely@mastodon.social | ⚡ Remote Senior Data Analyst, RevOps (GTM) at Keyfactor, Inc.. ✅ Apply here: https:// jobicy.com/jobs/169613-senior- data-analyst-revops-gtm | mastodon.world |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_540458": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 540458,
+  "date": "2026-12-17T18:56:51+00:00",
+  "link": "https://t.me/revacancy_global/540458",
+  "text": "🟪 Director, Analytics Engineering | 7 year(s) | Senior | Lead\n▫️ Sourcebooks | Publishing\n▫️ 140k - 160k USD Annually\n▫️ United States of America | New York, Naperville\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, power_bi, sap, git\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Director, Analytics Engineering 7 year(s) Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/sourcebooks-director-analytics-engineering-751269",
+   "title": "Director, Analytics Engineering",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "books change lives. data helps us get them to readers. which titles should we reprint, and how many? where should the next marketing dollar go? is that ebook priced right ?at sourcebooks, those answers are only as good as the data behind them. as director, analytics engineering, you'll own both ends of our data: how it's collected and how it's reported. you'll make sure raw sales, product, and market data arrives reliably. you'll work with our fabric data engineering team to shape it into well-modeled tables, and you'll turn those tables into trusted metrics and dashboards that people use. if you're a programmer at heart who loves clean data models, treats analytics code like software, and enjoys developing people, this role is for you. our dashboards run in power bi today, but power bi experience is welcome, not required. the location for this position can be hybrid or remote in new york or naperville, illinois or remote based in any of the following states: arizona, connecticut, illinois, louisiana, maryland, massachusetts, michigan, minnesota, montana, new jersey, new york, ohio, oregon, pennsylvania, tennessee, texas, virginia, washington d.c., and wisconsin. this is an exempt, salaried position with a range of $140,000 - $160,000. we determine starting pay based on a thorough evaluation of job-related factors, including geographic location, market conditions, relevant experience, training, and education. this process ensures a fair and competitive salary that aligns with both the company and the candidate's qualifications. what you'll do: lead and develop two analysts who collect our raw data from retailer portals, vendor and market reports, apis, and web sources, and help them grow their engineering skills. own data collection, and make it automated, scheduled, and monitored, with clean handoffs to our fabric data engineering team. design gold-layer tables and sql views with the fabric team, so the data matches how the business asks questions. own the reporting layer: semantic models, metric definitions, dashboards, access, and the standards that hold them together. bring order to more than 100 power bi reports by combining overlapping dashboards, retiring unused ones, and moving reports onto shared models. write production sql and python, review your team's code, and bring software engineering practices like git, testing, ci/cd, and reporting-as-code to analytics. make sure reporting ties back to sap and other source systems, and use ai and scripting to cut down on manual work. what you bring: a bachelor's degree in computer science, analytics, statistics, economics, or a related quantitative field. 7+ years of experience in analytics engineering, data engineering, business intelligence, or data-focused software development, including 2+ years leading people. advanced sql, including complex transformations, dimensional (star-schema) modeling, performance tuning, and data quality checks. strong python skills for data collection, pipelines, "
+  },
+  "archived": true
  }
 }
