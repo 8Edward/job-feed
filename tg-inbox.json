@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1209,7 +1209,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_213481c5409b": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1481,7 +1481,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "1002129026036_358704": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -4163,22 +4163,6 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139569770 | Devhunt | Senior Product Data Analyst FinTech / Продуктовый аналитик | Польша |  | posted: 2026-11-17",
   "status": "new",
-  "fav": false
- },
- "w_9d35a22d9a31": {
-  "source": "web",
-  "title": "Data Engineer в команду Аналитика продавца",
-  "company": "RWB (Wildberries & Russ)",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139566489",
-  "date": "2026-11-17T11:05:25.727000+03:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139566489 | RWB (Wildberries & Russ) | Data Engineer в команду Аналитика продавца | Москва |  | posted: 2026-11-17",
-  "status": "new",
   "fav": false,
   "reality": {
    "kind": "stale",
@@ -4300,7 +4284,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139570067 | ВсеИнструменты.ру | Data Engineer | Москва |  | posted: 2026-11-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_ac236d2a18bf": {
   "source": "web",
@@ -5875,7 +5864,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169733 | Dodo Engineering | Аналитик данных (Drinkit) | Удалённо |  | posted: 2026-11-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_9dbac7aa7077": {
   "source": "web",
@@ -5889,7 +5883,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169734 | Dodo Engineering | Аналитик данных | Удалённо |  | posted: 2026-11-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_538920f9a486": {
   "source": "web",
@@ -5959,7 +5958,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139571673 | DCloud | QA специалист (ETL) | Краснодар | 160 000–190 000 ₽ | posted: 2026-11-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_777a00ad2f8f": {
   "source": "web",
@@ -17079,27 +17083,6 @@
   },
   "archived": true
  },
- "w_5fad8dc17b23": {
-  "source": "web",
-  "title": "Data Analyst - Remote",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n3rnivhecz2o",
-  "date": "2026-12-03T16:01:01.625000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n3rnivhecz2o | @remote-work-app.bsky.social | Data Analyst - Remote | Bluesky |  | posted: 2026-12-03",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 73 дн."
-  },
-  "archived": true
- },
  "1001654483967_20593": {
   "chat": "CY IT HR Vacancy",
   "chat_id": -1001654483967,
@@ -17236,6 +17219,115 @@
   "date": "2026-12-17T10:08:19.154806+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://djinni.co/jobs/862841-senior-bi-engineer-power-bi/ | VEC-UA | Senior BI Engineer (Power BI) | Удалённо · UA |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_539034": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 539034,
+  "date": "2026-12-17T09:30:32+00:00",
+  "link": "https://t.me/revacancy_global/539034",
+  "text": "🟥 Data Analyst - Supply Chain & AI Forecasting (m/f/d) | 1 year(s) | Junior | IC\n▫️ Zoi | AI consulting and implementation for manufacturing and retail enterprises\n▫️ 16k - 40k EUR Annually\n▫️ Barcelona, Lisbon, Ho Chi Minh City\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #red #supply_chain #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst - Supply Chain & AI Forecasting (m/f/d) 1 year(s) Junior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/zoi-data-analyst-supply-chain-ai-forecasting-m-f-d-749660",
+   "title": "Data Analyst - Supply Chain & AI Forecasting (m/f/d)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Spain",
+    "Portugal",
+    "Viet Nam"
+   ],
+   "countries": [
+    "Spain",
+    "Portugal",
+    "Viet Nam"
+   ],
+   "text": "your brilliant future in tech is now welcome to the world of zoi! we transform manufacturing and retail enterprises through ai-first strategies that deliver measurable business value. we don't just advise: we implement, operate, and scale solutions that turn ai adoption into competitive advantage. we are expanding our european teams in lisbon and barcelona. we are also looking for support at our international locations in ho chi minh city. just choose your favorite zoi city! travel between our locations is possible. what you do conduct global statistical forecasts: partner with our central supply chain analytics team in germany to generate statistical forecasts for thousands of enterprise products sold worldwide. monitor and validate using ai: leverage innovative statistical tools and artificial intelligence (ai) to continuously monitor, validate, and improve forecast accuracy. optimize forecasting setups: regularly review tools and algorithms to refine our statistical forecasting framework while staying current with advancements in statistics- and ai-based forecasting. drive master data quality: collaborate with international sales subsidiaries to identify and resolve master data errors or missing information, directly improving supply chain efficiency and global delivery performance. who you are academic foundation: you hold a degree in statistics, data science, mathematics, economics, computer science, or a related field. relevant experience: you bring 1+ years of hands-on experience working with data in supply chain, manufacturing, business, or a related industry. technical toolkit: knowledge of sap, kinaxis maestro, or other supply chain planning software is a plus, as is familiarity with modern data analysis tools (such as python or r) and cloud-based data storage platforms (preferably in google workspace). analytical & collaborative mindset: you are a data enthusiast who can spot the big picture in large, unstructured datasets and communicate clearly to solve problems in an international environment. do you like to be surrounded by brilliant minds? awesome. at zoi, you become part of our community of tech enthusiasts and develop your full potential. create fresh ideas and shape the digital transformation of our enterprise customers sustainably. good work should be rewarded , which is why we offer various bonus models at our company time is wisdom , 20 % of your working time is available for experimenting and education skill yourself up, zoi can only be as good as you are. that’s why we value constant training and development be free thanks to our absolutely flexible working hours and work remotely from any of our locations leverage ai power with access to cutting-edge ai technologies, to automate tasks, gain insights, and innovate develop yourself with our individual certification and training plan family comes first , rely on our financial support for childcare refuel at our regular free friday lunch salary range : €16,000 – €40,000 / gro"
+  },
+  "archived": true
+ },
+ "w_0295373818cf": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Binariks",
+  "location": "Удалённо · UA",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/857734-senior-data-engineer/",
+  "date": "2026-12-17T11:22:27.380142+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/857734-senior-data-engineer/ | Binariks | Senior Data Engineer | Удалённо · UA |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_36fc37634224": {
+  "source": "web",
+  "title": "Data Analyst (Python) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · Chile",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4501477997",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4501477997 | BairesDev | Data Analyst (Python) - Remote Work | Удалённо · Chile |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_08e647ae1cf3": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Haystack",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4501404686",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4501404686 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_973f8fc86c31": {
+  "source": "web",
+  "title": "Старший дата-инженер / DWH-инженер",
+  "company": "VK · VK Музыка",
+  "location": "Удалённо · Санкт-Петербург",
+  "comp": "",
+  "site": "VK",
+  "link": "https://team.vk.company/vacancy/52801/",
+  "date": "2026-12-17T09:39:43.612536+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://team.vk.company/vacancy/52801/ | VK · VK Музыка | Старший дата-инженер / DWH-инженер | Удалённо · Санкт-Петербург |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_1e403c0c21cf": {
+  "source": "web",
+  "title": "Старший инженер доступности баз данных",
+  "company": "VK · Дата-сервисы VK Tech",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "VK",
+  "link": "https://team.vk.company/vacancy/55034/",
+  "date": "2026-12-17T09:39:43.612812+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-17",
   "status": "new",
   "fav": false
  }
