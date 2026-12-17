@@ -15246,25 +15246,6 @@
   "status": "new",
   "fav": false
  },
- "w_3834cd6c7c68": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Sputnik8",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1552886/data-analyst",
-  "date": "2026-12-16T14:27:27.195905+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1552886/data-analyst | Sputnik8 | Data Analyst | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "closed",
-   "why": "пропала с сайта"
-  },
-  "archived": true
- },
  "w_c23a0b4c8c2e": {
   "source": "web",
   "title": "Middle Data Engineer (СберAds)",
@@ -16888,6 +16869,23 @@
    "only": [],
    "countries": [],
    "text": "senior technical delivery manager | databricks & enterprise data platforms position summary matrix global is seeking an experienced senior technical delivery manager to lead large-scale, enterprise-wide databricks implementations and complex data & ai transformation programs across multiple industry verticals, including financial services, cpg, retail, and construction . this is a senior technical leadership position requiring direct, proven experience planning and successfully delivering large-scale databricks implementations in enterprise environments . the ideal candidate will have a strong technical background in modern data platforms, particularly databricks, combined with extensive experience managing complex, multi-phase implementations involving multiple business units, technology teams, stakeholders, and geographic locations. we are looking for someone who can take ownership of an enterprise databricks implementation from initial planning and architecture discussions through migration, integration, deployment, and production adoption. this is not a traditional project management role. the successful candidate must understand databricks architecture, enterprise data ecosystems, and the technical complexities of implementing modern data platforms at scale. the role requires the ability to manage multiple large-scale engagements across different industry verticals while ensuring successful technical delivery, business alignment, and measurable client outcomes. key responsibilities 1. lead large-scale databricks implementations own and lead end-to-end databricks implementations for large enterprise clients, from discovery and solution planning through deployment and production. develop comprehensive implementation roadmaps covering architecture, infrastructure, data migration, integration, testing, deployment, and operational readiness. lead complex, multi-phase databricks transformation programs involving multiple business units, data sources, and enterprise systems. oversee the migration of legacy data platforms, traditional data warehouses, and existing data ecosystems to databricks. partner with solution architects and engineering teams to ensure scalable, secure, and cost-effective databricks implementations. manage implementation dependencies, technical risks, resource allocation, budgets, and delivery timelines. ensure successful integration of databricks with cloud infrastructure, enterprise applications, analytics platforms, and downstream business systems. drive platform adoption, performance optimization, and operational stability following implementation. 2. manage enterprise programs across multiple industry verticals lead complex data & ai implementation programs across financial services, cpg, retail, construction, and other enterprise industries . manage multiple client engagements and implementation workstreams simultaneously. understand industry-specific business requirements and translate them into scalable databricks impl"
+  }
+ },
+ "1002129026036_538647": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 538647,
+  "date": "2026-12-17T02:18:55+00:00",
+  "link": "https://t.me/revacancy_global/538647",
+  "text": "🟨 Data Engineer | 3 year(s) | Middle | IC\n▫️ City National | Banking/Financial Services\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, azure\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "none": true
   }
  }
 }
