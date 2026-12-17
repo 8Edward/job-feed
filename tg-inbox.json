@@ -16673,45 +16673,6 @@
   "status": "new",
   "fav": false
  },
- "w_958ad7bb6378": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "ElevenLabs",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/31646792",
-  "date": "2026-12-17T18:49:35.778000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31646792 | ElevenLabs | Data Engineer | Удалённо · весь мир |  | posted: 2026-12-17",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 50 дн."
-  },
-  "archived": true
- },
- "w_b1fab8b97425": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Haystack",
-  "location": "Удалённо · New York, NY",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502312547",
-  "date": "2026-12-17T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502312547 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 50 дн."
-  },
-  "archived": true
- },
  "w_4355f5829bed": {
   "source": "web",
   "title": "FE søger Data Engineers og Senior Data Engineers som vil arbejde med data, der beskytter demokratiet",
@@ -16838,29 +16799,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_540625": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540625,
-  "date": "2026-12-17T20:26:30+00:00",
-  "link": "https://t.me/revacancy_global/540625",
-  "text": "⬜️ Mission Data Engineer (Palantir/Maven Smart System) (Various Locations)\n▫️ Agile Defense | Defense and national security technology services\n▫️ United States of America | Colorado Springs, Stuttgart, Falls Church, Arlington, Fort Meade, Tampa, Doral, O'Fallon, Omaha, Honolulu\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Mission Data Engineer (Palantir/Maven Smart System) (Various Locations)",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/agile-defense-mission-data-engineer-palantir-maven-smart-system-various-locations-751461",
-   "title": "Mission Data Engineer (Palantir/Maven Smart System) (Various Locations)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about us - agile defense is now maximus. as of november 2026, agile defense brings its expertise in cybersecurity, digital engineering, and mission-focused innovation to maximus, expanding what we can deliver for defense and national security customers. our teams support critical missions around the globe, developing specialized technology solutions, turning data into operational advantage, and strengthening cybersecurity to protect sensitive assets. now, as part of maximus, we’re combining specialized technology expertise with greater scale and broader capabilities to move innovation faster into mission-ready solutions. job title: mission data engineer (palantir/maven smart system) location: on-site, various locations (see below) peterson space force base, co stuttgart, germany: patch barracks, kelley barracks falls church, va arlington, va pentagon ft. meade, md tampa, fl: macdill afb doral (miami), fl: southcom hq o'fallon (st. louis), il: scott afb omaha, ne: offutt afb colorado springs, co: peterson sfb honolulu, hi: camp h.m. smith clearance level: this position requires candidates to be u.s. citizens and to possess, at minimum, an active secret security clearance. roles under this requisition may require higher-level clearances, including ts/sci, which candidates must be able to obtain and maintain based on project assignment."
-  }
- },
  "w_611ce10f6116": {
   "source": "web",
   "title": "⚡ Remote Data Engineer at Elevenlabs. ✅ Apply here: https:// jobicy.com/jobs/169638-data-en gineer-8",
@@ -16882,5 +16820,44 @@
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117803501940618851 | @Remotely@mastodon.social | ⚡ Remote Data Engineer at Elevenlabs. ✅ Apply here: https:// jobicy.com/jobs/169638-data-en gineer-8 | mastodon.world |  | posted: 2026-12-17",
   "status": "new",
   "fav": false
+ },
+ "w_cff1403e6e62": {
+  "source": "web",
+  "title": "Аналитик данных, Группа аналитики контактного центра",
+  "company": "Ozon",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra",
+  "date": "2026-12-17T21:45:36.537706+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_540844": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 540844,
+  "date": "2026-12-17T22:08:19+00:00",
+  "link": "https://t.me/revacancy_global/540844",
+  "text": "🟨 ETL Analyst | 2 year(s) | Middle | IC\n▫️ Microsourcing | Outsourcing and managed services\n▫️ Philippines | Quezon City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: alteryx, sql, snowflake\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "ETL Analyst 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/microsourcing-etl-analyst-751711",
+   "title": "ETL Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "discover your 100% you with microsourcing! position: etl analyst location: global one, eastwood city, quezon city work setup & shift: hybrid | night shift why join microsourcing? you'll have: competitive rewards: enjoy above-market compensation, healthcare coverage on day one, plus one or more dependents, paid time-off with cash conversion, group life insurance, and performance bonuses a collaborative spirit: contribute to a positive and engaging work environment by participating in company-sponsored events and activities. work-life harmony: enjoy the balance between work and life that suits you with flexible work arrangements. career growth: take advantage of opportunities for continuous learning and career advancement. inclusive teamwork: be part of a team that celebrates diversity and fosters an inclusive culture. your role: as an etl analyst, you will: design, build, and maintain scalable backend etl/elt data pipelines that extract, transform, and load data from multiple sources into internal systems (focused strictly on backend data engineering and integration, not dashboards or data visualization). create data transformations according to business rules and client-specific requirements while supporting data enrichment workflows. implement automation for recurring data loads, scheduling, orchestration, and monitoring across the full client refresh lifecycle to ensure timely and accurate updates. continuously optimize pipeline efficiency by identifying bottlenecks, reducing refresh times and resource usage, and refactoring logic to scale with growing data volumes. validate data post-ingestion and transformation, build proactive anomaly checks into etl workflows, maintain documentation and sops, and collaborate with data quality and delivery teams to resolve ingestion issues. what you need: non-negotiables technical quantitative bachelor's degree combined with modeling work experience or training (e.g., regression, machine learning, feature selection, validation, and etl workflows). 2+ years of hands-on experience developing automated data workflows in alteryx or similar etl tools (e.g., talend, ssis, informatica). strong sql experience, including select statements, complex joins, data transformations, quality checks, and a solid grasp of relational database structures and data types. strong data collection and structured analysis skills, with the ability to identify data gaps or anomalies and proactively surface issues with recommendations. strong problem-solving, project management, and communication skills. (note: this is a backend etl role; candidates focused primarily on reporting, dashboarding, or visualization tools such as tableau are not a fit.) preferred skills/expertise working knowledge or foundational understanding of r and python (not required to code from scratch, but must understand them). experience working with snowflake or similar cloud data platforms. familiarity with data modeling concepts and building automated analytics "
+  }
  }
 }
