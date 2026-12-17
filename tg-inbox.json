@@ -16821,43 +16821,34 @@
   "status": "new",
   "fav": false
  },
- "w_cff1403e6e62": {
+ "w_f6e0a214bd3a": {
   "source": "web",
-  "title": "Аналитик данных, Группа аналитики контактного центра",
-  "company": "Ozon",
-  "location": "Удалённо",
+  "title": "Data Engineer II",
+  "company": "St. Jude Children's Research Hospital - ALSAC",
+  "location": "Удалённо · Memphis, TN",
   "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra",
-  "date": "2026-12-17T21:45:36.537706+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-17",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-engineer-ii-at-st-jude-children-s-research-hospital-alsac-4503785348",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-engineer-ii-at-st-jude-children-s-research-hospital-alsac-4503785348 | St. Jude Children's Research Hospital - ALSAC | Data Engineer II | Удалённо · Memphis, TN |  | posted: 2026-12-17",
   "status": "new",
   "fav": false
  },
- "1002129026036_540844": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540844,
-  "date": "2026-12-17T22:08:19+00:00",
-  "link": "https://t.me/revacancy_global/540844",
-  "text": "🟨 ETL Analyst | 2 year(s) | Middle | IC\n▫️ Microsourcing | Outsourcing and managed services\n▫️ Philippines | Quezon City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: alteryx, sql, snowflake\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
+ "w_9890ee7dcdef": {
+  "source": "web",
+  "title": "Software Engineer, Data Infrastructure",
+  "company": "Genesis",
+  "location": "San Carlos, CA",
+  "comp": "",
+  "site": "Genesis",
+  "link": "https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c",
+  "date": "2026-04-30T18:37:18.519000+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c | Genesis | Software Engineer, Data Infrastructure | San Carlos, CA |  | posted: 2026-04-30",
   "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "ETL Analyst 2 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/microsourcing-etl-analyst-751711",
-   "title": "ETL Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "discover your 100% you with microsourcing! position: etl analyst location: global one, eastwood city, quezon city work setup & shift: hybrid | night shift why join microsourcing? you'll have: competitive rewards: enjoy above-market compensation, healthcare coverage on day one, plus one or more dependents, paid time-off with cash conversion, group life insurance, and performance bonuses a collaborative spirit: contribute to a positive and engaging work environment by participating in company-sponsored events and activities. work-life harmony: enjoy the balance between work and life that suits you with flexible work arrangements. career growth: take advantage of opportunities for continuous learning and career advancement. inclusive teamwork: be part of a team that celebrates diversity and fosters an inclusive culture. your role: as an etl analyst, you will: design, build, and maintain scalable backend etl/elt data pipelines that extract, transform, and load data from multiple sources into internal systems (focused strictly on backend data engineering and integration, not dashboards or data visualization). create data transformations according to business rules and client-specific requirements while supporting data enrichment workflows. implement automation for recurring data loads, scheduling, orchestration, and monitoring across the full client refresh lifecycle to ensure timely and accurate updates. continuously optimize pipeline efficiency by identifying bottlenecks, reducing refresh times and resource usage, and refactoring logic to scale with growing data volumes. validate data post-ingestion and transformation, build proactive anomaly checks into etl workflows, maintain documentation and sops, and collaborate with data quality and delivery teams to resolve ingestion issues. what you need: non-negotiables technical quantitative bachelor's degree combined with modeling work experience or training (e.g., regression, machine learning, feature selection, validation, and etl workflows). 2+ years of hands-on experience developing automated data workflows in alteryx or similar etl tools (e.g., talend, ssis, informatica). strong sql experience, including select statements, complex joins, data transformations, quality checks, and a solid grasp of relational database structures and data types. strong data collection and structured analysis skills, with the ability to identify data gaps or anomalies and proactively surface issues with recommendations. strong problem-solving, project management, and communication skills. (note: this is a backend etl role; candidates focused primarily on reporting, dashboarding, or visualization tools such as tableau are not a fit.) preferred skills/expertise working knowledge or foundational understanding of r and python (not required to code from scratch, but must understand them). experience working with snowflake or similar cloud data platforms. familiarity with data modeling concepts and building automated analytics "
-  }
+  "fav": false
  }
 }
