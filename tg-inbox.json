@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_21438d9126b0": {
@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -4179,7 +4179,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139566489 | RWB (Wildberries & Russ) | Data Engineer в команду Аналитика продавца | Москва |  | posted: 2026-11-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_a76d38868eff": {
   "source": "web",
@@ -7924,25 +7929,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139835804 | Азиатско-Тихоокеанский Банк | Главный аналитик данных (DWH) | Москва |  | posted: 2026-11-25",
   "status": "new",
   "fav": false
- },
- "w_824393238cdb": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "МКК Корона",
-  "location": "Новосибирск",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139562513",
-  "date": "2026-11-17T10:03:02.397000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139562513 | МКК Корона | Аналитик данных | Новосибирск |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_b7abb8c4ef76": {
   "source": "web",
@@ -16589,7 +16575,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 40 дн."
+   "why": "висит 41 дн."
   },
   "archived": true
  },
@@ -17045,53 +17031,6 @@
   },
   "archived": true
  },
- "w_c35bf1c4cfd9": {
-  "source": "web",
-  "title": "Data & BI Analyst (1099)",
-  "company": "Palmetto Technology Group (PTG)",
-  "location": "Full Remote · Anywhere · Full time",
-  "comp": "",
-  "site": "Jobgether (удалёнка, официальный API)",
-  "link": "https://jobgether.com/offer/6a9671020875ca77c4b6218a-data-bi-analyst-1099",
-  "date": "2026-09-01T06:30:26.143000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobgether.com/offer/6a9671020875ca77c4b6218a-data-bi-analyst-1099 | Palmetto Technology Group (PTG) | Data & BI Analyst (1099) | Full Remote · Anywhere · Full time |  | posted: 2026-09-01",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 107 дн."
-  },
-  "archived": true
- },
- "w_172bf7c51950": {
-  "source": "web",
-  "title": "Dayforce is hiring a Data Analyst for its WorkWell research Contract, fully remote, pay discussed at screening ✅ Building Power BI…",
-  "company": "@nearskill",
-  "location": "mastodon.social",
-  "comp": "",
-  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
-  "link": "https://mastodon.social/@nearskill/117575790542958881",
-  "date": "2026-11-07T15:09:46.766000+00:00",
-  "tags": [
-   "contract",
-   "remote",
-   "hiring",
-   "dataanalyst",
-   "datajobs",
-   "remotejobs",
-   "remotework",
-   "dataengineering"
-  ],
-  "pipeline_line": "- [ ] https://mastodon.social/@nearskill/117575790542958881 | @nearskill | Dayforce is hiring a Data Analyst for its WorkWell research Contract, fully remote, pay discussed at screening ✅ Building Power BI… | mastodon.social |  | posted: 2026-11-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 39 дн."
-  },
-  "archived": true
- },
  "w_2dbddfd9ef72": {
   "source": "web",
   "title": "⚡ Remote Senior Data Analyst at Tremendous. ✅ Apply here: https:// jobicy.com/jobs/152859-senior- data-analyst",
@@ -17115,7 +17054,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 67 дн."
+   "why": "висит 68 дн."
   },
   "archived": true
  },
@@ -17244,5 +17183,60 @@
   "source": "tg",
   "title": "Senior Architect, Machine Learning – Identity, Fraud & Risk",
   "archived": true
+ },
+ "1002035118864_2966": {
+  "chat": "Data Вакансии",
+  "chat_id": -1002035118864,
+  "msg_id": 2966,
+  "date": "2026-12-17T08:11:57+00:00",
+  "link": "https://t.me/data_vacancy/2966",
+  "text": "🔎 Инженер данных в продукте, Ozon Банк\n\nСпециализация: Дата-сайентист\nУровень: middle\n\nКомпания: Ozon\n🔌 Зарплаты: Не указано\n\nКлючевые навыки: \n 📍 SQL, Python, Data Engineer\n\nСсылка: https://hh.ru/vacancy/140575572?tech_source=api",
+  "tags": [
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Инженер данных в продукте, Ozon Банк",
+  "orig": {
+   "fail": "HTTP Error 451: Unavailable For Legal Reasons"
+  }
+ },
+ "1002129026036_538903": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 538903,
+  "date": "2026-12-17T08:26:59+00:00",
+  "link": "https://t.me/revacancy_global/538903",
+  "text": "🟪 Sr. Data Engineer | Senior | IC\n▫️ Jackson Family Wines | Wine\n▫️ 98.2k - 135k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: ssis, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Sr. Data Engineer Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/jackson-family-wines-sr-data-engineer-749508",
+   "title": "Sr. Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "description position at jackson family enterprises at jackson family wines, success in this role means more than building technically sound data solutions. we want someone who takes ownership, understands the business need behind the work, and finds creative ways to deliver value. we're investing time to enhance our data warehouse and bi semantic layer with ai capabilities and continually seek more modern ways to deliver analytics. you'll collaborate across teams, challenge conventional approaches, and balance technical excellence with practicality. position summary: the senior data engineer designs, builds, optimizes, and supports our enterprise data platform and the pipelines that deliver trusted data across the data & analytics ecosystem. this role translates analytical requirements into scalable production solutions and owns the technical implementation of ingestion, etl/elt, dimensional models, data warehouses, data marts, lakehouse layers, and semantic structures across on-premise systems and our growing cloud environment. essential functions/duties: build and maintain production etl/elt pipelines (ssis, ssdt) integrating enterprise applications, databases, apis, files, and external sources, using incremental loading, change data capture, orchestration, and error handling. design and maintain data warehouses, data marts, and medallion (bronze/silver/gold) layers, including dimensional models with facts, dimensions, and slowly changing dimensions. develop advanced sql, stored procedures, and database objects; optimize performance through execution-plan analysis, indexing, and partitioning. deliver reusable, business-oriented data products for bi, analytics, data science, and ai, partnering with analysts and stakeholders on business definitions and grain. implement data-quality, reconciliation, metadata, lineage, and security controls (role-based access, encryption, masking) aligned with governance standards. establish monitoring, alerting, automated testing, source control, and ci/cd; troubleshoot failures and perform root-cause analysis for permanent fixes. leverage ai-assisted tools and automation to improve productivity and proactively detect issues. job requirements: essential skills, experience, and education master's degree in computer science or equivalent. strong experience with enterprise data warehouses, dimensional modeling, and layered or medallion architectures. proficient knowledge of semantic layers and data requirements for bi, analytics, data science, and ai. solid understanding of data quality, lineage, cataloging, security, and access control. experience with monitoring, observability, and production support for enterprise data solutions. expertise in agile/scrum, the full sdlc, code versioning and review, debugging, and technical documentation. excellent communication, facilitation, and presentation skills. strong planning, organizational, problem-solving, and analytical skills. availability for rotating after-hours escal"
+  }
+ },
+ "w_b1228192f171": {
+  "source": "web",
+  "title": "Senior BI Engineer (Power BI)",
+  "company": "VEC-UA",
+  "location": "Удалённо · UA",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/862841-senior-bi-engineer-power-bi/",
+  "date": "2026-12-17T10:08:19.154806+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/862841-senior-bi-engineer-power-bi/ | VEC-UA | Senior BI Engineer (Power BI) | Удалённо · UA |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
  }
 }
