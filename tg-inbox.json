@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_39d461b606b1": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 105 дн."
+   "why": "висит 106 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 71 дн."
+   "why": "висит 72 дн."
   }
  },
  "1002129026036_466095": {
@@ -16410,74 +16410,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_538834": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 538834,
-  "date": "2026-12-17T07:01:32+00:00",
-  "link": "https://t.me/revacancy_global/538834",
-  "text": "🟪 Data Analyst, Mid | 2 year(s) | Middle | IC\n▫️ Booz Allen | Government consulting\n▫️ 61.9k - 141k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, r\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst, Mid 2 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-analyst-mid-749415",
-   "title": "Data Analyst, Mid",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "data analyst, mid the opportunity: as a data analyst, you love diving into data and turning it into meaningful insights. with the abundance of structured and unstructured data, you understand the importance of transforming complex data sets into useful information to solve challenges. as a data analyst at booz allen, you can use your skills to support a mission and use data for good. we need a data analyst like you to bring your knowledge to uscentcom’s data lake environment to support machine learning (ml) and artificial intelligence development campaigns to improve intelligence for our nation’s warfighters. as a client-facing data analyst on our joint combatant command market team, you’ll work closely with your clients to understand their questions and needs and then dig into their data-rich environments to help find the pieces of their information puzzle. not only will you extract and evaluate their data, you’ll also help your client interpret the information and recommend how it can be used to make an impact on worldwide military operations, reducing risk to our military members and increasing mission success. how you’ll contribute: as a data analyst on our team, you’ll: use your technical knowledge to support client and stakeholder relationships in uscentcom. research, develop, and test data methodologies, and generate cross-functional solutions through collection, interpretation, evaluation, and analysis of large data sets. contribute to impactful work and guide decision-making across multiple organizations. apply your communication skills and analytical mindset by simplifying technical requirements and trends, based on audience. present data findings and recommendations to clients and stakeholders using your knowledge of databases, scripting languages such as sql, python, r, and microsoft office suite. establish quantitative and qualitative metrics and key performance indicators to drive technical outcomes. apply data visualization through different formats such as graphs, tables, and powerpoint slides. grow your communication and technical skills by creating data-centric solutions across leading joint combatant command. work with us to help drive large-scale business and process decisions through data insights. join us. the world can’t wait. you have: 2+ years of experience designing algorithms and data manipulation capabilities using programming languages such as r, python, or sql knowledge of how to identify new sources of data and methods to improve data collection, analysis, and reporting ability to develop data pipelines and integrate data tools and solutions to enable self-service frameworks for data consumers to monitor and report on data ability to work collaboratively with intelligence and data analysis teams to produce qualitative and quantitative data that support intelligence products active ts/sci clearance; willingness to take a polygraph exam bachelor’s degree nice if you have: experience with distributed data or computing "
-  },
-  "archived": true
- },
- "1002129026036_538840": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 538840,
-  "date": "2026-12-17T07:02:08+00:00",
-  "link": "https://t.me/revacancy_global/538840",
-  "text": "🟪 Data Engineer | 3 year(s) | Middle\n▫️ Booz Allen | Consulting\n▫️ 77.6k - 176k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, python, sql, pyspark, databricks, ehr, github\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 3 year(s) Middle",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-749419",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data engineer the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need an experienced data engineer like you to help our clients find answers in their data to impact important missions, from fraud detection to cancer research to national intelligence. as a data engineer at booz allen, you’ll help build advanced technology solutions and implement data engineering activities on some of the most mission-driven projects in the industry. you’ll deploy and develop pipelines and platforms that organize and make disparate data meaningful. here, you’ll work with and guide a multi-disciplinary team of analysts, data engineers, developers, and data consumers in a fast-paced and agile environment. you’ll use your experience in analytical exploration and data examination while you manage the assessment, design, building, and maintenance of scalable platforms for your clients. work with us to use data for good. join us. the world can’t wait. you have: 3+ years of experience designing cloud-native data platforms in amazon web services (aws) 2+ years of experience designing scalable data lake, warehouse, and analytics solutions 2+ years of experience with cloud migration and modernization efforts 2+ years of experience with data pipelines, including data acquisition, data prep, and database architecture experience with data engineering projects supporting data science, ai/ml implementations, and business intelligence dashboards experience with non-relational and semi-relational databases experience creating software for retrieving, parsing, and processing structured and unstructured data experience with team lead functions, creating solutions within a collaborative and cross-functional team environment ts/sci clearance with a polygraph bachelor's degree nice if you have: experience with pyspark and spark ecosystems such as databricks and emr experience evaluating data analytic or science technologies and platforms experience going through an a&a process or leading modifications experience with cloud architecture, and evaluating and selecting cloud analytics architectures experience with data marts and data warehouses, and creating, managing, and troubleshooting complex operational data flows experience with source code management and integration such as github experience designing, developing, deploying, or testing in aws experience with scripting languages such as python and sql experience with apis development aws architecture certifications such as solution architect certification clearance: applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; ts/sci clearance with polygraph is required. compensation at booz a"
-  }
- },
- "1001454051708_1022": {
-  "chat": "Data Engineering Jobs",
-  "chat_id": -1001454051708,
-  "msg_id": 1022,
-  "date": "2026-12-17T07:35:33+00:00",
-  "link": "https://t.me/dataeng_jobs/1022",
-  "text": "Senior Architect, Machine Learning – Identity, Fraud & Risk\nTwilio\n📍 Remote (United States) · United States\n💰 US$282.2k–415.1k / year\n🧰 large language models · Kafka · Flink · Spark\nTwilio is hiring a remote, US-eligible Senior Architect, Machine Learning for Identity, Fraud, and Risk. The role defines fraud and identity ML strategy, helps shape a shared ML platform, and sets standards for data quality, lineage, model governance, and production monitoring. It also mentors data scientists and ML engineers and reviews model design, experimentation, and critical platform paths.\n🔗 View the job",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Architect, Machine Learning – Identity, Fraud & Risk",
-  "archived": true
- },
  "1002035118864_2966": {
   "chat": "Data Вакансии",
   "chat_id": -1002035118864,
@@ -16618,7 +16550,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 58 дн."
+   "why": "висит 59 дн."
   },
   "archived": true
  },
@@ -16766,7 +16698,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst | Сбер | Senior Data Engineer / Data Analyst | Москва · 250000–350000 RUB |  | posted: 2026-12-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_7c49b04fddf9": {
   "source": "web",
@@ -16794,7 +16731,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 61 дн."
+  },
+  "archived": true
  },
  "1002129026036_539312": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -16997,5 +16939,106 @@
    "countries": [],
    "text": "your contribution to something big: supporting the design, build, and maintenance of highly performant and resilient data pipelines on our data platform; supporting the development and refinement of stable data models, ensuring data integrity, accessibility, and optimal structure for complex analysis and reporting – also including ai use cases; actively explore cutting-edge cloud technologies and collaborate with the team to integrate innovative features. what distinguishes you: degree in computer science, data engineering, software engineering, information systems or a related field; knowledge of python, spark, sql and data modeling; familiarity with devops principles is a strong plus; knowledge in databricks, synapse, azure data factory and azure purview is a plus; collaborative and curious mindset; good communication skills in english, both written and spoken. duration: 12 months work #likeabosch includes: ⚖️ flexible work conditions 🔀 hybrid work system 💲 access to great discounts in partnerships and bosch products 🏋️ sports and health related activities 🅿️ free parking lot 🍽️ canteen success stories don´t just happen. they are made... make it happen! we are looking forward to your application!"
   }
+ },
+ "1002035118864_2968": {
+  "chat": "Data Вакансии",
+  "chat_id": -1002035118864,
+  "msg_id": 2968,
+  "date": "2026-12-17T12:10:16+00:00",
+  "link": "https://t.me/data_vacancy/2968",
+  "text": "🔎 BI-аналитик\n\nСпециализация: BI-аналитик, аналитик данных\nУровень: middle\n\nКомпания: Тест\n🔌 Зарплаты: Не указано\n\n\n\nСсылка: https://hh.ru/vacancy/140571253?tech_source=api",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "BI-аналитик",
+  "orig": {
+   "fail": "HTTP Error 451: Unavailable For Legal Reasons"
+  }
+ },
+ "1002129026036_539445": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 539445,
+  "date": "2026-12-17T12:16:04+00:00",
+  "link": "https://t.me/revacancy_global/539445",
+  "text": "🟥 Software Engineer, Edge - Data Platform Team | 6 year(s) | Senior | IC\n▫️ External-Job-Board | Energy storage software\n▫️ United States of America | Durham\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: golang, python, mqtt, postgresql, docker\nTags: #red #it #golang\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer, Edge - Data Platform Team 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/external-job-board-software-engineer-edge-data-platform-team-750131",
+   "title": "Software Engineer, Edge - Data Platform Team",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about flexgen based in durham, n.c., flexgen is an innovative software and services provider in the global energy storage sector. at the forefront of the energy transition, flexgen leverages decades of engineering and software expertise to help shape the future of sustainable power both in the united states and globally. flexgen's hybridos™ software seamlessly integrates with any hardware vendor and with both traditional and renewable power sources. our advanced analytics and ai-driven insights enable energy storage owners to effectively deploy diverse power market strategies and integrate various generation forms, enhancing grid stability and increasing economic returns. with 1.5m hours of runtime and 8 gwh of energy storage systems managed with hybridos™, flexgen provides field-tested software and services solutions that are trusted by the most technically and commercially demanding developers, utilities, government agencies, and industrial companies in the world. position description: as a senior software engineer on flexgen's data platform team, you will design, build, and maintain the edge software responsible for collecting and reliably transporting operational data from customer energy storage sites to our cloud platform. you will work with distributed systems, industrial protocols, and cloud-connected infrastructure to ensure secure, resilient, and scalable data ingestion. this is a hands-on senior engineering role where you will lead technical decisions, solve complex reliability challenges, and collaborate with engineering, commissioning, and customer it/ot teams to support a growing fleet of energy storage sites. major job responsibilities: design, develop, and maintain edge ingestion components that collect, process, and transmit telemetry from customer sites improve data reliability through durable buffering, automatic recovery, and prevention of silent data loss build monitoring, logging, health checks, and alerting to proactively identify and resolve production issues develop and maintain deployment automation, configuration management, and scalable greengrass rollouts support mqtt, opc-ua, and protobuf-based integrations between site controllers, customer systems, and cloud services implement secure connectivity using certificates, authentication, and encrypted communication collaborate with integration, commissioning, and customer it/ot teams on site onboarding and troubleshooting lead root-cause analysis, support production incidents, and improve operational documentation participate in architecture decisions, code reviews, testing, and knowledge sharing across the data platform team position requirements: utilize ai-driven tools and workflows to streamline processes, automate tasks, and improve overall performance. 6+ years of professional software engineering experience, including experience with distributed, iot, or edge systems bachelor's degree in computer science, engineering, or a related field, or equivalent practical ex"
+  }
+ },
+ "1002129026036_539452": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 539452,
+  "date": "2026-12-17T12:19:06+00:00",
+  "link": "https://t.me/revacancy_global/539452",
+  "text": "🟨 Data Engineer | 3 year(s) | Middle\n▫️ Europe\n\nRemote 📡\nRequired languages: 🇬🇧 🇩🇪\n\nSkills: python, sql, airflow, dbt, postgresql, aws, docker, kubernetes\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 3 year(s) Middle",
+  "orig": {
+   "none": true
+  }
+ },
+ "w_a18d0b56bb98": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Top Selection",
+  "location": "Удалённо · от 265 000 до 280 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000170238",
+  "date": "2026-12-17T14:27:06+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170238 | Top Selection | Data Analyst | Удалённо · от 265 000 до 280 000 ₽ |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_ae054ed781e4": {
+  "source": "web",
+  "title": "Аналитик данных (группа возвратного потока)",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/140616544",
+  "date": "2026-12-17T12:40:19.393601+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/140616544 | Ozon | Аналитик данных (группа возвратного потока) | Москва |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_cbc33d8db58d": {
+  "source": "web",
+  "title": "Senior Analytics Engineer - Care & Shipping at Back Market Paris English is the main language at work",
+  "company": "@francedevjobs.com",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/francedevjobs.com/post/3n4uglhq7mh2c",
+  "date": "2026-12-17T12:00:22.050000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://bsky.app/profile/francedevjobs.com/post/3n4uglhq7mh2c | @francedevjobs.com | Senior Analytics Engineer - Care & Shipping at Back Market Paris English is the main language at work | Bluesky |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
  }
 }
