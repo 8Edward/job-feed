@@ -1389,7 +1389,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_968039711731": {
@@ -1742,7 +1742,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "w_74e769697eac": {
@@ -1788,7 +1788,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "w_7b0d8976a3d8": {
@@ -16597,177 +16597,6 @@
   "source": "tg",
   "title": "Продуктовый аналитик. Персонализация и AI-агенты в Codex-IT"
  },
- "1002129026036_540013": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540013,
-  "date": "2026-12-17T15:51:18+00:00",
-  "link": "https://t.me/revacancy_global/540013",
-  "text": "🟥 Senior Analytics Engineer, GTM | 5 year(s) | Senior | IC\n▫️ Fleetio | Software\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, dbt, snowflake\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Analytics Engineer, GTM 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/fleetio-senior-analytics-engineer-gtm-750759",
-   "title": "Senior Analytics Engineer, GTM",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Canada",
-    "Mexico",
-    "United States of America"
-   ],
-   "countries": [
-    "Canada",
-    "Mexico",
-    "United States of America"
-   ],
-   "text": "title: senior analytics engineer, gtm location: remote - usa, can, mex a little about us…fleetio is a modern software platform that helps thousands of organizations worldwide manage their fleet operations. transportation technology is a hot market, and we’re leading the charge with raving fans and new customers signing up every day. we raised $450m in our series d funding round in march of 2025 and are on an exciting trajectory as a company. fleetio is also a proud founding member of the rails foundation ! more about our team and company: fleetio overview video: our careers page: in this role, you’ll partner closely with our go-to-market teams, including marketing, sales, revenue operations, and customer success, to understand their business challenges and determine the right approach to solving them. you’ll develop a deep understanding of how we attract, convert, retain, and grow customers, then build scalable data foundations, insights, and operational tools that help teams make better decisions and operate more effectively. who you are as our data function matures, our highest-value opportunities sit at the intersection of analytics, data science, ai, and data activation. this role is designed for someone who can understand the business problem, determine the right approach in collaboration with our business stakeholders, and build scalable solutions. over time, we would expect you to become a trusted owner of important problem areas and independently move work from idea to impact. depending on the problem, that might mean building canonical data models, improving our semantic layer, creating dashboards and self-service analytics, developing predictive models, activating data in operational workflows, or prototyping ai agents that make insights more accessible across the business. your impact partner with marketing, sales, revenue operations, customer success, and other stakeholders to understand their goals and shape solutions to ambiguous problems. identify and pitch opportunities to improve customer acquisition, funnel conversion, pipeline health, sales effectiveness, retention, and expansion. build scalable, production-quality data models in dbt. design reusable data foundations and semantic-layer capabilities that support bi, operational workflows, ml, and ai use cases. improve data quality, consistency, and usability through strong modeling, testing, documentation, and metric governance. establish consistent definitions for key go-to-market metrics and build reusable semantic-layer capabilities that support reporting, self-service analytics, and operational workflows. help raise the team's technical and analytical bar through thoughtful design and knowledge sharing your experience 5-7 years of experience solving complex business problems with data in analytics engineering, data engineering, data science, analytics, or a similar role. experience supporting go-to-market teams, with an understanding of the customer lifecycle, marketing and "
-  },
-  "archived": true
- },
- "1002129026036_540059": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540059,
-  "date": "2026-12-17T16:01:28+00:00",
-  "link": "https://t.me/revacancy_global/540059",
-  "text": "🟪 Manager Data Engineering | 1 year(s) | Junior\n▫️ BNSF Railway | Railroad transportation\n▫️ 110.4k - 124k USD Annually\n▫️ United States of America | Fort Worth\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, python, sql, excel\nTags: #purple #operations #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Manager Data Engineering 1 year(s) Junior",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/bnsf-railway-manager-data-engineering-750808",
-   "title": "Manager Data Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "be part of a team that values safety, inclusion, and excellence we are one of the largest u.s. railroads transporting the nation’s freight across 28 western states and 3 canadian provinces. as a member of our team, you will play a role in supporting the movement of essential products and materials that help feed, clothe, supply, and power communities throughout america and the world. we are committed to a culture where all employees are included, belong, and have equal opportunity to achieve their full potential. come make a difference with us! learn more about bnsf and our benefits job location: fort worth other potential locations: fort worth, tx anticipated start date: 03/01/2027 number of positions: 1 salary range: $110,430 - $124,000 apply early as this job may be removed or filled prior to the closing date, which is approximately seven (7) days after the posting date. key responsibilities: • use power bi data-analytics software to import, clean, analyze, and display complex data sets and data modeling in excel to find correlations, discrepancies, and trends that influence railroad-track maintenance and planning processes. • use python, sql, and ms azure data-analysis programming languages to analyze and manage railroad engineering data quality. • apply data analytics and railroad safety, track-inspection, and other operating requirements to assess new technologies for track-inspection and maintenance processes and interface with the technology division to align potential implementation with current and future business needs. • perform in-depth analysis of track-geometry data and maintenance history to identify and understand correlations. • support technology development such as track health optical recognition and onboard defect identification and notification system. • develop presentations and reports on railroad-track data and innovative technologies for engineering leadership. qualifications: • bachelor’s degree in data science, civil engineering, or related field. • 1 year of experience in the railroad industry analyzing railroad engineering data using data-analytics programming languages such as python, sql, or ms azure. • experience with data modeling in excel. • experience with importing, cleaning, analyzing, and displaying complex data sets using data-analytics software. • experience with analyzing track-geometry data. • experience with railroad safety, track-inspection, and other operating requirements. • 25% domestic travel to railroad-track locations. at bnsf, you will have access to a comprehensive and competitive benefits package including: an industry-leading 401(k) and renowned railroad retirement program. a range of robust health care options for you and your dependents (including domestic partners), including medical, dental, vision, telemedicine, mental health, cancer support, and high-quality care network options. health care spending accounts (hsa) with employer contributions, as well as life and disability insurance, "
-  }
- },
- "1002129026036_540070": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540070,
-  "date": "2026-12-17T16:02:04+00:00",
-  "link": "https://t.me/revacancy_global/540070",
-  "text": "🟪 Founding Engineer, Data | 2 year(s) | Middle | IC\n▫️ Clera | Agriculture technology\n▫️ 170k - 200k USD Annually\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, postgresql, bigquery, dbt\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Founding Engineer, Data 2 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/clera-founding-engineer-data-750819",
-   "title": "Founding Engineer, Data",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about the role own the data infrastructure behind an ai-powered operating system for farm operations. you will build the connectors, frameworks, and data models that bring information from disconnected farm systems into a unified platform. what you'll do build a connector framework that makes integrating additional customers and systems fast and repeatable. develop reliable ai-assisted workflows that use vendor documentation to draft production-ready connectors. create ways to access data from systems without apis, including collectors that run on farm servers. design and maintain a canonical farm data model, with ai-proposed mappings for human confirmation. own data quality and evaluation tools to detect when pipelines or integrations break. build tools for agents to query data and prepare machine learning training sets, and sometimes connect farm systems on-site. what we're looking for 2 to 4 years of engineering experience building and operating production pipelines or integrations with messy data sources. strong python and sql skills, with experience using postgresql, a data warehouse such as bigquery, and tools such as dbt. experience designing schemas that other people and systems depend on, and fixing production pipelines or integrations when they fail. daily experience building with ai and understanding its limitations, plus experience with data quality and evaluation frameworks. experience with airbyte, fivetran, or similar connector frameworks is a plus, as is document extraction or ocr. relevant domain experience may include erp, iot, agriculture, logistics, or food supply chain data. compensation & benefits base salary is $170,000 to $200,000 annually, plus 1% equity vesting over four years with a one-year cliff. visa sponsorship is not available; candidates must already have authorization to work in the united states. location on-site in san francisco, california, five days a week, with approximately one week per quarter visiting farms in washington, oregon, and california."
-  }
- },
- "1002129026036_540136": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540136,
-  "date": "2026-12-17T16:09:42+00:00",
-  "link": "https://t.me/revacancy_global/540136",
-  "text": "🟪 Senior AI Data Engineer | 5 year(s) | Senior | IC\n▫️ iSoftStone | IT services and consulting\n▫️ 55 - 58 USD Hourly\n▫️ United States of America | Menlo Park\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, airflow, cursor\nTags: #purple #it #mlengineer\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior AI Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/isoftstone-senior-ai-data-engineer-750894",
-   "title": "Senior AI Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "description isoftstone, inc. is seeking a senior ai data engineer to join our team in menlo park, ca! *this role requires the employee to be onsite 5 days per week.* **applicants must be authorized to work for any employer in the u.s. we are unable to sponsor or take over sponsorship of an employment visa at this time.** the senior ai data engineer will build and operate evaluation systems that help researchers and engineers compare genai models, identify regressions, and understand model behavior. the role owns the engineering workflow from versioned evaluation datasets and model-output generation through automated scoring, human review, and reproducible results. this role sits at the intersection of data engineering and ml systems. it requires hands-on software engineering and distributed inference experience to run evaluations reliably at scale, manage asynchronous execution and compute capacity, and make evaluation results traceable. training-data curation is not the primary focus. our team develops genai evaluation systems, including evaluations for image generation across visual quality, prompt adherence, identity preservation, naturalness, and visual text generation. the engineer will work with researchers to implement evaluation rubrics and validate automated signals against human judgments. responsibilities: -design and maintain end-to-end genai evaluation pipelines and reusable evaluation -harnesses that generate model outputs, run metric implementations and model-based judges, and collect human ratings. -support repeatable comparisons across model versions, prompts, and configurations. -own distributed inference orchestration for candidate models and evaluation models, including batching, asynchronous jobs, rate limits, capacity allocation, retries, and checkpointing. -track throughput, latency, cost, and failures; distinguish failed or incomplete runs from valid evaluation scores. -build versioned evaluation datasets and result stores with representative samples, targeted test cases, and quality checks. -record dataset, model, prompt, judge, and metric versions so results can be reproduced and traced to individual examples. -implement automated scoring and human-evaluation workflows, including rubric-based llm and vision-model judges. -calibrate judges against human-labeled reference sets, measure agreement and systematic errors, and monitor changes in scoring behavior. -build reports and dashboards for model comparisons, pairwise preferences, and performance by evaluation slice. include uncertainty estimates and example-level drill-downs, and work with researchers to define regression thresholds. -contribute shared apis, reusable evaluation operators, and automated tests that make it easier to add models, datasets, and metrics. integrate evaluation runs into model-development and release workflows, and maintain monitoring and operational documentation. -work onsite in mpk, working closely with engineers and researchers. qualification"
-  }
- },
- "1002129026036_540157": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540157,
-  "date": "2026-12-17T16:12:30+00:00",
-  "link": "https://t.me/revacancy_global/540157",
-  "text": "🟨 Data Analyst – Business Intelligence & Reporting | 2 year(s) | Middle | IC\n▫️ Spektrum | Aerospace and defence\n▫️ Belgium | Brussels\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: mssql, power_bi, grafana\nTags: #yellow #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst – Business Intelligence & Reporting 2 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/spektrum-data-analyst-business-intelligence-reporting-750918",
-   "title": "Data Analyst – Business Intelligence & Reporting",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: data analyst – business intelligence & reporting location: brussels, belgium spektrum supports apex purchasers (nato, un, eu, and national government and defence) and their tier 1 supplier ecosystem with a wide range of specialist services. we provide our clients with professional services, specialised aerospace and defence sales, delivery, and operational subject matter expertise. we are looking for personnel to join our team and support key client projects. who we are supporting the nato communication and information agency (ncia) is responsible for providing secure and effective communications and information technology (it) services to nato's member countries and its partners. the agency was established in 2012 and is headquartered in brussels, belgium. the ncia provides a wide range of services, including: cyber security: the ncia provides advanced cybersecurity solutions to protect nato's communication networks and information systems against cyber threats. command and control systems: the ncia develops and maintains the systems used by nato's military commanders to plan and execute operations. satellite communications: the ncia provides satellite communications services to enable secure and reliable communications between nato forces. electronic warfare: the ncia provides electronic warfare services to support nato's mission to detect, deny, and defeat threats to its communication networks. information management: the ncia manages nato's information technology infrastructure, including its databases, applications, and servers. overall, the ncia plays a critical role in ensuring the security and effectiveness of nato's communication and information technology capabilities. the program assistance and advisory service (aas) the nato communications and information agency (nci agency) is nato’s principal c3 capability deliverer and cis service provider. it provides, maintains and defends the nato enterprise-wide information technology infrastructure to enable allies to consult together under article iv, and, when required, stand together in the face of attack under article v. to provide these critical services, in the modern evolving dynamic environment the nci agency needs to build and maintain high performance-engaged workforce. the nci agency workforce strategically consists of three major categorise's: nato international civilians (nic)'s, military (mil), and interim workforce consultants (iwc)'s. the iwcs are a critical part of the overall nci agency workforce and make up approximately 15 percent of the total workforce. role id – c005761 role duties and responsibilities data management develop and implement plans, policies and practices to control, protect and optimize data assets. establish master data management processes, assess data integrity across sources, advise on data transformation and maintain information-handling procedures. ensure information availability, integrity and searchability through appropriate data structures,"
-  }
- },
- "1002129026036_540169": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540169,
-  "date": "2026-12-17T16:14:02+00:00",
-  "link": "https://t.me/revacancy_global/540169",
-  "text": "🟩 Junior GTM Data Analyst | Junior | IC\n▫️ WatchGuard Technologies, Inc.\n▫️ Ireland | Cork\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #green #marketing #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Junior GTM Data Analyst Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/watchguard-technologies-inc-junior-gtm-data-analyst-750928",
-   "title": "Junior GTM Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about the role we're building a smarter, more accountable go-to-market engine—and data is at the center of it. as our junior gtm data analyst, you'll play a hands-on support role within our revenue marketing team, helping maintain the dashboards, reports, and data tables that gtm and marketing teams rely on every day. this role reports directly to our gtm program senior data analyst. you won't be designing systems from scratch—you'll be the person who keeps them running accurately, flags anomalies, and helps the team trust the numbers. it's a great entry point for someone who loves data, wants to understand how go-to-market teams operate, and is ready to build real skills in a fast-moving, global environment."
-  }
- },
- "1002129026036_540224": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540224,
-  "date": "2026-12-17T16:37:20+00:00",
-  "link": "https://t.me/revacancy_global/540224",
-  "text": "🟥 Senior Manager, Data Engineering | 10 year(s) | Senior | Lead\n▫️ Snowflake | Data cloud software\n▫️ United States of America | Menlo Park\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, spark, dbt, airflow\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Manager, Data Engineering 10 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/snowflake-senior-manager-data-engineering-751001",
-   "title": "Senior Manager, Data Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "at snowflake, we are powering the era of the agentic enterprise. to usher in this new era, we seek ai-native thinkers across every function who are energized by the opportunity to reinvent how they work. you don’t just use tools; you possess an innate curiosity, treating ai as a high-trust collaborator that is core to how you solve problems and accelerate your impact. we look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. at snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done. we are looking for a senior manager, data engineering to join our product data science team. in this role, you will lead and empower a team of high-performing data engineers who design, build, and maintain our petabyte-scale data infrastructure, data pipelines, semantic layers, and governance frameworks. you will partner closely with product management, software engineering, product data science, and executive leadership to translate complex business requirements into robust data models, scalable pipeline architectures, cost-optimized data operations, and ai-augmented data workflows. in this role you will: lead & build team capacity: lead, mentor, and grow a team of senior and staff data engineers. build technical bench strength, establish succession plans, delegate key architectural decisions, and foster a collaborative engineering culture focused on ownership and continuous growth. architect data platforms & pipelines: oversee the design, development, and operation of scalable, low-latency etl/elt pipelines, dimensional data models, data marts, and medallion architecture across batch and near real-time environments. drive ai & automation integration: champion the integration of ai-assisted tools (e.g., cursor, llm-based agents) and automated workflows across the data engineering lifecycle to accelerate modeling, schema generation, pipeline debugging, and anomaly triage. partner cross-functionally: partner with product managers, data scientists, and software engineers to establish telemetry specs, logging standards, semantic definitions, and instrumentation plans for new product features. optimize cost, quality & governance: establish data quality frameworks, sla monitoring, and dependency tracking. drive cost optimization and performance tuning across snowflake compute, storage, and orchestration layers. qualifications: 10+ years of overall data engineering and data platform experience, including hands-on experience building petabyte-scale data pipelines, enterprise data warehouses, and dimensional data models. 5+ years of direct people management experience leading teams of data engineers or analytics engineers in high-growth tech environments. deep technical expertise in sql, python, spark, dbt, and modern data orchestration platforms (e.g., apache a"
-  }
- },
  "w_a1d2a718bec9": {
   "source": "web",
   "title": "Addepto is hiring a Full-Stack Data Analyst in Remote - Worldwide. Apply:",
@@ -16783,52 +16612,6 @@
   "pipeline_line": "- [ ] https://bsky.app/profile/tryremote.bsky.social/post/3n4uujyuxlh22 | @tryremote.bsky.social | Addepto is hiring a Full-Stack Data Analyst in Remote - Worldwide. Apply: | Bluesky |  | posted: 2026-12-17",
   "status": "new",
   "fav": false
- },
- "1002129026036_540233": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540233,
-  "date": "2026-12-17T16:38:51+00:00",
-  "link": "https://t.me/revacancy_global/540233",
-  "text": "🟥 Data Engineer - Tieto Tech Consulting (m/f/d)\n▫️ Tieto | Information Technology\n▫️ 2200 - 3500 EUR Monthly\n▫️ Latvia | Riga\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, dax, microsoft_fabric, snowflake, sql\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer - Tieto Tech Consulting (m/f/d)",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/tieto-data-engineer-tieto-tech-consulting-m-f-d-751015",
-   "title": "Data Engineer - Tieto Tech Consulting (m/f/d)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are extending our data solutions team and inviting to our team those who want to become experts in data area. we are searching for highly motivated specialist for work with enterprise level systems for international projects in all software development process phases: requirement analysis, solution design, implementation and business support. work will include full cycle of bi systems development and could involve microsoft products as well as snowflake or other databases and data processing tools. previous experience with bi solutions would be considered as advantage. your contribution and background strong analytical skills and creative problem-solving abilities. experience in business intelligence development using microsoft technologies, such as azure analysis services (or sql server analysis services), tabular models, dax, power bi desktop, microsoft fabric, or other bi solutions. experience working with databases. knowledge of sql will be considered an advantage. good english and latvian language skills. educational background in it, finance, or a related field. we offer opportunities to work on challenging international projects and gain valuable experience in a leading it company. interesting projects with local and international customers. collaboration with experienced and knowledgeable colleagues. a dynamic and engaging work environment. opportunities for professional and personal development. competitive monthly salary of eur 2,200–3,500 gross , depending on your experience and competencies, along with an attractive benefits package, including health insurance, sports-related benefits, and more. * monthly salary offer will be defined upon candidate’s professional competence accordance with job demands. the salary is only a part of remuneration package provided by tieto for a new employee. at tieto, we believe in the power of diversity, equity, and inclusion. we encourage applicants of all backgrounds, genders (m/f/d), and walks of life to join our team, as we believe that this fosters an inspiring workplace and fuels innovation. our commitment to openness, trust, and diversity is at the heart of our mission to create digital futures that benefit businesses, societies, and humanity. diversity, equity and inclusion | sustainability | tieto"
-  }
- },
- "1002129026036_540263": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540263,
-  "date": "2026-12-17T16:47:26+00:00",
-  "link": "https://t.me/revacancy_global/540263",
-  "text": "🟨 Data Engineering Developer | 4 year(s) | Middle | IC\n▫️ CityOfNewYork | Government\n▫️ United States of America | Queens\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineering Developer 4 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cityofnewyork-data-engineering-developer-751048",
-   "title": "Data Engineering Developer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "the new york city department of correction (doc) is an integral part of the city’s evolving criminal justice system, participating in reform initiatives and strategies aimed to move the city towards a smaller jail system without compromising public safety. the doc is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers, and people in our custody. importantly, safe jails enable doc to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. the doc operates facilities and court commands across the five boroughs with more than 7,500 diverse professionals and knowledgeable experts. the it division (itd) is seeking a data engineering developer to design, build and maintain the data pipelines, databases and integrations that help doc become a modern digital agency. the ideal candidate combines strong technical skills with a disciplined approach to data quality and security, and can turn fragmented legacy data into trusted, accessible information. you will work with architects, developers, product owners and business users to make sure every solution fit doc's operational needs and strategic vision. responsibilities include but are not limited to: -design, build and maintain data pipelines and integrations that move data reliably between doc's operational systems, enterprise applications and analytics platforms. -lead data migration, conversion and consolidation work for doc's legacy system modernization, making sure data is accurate and complete and that systems keep running during the transition. -design scalable database structures and data platforms that bring operational data together and support future growth, application development and enterprise analytics. -develop data services and interfaces that supply doc's web and mobile applications and share data securely with internal and external partners. -turn business needs into reports, dashboards and data products that give doc leadership and staff timely, actionable information. -set and enforce data standards for security, access control, auditing, data quality and documentation, and work with architects, developers and business users to apply them across projects. note: the following types of experience are not acceptable: superficial use of preprogrammed software without complex programming, design, implementation or management of the product; use of word processing packages; use of a handheld calculator; primarily the entering or updating of data in a system; the operation of data processing hardware or consoles. it automation and monitoring e - 95712 1. a baccalaureate degree in computer science, engineering or a related field from an accredited college and four years of satisfactory full-time experience related to it automation engineering, monitoring engineering, management of infrastructure; or 2. eight years of satisfactory full-time experience related to it automation engineering, monit"
-  }
  },
  "w_d10864cadce3": {
   "source": "web",
@@ -16851,29 +16634,6 @@
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117802752637039159 | @Remotely@mastodon.social | ⚡ Remote Associate Quality Analyst – Generative AI Data Quality at Welo Global. ✅ Apply here: https:// jobicy.com/jobs/169593-associa… | mastodon.world |  | posted: 2026-12-17",
   "status": "new",
   "fav": false
- },
- "1002129026036_540322": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540322,
-  "date": "2026-12-17T17:45:11+00:00",
-  "link": "https://t.me/revacancy_global/540322",
-  "text": "🟪 Data Engineer (N4) | 4 year(s) | Senior | IC\n▫️ Legato | Cybersecurity\n▫️ 210k - 230k USD Annually\n▫️ United States of America | Annapolis Junction, Linthicum Heights\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, aws, pyspark\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer (N4) 4 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/legato-data-engineer-n4-751117",
-   "title": "Data Engineer (N4)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "security clearance required: ts/sci w/ full scope polygraph salary range: $210,000–$230,000, depending on education and experience. we are seeking: a data engineer to support the development, maintenance, and deployment of analytics solutions for an enterprise-level cybersecurity application. the ideal candidate will have a strong background in analytics development, python programming, data ingestion, data processing, and automation. this individual will support the modernization of system security evaluation and authorization processes through automation, continuous monitoring, streamlined approvals, and data-driven insights. the data engineer will collaborate with an agile development team to develop and deploy new functionality while ensuring data accuracy, integrity, and reliable delivery to end users. position responsibilities: develop, maintain, and operate data analytics solutions using python, aws lambda, apache pig, and pyspark. support the development and deployment of new functionality for enterprise-level cybersecurity applications. review data ingestion tickets and collaborate with developers on code reviews and merge requests. support data ingestion, processing, transformation, validation, and delivery activities. monitor daily data operations and troubleshoot data processing and delivery issues. validate incoming data to ensure accuracy, completeness, and integrity. identify and resolve data quality issues to ensure reliable data delivery to end users. support the development and enhancement of automated cybersecurity capabilities. contribute to the modernization of system security evaluation and authorization processes. collaborate with developers and technical teams within an agile/scrum development environment. our minimum requirements for this role: strong background in analytics development. strong python programming and software development experience. experience developing, maintaining, and supporting data analytics solutions. experience supporting data ingestion, processing, validation, and delivery. experience monitoring data operations and troubleshooting data quality and integrity issues. ability to collaborate with developers on code reviews, merge requests, and the deployment of new functionality. strong analytical, technical troubleshooting, and problem-solving skills. candidates must meet one of the following education and experience requirements: high school diploma or ged and twelve (12) years of relevant experience. associate's degree and ten (10) years of relevant experience. bachelor's degree and eight (8) years of relevant experience. master's degree and six (6) years of relevant experience. doctorate degree and four (4) years of relevant experience. all experience and education must be in a technical field directly related to the position. all diplomas, ged certificates, and degrees must be from accredited institutions. desired qualifications: familiarity with apache pig and pyspark. experience developing aws"
-  }
  },
  "w_daba2a87b03b": {
   "source": "web",
@@ -16913,58 +16673,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_540458": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540458,
-  "date": "2026-12-17T18:56:51+00:00",
-  "link": "https://t.me/revacancy_global/540458",
-  "text": "🟪 Director, Analytics Engineering | 7 year(s) | Senior | Lead\n▫️ Sourcebooks | Publishing\n▫️ 140k - 160k USD Annually\n▫️ United States of America | New York, Naperville\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, power_bi, sap, git\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Director, Analytics Engineering 7 year(s) Senior Lead",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/sourcebooks-director-analytics-engineering-751269",
-   "title": "Director, Analytics Engineering",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "books change lives. data helps us get them to readers. which titles should we reprint, and how many? where should the next marketing dollar go? is that ebook priced right ?at sourcebooks, those answers are only as good as the data behind them. as director, analytics engineering, you'll own both ends of our data: how it's collected and how it's reported. you'll make sure raw sales, product, and market data arrives reliably. you'll work with our fabric data engineering team to shape it into well-modeled tables, and you'll turn those tables into trusted metrics and dashboards that people use. if you're a programmer at heart who loves clean data models, treats analytics code like software, and enjoys developing people, this role is for you. our dashboards run in power bi today, but power bi experience is welcome, not required. the location for this position can be hybrid or remote in new york or naperville, illinois or remote based in any of the following states: arizona, connecticut, illinois, louisiana, maryland, massachusetts, michigan, minnesota, montana, new jersey, new york, ohio, oregon, pennsylvania, tennessee, texas, virginia, washington d.c., and wisconsin. this is an exempt, salaried position with a range of $140,000 - $160,000. we determine starting pay based on a thorough evaluation of job-related factors, including geographic location, market conditions, relevant experience, training, and education. this process ensures a fair and competitive salary that aligns with both the company and the candidate's qualifications. what you'll do: lead and develop two analysts who collect our raw data from retailer portals, vendor and market reports, apis, and web sources, and help them grow their engineering skills. own data collection, and make it automated, scheduled, and monitored, with clean handoffs to our fabric data engineering team. design gold-layer tables and sql views with the fabric team, so the data matches how the business asks questions. own the reporting layer: semantic models, metric definitions, dashboards, access, and the standards that hold them together. bring order to more than 100 power bi reports by combining overlapping dashboards, retiring unused ones, and moving reports onto shared models. write production sql and python, review your team's code, and bring software engineering practices like git, testing, ci/cd, and reporting-as-code to analytics. make sure reporting ties back to sap and other source systems, and use ai and scripting to cut down on manual work. what you bring: a bachelor's degree in computer science, analytics, statistics, economics, or a related quantitative field. 7+ years of experience in analytics engineering, data engineering, business intelligence, or data-focused software development, including 2+ years leading people. advanced sql, including complex transformations, dimensional (star-schema) modeling, performance tuning, and data quality checks. strong python skills for data collection, pipelines, "
-  },
-  "archived": true
- },
- "1002129026036_540568": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 540568,
-  "date": "2026-12-17T19:39:14+00:00",
-  "link": "https://t.me/revacancy_global/540568",
-  "text": "🟪 Senior DevSecOps Engineer – Data Platform | Senior | IC\n▫️ Dalio Family Office | Family Office / Investment Management\n▫️ 140k - 210k USD Annually\n▫️ United States of America | Westport\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, microsoft_fabric, terraform, github, python, sql, restapi\nTags: #purple #it #devops\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior DevSecOps Engineer – Data Platform Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/dalio-family-office-senior-devsecops-engineer-data-platform-751392",
-   "title": "Senior DevSecOps Engineer – Data Platform",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: senior devsecops engineer – data platform location: westport, ct senior devsecops engineer – data platform dalio family office overview: the dalio family office (dfo) supports barbara and ray dalio and their family in their ventures, investments, and philanthropic efforts under dalio philanthropies, which includes oceanx, dalio education, endless network, and the beijing dalio foundation. the core of the dfo’s culture is built around meaningful work and meaningful relationships and the family’s commitment to giving back. the office is headquartered in westport, ct with regional offices in new york city, singapore, and abu dhabi. position summary: the senior devsecops engineer – data platform will play a key role in building, securing, and optimizing dalio family office’s microsoft fabric data platform. this hands-on role focuses on developing and managing ci/cd pipelines, infrastructure as code, system integrations, and automation solutions. working collaboratively across it, data governance, and cybersecurity, this individual will help strengthen data infrastructure, streamline workflows, and support emerging ai initiatives to improve operational efficiency and data-driven decision-making. day-to-day responsibilities would include a combination of the following: develop, maintain, and optimize ci/cd pipelines using github, azure, and microsoft fabric to ensure secure, reliable deployments. build and manage infrastructure as code using terraform or bicep, including environment configurations, security controls, and deployment automation. design and maintain system integrations using rest apis, python, and sql to support data movement and automated workflows. manage microsoft fabric deployments, including lakehouses, warehouses, semantic models, and workspace integrations. collaborate with it, cybersecurity, and data governance teams to troubleshoot platform issues, improve security, and support automation and emerging ai initiatives. the ideal candidate will possess the following knowledge, skills, attributes, and values: technical expertise : strong proficiency in azure devsecops, ci/cd pipelines, infrastructure as code, and microsoft fabric. programming & integration : advanced skills in python, sql, rest apis, and system integration to support automation and data workflows. security mindset: commitment to secure development practices, data integrity, access controls, and risk mitigation. problem-solving & adaptability: ability to troubleshoot complex technical challenges, improve processes, and adapt to evolving technologies. collaboration & accountability: strong communication skills, ownership mentality, and willingness to share knowledge across it, cybersecurity, and data governance teams. illustrative benefits: 100% company paid medical premiums 14 company paid holidays friday summer hours monthly community happy hours hybrid work environment free catered food services for in-office days generous pto offering casual dress code 150% "
-  }
- },
  "w_958ad7bb6378": {
   "source": "web",
   "title": "Data Engineer",
@@ -16978,7 +16686,12 @@
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31646792 | ElevenLabs | Data Engineer | Удалённо · весь мир |  | posted: 2026-12-17",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 50 дн."
+  },
+  "archived": true
  },
  "w_b1fab8b97425": {
   "source": "web",
@@ -16992,7 +16705,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502312547 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 50 дн."
+  },
+  "archived": true
  },
  "w_4355f5829bed": {
   "source": "web",
@@ -17117,6 +16835,51 @@
   "date": "2026-12-15T00:00:00+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hk.linkedin.com/jobs/view/data-platform-product-analytics-engineer-at-animoca-brands-4502718794 | Animoca Brands | Data Platform & Product Analytics Engineer | Удалённо · Hong Kong SAR |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_540625": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 540625,
+  "date": "2026-12-17T20:26:30+00:00",
+  "link": "https://t.me/revacancy_global/540625",
+  "text": "⬜️ Mission Data Engineer (Palantir/Maven Smart System) (Various Locations)\n▫️ Agile Defense | Defense and national security technology services\n▫️ United States of America | Colorado Springs, Stuttgart, Falls Church, Arlington, Fort Meade, Tampa, Doral, O'Fallon, Omaha, Honolulu\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Mission Data Engineer (Palantir/Maven Smart System) (Various Locations)",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/agile-defense-mission-data-engineer-palantir-maven-smart-system-various-locations-751461",
+   "title": "Mission Data Engineer (Palantir/Maven Smart System) (Various Locations)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about us - agile defense is now maximus. as of november 2026, agile defense brings its expertise in cybersecurity, digital engineering, and mission-focused innovation to maximus, expanding what we can deliver for defense and national security customers. our teams support critical missions around the globe, developing specialized technology solutions, turning data into operational advantage, and strengthening cybersecurity to protect sensitive assets. now, as part of maximus, we’re combining specialized technology expertise with greater scale and broader capabilities to move innovation faster into mission-ready solutions. job title: mission data engineer (palantir/maven smart system) location: on-site, various locations (see below) peterson space force base, co stuttgart, germany: patch barracks, kelley barracks falls church, va arlington, va pentagon ft. meade, md tampa, fl: macdill afb doral (miami), fl: southcom hq o'fallon (st. louis), il: scott afb omaha, ne: offutt afb colorado springs, co: peterson sfb honolulu, hi: camp h.m. smith clearance level: this position requires candidates to be u.s. citizens and to possess, at minimum, an active secret security clearance. roles under this requisition may require higher-level clearances, including ts/sci, which candidates must be able to obtain and maintain based on project assignment."
+  }
+ },
+ "w_611ce10f6116": {
+  "source": "web",
+  "title": "⚡ Remote Data Engineer at Elevenlabs. ✅ Apply here: https:// jobicy.com/jobs/169638-data-en gineer-8",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117803501940618851",
+  "date": "2026-12-17T20:19:46+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117803501940618851 | @Remotely@mastodon.social | ⚡ Remote Data Engineer at Elevenlabs. ✅ Apply here: https:// jobicy.com/jobs/169638-data-en gineer-8 | mastodon.world |  | posted: 2026-12-17",
   "status": "new",
   "fav": false
  }
