@@ -496,7 +496,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_f0cc4b56b0ab": {
@@ -5307,25 +5307,6 @@
   "status": "new",
   "fav": false
  },
- "w_e1dfecaab4ae": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Лоция",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139630279",
-  "date": "2026-11-18T18:36:33.251000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139630279 | Лоция | Аналитик данных | Москва |  | posted: 2026-11-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_c9c240b79539": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -5831,7 +5812,11 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169987 | ТЕХНОНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "reposted",
+   "why": "уже снималась и выкладывалась снова (1 раз)"
+  }
  },
  "w_bf8f33cb0493": {
   "source": "web",
@@ -16557,44 +16542,6 @@
   "source": "tg",
   "title": "Senior Data Engineer"
  },
- "w_9efa9030a215": {
-  "source": "web",
-  "title": "Data Quality Engineer в платформу данных",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx",
-  "date": "2026-12-18T13:56:12.724566+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 63 дн."
-  },
-  "archived": true
- },
- "w_06f8197b80ba": {
-  "source": "web",
-  "title": "Старший инженер данных",
-  "company": "Альфа-Банк",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1452234/starshij-inzhener-dannyx",
-  "date": "2026-12-18T13:56:12.724869+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1452234/starshij-inzhener-dannyx | Альфа-Банк | Старший инженер данных | Удалённо |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 52 дн."
-  },
-  "archived": true
- },
  "1001011903786_76593": {
   "chat": "Хабр Карьера",
   "chat_id": -1001011903786,
@@ -16624,44 +16571,6 @@
   "status": "new",
   "fav": false
  },
- "w_b1fab8b97425": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Haystack",
-  "location": "Удалённо · New York, NY",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502312547",
-  "date": "2026-12-17T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502312547 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 51 дн."
-  },
-  "archived": true
- },
- "w_5401dad76232": {
-  "source": "web",
-  "title": "Senior Healthcare Data Analyst",
-  "company": "Sentara Health",
-  "location": "Удалённо · Virginia Beach, VA",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/senior-healthcare-data-analyst-at-sentara-health-4500189283",
-  "date": "2026-12-11T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-healthcare-data-analyst-at-sentara-health-4500189283 | Sentara Health | Senior Healthcare Data Analyst | Удалённо · Virginia Beach, VA |  | posted: 2026-12-11",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
  "w_7eaecf15384e": {
   "source": "web",
   "title": "Analytics Engineer",
@@ -16689,52 +16598,6 @@
   "pipeline_line": "- [ ] https://at.linkedin.com/jobs/view/data-engineer-analytics-engineer-w-m-d-at-helvetia-insurance-austria-4468673969 | Helvetia Insurance Austria | Data Engineer / Analytics Engineer (w/m/d). | Удалённо · Vienna, Vienna, Austria |  | posted: 2026-12-13",
   "status": "new",
   "fav": false
- },
- "1002129026036_542185": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542185,
-  "date": "2026-12-18T14:55:34+00:00",
-  "link": "https://t.me/revacancy_global/542185",
-  "text": "🟩 Student Data Engineer Consultant | Junior | IC\n▫️ Devoteam | Digital consultancy\n▫️ Denmark | Copenhagen\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Student Data Engineer Consultant Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/devoteam-student-data-engineer-consultant-753265",
-   "title": "Student Data Engineer Consultant",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "are you currently taking your master’s education, and would you like to turn data into useful knowledge? and would you like to work directly with clients while keeping up to date with new technologies? then read on and apply to join our dynamic young team of 50 data experts who help companies gain new insights using a wide palette of modern tools. contract: part-time location: central copenhagen, near vesterport station work assignments this is mainly a hands-on coding role focused on turning complex data challenges into production-ready solutions, but you will also have some client contact. specifically, you will: build robust data pipelines and models that streamline the ingestion, transformation, and delivery of data. implement and develop modern data platforms through devops & ci/cd practices. collaborate with our clients’ engineers, analysts, & business users to solve business issues and ensure lasting value. you will be guided by & learn from our many senior data engineers. about you you are a master’s student within a relevant field and hold a relevant bachelor’s degree. ideally, you have around 1 year left on your studies. furthermore, you: know python and sql. have an analytical approach to problem-solving, with a strong interest in how to drive business improvement using data. have good communication skills and the curiosity to engage with clients on projects. are based near copenhagen and fluent in english. a plus if you have: experience with databricks, snowflake, fabric, dbt, pyspark, apis, azure, gcp or aws. tried coding agents such as claude code, cursor or codex. if you don't have these yet, no worries – we will teach you! if you're excited about this role but you don’t tick all the boxes, we still highly encourage you to apply. why devoteam data driven? you will join a fantastic team of talented, curious data experts in a collaborative and dynamic workplace. beyond working with great colleagues on impactful projects, we offer comprehensive benefits to support your growth: continuous growth & community: we invest in your talent and dedicate time for learning to ensure you have up-to-date certifications in our technologies. work-life-school balance: we offer the flexibility of taking unlimited self-paid time off when you want it, for example during exam periods. social events: we offer a variety of social events throughout the year. recently we have done pottery, laser tag, disc golf, book club, curling, board game night, foosball tournament, ice hockey, among many other things. claude code & other ai tools: we help our clients put ai to real use – and we use it heavily ourselves. you get full access to claude code and the other ai tools we use every day. short distance to decisions: we're a team of 50 with a flat structure, so good ideas are implemented quickly. our impact below are a few examples of our work: migrated novo's global supply chain analytics solution from alteryx-based workflows to a governed, cloud-native architectu"
-  }
- },
- "1002129026036_542186": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542186,
-  "date": "2026-12-18T14:55:34+00:00",
-  "link": "https://t.me/revacancy_global/542186",
-  "text": "🟥 Experienced Data Engineer Consultant | Senior | IC\n▫️ Devoteam | Digital consultancy (IT consulting)\n▫️ Denmark | Copenhagen\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, snowflake, databricks, dbt, azure, aws, gcp\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Experienced Data Engineer Consultant Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/devoteam-experienced-data-engineer-consultant-753266",
-   "title": "Experienced Data Engineer Consultant",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "are you an experienced data engineer ready for your next challenge? would you like to lead technical architecture, mentor junior talent, and work directly with clients while staying at the forefront of modern data technologies? then read on and apply to join our dynamic young team of 50 data experts who help companies gain new insights using a wide palette of modern tools. contract: full-time location: central copenhagen, near vesterport station work assignments as an experienced data engineer, you will operate at the intersection of deep technical expertise and business advisory. you will be responsible for: technical design & development: designing and developing modern data solutions, ensuring our team implements the highest standards of data engineering. advisory & collaboration: acting as a trusted partner for our clients’ decision makers, ensuring good collaboration with their engineers, analysts, & business users. mentorship & growth: elevating our team of less experienced engineers through mentoring and fostering a culture of continuous technical improvement. you will collaborate with our experienced data engineers, while quickly taking a mentoring role for our many less experienced consultants. what you bring to the team ideally, you have: solid experience working as a data engineer. proficiency in python and sql. previous experience with some of these technologies: snowflake, databricks, fabric, dbt, azure, aws, or gcp. an analytical approach to problem-solving, with a strong interest in how to drive business improvement using data. clear communication skills and the curiosity to engage with clients on projects. a relevant degree. a base near copenhagen and fluency in english. a plus if you have: experience with databricks, snowflake, fabric or dbt. experience building with coding agents such as claude code, cursor or codex. if you're excited about this role but you don’t tick all the boxes, we still encourage you to apply. why devoteam data driven? you will join a fantastic team of talented, curious data experts in a collaborative and dynamic workplace. beyond working with nice colleagues on impactful projects, we offer comprehensive benefits to support your growth: continuous growth & community: we invest in your talent and dedicate time for learning to ensure you have up-to-date certifications in our technologies. work-life balance: we prioritize your personal time. in addition to your six weeks of paid vacation, we offer the flexibility of taking unlimited unpaid time off. social events: we offer a variety of social events throughout the year. recently we have done lasertag, pottery, disc golf, book club, curling, board game night, foosball tournament, ice hockey, among many other things. claude code & other ai tools: we help our clients put ai to real use – and we use it heavily ourselves. you get full access to claude code and the other ai tools we use every day. short distance to decisions: we're a team of 50 with a flat structur"
-  }
  },
  "1002129026036_542187": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17008,5 +16871,164 @@
    "countries": [],
    "text": "do you have a strong senior data engineer background, passion for problem-solving, and want to join one of the largest tech companies in the nordics? then this is the role for you! we are looking for a senior data engineer (azure synapse/pyspark /ms sql) to join tieto tech consulting and work within an agile team delivering enterprise-scale data solutions for a leading global professional services organization. this role is ideal for an experienced data engineer who enjoys working with large-scale data processing, solving complex technical challenges, and building scalable data solutions using microsoft azure technologies. the candidate should combine strong hands-on engineering skills with analytical thinking, ownership, and the ability to work effectively in a collaborative, fast-paced environment. when joining tieto tech consulting as a senior data engineer (azure synapse/pyspark /ms sql) you will design, develop, and maintain scalable data pipelines and data processing solutions implement complex data transformations and integration processes using pyspark and sql work with azure synapse analytics, azure sql database, and azure data lake storage optimize data processing workloads, spark jobs, and sql queries to improve performance and resource utilization ensure data quality, consistency, reliability, and maintainability collaborate with architects, developers, business analysts, and other stakeholders participate in technical design discussions, code reviews, and agile ceremonies contribute to the continuous improvement of data engineering practices and solution quality who we are looking for strong hands-on experience with apache spark and pyspark experience designing, developing, and maintaining data pipelines using azure synapse analytics advanced knowledge of microsoft sql server / azure sql database and t-sql strong python programming skills experience with delta lake and delta tables experience with azure data lake storage (adls gen2) solid understanding of data engineering concepts, including etl/elt processes, data transformations, and data integration experience working with large datasets and distributed data processing knowledge of data lakehouse architectures and data warehousing concepts experience with parquet and other columnar data formats experience optimizing spark jobs and sql queries experience working within agile/scrum delivery teams strong problem-solving and analytical skills preferred skills familiarity with azure devops, git, and ci/cd pipelines familiarity with other azure cloud services and modern data platforms will be an advantage experience with .net / c# development we offer we offer you professional growth, meaningful projects, open culture, and an outstanding work-life balance! we offer you an opportunity to create the future of a growing, fast-developing, and important sector. we believe that our organizational culture is an important part of enabling you to be successful. we provide a flexible hybrid work "
   }
+ },
+ "1002129026036_542446": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542446,
+  "date": "2026-12-18T15:58:56+00:00",
+  "link": "https://t.me/revacancy_global/542446",
+  "text": "🟥 Senior Demand and MFP Forecast Data Analyst | Senior | IC\n▫️ ARC'TERYX | Outdoor apparel\n▫️ Canada | North Vancouver\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #supply_chain #mlengineer\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Demand and MFP Forecast Data Analyst Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/arc-teryx-senior-demand-and-mfp-forecast-data-analyst-753549",
+   "title": "Senior Demand and MFP Forecast Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "department : merchandise, demand, and inventory planning capability area: global demand planning location: north vancouver your opportunity at arc’teryx: as a senior demand and mfp forecast data analyst, you sit at the intersection of demand planning and merchandise financial planning (mfp), building and maintaining the statistical models that feed both functions with accurate, reliable forecast inputs. you bring deep technical expertise in machine learning and statistical forecasting, and you apply it to real planning problems: cold start logic for new product introductions, promotion lift modeling, and the data pipelines that keep inputs clean across planning horizons. this is a role where analytical rigor and business partnership carry equal weight; you'll work closely with planning stakeholders across both functions to make sure the models you build reflect how the business actually operates. if you're energized by building scalable forecasting infrastructure that serves multiple planning streams, and translating complex analytics into decisions planners can act on, this role offers meaningful ownership and visible impact across the planning organization. this role is based out of our north vancouver office and is open to hybrid remote work. candidates must be eligible to work in canada. meet your future team: the global demand planning team leads the development of a unified view of customer demand across regions, channels, and time horizons. by integrating financial, market, and product inputs, the team enables aligned"
+  }
+ },
+ "1002129026036_542448": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542448,
+  "date": "2026-12-18T16:03:27+00:00",
+  "link": "https://t.me/revacancy_global/542448",
+  "text": "🟥 Senior Data Engineer (Consulting) | Senior | Lead\n▫️ Edge Health | Consulting\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #forward_deployed_engineer\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (Consulting) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/edge-health-senior-data-engineer-consulting-753552",
+   "title": "Senior Data Engineer (Consulting)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we are hiring a data engineer to lead client delivery and help build the next generation of engineers at edge. this is a client-facing role that is deliberately a mix of engineering and consulting. you'll spend most of your time working directly with public and private healthcare organisations, leading project teams drawn from every grade and coaching junior engineers face to face, while staying hands-on: building pipelines, making architecture calls and keeping builds to good practice. you'll work closely with economists, data scientists and consultants, so the engineering always connects to the question the client is trying to answer. if the phrase \"forward-deployed engineer\" describes how you like to work, this job is for you. you will still build pipelines and write code yourself, so you need to be a capable engineer. what makes someone excel here is the ability to operate with clients and to develop people. if you would rather spend your time purely building, this role is unlikely to suit you. what it's like to work at edge our projects often start with a problem rather than a spec, from building data infrastructure that safely brings together sensitive patient data, to creating tools clients can run themselves. we're small enough for you to shape how we work, whether that's coaching junior colleagues, contributing to bids or helping set how we engineer as a team. we train gaps in your stack rather than screen them out. edge is rated 4.9/5 on glassdoor, with 100% of reviewers saying they would recommend us."
+  }
+ },
+ "1001454051708_1026": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1026,
+  "date": "2026-12-18T16:09:11+00:00",
+  "link": "https://t.me/dataeng_jobs/1026",
+  "text": "Data Engineer (Data Warehouse)\nTieto\n📍 Hybrid · Vienna, Austria · Linz, Austria · +1 locations\n💰 From €3,954 / month\n🧰 SQL Server · Git · Azure Data Factory · Microsoft Fabric\nThe role designs, develops, and maintains Microsoft-based data warehouse solutions and ETL/ELT processes. It includes SQL and T-SQL development, data modeling, performance optimization, and collaboration with customers. The position is full-time and hybrid, based in Vienna, Linz, or Graz, Austria.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer (Data Warehouse)"
+ },
+ "1001454051708_1027": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1027,
+  "date": "2026-12-18T16:09:28+00:00",
+  "link": "https://t.me/dataeng_jobs/1027",
+  "text": "Senior Data Engineer\nForterro\n📍 Bengaluru, India\n🧰 Databricks · Spark · Delta Lake · Unity Catalog\nThis role is a hands-on Senior Data Engineer position designing, developing, and maintaining a Databricks-based enterprise data platform. It includes building scalable data pipelines, implementing Medallion architecture, data quality and governance, CI/CD, orchestration, monitoring, and technical leadership. The work supports business intelligence, analytics, and operational decision-making.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer"
+ },
+ "1001454051708_1028": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1028,
+  "date": "2026-12-18T16:09:45+00:00",
+  "link": "https://t.me/dataeng_jobs/1028",
+  "text": "Principal Data Engineer\nBaringa\n📍 Remote (United Kingdom) · United Kingdom\n🧰 Microsoft Fabric\nBaringa is hiring a Principal Data Engineer to design and build its enterprise data platform on Microsoft Fabric. The role focuses on ingestion, transformation, data modelling, migration of legacy solutions, and establishing engineering standards. It is primarily hands-on and includes technical direction for the wider data engineering team.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Principal Data Engineer"
+ },
+ "1002129026036_542462": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542462,
+  "date": "2026-12-18T16:10:30+00:00",
+  "link": "https://t.me/revacancy_global/542462",
+  "text": "⬜️ Data Analyst | IC\n▫️ Rotork1 | Flow control and instrumentation\n▫️ United Kingdom | Manchester\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, power_platform, power_automate, msvisio, office365\nTags: #grey #operations #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/rotork1-data-analyst-753569",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "reporting to the group quality systems manager, you will responsible for extracting, analysing and reporting performance data to support our objective to improve operational performance across the business. having good management data to support decisions is critical to delivering our improvement targets. the role will primarily support group quality in understanding actual performance and identifying target improvement areas. key responsibilities include: apply tools and techniques for data analysis and data visualisation (including the use of business information tools like microsoft power platform - bi, automate, apps, and visio). identify, collect and migrate data to and from a range of systems. manage, clean, abstract and aggregate data alongside a range of analytical studies on that data. manipulate and link different data sets. summarise and present data and conclusions in the most appropriate format for users. create and maintain monthly reports using power platform and other reporting tools. a degree, or equivalent, in the areas of business, statistics or computer science is advantageous. experienced in sql databases, power platform tools (bi, automate, apps, virtual agents) with exceptional it skills using microsoft office tools. rotork is the market-leading global flow control and instrumentation company, helping our customers manage the flow or liquids, gases and powders across many industries worldwide. our purpose is keeping the world flowing for future generations. for over sixty years, the world has relied on us to create the things that keep everything moving. from oil and gas to water and shipping, pharmaceuticals and food- these are the flows on which our modern world depends. today we're respected and admired for our people, performance and products. our success flows from our commitment to engineering excellence, and that's what we will always pursue, safely and sustainably. rotork is going through an exciting period of change and growth, building on our existing market leadership. it's a great time to join us and make an impact in shaping the future of our business."
+  }
+ },
+ "1001454051708_1029": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1029,
+  "date": "2026-12-18T16:12:08+00:00",
+  "link": "https://t.me/dataeng_jobs/1029",
+  "text": "Senior Technical Lead - Data Engineer\nSutherland\n📍 Hyderabad, TS, India\n🧰 Azure Data Factory · Microsoft Fabric · Databricks · Synapse\nSutherland is hiring a Senior Technical Lead Data Engineer in Hyderabad to build and operate production-grade data pipelines on Azure and Microsoft Fabric. The role develops batch, incremental, CDC, and streaming ingestion pipelines, implements Silver and Gold layer transformations, and integrates metadata, lineage, data quality, and DataOps practices.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Technical Lead - Data Engineer"
+ },
+ "w_ca21be3727c9": {
+  "source": "web",
+  "title": "⚡ Remote Principal Data Analyst at Tendo. ✅ Apply here: https:// jobicy.com/jobs/169750-princip al-data-analyst",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117808238409712846",
+  "date": "2026-12-18T16:24:19+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117808238409712846 | @Remotely@mastodon.social | ⚡ Remote Principal Data Analyst at Tendo. ✅ Apply here: https:// jobicy.com/jobs/169750-princip al-data-analyst | mastodon.world |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_03b91f84857e": {
+  "source": "web",
+  "title": "ML Engineer / Data Scientist (Data Quality)",
+  "company": "USETECH",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality",
+  "date": "2026-12-18T16:57:41.114408+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality | USETECH | ML Engineer / Data Scientist (Data Quality) | Удалённо |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
  }
 }
