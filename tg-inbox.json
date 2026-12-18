@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_82d342147843": {
@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -3807,7 +3807,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139614851 | БУРГЕР КИНГ РОССИЯ | Аналитик качества данных (Data Governance) | Москва |  | posted: 2026-11-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_a76d38868eff": {
   "source": "web",
@@ -3895,7 +3900,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139615099 | GO-TO-SPORT.RU | Инженер данных (Data Engineer) | Москва |  | posted: 2026-11-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_ac236d2a18bf": {
   "source": "web",
@@ -5585,27 +5595,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139617863 | Безумно | Аналитик данных | Томск | 80 000–120 000 ₽ | posted: 2026-11-18",
   "status": "new",
   "fav": false
- },
- "w_6dbe6a88f8d6": {
-  "source": "web",
-  "title": "Аналитик данных (Wildberries)",
-  "company": "ГЛОБАЛ ТРЕЙД СОЛЮШНС",
-  "location": "Нижний Новгород",
-  "comp": "от 100 000 ₽",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139611541",
-  "date": "2026-11-18T12:35:02.223000+03:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139611541 | ГЛОБАЛ ТРЕЙД СОЛЮШНС | Аналитик данных (Wildberries) | Нижний Новгород | от 100 000 ₽ | posted: 2026-11-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_c9c240b79539": {
   "source": "web",
@@ -16727,208 +16716,6 @@
   "source": "tg",
   "title": "Грейд: Middle+"
  },
- "1002129026036_541506": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 541506,
-  "date": "2026-12-18T09:27:32+00:00",
-  "link": "https://t.me/revacancy_global/541506",
-  "text": "⬜️ Analytics Engineer | IC\n▫️ easyJet | Aviation\n▫️ United Kingdom | Luton\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, dbt, git, airflow, databricks, bigquery, snowflake\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/easyjet-analytics-engineer-752490",
-   "title": "Analytics Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "analytics engineer luton | full-time | hybrid 20% bonus • 7% pension • staff travel benefits we support hybrid working, and you’ll spend 60% of your time each month in the office. you turn complex data into something people can trust, understand and act on. if you enjoy building reliable data foundations that help analysts and data scientists solve real business problems, this is your opportunity to make an impact. the opportunity as an analytics engineer at easyjet, you’ll make data ready for better decisions. you’ll build and improve analytical pipelines and reusable datasets that support reporting, data science, machine learning and ai. working within a product team, you’ll connect technical data work with what colleagues across the business need, helping them find and use accurate information. “we’re looking for someone who enjoys getting under the skin of data. you’ll bring strong technical skills, but just as importantly, curiosity and the ability to explain why your work matters to the people using it.” senior technology manager the team & culture you’ll collaborate with bi analysts, data scientists, business data stewards and colleagues across different business areas. it’s a role where sharing knowledge, questioning assumptions and explaining technical ideas clearly really matters. what you’ll be doing build and optimise data transformation pipelines, turning information from different systems into consistent, analysis-ready datasets. model data in our lakehouse environment, including the silver and gold layers, so teams can use it confidently in dashboards, reporting and advanced analytics. put quality at the heart of your work through testing, validation, monitoring and troubleshooting. keep pipelines efficient, secure and aligned with data policies. document how data moves and changes, make datasets easier to discover, and work with analysts and data scientists to shape solutions that meet business needs. what we’re looking for you’ll have strong sql and python skills, with experience developing and improving etl/elt pipelines and using dbt for transformation and modelling. you understand data modelling, including star and snowflake schemas, and have worked with data warehouses or lakehouse platforms. experience with cloud tools such as aws, gcp, databricks, redshift, bigquery or snowflake will be valuable. you’re comfortable with git, integrating data from different sources and investigating performance or data-quality issues. workflow automation tools such as apache airflow are useful too. you communicate clearly with technical and non-technical colleagues. familiarity with tableau or thoughtspot is helpful, but your ability to build trustworthy data and work collaboratively matters most. what you’ll get > competitive base salary + up to 20% bonus > 7% employer pension contribution > private medical insurance > 25 days holiday + bank holidays > annual credit towards an easyjet holiday > excellent staff travel benefits > flexible ben"
-  }
- },
- "1002129026036_541536": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 541536,
-  "date": "2026-12-18T09:31:24+00:00",
-  "link": "https://t.me/revacancy_global/541536",
-  "text": "🟩 Aftersales Cost Data Analyst | 1 year(s) | Junior | IC\n▫️ CX 1 | Automotive\n▫️ Hungary | Szentendre\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: excel\nTags: #green #finance #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Aftersales Cost Data Analyst 1 year(s) Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cx-1-aftersales-cost-data-analyst-752520",
-   "title": "Aftersales Cost Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "ford business solutions is looking for a an aftersales cost data analyst to join our finance team in szentendre and play a vital role in our organization's financial operation. are you a talented and driven individual with a passion for numbers and a keen eye for detail? if you enjoy working with data, collaborating with diverse teams, and making a measurable impact, this is the perfect opportunity for you! what will be your roles and responsibilities in the team? identify the root cause for unpriced parts for which ford customer service division (fcsd) may have already a customer order. assign the corrective action based on above analysis to the responsible department. actively follow-up on open assignments, especially on high-priority issues. upload identified cost to our costing system. housekeeping for issues which can be closed as the part is finally priced or the request is outdated. are we looking for you? yes, if…. you have a university/college degree and 1+ years’ work experience you are not afraid of working in english with multinational colleagues from all around europe you pay strong attention to detail and an unwavering commitment to data accuracy and integrity you have exceptional analytical and problem-solving skills, enabling you to identify and address cost related issues effectively. you show proficiency in spreadsheet software and data analysis tools, such as excel you are self-motivated and able to work effectively without excessive management intervention what you’ll love about us: being part of a fully supportive, collaborative, and dynamic team hybrid working model with 4 days on-site continuous challenges & great opportunities contributing to your professional development and next career step at one of the largest automaker company in the world shuttle bus service between local train station and the office cafeteria – benefits package as you will join a car sales company you can use your discount for used car purchase and you can have the chance to try even the most recent models during test driving days please note that we currently run background checks as part of our recruitment process pending a successful interview. location: szentendre getting curious about this opportunity? we would love to tell you more. stay connected with us and apply. #li-fordhungary #li-lk1"
-  }
- },
- "1002129026036_541537": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 541537,
-  "date": "2026-12-18T09:31:24+00:00",
-  "link": "https://t.me/revacancy_global/541537",
-  "text": "🟥 Data Engineer | 5 year(s) | Senior | IC\n▫️ CX 1 | Automotive\n▫️ Hungary | Budapest\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: bigquery, airflow, dbt, python, terraform, vertex_ai, gcp\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cx-1-data-engineer-752522",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "interested in a data engineer opportunity at ford where you can work with a modern gcp stack and play a meaningful role in shaping the data platform? join our budapest team and help build ai and analytics solutions across europe using bigquery, airflow, dbt and python. if this sounds like the right opportunity for you, we’d love to hear from you! the data engineer shapes the data architecture of the eu co2 and eu sales data products built by a cross-functional product driven organization (pdo) team in budapest. ford of europe uses them to plan its vehicle build mix to maximise profit while complying with eu and local co2 emissions regulations, and to make commercial decisions on european sales. you will design the team's gcp data platform, set the engineering standards it builds on, and mentor the engineers who work on it. • design the data architecture of the team's gcp platform and set it up: project and dataset structure, environments, access management (iam) and deployment patterns. • define and maintain the team’s apache airflow/cloud composer orchestration patterns, including dag design, scheduling, dependencies, retries, monitoring, failure recovery, and backfills. • partner with product owners, data scientists and front-end software engineer to turn business and product needs into data products with stable interfaces. • design curated bigquery data models and reusable data products, with clear definitions, granularity and lineage, that support reporting, forecasting and optimisation. • design how data feeds machine-learning workflows and, where needed, set up the ml infrastructure on gcp with the data scientists: vertex ai pipelines for training and scoring, feature tables, model deployment, versioning and monitoring. • define and own the team's data-engineering standards: modelling conventions, data quality and observability, testing, code review, and ci/cd and terraform workflows. • run proofs of concept, compare competing tools and approaches, and recommend the best solution. • make sure the platform performs, scales and stays cost-efficient. • mentor data engineers through design reviews, code reviews and pairing. • coordinate with external vendors on shared data sources, integration dependencies and reusable components. professional background: • bachelor's or master's degree in computer science, engineering or a related quantitative discipline, or equivalent practical experience. • 5+ years of experience in data engineering, including designing and owning production data platforms or data warehouses. • 2+ years of hands-on experience on google cloud platform, including bigquery, cloud storage, cloud composer/apache airflow, and pub/sub, or equivalent experience on aws or azure. • advanced sql and strong python for data engineering. • strong data-modelling and data-architecture skills (dimensional and analytics-ready models, etl/elt patterns). • experience with infrastructure-as-code (terraform preferred), ci/cd and software engineer"
-  }
- },
- "1002129026036_541589": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 541589,
-  "date": "2026-12-18T09:44:39+00:00",
-  "link": "https://t.me/revacancy_global/541589",
-  "text": "⬜️ Data Engineer - Mortgage Data & Integrations\n▫️ Invictus Verus | Mortgage lending\n▫️ United States of America | Bloomington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer - Mortgage Data & Integrations",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/invictus-verus-data-engineer-mortgage-data-integrations-752578",
-   "title": "Data Engineer - Mortgage Data & Integrations",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "verus mortgage capital is seeking a data engineer who enjoys solving data challenges, connecting systems, and helping teams make better use of their data. in this role, you’ll partner with business and technology teams to deliver reliable data for reporting, analytics, and business decisions. as a data engineer, you’ll build and maintain the data pipelines, integrations, and datasets that support our mortgage lending operations. you’ll bring together data from loan origination systems, third-party platforms, and internal applications. success in this role requires strong data engineering skills, clear communication, and the ability to translate business needs into practical technical solutions. mortgage industry or mortgage data experience is preferred. you’ll work with internal and external partners and contribute both independently and collaboratively on a small, entrepreneurial team. this hybrid role requires working in our bloomington, minnesota, office two days per week."
-  }
- },
- "1002129026036_541594": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 541594,
-  "date": "2026-12-18T09:46:40+00:00",
-  "link": "https://t.me/revacancy_global/541594",
-  "text": "⬜️ BI Consultant / BI Developer | IC\n▫️ Intetics | IT services and consulting\n▫️ Europe | Strasbourg\n\nRemote 📡\nRequired languages: 🇬🇧 🇫🇷\n\nSkills: power_bi, tableau, sql, nosql\nTags: #grey #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "BI Consultant / BI Developer IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/intetics-bi-consultant-bi-developer-752588",
-   "title": "BI Consultant / BI Developer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium"
-   ],
-   "countries": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium",
-    "Bulgaria",
-    "Switzerland",
-    "Cyprus",
-    "Czech Republic",
-    "Germany",
-    "Denmark",
-    "Estonia",
-    "Spain",
-    "Finland",
-    "Faroe Islands",
-    "France",
-    "United Kingdom",
-    "Georgia",
-    "Guernsey",
-    "Gibraltar",
-    "Greece",
-    "Croatia",
-    "Hungary",
-    "Ireland",
-    "Isle of Man",
-    "Iceland",
-    "Italy",
-    "Jersey",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Latvia",
-    "Monaco",
-    "Montenegro",
-    "North Macedonia",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Sweden",
-    "Slovenia",
-    "Svalbard and Jan Mayen",
-    "Slovakia",
-    "San Marino",
-    "Ukraine",
-    "Holy See"
-   ],
-   "text": "intetics is seeking a bi consultant / bi developer for potential assignments with an international organisation. you will gather business requirements, create dashboards and provide recommendations based on data analysis. you will diagnose data issues, document solutions and support reliable bi delivery. this is an opportunity to join a pool of specialists for individual assignments under a long-term framework. start dates and workloads are subject to assignment confirmation and are not guaranteed. depending on the assignment, work may be remote or at the office in strasbourg, france; candidates open to both formats are particularly welcome, while remote-only availability may also be considered subject to confirmation of the permitted work locations. typical working time is 38 hours 45 minutes per week. on-site assignments require presence 09:00–12:00 and 14:30–16:30 local time. short assignments and backup availability are valuable. requirements experience gathering business requirements, developing dashboards and analytical recommendations; power bi and/or tableau (experience with both is valuable; strong expertise in one is welcome for initial consideration), sql and nosql, troubleshooting data issues, documentation, ci/cd fundamentals and cloud/on-premises data security. etl, python or r, forecasting and microsoft or tableau certifications are advantages. very good english or french (both are an advantage). ability to start within two months of an assignment being confirmed. for on-site assignments, ability to travel to and work legally in france is important. please indicate your availability and whether you are open to short assignments or backup coverage."
-  },
-  "archived": true
- },
- "1002129026036_541596": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 541596,
-  "date": "2026-12-18T09:46:41+00:00",
-  "link": "https://t.me/revacancy_global/541596",
-  "text": "🟥 Analytics Engineer / BI Developer (English and French) | 3 year(s) | Senior | IC\n▫️ Intetics | IT services\n▫️ France | Paris\n\nRemote 📡\nRequired languages: 🇬🇧 🇫🇷\n\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer / BI Developer (English and French) 3 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/intetics-analytics-engineer-bi-developer-english-and-french-752587",
-   "title": "Analytics Engineer / BI Developer (English and French)",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "France"
-   ],
-   "countries": [
-    "France"
-   ],
-   "text": "intetics is looking for a analytics engineer / bi developer to support potential data & ai assignments for an international organisation. develop analytics models and intuitive bi products that make data accessible to users. this is a specialist pool for assignments under a four-year framework agreement; start date and workload are not guaranteed. assignments may involve remote work, on-site work in paris, and travel to regional offices. typical working hours are monday to friday, 09:00–17:00 paris time. eligible remote work locations are subject to confirmation. for short assignments of up to 10 working days, availability confirmation is expected within 3 working days and start within 5 working days of the order; for 11–60 working days, start within 10 working days; for longer assignments, within 15 working days. requirements confirmed level: at least 3 years of relevant experience; senior level: at least 7 years of relevant experience. both levels are considered. working proficiency in both english and french is required for client communication and documentation. analytical models, kpis, interactive dashboards, self-service bi, visualisation and publication of open data. experience with open data, open-source solutions and public-facing analytical products is particularly valued. please provide an english-language cv with relevant project examples. availability for short assignments and willingness to travel to paris are valuable. cooperation arrangements are subject to confirmation."
-  },
-  "archived": true
- },
  "1002129026036_541601": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17032,5 +16819,495 @@
    "countries": [],
    "text": "introduction axtria is a global provider of cloud software and data analytics to the life sciences industry. we help life sciences companies transform the product commercialization journey to drive sales growth and improve healthcare outcomes for patients. we are acutely aware that our work impacts millions of patients and lead passionately to improve their lives. since our founding in 2010, technology innovation has been our winning differentiation, and we continue to leapfrog competition with platforms that deploy artificial intelligence and machine learning. our cloud-based platforms - axtria datamax™, axtria insightsiq™, axtria salesiq™, and axtria marketingiq™ - enable customers to efficiently manage data, leverage data science to deliver insights for sales and marketing planning, and manage end-to-end commercial operations. with customers in over 75 countries, axtria is one of the biggest global commercial solutions providers in the life sciences industry. we continue to win industry recognition for growth and are featured in some of the most aspirational lists - inc 5000, deloitte fast 500, njbiz fast 50, smartceo future 50, red herring 100, and several other growth and technology awards. axtria is looking for exceptional talent to join our rapidly growing global team. people are our biggest perk! our transparent and collaborative culture offers a chance to work with some of the brightest minds in the industry. axtria institute, our in-house university, offers the best training in the industry and an opportunity to learn in a structured environment. a customized career progression plan ensures every associate is setup for success and able to do meaningful work in a fun environment. we want our legacy to be the leaders we produce for the industry. will you be next? role overview we are looking for a director / senior director – ai & data platform architecture to lead the design and implementation of ai-powered solutions across commercial, healthcare, and life sciences platforms. this role combines generative ai, agentic ai, data engineering, cloud architecture, and analytics to build scalable, intelligent systems that automate workflows and accelerate business insights. the ai architect will define ai architecture standards, design rag and agentic solutions, establish ai engineering best practices, and partner with business and technology teams to deliver enterprise-grade ai platforms. key responsibilities ai & agentic architecture design ai solutions using llms, agentic ai, rag, knowledge graphs, and semantic models. architect multi-agent workflows, intelligent assistants, conversational analytics, and ai-driven decision support systems. define ai governance, observability, evaluation, and security standards. genai & ai engineering build ai applications using claude, openai, gemini, bedrock, databricks ai, or azure ai services . implement rag, agent orchestration, vector search, prompt engineering, and ai evaluation frameworks. develop reu"
   }
+ },
+ "1002129026036_541639": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541639,
+  "date": "2026-12-18T10:28:37+00:00",
+  "link": "https://t.me/revacancy_global/541639",
+  "text": "⬜️ Scientific Data Engineer | IC\n▫️ Subsense | Neurotechnology / Brain-Computer Interface\n▫️ United States of America | Mountain View\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #research_and_development #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Scientific Data Engineer IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/subsense-scientific-data-engineer-752652",
+   "title": "Scientific Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about subsense subsense is a deep-tech company developing the world’s first non-surgical, bidirectional brain-computer interface powered by plasmonic and magnetoelectric nanoparticles. our mission is to unlock direct communication between the human brain and ai - starting with medical applications such as stroke recovery and moving toward cognitive enhancement for healthy users. headquartered in palo alto, subsense brings together leading scientists and engineers to redefine the future of human–machine interaction. the opportunity you will design and own the data infrastructure behind our experimental research. our scientists run experiments across many platforms, biological systems, and recording modalities, producing complex datasets with heterogeneous metadata. you will make that data well-structured, reliable, discoverable, and ready for analysis, working closely with experimental scientists, research software engineers, data scientists, and machine learning researchers. you will have real ownership over how experimental data is managed across the company as our research programs scale. this suits someone who enjoys turning ambiguous scientific requirements into practical, lasting systems."
+  }
+ },
+ "1002129026036_541649": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541649,
+  "date": "2026-12-18T10:30:39+00:00",
+  "link": "https://t.me/revacancy_global/541649",
+  "text": "🟥 Senior Data Engineer | Senior | IC\n▫️ Triumph | Consumer technology\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, bigquery, dbt, airflow\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/triumph-senior-data-engineer-752665",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "the role as our first dedicated data engineering hire, you'll own the full data stack: ingestion, transformation, warehouse architecture, pipeline reliability, and the systems that connect model outputs back to production. you'll work at the intersection of a quantitative strategy team and a fast-moving engineering org, building the foundation that both depend on. what you'll do architect and own the data warehouse. design and optimize our bigquery environment for performance, cost, and reliability as data volumes scale with user growth. build and maintain transformation layers. own our dbt project end-to-end, including models, testing, documentation, and ci/cd, turning raw event streams into clean, trusted datasets. pipeline orchestration. build and manage robust data pipelines with proper orchestration, monitoring, alerting, and failure recovery. nothing should break silently. real-time data systems. design and implement streaming infrastructure for use cases where batch processing falls short: live game economics, real-time risk signals, and in session player behavior. reverse etl and production integration. close the loop between model outputs and the product by getting scores, segments, and predictions back into production systems where they drive real decisions. data quality and reliability. build the testing, validation, and monitoring frameworks that let a small team trust the data at scale. partner with ds and engineering. you'll sit between two teams that move fast and need different things from the data layer. translate between them and make both more productive. qualifications strong software engineering fundamentals. you write clean, maintainable, well-tested code. deep experience with sql and python in production data contexts. hands-on experience with data warehousing (bigquery, snowflake, redshift, or similar) and transformation frameworks (dbt strongly preferred). experience building and operating data pipelines with orchestration tooling (airflow, dagster, prefect, or similar). understanding of data modeling patterns (dimensional modeling, slowly changing dimensions, incremental materialization). ability to work independently and make sound architectural decisions. you'll have a lot of autonomy and you need to use it well. preferred experience with streaming/real-time data systems (kafka, pub/sub, flink, or similar). familiarity with analytics engineering and the modern data stack (fivetran, statsig, or similar tools). exposure to quantitative or financial data environments where correctness and latency matter. experience being an early or first data engineering hire. you've built from zero before and know what to prioritize. why this role you'd be building and owning the entire data engineering function at a hypergrowth consumer startup where data runs through every layer of the business. every product decision, every dollar of revenue, and every player interaction flows through the stack you'll build. you'll set the architectu"
+  }
+ },
+ "1002129026036_541655": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541655,
+  "date": "2026-12-18T10:30:44+00:00",
+  "link": "https://t.me/revacancy_global/541655",
+  "text": "🟩 Data Engineer | Junior | IC\n▫️ Triumph | Consumer technology\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer Junior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/triumph-data-engineer-752666",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "the role the right candidate is passionate about building and has the ability and agency to drive projects to completion. you should be excited by the prospect of working on complex engineering problems in the data domain, learning how large-scale data systems work, and continuously looking for more responsibility to take on. being a data engineer at triumph is both demanding and rewarding. you'll work closely with our engineering and data science teams, helping build and improve the systems that power our products. your scope will cover (but not be limited to): responsibilities migrating existing data consumers to triumph's new data warehouse. working on data warehouse architecture and the systems that support it. partnering with data science to help bring data-driven solutions into production. building and improving software systems to support triumph's growing data needs. working across teams to take complex technical problems from idea to production. above all, we hire people for their slope, who are willing to match the pace and energy of the growth curve of the company. we're looking for someone curious, proactive, and excited to take ownership of challenging problems. qualifications 0–3 years of experience in software engineering, data engineering, or a related technical field. exceptional new graduates will also be considered. strong programming fundamentals and understanding of computer science principles. familiarity with systems design and an interest in building scalable systems. data engineering experience is a plus, but not required. we will also consider software engineers with data-adjacent experience or a strong interest in working in the data domain. background in computer science, mathematics, statistics, or data science is a plus. strong collaboration skills and the ability to work across teams. a strong personal slope and desire to grow one's career. why triumph? high growth. build a high-scale consumer platform that touches gaming, finance, and social. high agency. small, high-impact engineering team that is growing rapidly with significant opportunity for growth. high energy. passionate team who are proud of our work and velocity (16x year over year growth). competitive salary and benefits. $400/mo lunch credit, healthcare, vision, dental, 401k, etc. our team gathers 5 days a week at triumph's headquarters in san francisco."
+  }
+ },
+ "1002129026036_541661": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541661,
+  "date": "2026-12-18T10:37:16+00:00",
+  "link": "https://t.me/revacancy_global/541661",
+  "text": "🟥 Senior Data Engineer, Communications Intelligence & Insights | Senior | IC\n▫️ Burson | Marketing and communications\n▫️ Poland | Warszawa\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, azure_devops, github, terraform, power_bi\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer, Communications Intelligence & Insights Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/burson-senior-data-engineer-communications-intelligence-insights-752676",
+   "title": "Senior Data Engineer, Communications Intelligence & Insights",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: senior data engineer, communications intelligence & insights location: warszawa, masovian voivodeship, poland who we are: burson, part of wpp, is the global communications leader built to create value for clients through reputation. with highly specialized teams, industry-leading technologies and breakthrough creative, we help brands and businesses redefine reputation as a competitive advantage so they can lead today and into the future. when you work at burson, you are part of a global community of lifelong learners who thrive at the edge of innovation. wpp (lse/nyse: wpp) is the trusted growth partner for the world’s leading brands. we unite cutting-edge media intelligence and data solutions, world-class creativity, next-generation production, transformative enterprise solutions and expert strategic counsel in a single company – powered by exceptional talent and our agentic marketing platform, wpp open, to help our clients navigate change, capture opportunity and deliver transformational growth. for more information, visit wpp.com for more information visit bursonglobal.com and follow us on linkedin and instagram . kim jesteśmy: burson (daw. hill & knowlton) to globalny lider w dziedzinie komunikacji. dzięki kreatywności wysoce wyspecjalizowanych zespołów oraz wiodącym w branży technologiom oferujemy naszym klientom nowatorskie podejście do zmiany sposobu budowania i ochrony reputacji. wspieramy ich także we wdrażaniu innowacyjnych rozwiązań oraz procesie wychodzenia na pozycje liderów. burson jest agencją działającą w ramach wpp (nyse: wpp), grupy zajmującej się kreatywną transformacją. więcej informacji można znaleźć na stronie www.bursonglobal.com/locations/poland oraz w naszych mediach społecznościowych: linkedin , instagram . more about the role are you interested in leading the engineering of the systems that underpin how modern communications is measured, analysed and scaled, while helping communications teams adopt ai in practical, responsible ways? burson’s emea intelligence & insights hub is a centralised production and engineering capability delivering scalable monitoring, measurement, reporting and intelligence systems across the region. we combine data engineering, analytics and ai-enabled workflows to turn fragmented sources into reliable, usable intelligence for client and market teams. as senior data engineer, you will be the hub’s senior hands-on technical lead for incoming engineering requests. you will work with hub leadership, product owners, analysts and market teams to clarify needs, challenge assumptions, agree technical specifications and delivery plans, and guide implementation. you will own the technical quality and maintainability of engineering solutions, while remaining directly involved in complex builds and troubleshooting. you will also coach the junior data engineer and act as a visible technical advocate for ai-enabled transformation across communications workflows: identifying valuable use cases, transl"
+  }
+ },
+ "1002129026036_541666": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541666,
+  "date": "2026-12-18T10:37:47+00:00",
+  "link": "https://t.me/revacancy_global/541666",
+  "text": "🟥 AI Analytics Engineer (f/m/div.) | 5 year(s) | Senior | IC\n▫️ BoschGroup | Engineering and technology\n▫️ Portugal | Lisboa\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, databricks, power_bi, tableau\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "AI Analytics Engineer (f/m/div.) 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/boschgroup-ai-analytics-engineer-f-m-div-752683",
+   "title": "AI Analytics Engineer (f/m/div.)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "your contribution to something big: as a data engineer , you will build scalable data solutions that digitalize procurement processes and enable ai-driven initiatives. working in an international team, you will turn business needs into reliable, high-quality data products. build and operate scalable data solutions: develop, maintain and continuously improve automated etl pipelines, data products and data models that support digital procurement and ai use cases. turn business needs into data solutions: translate customer and stakeholder requirements into robust data transformations and models that enable reporting, analytics and informed decision-making. ensure data quality and reliability: establish and continuously improve data integrity, security and quality by working closely with data producers and consumers. enable data-driven decisions: support ad-hoc analyses and develop solutions that can be documented, scaled and reused across the organization. drive reliable data operations: apply devops principles to ensure the stability, monitoring and continuous improvement of automated data pipelines, including data testing, ci/cd and kpi tracking. collaborate internationally: work closely with project management, customers, it teams and other stakeholders, balancing business needs with technical and organizational frameworks. bring a service-oriented mindset: act as a trusted partner for data consumers and stakeholders, focusing on practical solutions and measurable business value. explore the future of ai: stay informed about the latest developments in generative ai, including agentic ai, and identify opportunities to apply these technologies to real-world business challenges. what distinguishes you: education : master's degree in computer science or a related field, or equivalent professional experience. experience 5+ years of professional experience in data engineering, data modeling, etl processes and data warehouses/lakehouses. experience designing and operating automated data pipelines and scalable data solutions. practical experience working with data and analytics platforms such as databricks, power bi or tableau. know-how: strong proficiency in sql; experience with python is an advantage. solid understanding of data modeling, etl/elt processes, data warehouses and lakehouses. proven knowledge of devops principles, including data testing, ci/cd, monitoring, kpi definition and tracking. understanding of agile software development practices. knowledge of current developments in generative ai and agentic ai, with an interest in applying them to real-world business challenges. ability to design technical concepts and communicate them clearly to both technical and non-technical audiences. working style and methods: analytical, structured and solution-oriented. strong stakeholder and project management skills. collaborative and service-oriented mindset. personality: curious, adaptable and eager to turn new technologies into practical solutions. l"
+  }
+ },
+ "1002129026036_541670": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541670,
+  "date": "2026-12-18T10:38:18+00:00",
+  "link": "https://t.me/revacancy_global/541670",
+  "text": "🟨 Data Engineer | 3 year(s) | Middle | IC\n▫️ BoschGroup | Manufacturing\n▫️ Serbia | Šimanovci\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, postgresql, mssql, docker, git, power_bi\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/boschgroup-data-engineer-752686",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "design and maintain data pipelines from mes, sap, plc/machine, quality, logistics, and other production systems integrate data using sql, apis, etl/elt, opc ua/mqtt, and other industrial interfaces build and maintain manufacturing data models, data lakes/warehouses, and semantic data structures ensure data quality, consistency, availability, and traceability across plant systems establish master data, naming, and data-governance standards together with process owners optimize databases, pipelines, and data-processing performance provide reliable datasets for power bi, ai/ml, mes applications, and digital products implement monitoring, access control, documentation, and data lifecycle management support plant-wide data architecture and data-driven company strategy vi-vii degree of professional qualification (schools with computer science, information technology, mathematics or software engineering focus are preferred) minimum 3 years of relevant work experience in data engineering, data management or related fields sql and python relational databases such as sql server/postgresql etl/elt and data-pipeline development data modeling and data warehouse/lake concepts rest apis, json manufacturing connectivity: opc ua/mqtt beneficial git, ci/cd, docker fundamentals cloud/data platforms such as microsoft azure/fabric beneficial data governance, quality and security fundamentals log/mes/sap knowledge preferred excellent command of english your work-life balance is valuable to us, so we offer you: 22 - 27 days of annual leave flexible working hours manage your time efficiently. we provide: arranged transportation to the company lunch in our canteen your health is most valuable to us, so we have you covered: paid private health insurance mental health and well-being initiatives medical support within the company complete medical examination additional benefits: annual (vacation) bonus performance bonuses internal applicants are required to inform their direct manager before applying for this position. if you believe you are the right candidate and you are able to work #likeabosch, please send your cv in english using apply button. only shortlisted candidates will be contacted. it will be a pleasure to meet you."
+  }
+ },
+ "1002129026036_541677": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541677,
+  "date": "2026-12-18T10:45:56+00:00",
+  "link": "https://t.me/revacancy_global/541677",
+  "text": "🟥 Data Analyst | 2 year(s) | Middle | IC\n▫️ RVO Health | Healthcare technology\n▫️ 70k - 95k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, tableau, looker, power_bi, bigquery, snowflake\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst 2 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/rvo-health-data-analyst-752694",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: data analyst location: remote- us healthcare is complex. we’re here to change that. rvo health is a health technology company on a mission to make health easier to navigate, more accessible, and more affordable for everyone. here, you'll help over 40 million people every month, with a team that genuinely cares about the work and each other. at a glance as a data analyst for optum perks, you won’t be a ticket-taker waiting for sanitized specs or maintaining legacy dashboards. you will be an embedded analytical partner driving end-to-end strategic problem-solving within a high-growth, fast-evolving business unit. you’ll be surrounded by a high-performing team of data practitioners and cross-functional leaders, providing an environment rich with mentorship, technical challenge, and clear runway for long-term professional growth. we believe the best analysts are entrepreneurial: you are given the strategic opportunity (the \"what\") and empowered with the autonomy to design, build, and execute the solution (the \"how\"). this role spans the entire analytical lifecycle. on one end, you will establish and maintain durable single-source-of-truth reporting suites, automate routine workflows, and engineer resilient data models (dbt/semantic layers). on the other, you’ll tackle high-leverage strategic problems—designing and implementing decision engines, evaluating on-site testing and experiments, unpacking complex customer unit economics (like ltv, retention, and churn), and optimizing commercial growth strategies. sitting directly between technical engineering and executive business leadership, you will instrument tracking upstream, leverage ai tooling to accelerate delivery, and turn complex behavioral data into actionable operational and product strategy. what you’ll do project ownership & autonomy: lead end-to-end analytical projects: autonomously conduct requirement gathering with cross-functional stakeholders, define project milestones, and translate ambiguous business problems into structured analytical roadmaps. analytics & context engineering: design, model, and maintain scalable datasets and semantic layers (e.g., via dbt, sql) to establish trusted \"single source of truth\" tables for sustained reporting and agentic workflows. ambiguity & decision-making: navigate incomplete or messy datasets with strong critical thinking, forming grounded assumptions and delivering clear, actionable recommendations to business partners. modern tooling & ai: leverage modern analytics tooling and ai coding assistants to accelerate development workflows, maintaining rigorous oversight, validation, and testing of all outputs. stakeholder partnership: interface upstream with data/software engineers to communicate tracking and infrastructure requirements, and communicate downstream with business leaders to translate findings into executive-level narratives and actionable business steps. what we’re looking for required : bachelor's degree in a quantitative field (e."
+  },
+  "archived": true
+ },
+ "w_e62702eeaba0": {
+  "source": "web",
+  "title": "Data Engineer в команду SMT",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
+  "date": "2026-12-18T10:54:13.952167+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_3db66a597bfc": {
+  "source": "web",
+  "title": "Аналитик данных, Ozon Select",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/139281759",
+  "date": "2026-12-18T10:54:14.011802+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_16876032e5c9": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "ПАО МТС-Банк",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/724201952522534984",
+  "date": "2026-12-18T10:54:14.013918+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_cc7fc1ea38b5": {
+  "source": "web",
+  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
+  "company": "ООО МТС Веб Сервисы",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/722771772289581355",
+  "date": "2026-12-18T10:54:14.017702+00:00",
+  "tags": [
+   "contract",
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_c465fab30a07": {
+  "source": "web",
+  "title": "PHP-разработчик Bitrix24",
+  "company": "ПАО МГТС",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/624857696176182816",
+  "date": "2026-12-18T10:54:14.019157+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_df77986062f9": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40550",
+  "date": "2026-12-18T10:54:14.019707+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40550 | Wildberries (RWB) | Data Engineer | Удалённо · |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_2b4fbe2daabc": {
+  "source": "web",
+  "title": "SOC Engineer ETL",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40361",
+  "date": "2026-12-18T10:54:14.019947+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_580e173d0091": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40730",
+  "date": "2026-12-18T10:54:14.020223+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_3e1d7045d6d9": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40731",
+  "date": "2026-12-18T10:54:14.020432+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_6a7cfabf3cf3": {
+  "source": "web",
+  "title": "Аналитик данных Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/32795",
+  "date": "2026-12-18T10:54:14.020652+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/32795 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_b40fe09c2f0e": {
+  "source": "web",
+  "title": "Data analyst (Внутренний контроль)",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40199",
+  "date": "2026-12-18T10:54:14.021229+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_3c2887f71bb7": {
+  "source": "web",
+  "title": "Data Analyst в Сортировочный Центр",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39905",
+  "date": "2026-12-18T10:54:14.021464+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_521a91fc41fd": {
+  "source": "web",
+  "title": "Data analyst в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36886",
+  "date": "2026-12-18T10:54:14.021961+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_63abde86c7d4": {
+  "source": "web",
+  "title": "Аналитик данных (BI)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40370",
+  "date": "2026-12-18T10:54:14.022595+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_429f21d9e425": {
+  "source": "web",
+  "title": "BI-аналитик в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36877",
+  "date": "2026-12-18T10:54:14.022834+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_d7c9f067aef5": {
+  "source": "web",
+  "title": "Аналитик данных в закупки",
+  "company": "Lamoda",
+  "location": "Москва",
+  "comp": "",
+  "site": "Lamoda",
+  "link": "https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377",
+  "date": "2026-10-26T12:53:18+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377 | Lamoda | Аналитик данных в закупки | Москва |  | posted: 2026-10-26",
+  "status": "new",
+  "fav": false
+ },
+ "w_720d72b699fb": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "МКБ",
+  "location": "Удалённо · Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35836-analitik-dwh",
+  "date": "2026-12-16T09:10:19.506304+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_80d04fbf583e": {
+  "source": "web",
+  "title": "Senior DevOps Engineer",
+  "company": "Data Driven Lab",
+  "location": "Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37560-senior-devops-engineer",
+  "date": "2026-12-14T08:57:14.124354+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37560-senior-devops-engineer | Data Driven Lab | Senior DevOps Engineer | Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_e7201517c347": {
+  "source": "web",
+  "title": "Старший инженер данных, Ozon Банк",
+  "company": "Ozon Банк",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank",
+  "date": "2026-12-09T09:10:16.622746+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank | Ozon Банк | Старший инженер данных, Ozon Банк | Удалённо · Москва |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_3e84b87cd000": {
+  "source": "web",
+  "title": "⚡ Remote Senior Data Analyst at Welo Global. ✅ Apply here: https:// jobicy.com/jobs/163044-senior- data-analyst-5",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117806857372487847",
+  "date": "2026-12-18T10:33:06+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117806857372487847 | @Remotely@mastodon.social | ⚡ Remote Senior Data Analyst at Welo Global. ✅ Apply here: https:// jobicy.com/jobs/163044-senior- data-analyst-5 | mastodon.world |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
  }
 }
