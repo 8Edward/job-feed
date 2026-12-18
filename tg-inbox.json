@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -16779,44 +16779,6 @@
   },
   "archived": true
  },
- "w_ddc14a35520b": {
-  "source": "web",
-  "title": "Backend-разработчик BItrix/PHP (cтажер)",
-  "company": "ИТ-компания «Лоция»",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168358",
-  "date": "2026-12-13T10:27:58+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168358 | ИТ-компания «Лоция» | Backend-разработчик BItrix/PHP (cтажер) | Удалённо |  | posted: 2026-12-13",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_7f17bfd7a7ff": {
-  "source": "web",
-  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
-  "company": "Extyl",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169643",
-  "date": "2026-12-12T14:27:13+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
  "1001454051708_1023": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -16901,5 +16863,31 @@
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-engineer-ii-data-engineer-data-center-capacity-delivery-at-amazon-web-services-aws-4503411072 | Amazon Web Services (AWS) | Data Engineer II, Data Engineer,Data Center Capacity Delivery | Удалённо · Seattle, WA |  | posted: 2026-12-17",
   "status": "new",
   "fav": false
+ },
+ "1001454051708_1024": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1024,
+  "date": "2026-12-18T05:49:27+00:00",
+  "link": "https://t.me/dataeng_jobs/1024",
+  "text": "Senior AI Data Engineer\nNCS\n📍 Singapore, Singapore\n🧰 dbt · Iceberg · Trino · Delta Lake\nNCS is hiring a Senior AI Data Engineer in Singapore to build the data engineering foundations for AI agents. The role involves designing Snowflake, dbt, Apache Iceberg, Trino, Parquet, and Python-based pipelines, data quality, metadata, governance, and observability. It also requires collaborating with AI Agent Engineers to create and validate specialized agents for data platform operations.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior AI Data Engineer"
+ },
+ "1001454051708_1025": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1025,
+  "date": "2026-12-18T05:49:40+00:00",
+  "link": "https://t.me/dataeng_jobs/1025",
+  "text": "Staff Data Engineer\nStorytel\n📍 Hybrid · Stockholm, Sweden\n🧰 Airflow · Kubernetes · dbt\nStorytel seeks a Staff Data Engineer in Stockholm to set technical direction for its data platform and semantic layer. The role involves translating data roadmaps into architecture, owning platform development across orchestration, infrastructure, CI/CD, observability, and developer tooling. It requires extensive production data platform experience, major cloud data warehouse knowledge, and…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Data Engineer"
  }
 }
