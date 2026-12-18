@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 94 дн."
+   "why": "висит 95 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 104 дн."
+   "why": "висит 105 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -3702,7 +3702,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139629427 | Epam Kazakhstan (Эпам Казахстан),ТОО | Senior Data Integration Engineer | Астана |  | posted: 2026-11-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_105da28128a1": {
   "source": "web",
@@ -3718,7 +3723,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139629377 | Epam Kazakhstan (Эпам Казахстан),ТОО | Lead Data Integration Engineer | Астана |  | posted: 2026-11-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_ac236d2a18bf": {
   "source": "web",
@@ -5281,25 +5291,6 @@
   "status": "new",
   "fav": false
  },
- "w_c08ab59355b0": {
-  "source": "web",
-  "title": "Ведущий инженер сопровождения DWH (SQL, Greenplum, Airflow)",
-  "company": "USETECH",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139625470",
-  "date": "2026-11-18T16:25:39.357000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139625470 | USETECH | Ведущий инженер сопровождения DWH (SQL, Greenplum, Airflow) | Москва |  | posted: 2026-11-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_777a00ad2f8f": {
   "source": "web",
   "title": "Маркетолог-партнер по лидогенерации (DMP, Big Data, перехват лидов)",
@@ -5312,7 +5303,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139628838 | АИ МОП | Маркетолог-партнер по лидогенерации (DMP, Big Data, перехват лидов) | Москва | от 150 000 ₽ | posted: 2026-11-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_4def40f1b8ae": {
   "source": "web",
@@ -5398,7 +5394,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139441388 | ROSSKO | Аналитик данных | Москва | от 230 000 ₽ | posted: 2026-11-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_c9c240b79539": {
   "source": "web",
@@ -16603,602 +16604,6 @@
   "status": "new",
   "fav": false
  },
- "w_6fd7f365cf2e": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "X5 Tech",
-  "location": "Удалённо · Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37605-senior-data-engineer",
-  "date": "2026-12-17T06:02:15.488469+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37605-senior-data-engineer | X5 Tech | Senior Data Engineer | Удалённо · Россия |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_3b192290b510": {
-  "source": "web",
-  "title": "Data Engineer (Remote, Freelance)",
-  "company": "In Marketing We Trust",
-  "location": "Afghanistan, Bangladesh, Bhutan, Brunei Darussalam +23",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/inmarketingwetrust-com/jobs/data-engineer-remote-freelance?utm_source=api",
-  "date": "2026-12-18T12:56:42.055200+00:00",
-  "tags": [
-   "part-time",
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/inmarketingwetrust-com/jobs/data-engineer-remote-freelance?utm_source=api | In Marketing We Trust | Data Engineer (Remote, Freelance) | Afghanistan, Bangladesh, Bhutan, Brunei Darussalam +23 |  | posted: 2026-12-18",
-  "countries": [
-   "Afghanistan",
-   "Bangladesh",
-   "Bhutan",
-   "Brunei Darussalam",
-   "Cambodia",
-   "China",
-   "Hong Kong",
-   "India",
-   "Indonesia",
-   "Iran",
-   "Japan",
-   "Lao People's Democratic Republic",
-   "Macao",
-   "Malaysia",
-   "Maldives",
-   "Mongolia",
-   "Myanmar",
-   "Nepal",
-   "Pakistan",
-   "Philippines",
-   "Singapore",
-   "South Korea",
-   "Sri Lanka",
-   "Taiwan",
-   "Thailand",
-   "Timor-Leste",
-   "Vietnam"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 42 дн."
-  },
-  "archived": true
- },
- "w_b7d5b408ff39": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Hivex",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api",
-  "date": "2026-12-18T12:56:42.055419+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2026-12-18",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 66 дн."
-  },
-  "archived": true
- },
- "w_a065689e2d28": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "JBHired",
-  "location": "Thailand",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/jbhired/jobs/senior-data-engineer-9173046992?utm_source=api",
-  "date": "2026-12-18T12:56:42.055588+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/jbhired/jobs/senior-data-engineer-9173046992?utm_source=api | JBHired | Senior Data Engineer | Thailand |  | posted: 2026-12-18",
-  "countries": [
-   "Thailand"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_ecc2266c7d6d": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "RevenueBase Inc",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api",
-  "date": "2026-12-18T12:56:42.055765+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api | RevenueBase Inc | Data Engineer | Worldwide |  | posted: 2026-12-18",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_7143f33fb422": {
-  "source": "web",
-  "title": "#111 - Data Engineer",
-  "company": "Lifted (an Upwork Company)",
-  "location": "Afghanistan, Albania, Algeria, American Samoa +198",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/111-data-engineer?utm_source=api",
-  "date": "2026-12-18T12:56:42.055959+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/lifted-an-upwork-company/jobs/111-data-engineer?utm_source=api | Lifted (an Upwork Company) | #111 - Data Engineer | Afghanistan, Albania, Algeria, American Samoa +198 |  | posted: 2026-12-18",
-  "countries": [
-   "Afghanistan",
-   "Albania",
-   "Algeria",
-   "American Samoa",
-   "Andorra",
-   "Angola",
-   "Antarctica",
-   "Armenia",
-   "Australia",
-   "Austria",
-   "Azerbaijan",
-   "Bahrain",
-   "Bangladesh",
-   "Belarus",
-   "Belgium",
-   "Benin",
-   "Bhutan",
-   "Bosnia and Herzegovina",
-   "Botswana",
-   "Bouvet Island",
-   "British Indian Ocean Territory",
-   "Brunei Darussalam",
-   "Bulgaria",
-   "Burkina Faso",
-   "Burundi",
-   "Cabo Verde",
-   "Cambodia",
-   "Cameroon",
-   "Central African Republic",
-   "Chad",
-   "China",
-   "Christmas Island",
-   "Cocos (Keeling) Islands",
-   "Comoros",
-   "Congo",
-   "Congo, The Democratic Republic of the",
-   "Cook Islands",
-   "Croatia",
-   "Curaçao",
-   "Cyprus",
-   "Czechia",
-   "Côte d'Ivoire",
-   "Denmark",
-   "Djibouti",
-   "Egypt",
-   "Equatorial Guinea",
-   "Eritrea",
-   "Estonia",
-   "Eswatini",
-   "Ethiopia",
-   "Faroe Islands",
-   "Fiji",
-   "Finland",
-   "France",
-   "French Guiana",
-   "French Polynesia",
-   "French Southern Territories",
-   "Gabon",
-   "Gambia",
-   "Georgia",
-   "Germany",
-   "Ghana",
-   "Gibraltar",
-   "Greece",
-   "Greenland",
-   "Guadeloupe",
-   "Guam",
-   "Guernsey",
-   "Guinea",
-   "Guinea-Bissau",
-   "Heard Island and McDonald Islands",
-   "Holy See (Vatican City State)",
-   "Hong Kong",
-   "Hungary",
-   "Iceland",
-   "India",
-   "Indonesia",
-   "Iran",
-   "Iraq",
-   "Ireland",
-   "Isle of Man",
-   "Israel",
-   "Italy",
-   "Japan",
-   "Jersey",
-   "Jordan",
-   "Kazakhstan",
-   "Kenya",
-   "Kiribati",
-   "Kosovo",
-   "Kuwait",
-   "Kyrgyzstan",
-   "Lao People's Democratic Republic",
-   "Latvia",
-   "Lebanon",
-   "Lesotho",
-   "Liberia",
-   "Libya",
-   "Liechtenstein",
-   "Lithuania",
-   "Luxembourg",
-   "Macao",
-   "Madagascar",
-   "Malawi",
-   "Malaysia",
-   "Maldives",
-   "Mali",
-   "Malta",
-   "Marshall Islands",
-   "Martinique",
-   "Mauritania",
-   "Mauritius",
-   "Mayotte",
-   "Micronesia, Federated States of",
-   "Moldova",
-   "Monaco",
-   "Mongolia",
-   "Montenegro",
-   "Morocco",
-   "Mozambique",
-   "Myanmar",
-   "Namibia",
-   "Nauru",
-   "Nepal",
-   "Netherlands",
-   "New Caledonia",
-   "New Zealand",
-   "Niger",
-   "Nigeria",
-   "Niue",
-   "Norfolk Island",
-   "North Macedonia",
-   "Northern Mariana Islands",
-   "Norway",
-   "Oman",
-   "Pakistan",
-   "Palau",
-   "Palestine, State of",
-   "Papua New Guinea",
-   "Philippines",
-   "Pitcairn",
-   "Poland",
-   "Portugal",
-   "Qatar",
-   "Romania",
-   "Russian Federation",
-   "Rwanda",
-   "Réunion",
-   "Saint Barthélemy",
-   "Saint Helena, Ascension and Tristan da Cunha",
-   "Saint Martin (French part)",
-   "Saint Pierre and Miquelon",
-   "Samoa",
-   "San Marino",
-   "Sao Tome and Principe",
-   "Saudi Arabia",
-   "Senegal",
-   "Serbia",
-   "Seychelles",
-   "Sierra Leone",
-   "Singapore",
-   "Sint Maarten (Dutch part)",
-   "Slovakia",
-   "Slovenia",
-   "Solomon Islands",
-   "Somalia",
-   "South Africa",
-   "South Korea",
-   "South Sudan",
-   "Spain",
-   "Sri Lanka",
-   "Sudan",
-   "Svalbard and Jan Mayen",
-   "Sweden",
-   "Switzerland",
-   "Syrian Arab Republic",
-   "Taiwan",
-   "Tajikistan",
-   "Tanzania",
-   "Thailand",
-   "Timor-Leste",
-   "Togo",
-   "Tokelau",
-   "Tonga",
-   "Tunisia",
-   "Turkey",
-   "Turkmenistan",
-   "Tuvalu",
-   "Uganda",
-   "Ukraine",
-   "United Arab Emirates",
-   "United Kingdom",
-   "United States Minor Outlying Islands",
-   "Uzbekistan",
-   "Vanuatu",
-   "Vietnam",
-   "Wallis and Futuna",
-   "Western Sahara",
-   "Yemen",
-   "Zambia",
-   "Zimbabwe",
-   "Åland Islands"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
- "w_2848878ec8ca": {
-  "source": "web",
-  "title": "Senior Data Engineer (AWS & Confluent Data/AI Projects) | Remote",
-  "company": "TASQ Staffing Solutions",
-  "location": "American Samoa, Australia, Bangladesh, Bhutan +50",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-data-engineer-aws-confluent-data-ai-projects-remote?utm_source=api",
-  "date": "2026-12-18T12:56:42.056401+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-data-engineer-aws-confluent-data-ai-projects-remote?utm_source=api | TASQ Staffing Solutions | Senior Data Engineer (AWS & Confluent Data/AI Projects) / Remote | American Samoa, Australia, Bangladesh, Bhutan +50 |  | posted: 2026-12-18",
-  "countries": [
-   "American Samoa",
-   "Australia",
-   "Bangladesh",
-   "Bhutan",
-   "British Indian Ocean Territory",
-   "Brunei Darussalam",
-   "Cambodia",
-   "China",
-   "Christmas Island",
-   "Cocos (Keeling) Islands",
-   "Fiji",
-   "French Polynesia",
-   "Guam",
-   "Hong Kong",
-   "India",
-   "Indonesia",
-   "Japan",
-   "Kiribati",
-   "Lao People's Democratic Republic",
-   "Macao",
-   "Malaysia",
-   "Maldives",
-   "Marshall Islands",
-   "Micronesia, Federated States of",
-   "Mongolia",
-   "Myanmar",
-   "Nauru",
-   "Nepal",
-   "New Caledonia",
-   "New Zealand",
-   "Niue",
-   "Norfolk Island",
-   "Northern Mariana Islands",
-   "Pakistan",
-   "Palau",
-   "Papua New Guinea",
-   "Philippines",
-   "Pitcairn",
-   "Russian Federation",
-   "Samoa",
-   "Singapore",
-   "Solomon Islands",
-   "South Korea",
-   "Sri Lanka",
-   "Taiwan",
-   "Thailand",
-   "Timor-Leste",
-   "Tokelau",
-   "Tonga",
-   "Tuvalu",
-   "United States Minor Outlying Islands",
-   "Vanuatu",
-   "Vietnam",
-   "Wallis and Futuna"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 46 дн."
-  },
-  "archived": true
- },
- "w_627a43198ffe": {
-  "source": "web",
-  "title": "Data Engineering Director",
-  "company": "OKX (APAC, часть remote)",
-  "location": "APAC",
-  "comp": "",
-  "site": "OKX (APAC, часть remote)",
-  "link": "https://job-boards.greenhouse.io/okx/jobs/7693151003",
-  "date": "2026-08-07T05:33:06-04:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7693151003 | OKX (APAC, часть remote) | Data Engineering Director | APAC |  | posted: 2026-08-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 133 дн."
-  },
-  "archived": true
- },
- "w_b782fb18efec": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "OKX (APAC, часть remote)",
-  "location": "Hong Kong, Hong Kong SAR",
-  "comp": "",
-  "site": "OKX (APAC, часть remote)",
-  "link": "https://job-boards.greenhouse.io/okx/jobs/7686177003",
-  "date": "2026-08-07T05:33:06-04:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7686177003 | OKX (APAC, часть remote) | Senior Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-08-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 133 дн."
-  },
-  "archived": true
- },
- "w_a5da05773ae8": {
-  "source": "web",
-  "title": "Senior Market & Trading Data Engineer",
-  "company": "OKX (APAC, часть remote)",
-  "location": "Hong Kong, Hong Kong SAR",
-  "comp": "",
-  "site": "OKX (APAC, часть remote)",
-  "link": "https://job-boards.greenhouse.io/okx/jobs/7673457003",
-  "date": "2026-09-30T03:35:06-04:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7673457003 | OKX (APAC, часть remote) | Senior Market & Trading Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-09-30",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 79 дн."
-  },
-  "archived": true
- },
- "w_aae21ca084dd": {
-  "source": "web",
-  "title": "Python Engineer - Data Center Hardware Integration (Taipei)",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Office Based - Taipei, Taiwan",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/4536726",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/4536726 | Canonical (Home based, весь мир) | Python Engineer - Data Center Hardware Integration (Taipei) | Office Based - Taipei, Taiwan |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 134 дн."
-  },
-  "archived": true
- },
- "w_e718e8366dab": {
-  "source": "web",
-  "title": "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/8194692",
-  "date": "2026-12-10T04:36:40-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/8194692 | Agoda (офис в Бангкоке) | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) | Bangkok |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_61c1d3c4ab6a": {
-  "source": "web",
-  "title": "Senior / Staff Data Engineer (BI) – CEG Team",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/7529815",
-  "date": "2026-12-14T22:32:19-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/7529815 | Agoda (офис в Бангкоке) | Senior / Staff Data Engineer (BI) – CEG Team | Bangkok |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 72 дн."
-  },
-  "archived": true
- },
- "w_20e6c937716d": {
-  "source": "web",
-  "title": "Staff / Lead Data Engineer - Bidding (Bangkok based, relocation provided)",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/7282375",
-  "date": "2026-12-10T04:36:40-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/7282375 | Agoda (офис в Бангкоке) | Staff / Lead Data Engineer - Bidding (Bangkok based, relocation provided) | Bangkok |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_a6c065be9791": {
-  "source": "web",
-  "title": "Senior Data Platform Engineer",
-  "company": "Fingerprint",
-  "location": "Remote",
-  "comp": "",
-  "site": "Тир B: удалённые компании (remoteintech, весь мир)",
-  "link": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6188236004",
-  "date": "2026-12-07T15:11:21-05:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://fingerprint.com/careers/jobs/apply/?gh_jid=6188236004 | Fingerprint | Senior Data Platform Engineer | Remote |  | posted: 2026-12-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
  "1001137236002_11292": {
   "chat": "Job for Analysts & Data Scientists",
   "chat_id": -1001137236002,
@@ -17241,7 +16646,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst | Сбер | Senior Data Engineer / Data Analyst | Москва · 250000–350000 RUB |  | posted: 2026-12-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "w_61fdac208281": {
   "source": "web",
@@ -17255,7 +16665,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960498101 | MariaDB | Senior Data Analytics Engineer | Remote -- Romania |  | posted: 2026-09-22",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 87 дн."
+  },
+  "archived": true
  },
  "w_58dcc274b33f": {
   "source": "web",
@@ -17269,7 +16684,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960497101 | MariaDB | Senior Data Analytics Engineer | Remote - Bulgaria |  | posted: 2026-09-30",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 79 дн."
+  },
+  "archived": true
  },
  "w_f7402d6b0e1e": {
   "source": "web",
@@ -17283,7 +16703,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f | Supabase | FinOps Data Engineer | Remote, Global |  | posted: 2026-10-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 64 дн."
+  },
+  "archived": true
  },
  "w_7600994d0184": {
   "source": "web",
@@ -17297,52 +16722,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobgether.com/offer/6ae2a1edd6c8b081a78d602b-bi-analyst | Fountain Forward | BI Analyst | Full Remote · Asia, Latin America · Full time | 12000 USD/год | posted: 2026-10-29",
   "status": "new",
-  "fav": false
- },
- "w_6146a57c4e8d": {
-  "source": "web",
-  "title": "Data BI Analyst (Entry Level)",
-  "company": "Outco Inc.",
-  "location": "Full Remote · Anywhere · Full time",
-  "comp": "56000–69000 USD/год",
-  "site": "Jobgether (удалёнка, официальный API)",
-  "link": "https://jobgether.com/offer/6a3dd6322da8cde35c740f4f-data-bi-analyst-entry-level",
-  "date": "2026-06-26T01:30:27.046000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobgether.com/offer/6a3dd6322da8cde35c740f4f-data-bi-analyst-entry-level | Outco Inc. | Data BI Analyst (Entry Level) | Full Remote · Anywhere · Full time | 56000–69000 USD/год | posted: 2026-06-26",
-  "status": "new",
-  "fav": false
- },
- "w_9a396ee027e8": {
-  "source": "web",
-  "title": "BI Analyst / BI Developer – Power BI, SQL & DAX (Remote, India)",
-  "company": "Gusti Leder Stores GmbH",
-  "location": "Full Remote · Asia, South Asia, APAC, India · Full time",
-  "comp": "",
-  "site": "Jobgether (удалёнка, официальный API)",
-  "link": "https://jobgether.com/offer/6b08c14a1870ab7f4ccec86e-bi-analyst-bi-developer---power-bi-sql-dax-remote-india",
-  "date": "2026-11-26T23:31:22.303000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://jobgether.com/offer/6b08c14a1870ab7f4ccec86e-bi-analyst-bi-developer---power-bi-sql-dax-remote-india | Gusti Leder Stores GmbH | BI Analyst / BI Developer – Power BI, SQL & DAX (Remote, India) | Full Remote · Asia, South Asia, APAC, India · Full time |  | posted: 2026-11-26",
-  "status": "new",
   "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 50 дн."
+  },
   "archived": true
- },
- "w_c35bf1c4cfd9": {
-  "source": "web",
-  "title": "Data & BI Analyst (1099)",
-  "company": "Palmetto Technology Group (PTG)",
-  "location": "Full Remote · Anywhere · Full time",
-  "comp": "",
-  "site": "Jobgether (удалёнка, официальный API)",
-  "link": "https://jobgether.com/offer/6a9671020875ca77c4b6218a-data-bi-analyst-1099",
-  "date": "2026-09-01T06:30:26.143000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobgether.com/offer/6a9671020875ca77c4b6218a-data-bi-analyst-1099 | Palmetto Technology Group (PTG) | Data & BI Analyst (1099) | Full Remote · Anywhere · Full time |  | posted: 2026-09-01",
-  "status": "new",
-  "fav": false
  },
  "w_172bf7c51950": {
   "source": "web",
@@ -17365,7 +16750,12 @@
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@nearskill/117575790542958881 | @nearskill | Dayforce is hiring a Data Analyst for its WorkWell research Contract, fully remote, pay discussed at screening ✅ Building Power BI… | mastodon.social |  | posted: 2026-11-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 40 дн."
+  },
+  "archived": true
  },
  "w_ef81b337a867": {
   "source": "web",
@@ -17381,7 +16771,12 @@
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 74 дн."
+  },
+  "archived": true
  },
  "w_30f56584734b": {
   "source": "web",
@@ -17397,7 +16792,12 @@
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4cteddb352c | @remote-work-app.bsky.social | Data Analyst II | Bluesky |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 74 дн."
+  },
+  "archived": true
  },
  "w_5fad8dc17b23": {
   "source": "web",
@@ -17413,7 +16813,12 @@
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n3rnivhecz2o | @remote-work-app.bsky.social | Data Analyst - Remote | Bluesky |  | posted: 2026-12-03",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 74 дн."
+  },
+  "archived": true
  },
  "w_b8ef921e68a3": {
   "source": "web",
@@ -17429,7 +16834,12 @@
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n2j5vuqqf52i | @remote-work-app.bsky.social | Senior Analytics Engineer | Bluesky |  | posted: 2026-11-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 31 дн."
+  },
+  "archived": true
  },
  "w_36fc37634224": {
   "source": "web",
@@ -17445,7 +16855,12 @@
   ],
   "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4501477997 | BairesDev | Data Analyst (Python) - Remote Work | Удалённо · Chile |  | posted: 2026-12-15",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 49 дн."
+  },
+  "archived": true
  },
  "w_973f8fc86c31": {
   "source": "web",
@@ -17461,7 +16876,12 @@
   ],
   "pipeline_line": "- [ ] https://team.vk.company/vacancy/52801/ | VK · VK Музыка | Старший дата-инженер / DWH-инженер | Удалённо · Санкт-Петербург |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "w_1e403c0c21cf": {
   "source": "web",
@@ -17477,7 +16897,12 @@
   ],
   "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 60 дн."
+  },
+  "archived": true
  },
  "w_9efa9030a215": {
   "source": "web",
@@ -17491,7 +16916,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 63 дн."
+  },
+  "archived": true
  },
  "w_06f8197b80ba": {
   "source": "web",
@@ -17504,6 +16934,96 @@
   "date": "2026-12-18T13:56:12.724869+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1452234/starshij-inzhener-dannyx | Альфа-Банк | Старший инженер данных | Удалённо |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 52 дн."
+  },
+  "archived": true
+ },
+ "1001011903786_76593": {
+  "chat": "Хабр Карьера",
+  "chat_id": -1001011903786,
+  "msg_id": 76593,
+  "date": "2026-12-18T14:05:01+00:00",
+  "link": "https://t.me/habr_career/76593",
+  "text": "Вакансии в разработке на Хабр Карьере.\n\nData engineer в Top Selection. Можно удаленно. 190 000 — 200 000 ₽.\n\nData engineer в Лигу Цифровой Экономики. Можно удаленно. Москва.\n\nData engineer / Python developer в SM Lab. Можно удаленно. Москва.\n\nData engineer в Bell Integrator. Москва.\n\nData engineer в Джетлин. Можно удаленно.\n\nБольше вакансий\n\n#data_engineering",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Вакансии в разработке на Хабр Карьере."
+ },
+ "w_772170ca26db": {
+  "source": "web",
+  "title": "DWH-аналитик",
+  "company": "Top Selection",
+  "location": "Удалённо · от 200 000 до 210 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171145",
+  "date": "2026-12-18T17:32:43+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171145 | Top Selection | DWH-аналитик | Удалённо · от 200 000 до 210 000 ₽ |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_b1fab8b97425": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Haystack",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502312547",
+  "date": "2026-12-17T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502312547 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_5401dad76232": {
+  "source": "web",
+  "title": "Senior Healthcare Data Analyst",
+  "company": "Sentara Health",
+  "location": "Удалённо · Virginia Beach, VA",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/senior-healthcare-data-analyst-at-sentara-health-4500189283",
+  "date": "2026-12-11T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-healthcare-data-analyst-at-sentara-health-4500189283 | Sentara Health | Senior Healthcare Data Analyst | Удалённо · Virginia Beach, VA |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_7eaecf15384e": {
+  "source": "web",
+  "title": "Analytics Engineer",
+  "company": "Lovable",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/analytics-engineer-at-lovable-4469446111",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/analytics-engineer-at-lovable-4469446111 | Lovable | Analytics Engineer | Удалённо · New York, NY |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_acef27ce686c": {
+  "source": "web",
+  "title": "Data Engineer / Analytics Engineer (w/m/d).",
+  "company": "Helvetia Insurance Austria",
+  "location": "Удалённо · Vienna, Vienna, Austria",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://at.linkedin.com/jobs/view/data-engineer-analytics-engineer-w-m-d-at-helvetia-insurance-austria-4468673969",
+  "date": "2026-12-13T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://at.linkedin.com/jobs/view/data-engineer-analytics-engineer-w-m-d-at-helvetia-insurance-austria-4468673969 | Helvetia Insurance Austria | Data Engineer / Analytics Engineer (w/m/d). | Удалённо · Vienna, Vienna, Austria |  | posted: 2026-12-13",
   "status": "new",
   "fav": false
  }
