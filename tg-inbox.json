@@ -16788,84 +16788,6 @@
   "status": "new",
   "fav": false
  },
- "w_ff144ab3d65b": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "SimbirSoft",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168887",
-  "date": "2026-12-13T14:27:25+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-13",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_fdf5ffda668c": {
-  "source": "web",
-  "title": "Marketing Data Analyst (Bangkok Based, Relocation provided)",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/6219574",
-  "date": "2026-12-10T04:36:40-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/6219574 | Agoda (офис в Бангкоке) | Marketing Data Analyst (Bangkok Based, Relocation provided) | Bangkok |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_4a5d71f03a2d": {
-  "source": "web",
-  "title": "Mid/Senior Marketing Data Analyst",
-  "company": "Surfshark",
-  "location": "Vilnius",
-  "comp": "",
-  "site": "Surfshark",
-  "link": "https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4",
-  "date": "2026-10-20T13:49:30.176000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4 | Surfshark | Mid/Senior Marketing Data Analyst | Vilnius |  | posted: 2026-10-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 58 дн."
-  },
-  "archived": true
- },
- "w_686c87ab66ba": {
-  "source": "web",
-  "title": "Mid/Senior User Data Analyst",
-  "company": "Surfshark",
-  "location": "Vilnius",
-  "comp": "",
-  "site": "Surfshark",
-  "link": "https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6",
-  "date": "2026-11-17T10:05:37.105000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6 | Surfshark | Mid/Senior User Data Analyst | Vilnius |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_d228e0298dab": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -16880,7 +16802,12 @@
   ],
   "pipeline_line": "- [ ] https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110 | inDrive | Senior Data Engineer | Cairo, Egypt · Hybrid |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 74 дн."
+  },
+  "archived": true
  },
  "w_9f714a696a33": {
   "source": "web",
@@ -16893,6 +16820,271 @@
   "date": "2026-11-12T17:52:48.807000+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/amplitude/32a5b52c-9e3b-46e2-8c3f-a843fa21bd48 | Amplitude | Senior Data Engineer, Marketing & GTM | San Francisco |  | posted: 2026-11-12",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 35 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_541050": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541050,
+  "date": "2026-12-18T02:02:06+00:00",
+  "link": "https://t.me/revacancy_global/541050",
+  "text": "🟥 Data Engineer | 1 year(s) | Middle | IC\n▫️ Citi | Banking\n▫️ 59.2k - 82.6k USD Annually\n▫️ United States of America | Irving\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, pyspark, mssql, ssis, hadoop, hive, pytest\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 1 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/citi-data-engineer-751948",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "the data engineer is a developing professional role. applies specialty area knowledge in monitoring, assessing, analyzing and/or evaluating processes and data. identifies policy gaps and formulates policies. interprets data and makes recommendations. researches and interprets factual information. identifies inconsistencies in data or results, defines business issues and formulates recommendations on policies, procedures or practices. integrates established disciplinary knowledge within own specialty area with basic understanding of related industry practices. good understanding of how the team interacts with others in accomplishing the objectives of the area. develops working knowledge of industry practices and standards. limited but direct impact on the business through the quality of the tasks/services provided. impact of the job holder is restricted to own team. responsibilities: data pipeline & etl development: design, develop, test, and support scalable etl/data-processing pipelines using python/pyspark, microsoft bi/ssis, sql, and related technologies. sql server development: develop and optimize complex sql queries, stored procedures, functions, data transformations, and database objects for high-volume applications. job scheduling & automation: develop and support enterprise batch-processing workflows using scheduling/orchestration platforms such as autosys.ithin own specialty area with basic understanding of related industry practices. big data platforms: work with hadoop ecosystem technologies including hdfs, hive and related distributed-processing technologies. data quality & reconciliation: implement validation, reconciliation, exception handling, logging, monitoring, and data-quality controls within data pipelines. continuous improvement & ai: evaluate new technologies and leverage approved ai-assisted development tools to improve code quality, troubleshooting, refactoring, and developer productivity. qualifications: 1-3 years experience using tools for statistical modeling of large data sets. 1+ years of experience as a python developer with expertise in automation testing to design, develop, and automate robust software solutions and testing frameworks like pytest, behave etc. relevant experience as big data engineer to develop, optimize, and manage large-scale data processing systems and analytics platforms. education: bachelor’s/university degree or equivalent experience this job description provides a high-level review of the types of work performed. other job-related duties may be assigned as required. ------------------------------------------------------ job family group: technology ------------------------------------------------------ job family: data analytics ------------------------------------------------------ time type: full time ------------------------------------------------------ primary location: irving texas united states ------------------------------------------------------ primary location full time salary ra"
+  }
+ },
+ "1002129026036_541072": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541072,
+  "date": "2026-12-18T02:03:28+00:00",
+  "link": "https://t.me/revacancy_global/541072",
+  "text": "🟪 Operational Risk Data Analyst — Payments & Controls Vice President | 6 year(s) | Senior | IC\n▫️ Citi | Financial services\n▫️ 103.9k - 155.8k USD Annually\n▫️ United States of America | Tampa\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, tableau, powerquery, excel, powerpoint\nTags: #purple #finance #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Operational Risk Data Analyst — Payments & Controls Vice President 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/citi-operational-risk-data-analyst-payments-controls-vice-president-751970",
+   "title": "Operational Risk Data Analyst — Payments & Controls Vice President",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about the role as a operational payments/controls risk data analyst, you will be part of corporate shared services, a function that underpins the firm's global operations by safeguarding financial integrity and enabling growth at scale. within the strategic controls team, sitting in the asset safekeeping & processing risk assurance organization, you will have genuine influence over how controls are designed and embedded across a high-impact payments environment, with clear visibility into governance decisions at a senior level. you will help strengthen the governance and risk control framework underpinning the firm's payment operations, working closely with business lines, control partners, and technology teams to ensure controls are effectively embedded and continuously improved. a data-driven controls role this role turns data into insight. you will extract data from different sources using tools such as sql, tableau, microstrategy and power query. you will present it through standardized reporting and dashboards and distribute it to stakeholders from operational teams to senior management. just as importantly, you will interpret what the data is telling us, translating it into clear, actionable insights that drive decisions and improve control performance. we especially encourage applicants with data analytics, business intelligence or payments-data background to apply. scope individuals in cross-disciplinary controls are responsible for multiple activities within the controls capabilities, such as assessment and design, mca (manager's control assessment), qa (quality assurance), monitoring and testing, issue management and/or governance reporting and analysis, for effective end-to-end oversight, design, implementation and execution of controls. your work will directly inform the reliability of risk reporting and the quality of governance across one of citi's most operationally critical functions. responsibilities identify, extract and compile large and complex data sets (internal and external) from payment systems, control platforms and reporting repositories, using tools such as sql, tableau, microstrategy and power query to measure and improve control performance document data requirements and manage data collection, processing and cleaning, validating data quality, completeness and lineage so reporting can be relied upon perform exploratory data analysis, applying statistical or analytical methods and data visualization techniques where appropriate interpret analysis to identify trends, anomalies, root causes and emerging risks, and translate findings into clear, actionable insights and recommendations tailored to each audience publish and distribute reporting and insights to stakeholders, including business lines, control partners, technology, senior management, on an agreed cadence, and present key findings at governance or operating forums assess the effectiveness of existing risk controls across payment processes using data and metrics"
+  }
+ },
+ "w_55a30f8a28ff": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
+  "date": "2026-12-18T02:48:53.646006+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_28c5e19813a3": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169529",
+  "date": "2026-12-16T16:27:17+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_872c05a3ba9b": {
+  "source": "web",
+  "title": "Тимлид разработки в команду DWH",
+  "company": "Авито",
+  "location": "Удалённо · от 500 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168291",
+  "date": "2026-12-16T12:27:11+03:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_2bc7268bec8d": {
+  "source": "web",
+  "title": "BI Analyst (Tableau)",
+  "company": "Marfatech",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000167974",
+  "date": "2026-12-16T11:37:44+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167974 | Marfatech | BI Analyst (Tableau) | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_87d7dded3da3": {
+  "source": "web",
+  "title": "Data Analyst / Data Engineer (LLM/AI, Data)",
+  "company": "Top Selection",
+  "location": "Удалённо · от 240 000 до 250 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169259",
+  "date": "2026-12-14T23:27:05+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_05f2dc4776ff": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 200 000 до 250 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000170935",
+  "date": "2026-12-14T13:30:41+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_5eee22a900d5": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Top Selection",
+  "location": "Удалённо · от 190 000 до 200 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171101",
+  "date": "2026-12-14T01:52:37+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171101 | Top Selection | Data Engineer | Удалённо · от 190 000 до 200 000 ₽ |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_abf551a026fc": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 190 000 до 210 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171029",
+  "date": "2026-12-14T01:12:59+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_ddc14a35520b": {
+  "source": "web",
+  "title": "Backend-разработчик BItrix/PHP (cтажер)",
+  "company": "ИТ-компания «Лоция»",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168358",
+  "date": "2026-12-13T10:27:58+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168358 | ИТ-компания «Лоция» | Backend-разработчик BItrix/PHP (cтажер) | Удалённо |  | posted: 2026-12-13",
+  "status": "new",
+  "fav": false
+ },
+ "w_7f17bfd7a7ff": {
+  "source": "web",
+  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
+  "company": "Extyl",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169643",
+  "date": "2026-12-12T14:27:13+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_00fe6ed80716": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Top Selection",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000167921",
+  "date": "2026-12-12T11:27:23+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_04cdd0953b0e": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169850",
+  "date": "2026-12-12T11:27:13+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169850 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_0f69b04780e8": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169561",
+  "date": "2026-12-11T13:51:13+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169561 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_5a5729af4668": {
+  "source": "web",
+  "title": "Senior Аналитик DWH / Аналитик данных",
+  "company": "Top Selection",
+  "location": "Удалённо · от 210 000 до 225 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169560",
+  "date": "2026-12-11T13:27:13+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-11",
+  "status": "new",
+  "fav": false
+ },
+ "w_4ed60acf5391": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Джетлин",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169350",
+  "date": "2026-12-10T10:43:52+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-10",
   "status": "new",
   "fav": false
  }
