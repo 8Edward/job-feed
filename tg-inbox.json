@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "w_983610b51830": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 72 дн."
+   "why": "висит 73 дн."
   }
  },
  "w_076b08a90289": {
@@ -5498,7 +5498,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139602898 | Бэнкс Софт Системс | Системный аналитик DWH / КХД | Москва |  | posted: 2026-11-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_777a00ad2f8f": {
   "source": "web",
@@ -16741,44 +16746,6 @@
   },
   "archived": true
  },
- "w_5eee22a900d5": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Top Selection",
-  "location": "Удалённо · от 190 000 до 200 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000171101",
-  "date": "2026-12-14T01:52:37+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171101 | Top Selection | Data Engineer | Удалённо · от 190 000 до 200 000 ₽ |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_abf551a026fc": {
-  "source": "web",
-  "title": "Аналитик DWH",
-  "company": "Top Selection",
-  "location": "Удалённо · от 190 000 до 210 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000171029",
-  "date": "2026-12-14T01:12:59+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
  "1001454051708_1023": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -16889,5 +16856,57 @@
   "fav": false,
   "source": "tg",
   "title": "Staff Data Engineer"
+ },
+ "1001654483967_20606": {
+  "chat": "CY IT HR Vacancy",
+  "chat_id": -1001654483967,
+  "msg_id": 20606,
+  "date": "2026-12-18T07:00:52+00:00",
+  "link": "https://t.me/cyithr/20606",
+  "text": "#vacancy #limassoll #iGaming #cyprus #Analyst\nMiddle Financial Analyst (Finance Automation & Analytics)\n📍 Локация: Лимассол, Кипр\n\n🔣Основные задачи:\n- Автоматизация финансовых процессов и обработка данных из BI, отчётов контрагентов, криптокошельков и платёжных систем.\n- Проведение финансовых сверок (GSP, PSP), контроль комиссий, выплат и взаиморасчётов.\n- Подготовка P&L, Cash Flow, участие в бюджетировании и план-факт анализе.\n- Проверка инвойсов, контроль платежей и финансовой отчётности.\n- Поиск расхождений и взаимодействие с разработчиками для устранения ошибок.\n- Развитие финансовой аналитики и сокращение ручных процессов.\n\n🔣Что важно:\n- Опыт в финансах, аналитике или автоматизации финансовых процессов.\n- Понимание финансовых операций, денежных потоков и комиссий.\n- Уверенный Excel / Google Sheets, практический опыт SQL, Python, Power Query или аналогов.\n- Опыт автоматизации сбора, обработки и сверки данных.\n- Самостоятельность, внимательность и аналитическое мышление.\n- Русский — свободный, английский — от B1.\n\n🔣Будет плюсом:\n- Опыт в iGaming, PSP или криптовалютных операциях.\n- Знание P&L, BS, CF, BI, API и ETL.\n- Использование AI для автоматизации работы с данными.\n\nФормат: офис, полный день.\n📩 При отправке CV, пожалуйста, указывайте зарплатные ожидания и текущую локацию, контакт для откликов @firasava911",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Middle Financial Analyst (Finance Automation & Analytics)",
+  "archived": true
+ },
+ "1002129026036_541283": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541283,
+  "date": "2026-12-18T07:25:33+00:00",
+  "link": "https://t.me/revacancy_global/541283",
+  "text": "🟥 Senior Software Engineer, Data Orchestration Engine | 4 year(s) | Senior | IC\n▫️ Rillet | Financial software (ERP for accounting and finance)\n▫️ United States of America | New York City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: typescript, node_js, postgresql, aws, svelte, kotlin, springboot\nTags: #red #it #nodejs\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Software Engineer, Data Orchestration Engine 4 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/rillet-senior-software-engineer-data-orchestration-engine-752222",
+   "title": "Senior Software Engineer, Data Orchestration Engine",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "what we do rillet serves accounting and finance teams, the financial brains of their companies. our job is to help them run the numbers with impossible speed, accuracy, and insight. rillet is the agentic erp built for modern finance teams. we help companies automate the most critical parts of finance, from closing the books and recognizing revenue to consolidating entities and reporting to investors. more than 700 companies run on rillet, including mercor, scribe, and function health, and we partner with leading accounting firms including ey and kpmg. we’re building in one of the largest software markets in the world, with the momentum to match. rillet has raised more than $200m, is valued at $1b, and is backed by sequoia, a16z, iconiq, bain capital ventures, oak hc/ft, and other leading investors. we’re using that backing to build the financial infrastructure for the next generation of companies and help every business run its numbers at the speed of ai. who we are rillet’s pace is not for everyone. intelligence is table stakes. to succeed here, you need extreme speed, agency, and flexibility. the people who thrive at rillet do not wait for assignments. they internalize the mission, design a strategy, and bring back results that are better, faster, and more creative than a manager could have asked for. our work revolves around our customers. the people who succeed here are energized by delivering what matters most, even when it was not part of the original plan. rillet is built on deep accounting expertise, and it takes people from many disciplines to build a category-defining company. you do not need to be an accountant to thrive here. you do need to care deeply about the problems we solve and the impact our customers can create. together, we combine the precision of accounting with the speed, creativity, and ambition of ai-native software to power the financial core of the world’s fastest-growing companies while redefining what finance teams should expect from their software. who we need rillet's product is redefining how accounting and finance teams work. as a senior software engineer on our data orchestration engine team, you'll build the systems that move, transform and reconcile financial data across rillet. that data comes from customer integrations, internal services and the general ledger, and accounting teams need it to be accurate, timely and auditable. you'll work at the intersection of platform and product engineering, building foundational systems while iterating directly on high-impact, user-facing features. you'll collaborate closely with product, design, other engineering teams, sales, and domain experts, with a direct line of sight into how your work solves real customer problems. our tech stack: our team works primarily in typescript across the frontend (svelte 5) and backend (node.js), with bazel, postgresql, and aws. rillet's broader engineering stack also includes kotlin and spring boot. we're ai-native, which means thought"
+  }
+ },
+ "w_6b65a724debf": {
+  "source": "web",
+  "title": "Cloud Architect (FinOps & Data Platform)",
+  "company": "Virtasant",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31682055",
+  "date": "2026-12-18T06:53:19.925000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31682055 | Virtasant | Cloud Architect (FinOps & Data Platform) | Удалённо · весь мир |  | posted: 2026-12-18",
+  "countries": [],
+  "status": "new",
+  "fav": false
  }
 }
