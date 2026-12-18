@@ -975,7 +975,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_2488a2ab963c": {
@@ -1011,7 +1011,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_8456184ecd98": {
@@ -1047,7 +1047,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_b8e24b4bc5c6": {
@@ -1083,7 +1083,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_926accbe52d2": {
@@ -1130,7 +1130,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_fe72a8fe6731": {
@@ -14394,20 +14394,6 @@
   "status": "new",
   "fav": false
  },
- "w_950f394f63e5": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "ТехноНИКОЛЬ",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1442887/data-engineer",
-  "date": "2026-12-16T15:28:05.334817+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false
- },
  "w_ff8418ae8a04": {
   "source": "web",
   "title": "Инженер данных и внутренних инструментов",
@@ -16599,98 +16585,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_542187": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542187,
-  "date": "2026-12-18T14:55:34+00:00",
-  "link": "https://t.me/revacancy_global/542187",
-  "text": "🟩 Data Engineer Consultant | Junior | IC\n▫️ Devoteam | Digital consultancy\n▫️ Denmark | Copenhagen\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer Consultant Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/devoteam-data-engineer-consultant-753267",
-   "title": "Data Engineer Consultant",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "are you a recent graduate or in the early stages of your career, and would you like to turn data into useful knowledge? and would you like to work directly with clients while keeping up to date with new technologies within data engineering? then read on and apply to join our dynamic young team of 50 data experts who help companies gain new insights using a wide palette of modern tools. contract: full-time location: central copenhagen, near vesterport station work assignments this is a hands-on coding role focused on turning complex data challenges into production-ready solutions while talking with our clients to ensure we deliver according to their needs. specifically, you will: build robust data pipelines and models that streamline the ingestion, transformation, and delivery of data. implement and develop modern data platforms through devops & ci/cd practices. collaborate with our clients’ engineers, analysts, & business users to solve business issues and ensure lasting value. you will be guided by and learn from our many senior data engineers. about you ideally, you have: either recently completed (or soon to complete) a master’s degree in a relevant field or worked as a data engineer but still in the start of your career. proficiency in python and sql. an analytical approach to problem-solving, with a strong interest in how to drive business improvement using data. clear communication skills and the curiosity to engage with clients on projects. a base near copenhagen and fluency in english. a plus if you have: experience with databricks, snowflake, fabric, dbt, pyspark, apis, azure, gcp or aws. tried coding agents such as claude code, cursor or codex. if you don't have these yet, no worries – we will teach you! if you're excited about this role but you don’t tick all the boxes, we still highly encourage you to apply. why devoteam data driven? you will join a fantastic team of talented, curious data experts in a collaborative and dynamic workplace. beyond working with great colleagues on impactful projects, we offer comprehensive benefits to support your growth: continuous growth & community: we invest in your talent and dedicate time for learning to ensure you have up-to-date certifications in our core technologies. we are sure you’ll thrive by being inspired and inspiring others across our global network of data experts. work-life balance: we prioritize your personal time. in addition to your six weeks of paid vacation, we offer the flexibility of taking unlimited self-paid time off when you want it. social events: we offer a variety of social events throughout the year with all sorts of fun activities outside of work. we have committees that plan sports, cultural and party events which you are more than welcome to participate in. claude code & other ai tools: we help our clients put ai to real use – and we use it heavily ourselves. you get full access to claude code and the other ai tools we use every day. short distance to decisions: we're "
-  }
- },
- "1002129026036_542235": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542235,
-  "date": "2026-12-18T15:02:33+00:00",
-  "link": "https://t.me/revacancy_global/542235",
-  "text": "🟪 Senior DevSecOps Engineer – Data Platform | Senior | IC\n▫️ DFO Referrals | Family office\n▫️ 140k - 210k USD Annually\n▫️ United States of America | Westport\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: terraform, azure, github, microsoft_fabric, python, sql, restapi\nTags: #purple #it #devops\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior DevSecOps Engineer – Data Platform Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/dfo-referrals-senior-devsecops-engineer-data-platform-753317",
-   "title": "Senior DevSecOps Engineer – Data Platform",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: senior devsecops engineer – data platform location: westport, ct senior devsecops engineer – data platform dalio family office overview: the dalio family office (dfo) supports barbara and ray dalio and their family in their ventures, investments, and philanthropic efforts under dalio philanthropies, which includes oceanx, dalio education, endless network, and the beijing dalio foundation. the core of the dfo’s culture is built around meaningful work and meaningful relationships and the family’s commitment to giving back. the office is headquartered in westport, ct with regional offices in new york city, singapore, and abu dhabi. position summary: the senior devsecops engineer – data platform will play a key role in building, securing, and optimizing dalio family office’s microsoft fabric data platform. this hands-on role focuses on developing and managing ci/cd pipelines, infrastructure as code, system integrations, and automation solutions. working collaboratively across it, data governance, and cybersecurity, this individual will help strengthen data infrastructure, streamline workflows, and support emerging ai initiatives to improve operational efficiency and data-driven decision-making. day-to-day responsibilities would include a combination of the following: develop, maintain, and optimize ci/cd pipelines using github, azure, and microsoft fabric to ensure secure, reliable deployments. build and manage infrastructure as code using terraform or bicep, including environment configurations, security controls, and deployment automation. design and maintain system integrations using rest apis, python, and sql to support data movement and automated workflows. manage microsoft fabric deployments, including lakehouses, warehouses, semantic models, and workspace integrations. collaborate with it, cybersecurity, and data governance teams to troubleshoot platform issues, improve security, and support automation and emerging ai initiatives. the ideal candidate will possess the following knowledge, skills, attributes, and values: technical expertise : strong proficiency in azure devsecops, ci/cd pipelines, infrastructure as code, and microsoft fabric. programming & integration : advanced skills in python, sql, rest apis, and system integration to support automation and data workflows. security mindset: commitment to secure development practices, data integrity, access controls, and risk mitigation. problem-solving & adaptability: ability to troubleshoot complex technical challenges, improve processes, and adapt to evolving technologies. collaboration & accountability: strong communication skills, ownership mentality, and willingness to share knowledge across it, cybersecurity, and data governance teams. illustrative benefits: 100% company paid medical premiums 14 company paid holidays friday summer hours monthly community happy hours hybrid work environment free catered food services for in-office days generous pto offering casual dress code 150% "
-  }
- },
- "1002129026036_542265": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542265,
-  "date": "2026-12-18T15:05:25+00:00",
-  "link": "https://t.me/revacancy_global/542265",
-  "text": "🟪 Lead Research Engineer, Data Quality | 5 year(s) | Senior | Lead\n▫️ Clera | AI infrastructure\n▫️ 130k - 225k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, docker, linux\nTags: #purple #research_and_development #mlengineer\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Lead Research Engineer, Data Quality 5 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/clera-lead-research-engineer-data-quality-753348",
-   "title": "Lead Research Engineer, Data Quality",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about the role lead the data quality team at an ai infrastructure company focused on reinforcement learning and model evaluation. you will build the strategy and systems that measure and improve training data for ai agents, helping ensure that tasks are realistic, reliable, and useful. what you'll do lead development of systems to evaluate tasks across reinforcement learning environments, synthetic data, benchmarks, and domain-specific workflows. set data quality strategy, establish standards, and design experiments to assess agent outputs. develop scalable synthetic data validation methods, including failure analysis, task mutation checks, and trajectory audits. work with research engineers, domain experts, and data vendors to identify quality issues and improve data generation. turn research insights into production tools, dashboards, validation pipelines, and feedback loops. mentor research engineers and foster rigor in evaluating the usefulness of agent training data. what we're looking for at least 5 years of experience in research or data quality engineering, specifically building ai or machine learning data evaluation systems. experience leading technical projects or teams from problem definition through implementation and iteration. advanced proficiency in python, docker, and linux. experience with evaluation systems, benchmarks, synthetic data pipelines, validation workflows, or model evaluation infrastructure. strong judgment about training data quality, including realism, learnability, diversity, reliability, and usefulness. experience designing metrics, experiments, and quality assurance processes, and translating research findings into production systems. ability to work with subject-matter experts and convert domain judgment into scalable review or data generation systems. strong written communication, attention to detail, and experience working independently in an early-stage startup environment. compensation & benefits base salary: $130,000 to $225,000 annually. visa sponsorship is available. location on-site in the united states."
-  }
- },
- "1002129026036_542290": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542290,
-  "date": "2026-12-18T15:07:21+00:00",
-  "link": "https://t.me/revacancy_global/542290",
-  "text": "🟥 Data Engineer (Snowflake) | 5 year(s) | Senior | IC\n▫️ Koniag Government Services | Government Services\n▫️ United States of America | Chantilly, Washington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, terraform, python, sql, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer (Snowflake) 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/koniag-government-services-data-engineer-snowflake-753372",
-   "title": "Data Engineer (Snowflake)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: data engineer (snowflake) location: chantilly, va, usa, washington, dc, usa koniag advisory and business solutions, llc a koniag government services company, is seeking a data engineer (snowflake) to support kabs and our government customer in washington, dc. the position is hybrid, requires 1 day onsite. this position requires the candidate to be able to obtain a public trust. benefits include medical, dental, and vision insurance, 401(k) retirement plan, paid time off, paid parental leave, life and disability insurance, flexible spending accounts, commuter benefits and tuition reimbursement. the data engineer (snowflake) is a hands-on engineer for building, automating and operating snowflake data products within the digital workplace environment. the role reports to the cloud data architect – team lead. principal responsibilities will include but are not limited to: use terraform to provision and manage snowflake environments (dev/test/prod), including access roles, compute warehouses, cost controls, service accounts and platform integrations. build and deploy database objects and data pipelines through snowflake dcm projects and automated ci/cd workflows. develop medallion (bronze/silver/gold) pipelines, using dynamic tables for declarative transformations and streams, tasks or python for procedural logic. configure source connectors and change data capture (cdc) integrations, such as openflow, for enterprise and program data sources. implement automated data quality checks, including data metric functions (dmfs), pipeline tests, schema-change alerts and post-deployment validation. apply data governance controls as code, including tagging, masking and row access policies and ownership contacts, following classification rules set by the enterprise data architect and data stewards. prepare data products for release by building semantic views, testing user access and producing the compliance evidence and cost reporting needed for approval. support day-to-day data operations, including monitoring, performance tuning, warehouse right-sizing and maintaining tested recovery runbooks. education and experience: required: bachelor's degree in computer science, information systems, data engineering, or a related field, or equivalent experience. 5+ years in data engineering or data platform implementation, including 3+ years building production pipelines on snowflake or a comparable cloud data platform. experience delivering data pipelines through ci/cd across multiple environments. desired: snowpro core or snowpro advanced: data engineer certification. experience in federal data environments, including snowflake government regions (e.g., aws commercial government) and the security, privacy and compliance controls that apply there. required skills and competencies: strong sql and python skills for data transformation and query performance tuning. experience building elt/etl pipelines for structured and semi-structured data using cdc and incremental"
-  }
- },
  "1003810034743_1890": {
   "chat": "Аналитика Вакансии | Analytics Job",
   "chat_id": -1003810034743,
@@ -17029,6 +16923,74 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality | USETECH | ML Engineer / Data Scientist (Data Quality) | Удалённо |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 43 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_542512": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542512,
+  "date": "2026-12-18T17:02:44+00:00",
+  "link": "https://t.me/revacancy_global/542512",
+  "text": "🟥 Senior Associate - Data Engineer | Senior\n▫️ Mgl | Financial services\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Associate - Data Engineer Senior",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "w_681c00217763": {
+  "source": "web",
+  "title": "⚡ Remote Full Stack Data Analyst – GTM (USA Only, 100% Remote) at Close. ✅ Apply here: https:// jobicy.com/jobs/169768-full-st…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117808534233110908",
+  "date": "2026-12-18T17:39:33+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117808534233110908 | @Remotely@mastodon.social | ⚡ Remote Full Stack Data Analyst – GTM (USA Only, 100% Remote) at Close. ✅ Apply here: https:// jobicy.com/jobs/169768-full-st… | mastodon.world |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false,
+  "archived": true
+ },
+ "1002129026036_542574": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542574,
+  "date": "2026-12-18T17:40:54+00:00",
+  "link": "https://t.me/revacancy_global/542574",
+  "text": "🟥 Senior Data Engineer | 4 year(s) | Senior | IC\n▫️ EEHO\n▫️ Czech Republic | Brno\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, dbt, opentelemetry\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 4 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/eeho-senior-data-engineer-753701",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we are looking for a senior data engineer to join our oracle netsuite team in brno. you will work in the product measurement systems and reporting team, building scalable solutions that help the product organization understand how customers use our products and how product changes affect their experience. you will partner with product leaders, product managers, ux researchers, and the product growth team to define what to measure and share findings that inform decisions across the organization. you will fit perfectly if you have a passion for data and curiosity about how customers use products a resourceful approach to problem-solving and the ability to get the most out of the tools available attention to detail when validating data, calculations, and assumptions sound statistical judgment and an appreciation for clear data visualization openness and transparency when collaborating and giving or receiving feedback the initiative to own your work from the initial question through delivery the ability to communicate clearly with technical and non-technical audiences 4+ years of relevant experience your qualifications & skills bachelor’s or master’s degree in a technical field practical experience with python, sql, data modeling, and building maintainable data pipelines experience using version control, testing data transformations, and participating in code reviews ability to use ai in engineering and analytics workflows and verify the results ability to trace data issues across systems and translate product questions into clear metric definitions strong communication and presentation skills, including the ability to explain findings and their limitations to stakeholders you’d have an advantage if you also have experience with product analytics, including measuring adoption, engagement, or feature usage experience in data science experience developing instrumentation with opentelemetry or similar frameworks, troubleshooting telemetry issues, or shaping telemetry standards experience with dbt, oracle cloud infrastructure, or oracle analytics cloud experience with opensearch, kibana, or similar tools for exploring telemetry data experience partnering with product management, ux research, or growth teams to inform product decisions we are an ai-first team and rely on ai to scale our work, from developing and testing code to automating recurring analyses and reporting. you will get to know the product, our opentelemetry-based telemetry frameworks, and the tools we use to collect, transform, and analyze data. you will build reusable data pipelines and models, review code, integrate solutions across systems, and contribute to our company-wide analytics platform. you will help shape telemetry strategy and contribute to the development of our telemetry frameworks. in partnership with the telemetry frameworks team, you will define what the product needs to capture, investigate issues such as missing events or inconsistent data, and propose enhancements. you"
+  }
  }
 }
