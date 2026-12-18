@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 98 дн."
+   "why": "висит 99 дн."
   }
  },
  "1002129026036_358300": {
@@ -1742,7 +1742,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_74e769697eac": {
@@ -1788,7 +1788,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_7b0d8976a3d8": {
@@ -16555,52 +16555,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_542446": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542446,
-  "date": "2026-12-18T15:58:56+00:00",
-  "link": "https://t.me/revacancy_global/542446",
-  "text": "🟥 Senior Demand and MFP Forecast Data Analyst | Senior | IC\n▫️ ARC'TERYX | Outdoor apparel\n▫️ Canada | North Vancouver\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #supply_chain #mlengineer\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Demand and MFP Forecast Data Analyst Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/arc-teryx-senior-demand-and-mfp-forecast-data-analyst-753549",
-   "title": "Senior Demand and MFP Forecast Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "department : merchandise, demand, and inventory planning capability area: global demand planning location: north vancouver your opportunity at arc’teryx: as a senior demand and mfp forecast data analyst, you sit at the intersection of demand planning and merchandise financial planning (mfp), building and maintaining the statistical models that feed both functions with accurate, reliable forecast inputs. you bring deep technical expertise in machine learning and statistical forecasting, and you apply it to real planning problems: cold start logic for new product introductions, promotion lift modeling, and the data pipelines that keep inputs clean across planning horizons. this is a role where analytical rigor and business partnership carry equal weight; you'll work closely with planning stakeholders across both functions to make sure the models you build reflect how the business actually operates. if you're energized by building scalable forecasting infrastructure that serves multiple planning streams, and translating complex analytics into decisions planners can act on, this role offers meaningful ownership and visible impact across the planning organization. this role is based out of our north vancouver office and is open to hybrid remote work. candidates must be eligible to work in canada. meet your future team: the global demand planning team leads the development of a unified view of customer demand across regions, channels, and time horizons. by integrating financial, market, and product inputs, the team enables aligned"
-  }
- },
- "1002129026036_542448": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542448,
-  "date": "2026-12-18T16:03:27+00:00",
-  "link": "https://t.me/revacancy_global/542448",
-  "text": "🟥 Senior Data Engineer (Consulting) | Senior | Lead\n▫️ Edge Health | Consulting\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #forward_deployed_engineer\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer (Consulting) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/edge-health-senior-data-engineer-consulting-753552",
-   "title": "Senior Data Engineer (Consulting)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are hiring a data engineer to lead client delivery and help build the next generation of engineers at edge. this is a client-facing role that is deliberately a mix of engineering and consulting. you'll spend most of your time working directly with public and private healthcare organisations, leading project teams drawn from every grade and coaching junior engineers face to face, while staying hands-on: building pipelines, making architecture calls and keeping builds to good practice. you'll work closely with economists, data scientists and consultants, so the engineering always connects to the question the client is trying to answer. if the phrase \"forward-deployed engineer\" describes how you like to work, this job is for you. you will still build pipelines and write code yourself, so you need to be a capable engineer. what makes someone excel here is the ability to operate with clients and to develop people. if you would rather spend your time purely building, this role is unlikely to suit you. what it's like to work at edge our projects often start with a problem rather than a spec, from building data infrastructure that safely brings together sensitive patient data, to creating tools clients can run themselves. we're small enough for you to shape how we work, whether that's coaching junior colleagues, contributing to bids or helping set how we engineer as a team. we train gaps in your stack rather than screen them out. edge is rated 4.9/5 on glassdoor, with 100% of reviewers saying they would recommend us."
-  }
- },
  "1001454051708_1026": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -16642,29 +16596,6 @@
   "source": "tg",
   "title": "Principal Data Engineer"
  },
- "1002129026036_542462": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542462,
-  "date": "2026-12-18T16:10:30+00:00",
-  "link": "https://t.me/revacancy_global/542462",
-  "text": "⬜️ Data Analyst | IC\n▫️ Rotork1 | Flow control and instrumentation\n▫️ United Kingdom | Manchester\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, power_platform, power_automate, msvisio, office365\nTags: #grey #operations #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rotork1-data-analyst-753569",
-   "title": "Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "reporting to the group quality systems manager, you will responsible for extracting, analysing and reporting performance data to support our objective to improve operational performance across the business. having good management data to support decisions is critical to delivering our improvement targets. the role will primarily support group quality in understanding actual performance and identifying target improvement areas. key responsibilities include: apply tools and techniques for data analysis and data visualisation (including the use of business information tools like microsoft power platform - bi, automate, apps, and visio). identify, collect and migrate data to and from a range of systems. manage, clean, abstract and aggregate data alongside a range of analytical studies on that data. manipulate and link different data sets. summarise and present data and conclusions in the most appropriate format for users. create and maintain monthly reports using power platform and other reporting tools. a degree, or equivalent, in the areas of business, statistics or computer science is advantageous. experienced in sql databases, power platform tools (bi, automate, apps, virtual agents) with exceptional it skills using microsoft office tools. rotork is the market-leading global flow control and instrumentation company, helping our customers manage the flow or liquids, gases and powders across many industries worldwide. our purpose is keeping the world flowing for future generations. for over sixty years, the world has relied on us to create the things that keep everything moving. from oil and gas to water and shipping, pharmaceuticals and food- these are the flows on which our modern world depends. today we're respected and admired for our people, performance and products. our success flows from our commitment to engineering excellence, and that's what we will always pursue, safely and sustainably. rotork is going through an exciting period of change and growth, building on our existing market leadership. it's a great time to join us and make an impact in shaping the future of our business."
-  }
- },
  "1001454051708_1029": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -16699,122 +16630,6 @@
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117808238409712846 | @Remotely@mastodon.social | ⚡ Remote Principal Data Analyst at Tendo. ✅ Apply here: https:// jobicy.com/jobs/169750-princip al-data-analyst | mastodon.world |  | posted: 2026-12-18",
   "status": "new",
   "fav": false
- },
- "w_03b91f84857e": {
-  "source": "web",
-  "title": "ML Engineer / Data Scientist (Data Quality)",
-  "company": "USETECH",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality",
-  "date": "2026-12-18T16:57:41.114408+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality | USETECH | ML Engineer / Data Scientist (Data Quality) | Удалённо |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 43 дн."
-  },
-  "archived": true
- },
- "1002129026036_542512": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542512,
-  "date": "2026-12-18T17:02:44+00:00",
-  "link": "https://t.me/revacancy_global/542512",
-  "text": "🟥 Senior Associate - Data Engineer | Senior\n▫️ Mgl | Financial services\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Associate - Data Engineer Senior",
-  "archived": true,
-  "orig": {
-   "none": true
-  }
- },
- "w_681c00217763": {
-  "source": "web",
-  "title": "⚡ Remote Full Stack Data Analyst – GTM (USA Only, 100% Remote) at Close. ✅ Apply here: https:// jobicy.com/jobs/169768-full-st…",
-  "company": "@Remotely@mastodon.social",
-  "location": "mastodon.world",
-  "comp": "",
-  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
-  "link": "https://mastodon.social/@Remotely/117808534233110908",
-  "date": "2026-12-18T17:39:33+00:00",
-  "tags": [
-   "remote",
-   "hiring",
-   "dataanalyst",
-   "datajobs",
-   "remotejobs",
-   "remotework",
-   "dataengineering"
-  ],
-  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117808534233110908 | @Remotely@mastodon.social | ⚡ Remote Full Stack Data Analyst – GTM (USA Only, 100% Remote) at Close. ✅ Apply here: https:// jobicy.com/jobs/169768-full-st… | mastodon.world |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "archived": true
- },
- "1002129026036_542574": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542574,
-  "date": "2026-12-18T17:40:54+00:00",
-  "link": "https://t.me/revacancy_global/542574",
-  "text": "🟥 Senior Data Engineer | 4 year(s) | Senior | IC\n▫️ EEHO\n▫️ Czech Republic | Brno\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, dbt, opentelemetry\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 4 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/eeho-senior-data-engineer-753701",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are looking for a senior data engineer to join our oracle netsuite team in brno. you will work in the product measurement systems and reporting team, building scalable solutions that help the product organization understand how customers use our products and how product changes affect their experience. you will partner with product leaders, product managers, ux researchers, and the product growth team to define what to measure and share findings that inform decisions across the organization. you will fit perfectly if you have a passion for data and curiosity about how customers use products a resourceful approach to problem-solving and the ability to get the most out of the tools available attention to detail when validating data, calculations, and assumptions sound statistical judgment and an appreciation for clear data visualization openness and transparency when collaborating and giving or receiving feedback the initiative to own your work from the initial question through delivery the ability to communicate clearly with technical and non-technical audiences 4+ years of relevant experience your qualifications & skills bachelor’s or master’s degree in a technical field practical experience with python, sql, data modeling, and building maintainable data pipelines experience using version control, testing data transformations, and participating in code reviews ability to use ai in engineering and analytics workflows and verify the results ability to trace data issues across systems and translate product questions into clear metric definitions strong communication and presentation skills, including the ability to explain findings and their limitations to stakeholders you’d have an advantage if you also have experience with product analytics, including measuring adoption, engagement, or feature usage experience in data science experience developing instrumentation with opentelemetry or similar frameworks, troubleshooting telemetry issues, or shaping telemetry standards experience with dbt, oracle cloud infrastructure, or oracle analytics cloud experience with opensearch, kibana, or similar tools for exploring telemetry data experience partnering with product management, ux research, or growth teams to inform product decisions we are an ai-first team and rely on ai to scale our work, from developing and testing code to automating recurring analyses and reporting. you will get to know the product, our opentelemetry-based telemetry frameworks, and the tools we use to collect, transform, and analyze data. you will build reusable data pipelines and models, review code, integrate solutions across systems, and contribute to our company-wide analytics platform. you will help shape telemetry strategy and contribute to the development of our telemetry frameworks. in partnership with the telemetry frameworks team, you will define what the product needs to capture, investigate issues such as missing events or inconsistent data, and propose enhancements. you"
-  }
- },
- "1002129026036_542649": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542649,
-  "date": "2026-12-18T18:05:26+00:00",
-  "link": "https://t.me/revacancy_global/542649",
-  "text": "🟪 Software Engineer (AML), AI & Data Platforms (AiDP) | 3 year(s) | Middle\n▫️ Apple | Technology\n▫️ 150.4k - 225.3k USD Annually\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: pytorch, tensorflow\nTags: #purple #it #mlengineer\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Software Engineer (AML), AI & Data Platforms (AiDP) 3 year(s) Middle",
-  "archived": true,
-  "orig": {
-   "none": true
-  }
- },
- "1002129026036_542650": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542650,
-  "date": "2026-12-18T18:05:27+00:00",
-  "link": "https://t.me/revacancy_global/542650",
-  "text": "🟨 Software Engineer (Data Solutions), IS&T Ai & Data Platforms | 3 year(s) | Middle | IC\n▫️ Apple | Technology\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, scala, java, spark, kafka, snowflake, airflow, iceberg\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "none": true
-  }
  },
  "1002129026036_542651": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -16898,7 +16713,12 @@
   ],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "1002129026036_542702": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -16926,6 +16746,378 @@
     "United States of America"
    ],
    "text": "data analyst/programmer department: implementation services reports to: manager of data operations hybrid/base: remote, with some travel to client sites and branch offices classification: salary/exempt/full-time job summary the data analyst/programmer will work closely with project managers, implementation specialists, and, when needed, clients to ensure the effective extraction, transformation, and loading of complex datasets from legacy systems into milsoft software solutions, maintaining data integrity and seamless migrations with minimal downtime. essential functions designs, develops, tests, and executes scripts to extract data from various source systems, transform it according to business logic, and load it into target databases within project timelines. analyzes source data structures, field mappings, and legacy databases to identify data quality issues, missing fields, or potential conversion bottlenecks. collaborates with business analysts and clients to define data mapping rules and runs validation scripts to verify completeness and accuracy pre- and post-migration. writes scalable scripts and automated tools to streamline repeatable migration processes and reduce manual intervention. maintains documentation of data conversion routines, mapping logic, and exception-handling procedures, and produces post-conversion reconciliation reports. efficiently diagnoses and resolves complex data discrepancies, transformation errors, and performance issues during testing and production cutovers. upholds, safeguards, and promotes milsoft’s values and philosophy regarding ethics, integrity, and corporate responsibility. maintains regular, consistent, and professional attendance, punctuality, personal appearance, and adherence to relevant health and safety procedures. any other duties that may be necessary or assigned occasionally. qualifications bachelor’s degree in computer science, information technology, data analytics, or equivalent hands-on experience. advanced scripting abilities in languages such as python for data parsing and file manipulation. proficiency in writing complex sql queries, stored procedures, joins, and indexing (e.g., postgresql, sql server). experience working with diverse file formats, including json, xml, csv, fixed-width files, and relational database dumps. experience building, running, and/or maintaining etl pipelines is desirable. excellent interpersonal, problem-solving, and communication skills to translate complex data mapping challenges into simple terms for non-technical stakeholders."
+  },
+  "archived": true
+ },
+ "1002129026036_542717": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542717,
+  "date": "2026-12-18T18:58:34+00:00",
+  "link": "https://t.me/revacancy_global/542717",
+  "text": "🟪 Product Manager, Data Platform | 4 year(s) | Middle | IC\n▫️ Enveritas | Non-profit\n▫️ 135k - 155k USD Annually\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, looker, figma, notion, jira, asana\nTags: #purple #it #remote #it_product_mgmt\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Product Manager, Data Platform 4 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/enveritas-product-manager-data-platform-753856",
+   "title": "Product Manager, Data Platform",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany"
+   ],
+   "countries": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany",
+    "France",
+    "Spain",
+    "Italy",
+    "Netherlands",
+    "Ireland",
+    "Portugal",
+    "Poland",
+    "Sweden",
+    "Finland",
+    "Denmark",
+    "Norway",
+    "Belgium",
+    "Austria",
+    "Switzerland",
+    "Czech Republic",
+    "Estonia",
+    "Latvia",
+    "Lithuania",
+    "Greece",
+    "Romania",
+    "Bulgaria",
+    "Hungary",
+    "Croatia",
+    "Slovenia",
+    "Slovakia",
+    "Cyprus",
+    "Malta",
+    "Iceland",
+    "Luxembourg",
+    "Ukraine",
+    "Georgia",
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Israel",
+    "South Africa",
+    "Egypt",
+    "Kenya",
+    "Nigeria"
+   ],
+   "text": "title: product manager, data platform location: global - remote work about the role do you want to work for a mission-driven non-profit, building data products that improve the livelihoods of smallholder coffee farmers? enveritas is a 501(c)(3) non-profit and y combinator-backed organization hiring a data platform product manager. enveritas is a global non-profit of approximately 180 team members, with field operations across approximately 34 countries. you'll join a product management team of four, embedded within an engineering and data team of about 35. what you'll be doing owning the product roadmap for the data platform team, shaped with ops, impact, fellow pms and the data team. putting forward big-swing proposals for how enveritas' data can be used and visualized for internal and external stakeholders. crisply articulating problems and business value as shapeup pitches for what will often be quite technical features, then shaping solutions with engineers and data professionals. weighing the data team's internal needs against the organization's business needs, and deciding how much to invest in tooling versus delivery case by case. working closely with the data collection pm to create a seamless data collection and processing experience for internal and external stakeholders. using ai tools as part of your everyday discovery, shaping and prototyping work. qualifications at least 4 years of professional product management experience in relevant, data-heavy environments. a background in data engineering, data science or analytics. comfortable prototyping hands-on with data tools (snowflake, hex, looker or similar). able to turn ambiguous, fragmented information into clear and concise product specs. good judgment about what is good enough for a given situation, balancing urgency, stakeholder needs and engineering capacity. strong communication skills and the ability to build support for initiatives across teams. experience working with very international colleagues across backgrounds, languages, working styles, and time zones. comfortable with tools for visualizing information (figma or similar) and for managing a roadmap and backlog (notion, jira, asana or similar). nice to have experience with shapeup comfort performing data analysis experience building systems and pipelines for large data sets familiarity with geo-referenced data an appetite for getting into the field to see how users experience your products domain knowledge in supply chains or supply chain assurance about working with us & compensation enveritas has teams around the world: we are about 150 people spread over more than two dozen countries, and of all backgrounds, faiths, and identities. to learn more about working at enveritas, see for a us-based hire, base salary for this position will be between $135,000 and $155,000 annually (paid semi-monthly). this is a full-time exempt position. full benefits include 401k with matching contributions, medical/dental/vision, and flexib"
+  },
+  "archived": true
+ },
+ "1003810034743_1894": {
+  "chat": "Аналитика Вакансии | Analytics Job",
+  "chat_id": -1003810034743,
+  "msg_id": 1894,
+  "date": "2026-12-18T19:02:01+00:00",
+  "link": "https://t.me/analytics_vacancies/1894",
+  "text": "#middle #data #remote\n\nАналитик данных в ТЕХНОНИКОЛЬ\n\n➡️ Необходимые скиллы:\n\n— Опыт работы в аналитике от 1 года\n— Экспертное владение Excel (сложные формулы массивов, интерактивные дашборды)\n— Продвинутый уровень Power Query и знание языка M\n— Опыт работы с внешними источниками данных (CSV, Excel, SQL Server)\n— Навыки построения и автоматизации ETL-процессов\n— Опыт разработки многомерных моделей данных и понимание схемы «звезда»\n— Уверенное владение DAX, включая Time Intelligence\n— Опыт создания многостраничных интерактивных дашбордов в Power BI\n— Опыт внедрения отчетности на основе данных CRM-систем\n— Навыки контроля качества данных, выявления и устранения ошибок\n— Умение строить прогнозные и статистические модели с учетом сезонности и внешних факторов\n— Понимание основ машинного обучения (кластеризация, регрессия)\n— Опыт применения ИИ в аналитике и интерес к развитию LLM-инструментов\n\n➡️ Будет плюсом:\n\n— Знание VBA\n\n➡️ Условия:\n\n— Формат работы: удаленный\n— Вилка: до 150 000 ₽\n\n➡️ Отклик:\n\nСсылка на hh",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Аналитик данных в ТЕХНОНИКОЛЬ"
+ },
+ "1002129026036_542728": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542728,
+  "date": "2026-12-18T19:09:37+00:00",
+  "link": "https://t.me/revacancy_global/542728",
+  "text": "🟪 Power BI Developer (6-Month Contract, Part-Time) | 3 year(s) | Middle | IC\n▫️ Golden Section | Custom software development and AI-enablement\n▫️ 70 - 95 USD Hourly\n▫️ United States of America | Houston\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, dax, powerquery\nTags: #purple #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "part-time",
+   "contract"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Power BI Developer (6-Month Contract, Part-Time) 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/golden-section-power-bi-developer-6-month-contract-part-time-753869",
+   "title": "Power BI Developer (6-Month Contract, Part-Time)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about whale song whale song is a houston-based custom software development and ai-enablement firm. we build data, software and ai solutions for mid-market, enterprise and government clients. about the role whale song is putting together a team to help a municipal public health department in houston, texas. the work covers an interactive microsoft power bi dashboard, staff training and evaluation reporting for the department's chronic disease program. this position depends on whale song winning the contract. if we're awarded, the engagement runs january through june 2027, with potential for follow-on work. you'll design and build the dashboard and keep it current with monthly data updates. you'll also train the client's staff to run it on their own and hand it off cleanly at the end. this is a hands-on, client-facing role on a fixed-scope project, working alongside our project manager, technical lead, data steward and program evaluator. what you'll do lead an initial assessment of the program's data sources, reporting requirements, performance measures and data quality issues, and define the indicators the dashboard will show. design and build the power bi data model, dax measures, visuals, filters and role-specific views (program staff and leadership), following the client's branding and accessibility standards. set up data connections and import processes, and document the data model, data dictionary and operating procedures. run six monthly refresh cycles: update datasets, run data quality checks, refresh visuals, and write a short summary of trends and anomalies each month. prepare and deliver three full days of power bi training, from foundational to intermediate/advanced, for up to six client staff, in person in houston or hybrid. this includes agendas, slides, job aids and hands-on exercises. provide follow-up support: small-group sessions, troubleshooting, help building new visuals, and help interpreting data. produce tables, charts and visuals for the annual evaluation report and the multi-year impact report, working with the project's program evaluator. lead the final handoff: transfer access, deliver final documentation and reference materials, and present a closing summary. what we're looking for 3+ years building and maintaining power bi dashboards in production, including power query, data modeling, dax and power bi service administration (workspaces, gateways, scheduled refresh, row-level security). experience training non-technical users on power bi and creating training materials and job aids. strong data analysis skills: descriptive and trend analysis, data quality checks, and clear written summaries. experience handling confidential or protected data under client security and privacy requirements. familiarity with hipaa is a plus. working knowledge of accessible design for dashboards (section 508 / wcag). strong written and verbal communication, and the ability to work well with multidisciplinary teams. experience with public he"
+  }
+ },
+ "1002129026036_542758": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542758,
+  "date": "2026-12-18T19:24:26+00:00",
+  "link": "https://t.me/revacancy_global/542758",
+  "text": "🟨 Data Engineer | 2 year(s) | Middle | IC\n▫️ Plaid | Financial technology\n▫️ United States of America | San Francisco, Seattle\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, airflow, dbt, redshift, spark, kafka, snowflake\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/plaid-data-engineer-753905",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we believe that the way people interact with their finances will drastically improve in the next few years. we’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. plaid powers the tools millions of people rely on to live a healthier financial life. we work with thousands of companies like venmo, sofi, several of the fortune 500, and many of the largest banks to make it easy for people to connect their financial accounts to the apps and services they want to use. plaid’s network covers 12,000 financial institutions across the us, canada, uk and europe. founded in 2013, the company is headquartered in san francisco with offices in new york, seattle, washington d.c., raleigh, london, and amsterdam. making data-driven decisions is key to plaid's culture. to support that, we need to scale our data architecture and datasets, while maintaining correctness and completeness of underlying data. we provide golden datasets and tooling to teams across engineering, product, and business to help them explore our data quickly and get the insights they need, which ultimately helps plaid serve our customers more effectively. in addition, plaid will not be successful if we can't move quickly. we build the data systems and tools that enable everyone at plaid to be data-driven, making analytics easy, and proactive across the company. data engineers heavily leverage sql and python to build data workflows that integrate with our golang applications. we use tools like dbt, airflow, redshift, atlan, and retool to orchestrate data pipelines and define workflows. we work with engineers, product managers, business intelligence, data analytics, ml and many other teams to build plaid's data strategy and a data-first mindset. our engineering culture is ic-driven -- we favor bottom-up ideation and empowerment of our incredibly talented team. we are looking for engineers who are motivated by creating impact for our consumers and customers, growing together as a team, shipping the mvp, and leaving things better than we found them. you will be in a high-impact role that will help build the right datasets and drive and define data standards and data culture within the team. you will collaborate with and have strong cross-functional partnerships with literally all teams at plaid such as engineering, product, ml, data science, data analytics, marketing, and finance. you will be responsible for providing good technical guidance for the team and collaborating with team members on brainstorming ideas and building suitable data products. responsibilities understanding different aspects of the plaid product and strategy to inform golden dataset choices, design and data usage principles. have data quality and performance top of mind while designing datasets. leading key data engineering projects that drive collaboration across the company. advocating for adopting industry tools, standards and be"
+  }
+ },
+ "1002129026036_542858": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542858,
+  "date": "2026-12-18T19:32:57+00:00",
+  "link": "https://t.me/revacancy_global/542858",
+  "text": "🟨 Analytics Engineer (f/m/d) (Fixed term: 18 months contract) | 4 year(s) | Middle | IC\n▫️ think-cell | Software\n▫️ Germany | Berlin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, sql, airflow, git, python\nTags: #yellow #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "contract"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics Engineer (f/m/d) (Fixed term: 18 months contract) 4 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/think-cell-analytics-engineer-f-m-d-fixed-term-18-months-contract-754021",
+   "title": "Analytics Engineer (f/m/d) (Fixed term: 18 months contract)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: analytics engineer (f/m/d) (fixed term: 18 months contract) location: berlin analytics engineer - join our innovative team at thinkcell software our story at thinkcell, we create powerful software solutions that help professionals be more efficient and productive. founded in 2002 and based in berlin, our tools integrate seamlessly with microsoft office to help users create presentations, charts, and diagrams with ease. our dynamic, international team values creativity, collaboration, and technical excellence. what you will do as an analytics engineer, you’ll build the dbt models and shared metrics teams across thinkcell use to understand how the business is performing. you’ll refactor legacy sql and work with product, marketing, and finance to define kpis and answer business questions. you’ll work with a self-hosted data lake that uses airflow for orchestration and starrocks for analytics. key responsibilities: design, test, and document reusable dbt models that capture business rules and power reporting and self-service analytics. refactor legacy sql into modular dbt models. reconcile key metrics with existing outputs before migrating reports and dashboards. work with product, marketing, and finance stakeholders to understand their priorities, agree on kpi definitions, and document how each metric is calculated. lead exploratory analyses to explain kpi changes, test hypotheses, and identify opportunities. check data quality and quantify uncertainty where it could affect a decision. present findings and recommendations to the director and stakeholders, and propose clear next steps. use git, code review, automated tests, and ci/cd to ship model changes. partner with engineering to monitor data freshness and resolve issues. you will be great for this position if you have at least 4 years of experience in analytics engineering, data analytics, bi, or data engineering, including experience in saas or e-commerce. advanced sql and strong data modeling skills, including choosing the right grain, join keys, and incremental loading strategy. hands-on experience building, testing, and maintaining production dbt models. hands-on experience with git, airflow, code review, automated data tests, and ci/cd, plus working knowledge of python for automation or analysis. the ability to turn ambiguous questions into testable hypotheses, validate your findings, and explain what the results mean for a decision. fluency in english, the working language of the team and company. experience with power bi, event tracking implementation, or ai workflows for analytics or data engineering is a plus. this role is based in our berlin office and requires at least three days per week in the office. our values as part of our team, you will embody and help shape the following principles that define us: forward thinking : we embrace change and challenge the status quo. ownership : we take pride in our work and learn from our mistakes. customer first : we prioritize delivering"
+  }
+ },
+ "1002129026036_542908": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542908,
+  "date": "2026-12-18T19:45:50+00:00",
+  "link": "https://t.me/revacancy_global/542908",
+  "text": "⬜️ [VKS] Data Engineer (Mid/Senior) | Middle | IC\n▫️ SoftwareMind | Gaming\n▫️ Europe | Warsaw\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, bigquery, kafka, nifi, gcp, gitlab, jira\nTags: #grey #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "VKS Data Engineer (Mid/Senior) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/softwaremind-vks-data-engineer-mid-senior-754081",
+   "title": "[VKS] Data Engineer (Mid/Senior)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Andorra",
+    "Albania",
+    "Austria",
+    "Bosnia and Herzegovina",
+    "Belgium"
+   ],
+   "countries": [
+    "Andorra",
+    "Albania",
+    "Austria",
+    "Bosnia and Herzegovina",
+    "Belgium",
+    "Bulgaria",
+    "Switzerland",
+    "Cyprus",
+    "Czech Republic",
+    "Germany",
+    "Denmark",
+    "Estonia",
+    "Spain",
+    "Finland",
+    "Faroe Islands",
+    "France",
+    "United Kingdom",
+    "Georgia",
+    "Guernsey",
+    "Gibraltar",
+    "Greece",
+    "Croatia",
+    "Hungary",
+    "Ireland",
+    "Isle of Man",
+    "Iceland",
+    "Italy",
+    "Jersey",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Latvia",
+    "Monaco",
+    "Montenegro",
+    "North Macedonia",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Sweden",
+    "Slovenia",
+    "Svalbard and Jan Mayen",
+    "Slovakia",
+    "San Marino",
+    "Ukraine",
+    "Holy See"
+   ],
+   "text": "project – the aim you’ll have our client is a gaming company established to reform the national gaming system. operating under the principle of exclusivity, its mission is to provide games responsibly, mitigate gambling-related risks, and ensure player protection while preventing fraud. the company offers a wide range of games divided into three main categories: lucky games, casino games, and betting games. it emphasizes operating responsibly and contributing to a safe and secure gaming environment. role – how you’ll contribute build, maintain and improve data pipelines and ingestion processes on gcp. develop data transformations in sql and dbt on bigquery, and work with streaming and ingestion tools such as kafka and apache nifi. support pipeline operations and tooling setup across the whole development lifecycle, including production data workflows. design scalable, reliable and maintainable data solutions together with teammates and the client’s stakeholders. take part in architecture discussions and propose improvements on your own initiative. use gitlab, jira and ai-assisted development tools such as claude or antigravity in daily work. work day to day with the client’s senior product owner and lead data developer as part of a mixed client and software mind team. expectations – the experience you need hands-on experience with etl/elt workflows and building data pipelines. strong sql and experience with dbt or another sql-based transformation tool. experience with bigquery or a similar cloud data warehouse. experience with kafka and with ingestion tools such as apache nifi. knowledge of gcp or another cloud platform. practical understanding of tool setup, pipeline operations and running production data workflows. comfortable working with gitlab and jira, and interest in using ai tools in development. english that allows smooth communication in the team, plus ownership of your work, a proactive attitude and willingness to learn. additional skills – the edge you have experience with flink or spark. experience with kubernetes and ci/cd deployments. experience with power bi. experience with apache airflow or another orchestration tool. what we offer: flexible and remote cooperation options international projects with leading global clients travels related to international projects non-corporate atmosphere access* to language classes access* to knowledge-sharing initiatives access* to private healthcare and life insurance access* to multisport card *the availability and terms of individual benefits may vary depending on the chosen form of cooperation."
+  },
+  "archived": true
+ },
+ "1002129026036_542916": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542916,
+  "date": "2026-12-18T19:46:51+00:00",
+  "link": "https://t.me/revacancy_global/542916",
+  "text": "🟨 Data Engineer | 3 year(s) | Middle | IC\n▫️ Scalian | IT Services and Consulting\n▫️ Italy | Milano\n\nOffice 🏢\nRequired languages: 🇮🇹 🇬🇧\n\nSkills: python, pandas, numpy, scikit_learn\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/scalian-data-engineer-754090",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "are you a data engineer looking for a new challenge? if you want to expand your reach and share your knowledge with a team of professionals, contribute to the development of your colleagues' or clients' skills, want to consolidate your expertise and grow on innovative projects, this is your opportunity! what this experience will bring you first of all, an interesting technical challenge but also an overview of our client's projects. we will build your career together and accompany you towards the development of new skills and technical leadership. what will your role be? we are looking for a data engineer to perform the following activities: design and develop automated workflows to optimize business processes and reduce manual activities design and implement etl pipelines for data extraction, transformation, integration and correlation across heterogeneous data sources develop solutions to process, structure and correlate structured and unstructured data, extracting meaningful insights from complex business documentation develop python-based solutions for data processing, analysis and automation, leveraging pandas, numpy and scikit-learn explore and integrate machine learning and generative ai solutions, including rag pipelines and llm-based workflows, where relevant to business needs what are we looking for in you? experience and competencies minimum 3–5 years of professional experience in data engineering, data integration, process automation or related fields. experience in designing data pipelines and integrating data from heterogeneous sources. ability to process, structure and correlate different datasets, both structured and unstructured. hands-on experience in developing automated workflows and integrating different systems and applications. good proficiency in python, particularly pandas and numpy, for data manipulation and processing. nice to have: familiarity with machine learning, generative ai, rag architectures and llm frameworks such as langchain and langgraph. soft skills: problem solving good communication skills goal-oriented approach self-driven proactive to solution teamwork languages: italian (fluent) english (fluent, oral and written) why would you take the plunge? because scalian is a group of specialists, carrying an ambitious development project, focused on innovation and committed to its customers where you can: · build a tailor-made career path, varied and adapted to your desires, thanks to the variety of missions in your area of expertise and the bridges between trades · learn by the quality of the projects on which you will intervene, in your specialty, and thanks to the large training catalog delivered by our internal academy · have an attractive social framework that respects everyone's needs (telework agreement, crèches, social coverage, flexibility, soft mobility, etc.) · contribute to r&d topics or participate in internal projects · be part of a friendly team that will make work rhyme with pleasure! so want to e"
+  }
+ },
+ "1002129026036_542926": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542926,
+  "date": "2026-12-18T19:47:53+00:00",
+  "link": "https://t.me/revacancy_global/542926",
+  "text": "🟨 Ford Connected Services Data Analyst | 3 year(s) | Middle | IC\n▫️ MSXInternational | Automotive\n▫️ United States of America | Dearborn\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: tableau, power_bi, sql, salesforce, excel, powerpoint\nTags: #yellow #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Ford Connected Services Data Analyst 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/msxinternational-ford-connected-services-data-analyst-754101",
+   "title": "Ford Connected Services Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "the mission: prove that strategic coaching drives measurable results, and in doing so, become the trusted data voice that shapes how ford and msx scale the program across the dealer network. the opportunity: msx is seeking a data analyst to become the single source of truth for a high-stakes ford connected services coaching program. you'll work on-site at ford world headquarters, partnering with 37 field coaches and ford leadership to prove—and continuously improve—a $10m+ program's impact on dealer adoption and subscription growth across the us. your insights will steer program strategy, shape coaching priorities, and demonstrate roi to the c-suite. your impact: transform activity into insight every week, your coaches visit dealerships and log their activity. every month, ford pushes data feeds. every quarter, leadership asks hard questions about impact. you take that raw activity—visit completion, dealer results, modem authorizations, bluecruise adoption—and turn it into the reports, dashboards, and narratives that program managers and ford hq use to steer the ship. you're not just reporting numbers; you're translating field reality into executive action. own performance accountability you track dealer performance against program objectives: the dealer adoption index, modem authorization rates, bluecruise and connectivity package ordering, trial activation. you segment dealers by performance tier and flag gaps so coaches can prioritize their next visits strategically. you measure before-and-after results, comparing coached vs. non-coached dealers to isolate program impact. you support quarterly pay-for-performance calculations with certified data that leadership trusts. this is how the program proves its value. master data as your foundation you own the data feeds from ford systems and salesforce—managing quality, reconciliation, and issue resolution end-to-end. you build and maintain business rules and a data dictionary so every metric means the same thing everywhere (no ambiguity, no finger-pointing). you monitor visit-logging compliance and flag gaps to program managers before they become problems. data integrity is your competitive advantage. build the dashboard story you build and maintain tableau dashboards that give program managers and ford stakeholders instant visibility into program performance. you prepare weekly progress reports on activation rates, coaching participation, visit completion, and consulting outcomes. you produce the monthly program narrative: results against objectives, trends, lessons learned, and recommendations for the next phase. you prepare quarterly market-level business reviews with compelling data slides and clear storylines that stick with ford hq and regional teams. you turn numbers into narratives that drive decisions. be the on-site strategic partner you're embedded at ford world headquarters, the program's on-site point of contact for data requests and ad hoc analysis. you serve program managers and ford "
+  }
+ },
+ "1002129026036_542930": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542930,
+  "date": "2026-12-18T19:48:23+00:00",
+  "link": "https://t.me/revacancy_global/542930",
+  "text": "⬜️ Data Analyst | IC\n▫️ Version1 | IT services\n▫️ Europe | Manchester, Edinburgh\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, databricks, snowflake, power_bi, tableau, aws, mssql\nTags: #grey #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/version1-data-analyst-754106",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Andorra",
+    "Albania",
+    "Austria",
+    "Bosnia and Herzegovina",
+    "Belgium"
+   ],
+   "countries": [
+    "Andorra",
+    "Albania",
+    "Austria",
+    "Bosnia and Herzegovina",
+    "Belgium",
+    "Bulgaria",
+    "Switzerland",
+    "Cyprus",
+    "Czech Republic",
+    "Germany",
+    "Denmark",
+    "Estonia",
+    "Spain",
+    "Finland",
+    "Faroe Islands",
+    "France",
+    "United Kingdom",
+    "Georgia",
+    "Guernsey",
+    "Gibraltar",
+    "Greece",
+    "Croatia",
+    "Hungary",
+    "Ireland",
+    "Isle of Man",
+    "Iceland",
+    "Italy",
+    "Jersey",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Latvia",
+    "Monaco",
+    "Montenegro",
+    "North Macedonia",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Sweden",
+    "Slovenia",
+    "Svalbard and Jan Mayen",
+    "Slovakia",
+    "San Marino",
+    "Ukraine",
+    "Holy See"
+   ],
+   "text": "primary responsibilities will be: delivering data and insights through a strong working knowledge of data and analytical tools. interrogating databases such as databricks, snowflake etc. for ad-hoc and project-specific purposes demonstrate expertise in analytics and data insights and visualisation using tools such as databricks, power bi, tableau, sigma etc. stakeholder management by supporting the business in delivering its objectives innovation and creation of new products and tools. have to travel to customer site 2 days/week. ways of working: experience of delivering through agile scrum/kanban by supporting product backlog and product requirements as articulated by product owners and stakeholders collaborate with colleagues across other functions such as technology, data engineering, data science, project management, compliance etc. learning and development: support other analysts through the implementation of best practices of analytics, through knowledge sharing, through mentoring and formal training. become an expert in new technologies that are introduced across aon and the acia by upskilling through focused training and self-learning. participate in and contribute to our data analyst chapter forums and activities. skills/competencies required experience working in product teams with focus on designing and developing analytical capabilities strong working knowledge of sql, and proficient in interrogating databases such as aws, snowflake, sql server, databricks etc. fluent presentation and communication skills and ability to convey technical analyses and information in a clear and concise manner to a wide variety of collaborators requirements: demonstrated business analysis experience with successful delivery of product or business change outcomes. strong data analytics skills, including experience querying data (preferably with sql) and working with reporting or bi tools. experience working with data in product or platform teams, focusing on analytical or reporting capabilities (e.g., understanding datasets, validating calculations, supporting report design). ability to interpret and explain analytical findings in a clear and concise way to non‑technical stakeholders. strong analytical, problem-solving, and agile skills; able to work independently and in teams. experience in digital product/platform development and engaging with multi-functional teams. proven ability to take ownership of stakeholder deliverables and communicate effectively. design thinking mindset, with customer journey and experience design expertise. track record of completing projects within agreed scope and timelines. relevant third-level qualification or equivalent experience why version 1? at version 1, we believe in providing our employees with a comprehensive benefits package that prioritises their wellbeing, professional growth, and financial stability. share in our success with our quarterly performance-related profit share scheme, where employees collectively b"
   },
   "archived": true
  }
