@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_e64702cb7744": {
@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_21438d9126b0": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -5483,20 +5483,6 @@
   "date": "2026-11-18T11:09:08.804000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139605933 | БУРГЕР КИНГ РОССИЯ | Инженер 2 линии технической поддержки (DWH/Greenplum) | Москва |  | posted: 2026-11-18",
-  "status": "new",
-  "fav": false
- },
- "w_f3378bb447c9": {
-  "source": "web",
-  "title": "Системный аналитик DWH / КХД",
-  "company": "Бэнкс Софт Системс",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139602898",
-  "date": "2026-11-18T10:26:22.575000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139602898 | Бэнкс Софт Системс | Системный аналитик DWH / КХД | Москва |  | posted: 2026-11-18",
   "status": "new",
   "fav": false,
   "reality": {
@@ -16628,124 +16614,6 @@
   "status": "new",
   "fav": false
  },
- "w_55a30f8a28ff": {
-  "source": "web",
-  "title": "Data Quality Engineer в платформу данных",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "2ГИС",
-  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
-  "date": "2026-12-18T02:48:53.646006+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 62 дн."
-  },
-  "archived": true
- },
- "w_28c5e19813a3": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169529",
-  "date": "2026-12-16T16:27:17+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 52 дн."
-  },
-  "archived": true
- },
- "w_872c05a3ba9b": {
-  "source": "web",
-  "title": "Тимлид разработки в команду DWH",
-  "company": "Авито",
-  "location": "Удалённо · от 500 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168291",
-  "date": "2026-12-16T12:27:11+03:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_2bc7268bec8d": {
-  "source": "web",
-  "title": "BI Analyst (Tableau)",
-  "company": "Marfatech",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000167974",
-  "date": "2026-12-16T11:37:44+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167974 | Marfatech | BI Analyst (Tableau) | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_87d7dded3da3": {
-  "source": "web",
-  "title": "Data Analyst / Data Engineer (LLM/AI, Data)",
-  "company": "Top Selection",
-  "location": "Удалённо · от 240 000 до 250 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169259",
-  "date": "2026-12-14T23:27:05+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 63 дн."
-  },
-  "archived": true
- },
- "w_05f2dc4776ff": {
-  "source": "web",
-  "title": "Аналитик DWH",
-  "company": "Top Selection",
-  "location": "Удалённо · от 200 000 до 250 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000170935",
-  "date": "2026-12-14T13:30:41+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
  "1001454051708_1023": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -16908,5 +16776,138 @@
   "countries": [],
   "status": "new",
   "fav": false
+ },
+ "1001928055327_979": {
+  "chat": "Data Science 🛸 & ML Jobs за рубежом",
+  "chat_id": -1001928055327,
+  "msg_id": 979,
+  "date": "2026-12-18T08:01:45+00:00",
+  "link": "https://t.me/opento_data/979",
+  "text": "Senior ML engineer / Data Scientist (RecSys, Search) / Wisebits\nCyprus\nSalary: From €5,000 net\n✈️ Помогают с релокацией.\n\nWisebits is an international IT company, a true industry trendsetter.Over 350 employees from 12 different countries are working happily in our Limassol and Barcelona offices. We support and reward ini\n\nTLDR: Join Wisebits to enhance a high-load video hosting platform by developing recommendation systems and deploying ML services in Python.\n\nТребования к кандидату:\n- 3+ years of experience with recommendation systems\n- Strong knowledge of Python and ML frameworks\n- Experience deploying models to production\n- Understanding of model evaluation principles\n\nЧитать подробнее: \n→ Откликнуться тут\n\nДругие вакансии:\n• Product Analyst ⚡️ + ✈️",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior ML engineer / Data Scientist (RecSys, Search) / Wisebits"
+ },
+ "1001928055327_980": {
+  "chat": "Data Science 🛸 & ML Jobs за рубежом",
+  "chat_id": -1001928055327,
+  "msg_id": 980,
+  "date": "2026-12-18T08:01:45+00:00",
+  "link": "https://t.me/opento_data/980",
+  "text": "Senior AI/Computer Vision Engineer / CVAT.AI ⚡️\nRemote\n\nCVAT.ai is a free, open-source, web-based platform for annotating images and videos for computer vision tasks\n\nTLDR: Build reusable workflows for computer vision projects, integrating tools and improving processes in machine learning model development.\n\nТребования к кандидату:\n- 3+ years of experience in machine learning projects\n- Strong Python skills and experience with deep learning frameworks\n- Ability to investigate model failures and data quality issues\n- Experience with APIs, SDKs, and data pipelines\n\nЧитать подробнее: \n→ Откликнуться тут\n\nДругие вакансии:\n• Senior Python Developer (SDK) ⚡️\n• Senior Backend Engineer ⚡️\n• Data Annotation Specialist",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior AI/Computer Vision Engineer / CVAT.AI"
+ },
+ "1002129026036_541344": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541344,
+  "date": "2026-12-18T08:03:57+00:00",
+  "link": "https://t.me/revacancy_global/541344",
+  "text": "⬜️ Marketing Data Analyst\n▫️ Judit Inc | Staffing\n▫️ United States of America | Plano\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #marketing #growthanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Marketing Data Analyst",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/judit-inc-marketing-data-analyst-752292",
+   "title": "Marketing Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: marketing data analyst location: plano, tx, united states about this opportunity judit inc. is hiring on behalf of one of our largest clients — a global technology leader in consumer electronics, semiconductors, and mobile communications. this is a temporary, contract position: you'll be employed by judit inc. and work directly alongside our client's team. the description below is our client's overview of the background, skills, and experience they're looking for. if you meet most — but not all — of these, we still want to hear from you. your judit..."
+  }
+ },
+ "1002129026036_541346": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541346,
+  "date": "2026-12-18T08:08:28+00:00",
+  "link": "https://t.me/revacancy_global/541346",
+  "text": "🟥 Army IT/OT Asset Data Analyst | 8 year(s) | Senior | IC\n▫️ COLSA | Government contracting\n▫️ United States of America | Huntsville\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: excel, powerquery, power_bi, sql, vba, microsoft_word, powerpoint\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "contract",
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Army IT/OT Asset Data Analyst 8 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/colsa-army-it-ot-asset-data-analyst-752295",
+   "title": "Army IT/OT Asset Data Analyst",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "army it/ot asset data analyst ﻿ tracking code 9917-987 posted date 12/17/2026 job location remote, alabama location of position remote, alabama work arrangement fully-remote: 100% position type full-time/regular clearance required? yes level of clearance required secret colsa is seeking a data analyst to support the army metering program within installation management command (imcom). this role will support analysis of operational technology (ot) and information technology (it) assets and utility data across army facilities, including building and maintaining accurate, validated asset inventories and developing reports, dashboards, and other decision support products. this role will also support general documentation efforts within the program including drafting, revising, and maintaining internal team and published supporting documentation. the position requires strong data management and analytical skills as well as strong documentation abilities. this position is currently fully remote, open to candidates residing in daily commuting distance of redstone arsenal/huntsville, al; however, remote work and telework arrangements may be modified or discontinued at any time at the discretion of colsa and/or the government, at which point employees may be required to report onsite. duties and responsibilities build and maintain accurate metering inventory records. analyze technical datasets and perform data quality assurance to ensure accuracy and completeness. identify and reconcile data discrepancies and coordinate resolutions with appropriate stakeholders. design and support relational data structures, data dictionaries, validation rules, and reporting queries. automate data processes and inventory workflows using excel, power query, power bi, and other tools. build dashboards, queries, standard reports, visualizations, and decision support products. coordinate with field personnel, engineers, cybersecurity staff, and other stakeholders. draft, revise, and maintain program documentation in coordination with data owners and program leadership. follow all applicable data security, handling, and mission requirements. at colsa, people are our most valuable resource and centered at our core value. we invite you to unite your talents with opportunity and be a part of our “family of professionals!” learn about our employee-centric culture and benefits here: required experience one of the following combinations of education and relevant experience: bachelor’s degree or higher in a related field and 8+ years of relevant experience associate’s degree in a related field and 12+ years of relevant experience high school diploma or equivalent and 16+ years of relevant experience u.s. citizenship and an active secret security clearance are required experience with data cleansing, validation, reconciliation, quality assurance, and large datasets advanced excel proficiency, including pivot tables, lookups, conditional formatting, error checking, and structured data "
+  },
+  "archived": true
+ },
+ "1002129026036_541381": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541381,
+  "date": "2026-12-18T08:31:43+00:00",
+  "link": "https://t.me/revacancy_global/541381",
+  "text": "🟪 Staff Data Engineer | 7 year(s) | Senior | IC\n▫️ BetterHelp | Mental health / online therapy\n▫️ 180k - 240k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: airflow, snowflake, dbt, fivetran, python, sql, git, terraform\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Data Engineer 7 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/betterhelp-staff-data-engineer-752337",
+   "title": "Staff Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: staff data engineer location: us - remote who are we and why should you join us? betterhelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the globe. our network of over 30,000 licensed therapists has helped millions of people take ownership of their mental health and change their lives forever. and we’re not stopping there – as the unmet need for mental health services continues to grow, betterhelp is committed to being part of the solution. as the staff data engineer at betterhelp, you’ll join a diverse team of licensed clinicians, engineers, product pros, creatives, marketers, and business leaders who share a passion for expanding access to therapy. and as a mental health company, we take employee mental health just as seriously as we do our mission. we deeply invest in our team’s well-being and professional development, because we know that business and individual growth go hand-in-hand. at betterhelp, you’ll carve your own path, make an immediate impact, and be challenged every day – with a supportive community behind you the whole way. what are we looking for? we are seeking a staff data engineer to apply broad expertise across data engineering and its related disciplines to the direction of betterhelp’s data platform. as a staff data engineer, you will lead and contribute to the development of company data objectives and principles, and work on significant and unique problems in how betterhelp ingests, orchestrates, transforms, and delivers data on fivetran, snowflake, dbt, and airflow. you will use conceptual thinking to understand advanced issues and their implications across analytics, data science, security, compliance, and devops. you will exercise independent judgment in methods, techniques, and evaluation criteria, and you will be accountable for results that may impact the entire data function. you will create formal networks across groups, provide thought leadership on broader organization projects, and be recognized internally as a subject matter expert. what will you do? apply broad expertise across data engineering and related disciplines to lead and contribute to the development of company data objectives and principles, with an emphasis on reliable, scalable, secure data infrastructure set the long-term direction for the data platform’s infrastructure, including cloud resources, orchestration, storage, access patterns, and infrastructure as code, weighing reliability, scalability, security, performance, and cost across the function work on significant and unique ingestion and integration problems where analysis requires an evaluation of intangibles; define the function-wide approach for when to use fivetran connectors and when to build custom python ingestion on airflow exercise independent judgment in methods, techniques, and "
+  },
+  "archived": true
+ },
+ "1002129026036_541447": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 541447,
+  "date": "2026-12-18T08:42:20+00:00",
+  "link": "https://t.me/revacancy_global/541447",
+  "text": "🟥 Analytics Engineer | 5 year(s) | Senior | IC\n▫️ LoanPro | Fintech\n▫️ United States of America | Farmington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/loanpro-analytics-engineer-752413",
+   "title": "Analytics Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "analytics engineer - farmington, ut why loanpro: “ we want to change how the future of finance works. we’re working to change finance to be highly personalized. it changes who has access to capital. it changes personal finances. it can have a ripple effect on everything you do. loanpro unlocks finance .” -rhett roberts, ceo at loanpro, we're more than just a fintech company—we’re transforming the lending landscape. with over $18 billion in loans managed across north america, loanpro isn't just growing—it's leading the industry transformation. how we do what we do: “ steve jobs was once asked what he was most proud of at apple. was it the iphone? was it the ipad? steve jobs replied it was the team that built apple. that’s what i’m most proud of here at loanpro- the team that builds loanpro. we do what we do because of our people. ” -rhett roberts, ceo at the heart of our success are our exceptional employees, whose talent, passion, and dedication fuel the growth and profitability of our company. as a next-generation saas platform, we deliver core lending infrastructure that empowers mid-market and large lenders to operate more efficiently, quickly, and effectively. our cloud-native solution helps clients streamline operations, enhance organization, and drive unparalleled performance in their lending processes. what you own: we are seeking a strategic, creative, and deeply personable analytics engineer to join our growing data & analytics team. sitting at the intersection of business strategy and data engineering, you will act as a trusted partner across sales, revenue operations (revops), finance, and marketing —translating complex business questions into measurable outcomes, governed data models, and intuitive self-serve analytics. in this role, you won't just build pipelines in isolation; you will build strong cross-functional relationships, spot hidden patterns and opportunities that others miss, and help shape a thriving data-driven culture across loanpro. you will architect sound transformation layers (source → staging → data warehouse), standardize company-wide kpi definitions in our central data catalog, and deliver high-impact dashboards, apps, and reports essential job functions: cross-functional business partnering: embedded with stakeholders across sales, revops, finance, and marketing to understand their strategic objectives, uncover blind spots, and ensure analytics directly drives revenue growth, operational efficiency, and customer retention. data modeling & pipeline engineering: design, build, and maintain reliable, scalable elt/etl pipelines and dimensional data models (medallion architecture) that unify crm (hubspot), erp/financial (netsuite), and loanpro platform telemetry into single-source-of-truth warehouse tables. bi, dashboards & analytics applications: transform modeled datasets into intuitive, executive-ready dashboards, interactive apps, and automated reporting suites—replacing manual spreadsheet workflows with self-serv"
+  }
  }
 }
