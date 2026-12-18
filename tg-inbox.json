@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 98 дн."
+   "why": "висит 99 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 98 дн."
+   "why": "висит 99 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -3671,20 +3671,6 @@
   "date": "2026-11-19T16:04:15.598000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139481307 | СИНЕРГИЯ | Data Engineer / Дата инженер / Разработчик API | Москва | 180 000–200 000 ₽ | posted: 2026-11-19",
-  "status": "new",
-  "fav": false
- },
- "w_8cda18b3b761": {
-  "source": "web",
-  "title": "Senior Data Engineer (маркетинг)",
-  "company": "Островок.Ostrovok!Tech",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139631722",
-  "date": "2026-11-18T21:28:03.366000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139631722 | Островок.Ostrovok!Tech | Senior Data Engineer (маркетинг) | Москва |  | posted: 2026-11-18",
   "status": "new",
   "fav": false
  },
@@ -6114,22 +6100,6 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30069857 | AirAdvisor | Marketing Data Analyst (B2C) | Удалённо · весь мир |  | posted: 2026-11-23",
   "countries": [],
-  "status": "new",
-  "fav": false
- },
- "w_29530f66558e": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "RWB (Wildberries & Russ)",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139631654",
-  "date": "2026-11-18T21:09:52.727000+03:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139631654 | RWB (Wildberries & Russ) | Аналитик данных | Москва |  | posted: 2026-11-18",
   "status": "new",
   "fav": false
  },
@@ -16585,187 +16555,6 @@
   "status": "new",
   "fav": false
  },
- "1003810034743_1890": {
-  "chat": "Аналитика Вакансии | Analytics Job",
-  "chat_id": -1003810034743,
-  "msg_id": 1890,
-  "date": "2026-12-18T15:18:01+00:00",
-  "link": "https://t.me/analytics_vacancies/1890",
-  "text": "#junior #middle #data #hybrid\n\nData Analyst / Аналитик данных в Фокус Технологии\n\n➡️ Необходимые скиллы:\n\n— Опыт работы аналитиком данных или на смежной позиции от 1 года\n— Уверенное владение Python (Pandas, NumPy)\n— Уверенное владение SQL (JOIN, CTE, подзапросы, оконные функции)\n— Знание математической статистики и методов анализа временных рядов\n— Опыт исследовательского анализа данных (EDA), проверки гипотез и интерпретации результатов\n— Опыт обработки больших объемов данных из различных источников\n— Навыки автоматизации процессов сбора и обработки данных\n— Умение работать с существующим программным кодом и оптимизировать его\n— Навыки работы с API и Git\n— Уверенное владение Excel (ВПР, сводные таблицы, Power Query)\n— Навыки контроля качества данных и выявления аномалий\n— Английский язык от B1\n— Самостоятельность, аналитическое мышление и внимательность к деталям\n\n➡️ Будет плюсом:\n\n— Опыт работы с данными продаж, ОФД и данными ритейла\n— Опыт работы с PostgreSQL\n— Опыт разработки и сопровождения ETL-процессов\n— Опыт автоматизации аналитической отчетности\n— Знание методов прогнозирования временных рядов и машинного обучения\n— Опыт разработки методологий расчета аналитических показателей\n— Опыт работы с SSRS, Microsoft Report Builder и другими инструментами визуализации и отчетности\n\n➡️ Условия:\n\n— Формат работы: гибрид, Москва\n— Вилка: 120 000–150 000 ₽\n\n➡️ Отклик:\n\nСсылка на hh",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst / Аналитик данных в Фокус Технологии",
-  "archived": true
- },
- "1002129026036_542326": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542326,
-  "date": "2026-12-18T15:20:00+00:00",
-  "link": "https://t.me/revacancy_global/542326",
-  "text": "🟪 Data Engineer, Neuroimaging & Biomarkers | 3 year(s) | Middle | IC\n▫️ Salma Health | Healthcare\n▫️ 145.5k - 164.3k USD Annually\n▫️ United States of America | San Mateo\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, aws, linux\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer, Neuroimaging & Biomarkers 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/salma-health-data-engineer-neuroimaging-biomarkers-753418",
-   "title": "Data Engineer, Neuroimaging & Biomarkers",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "position summary: salma health is seeking a data engineer to build the data foundation for the advanced trial for longitudinal assessment in salma (atlas), which brings together brain imaging, eeg, and clinical data from patients with depression across our clinics. this engineer will turn a manual imaging workflow into an automated pipeline that processes new mri and eeg data and makes results visible to scientists and executives. they will then lead a rigorous study of whether this data can predict treatment response, directly shaping how atlas collects data as it expands. location: hybrid in san mateo for candidates in the san francisco bay area. remote in the following states, california, colorado, maryland, massachusetts, michigan, north carolina, utah, or wisconsin. key responsibilities: audit existing study data across clinics, documenting what was collected, how, and where gaps exist, so that analyses match the data actually available. build and own an automated, cloud-based pipeline on aws that takes new mri and eeg data from upload to published results with no manual steps, including reliable reruns, failure alerts, and infrastructure as code. standardize and de-identify incoming data in the bids format so it can be processed with field-standard tools and combined with public datasets. deliver quality-controlled mri analyses (structural, functional connectivity, and diffusion) using tools such as mriqc, freesurfer, fmriprep, and qsiprep, harmonized across clinic sites. build the first eeg analysis pipeline, including blink and artifact detection, quality scoring, and spectral measures with prior evidence in depression, and investigate electrical noise in the recording room. launch an internal results website where executives and scientists can see cohort status, quality reports, and key findings without needing an engineer. lead a pre-registered feasibility study of whether current data can predict treatment response, using methods designed for small samples, and identify candidate biomarkers where signal is found. translate findings into clear recommendations for scientific and executive audiences on what data to collect, change, or standardize before the study expands. document the system and guide engineering interns so the team can operate and extend the work independently. handle patient data in line with hipaa, study protocols, and company policies, escalating privacy or data quality concerns promptly. required qualifications: bachelor’s degree or higher in biomedical engineering, computer science, neuroscience, or a related field, with 3+ years building processing pipelines for mri data (structural, functional, and/or diffusion) using tools such as fsl, freesurfer, or fmriprep. experience processing eeg or other electrophysiological signals, including filtering, artifact removal, and quality control. strong python and linux skills, with experience deploying and operating data workflows on aws or a comparable cloud platform. workin"
-  }
- },
- "1002129026036_542340": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542340,
-  "date": "2026-12-18T15:26:04+00:00",
-  "link": "https://t.me/revacancy_global/542340",
-  "text": "🟥 Senior CRM Data Analyst | Senior | IC\n▫️ Massive-Rocket | Digital marketing agency\n▫️ Europe\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, snowflake, databricks, power_bi, tableau, looker, amplitude\nTags: #red #marketing #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior CRM Data Analyst Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/massive-rocket-senior-crm-data-analyst-753434",
-   "title": "Senior CRM Data Analyst",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium"
-   ],
-   "countries": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium",
-    "Bulgaria",
-    "Switzerland",
-    "Cyprus",
-    "Czech Republic",
-    "Germany",
-    "Denmark",
-    "Estonia",
-    "Spain",
-    "Finland",
-    "Faroe Islands",
-    "France",
-    "United Kingdom",
-    "Georgia",
-    "Guernsey",
-    "Gibraltar",
-    "Greece",
-    "Croatia",
-    "Hungary",
-    "Ireland",
-    "Isle of Man",
-    "Iceland",
-    "Italy",
-    "Jersey",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Latvia",
-    "Monaco",
-    "Montenegro",
-    "North Macedonia",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Sweden",
-    "Slovenia",
-    "Svalbard and Jan Mayen",
-    "Slovakia",
-    "San Marino",
-    "Ukraine",
-    "Holy See"
-   ],
-   "text": "who are massive rocket? massive rocket is a rapidly scaling braze and snowflake agency on a mission to transform how digital marketing, product, and engineering teams connect. in just five years, we’ve grown at speed and are now gearing up for our next big milestone: hitting $100m in revenue. we build human experiences at scale, powered by cutting‑edge web, mobile, cloud, data, and ai technologies. if you’re excited by innovation, love solving complex challenges, and want to help shape the future of digital experiences, you’ll feel right at home here. every role at massive rocket is entrepreneurial. the people who thrive here don’t just focus on their own remit — they understand the goals of the teams around them and actively contribute to the success of their colleagues, customers, and partners. we’re building a culture of ownership, collaboration, and growth, and we’re looking for people who want to make a real impact. who are we looking to add to our team? as a senior crm data analyst at massive rocket, you’ll be the single, hands-on owner of analytics for your client accounts. you’ll take a request from the client’s first message all the way to a readout without supervision, and your insights, outcomes reporting and strategic perspective will be something both our crm team and our clients can trust. you’ll be part of our data team and work inside a crm pod, where the pod’s lead consultant sets day-to-day priorities. you’ll partner closely with the lead and senior consultants on the account, account management and project management, as well as the client’s marketing, loyalty and data teams. your focus is analysis, insight and reporting rather than braze builds, campaign execution or data engineering. you’ll thrive here if you care about every number being right, can turn analysis into recommendations people can act on, and know when a request fits the agreed hours and when it needs scoping as a project. what will you do? own the analytics workstream on your accounts, running request intake and prioritisation within the agreed hours and flagging early when a request is project-sized act as the client’s go-to contact for data questions, testing whether each question is framed fairly before you run the analysis write production-quality sql in the client’s warehouse (snowflake, databricks or similar) and develop the transformation logic behind your analysis trace data lineage, fix gaps in existing reports, sql and data events, and reconcile metrics across systems, including the client’s analytics tool (amplitude, ga4) run cohort, behavioural and decomposition analysis on transaction and loyalty data, covering first vs repeat purchase, atv, revenue, frequency, retention, ltv and offers build or use propensity and segmentation models, and connect insights on segments, offers, channels and seasonality to revenue, efficiency and cost savings design and report on tests independently, from sample size and holdout design to incremental uplift and result"
-  },
-  "archived": true
- },
- "1002129026036_542346": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542346,
-  "date": "2026-12-18T15:28:35+00:00",
-  "link": "https://t.me/revacancy_global/542346",
-  "text": "⬜️ Data Analyst-ERP/EAMS - Term-Limted Employment | IC\n▫️ Sound Transit\n▫️ Seattle\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst-ERP/EAMS - Term-Limted Employment IC",
-  "archived": true,
-  "orig": {
-   "none": true
-  }
- },
- "1002129026036_542404": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542404,
-  "date": "2026-12-18T15:40:33+00:00",
-  "link": "https://t.me/revacancy_global/542404",
-  "text": "🟥 Data Engineer (Data Warehouse) (m/f/d) - Tieto Tech Consulting | 5 year(s) | Senior | IC\n▫️ Tieto | IT services and consulting\n▫️ from 3954 EUR Monthly\n▫️ Austria | Vienna, Linz, Graz\n\nOffice 🏢\nRequired languages: 🇩🇪 🇬🇧\n\nSkills: mssql, tsql, ssis, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer (Data Warehouse) (m/f/d) - Tieto Tech Consulting 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/tieto-data-engineer-data-warehouse-m-f-d-tieto-tech-consulting-753501",
-   "title": "Data Engineer (Data Warehouse) (m/f/d) - Tieto Tech Consulting",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "do you enjoy turning complex data into reliable, well-structured solutions? are you passionate about building data warehouses that help businesses make better decisions? if you have a strong background in data warehouse engineering and enjoy solving technical challenges, then this could be the role for you! we are looking for an experienced data engineer who wants to be part of tieto tech consulting. tieto tech consulting works as a true partner, solving customers’ toughest technology challenges and delivering reliable outcomes that drive measurable results. by merging data, cloud, ai and design with deep industry expertise, we create impactful yet intuitive digital solutions that empower people and move businesses forward. as part of our data & ai team, you will work with experienced colleagues on customer projects, designing, developing and optimizing reliable data warehouse solutions based on microsoft technologies. when joining tieto tech consulting as a data engineer (data warehouse), you will design, develop and maintain robust, scalable data warehouse solutions based on microsoft technologies build and optimize etl/elt processes to integrate data from multiple sources into structured data warehouse environments develop and maintain complex sql queries, stored procedures and data transformations using microsoft sql server and t-sql design and implement efficient data models to support reporting, analytics and business intelligence requirements ensure data quality, consistency and reliability across data integration and transformation processes monitor, troubleshoot and optimize data warehouse performance, including sql queries and data processing workflows collaborate closely with customers and cross-functional teams to understand business requirements and translate them into sustainable technical solutions contribute to the continuous improvement and modernization of existing data warehouse architectures and processes who we are looking for at least 5 years of professional experience in data warehouse engineering, including the design, development and maintenance of enterprise data warehouse solutions strong hands-on experience with microsoft sql server, t-sql and sql server integration services (ssis) solid knowledge of data warehouse architecture, dimensional data modeling and etl/elt concepts experience in developing, optimizing and troubleshooting complex sql queries, stored procedures and data integration workflows good understanding of data quality, performance optimization and database development best practices familiarity with version control systems such as git and modern software development practices a customer-oriented mindset and the ability to translate business requirements into effective technical solutions strong analytical and problem-solving skills, combined with a structured and independent way of working very good german (at least c1 level) and english skills as a person, we believe you are a collaborative team player"
-  }
- },
- "1002129026036_542405": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 542405,
-  "date": "2026-12-18T15:40:33+00:00",
-  "link": "https://t.me/revacancy_global/542405",
-  "text": "🟥 Senior Data Engineer (Azure Synapse/PySpark /MS SQL) - Tieto Tech Consulting (m/f/d) | Senior | IC\n▫️ Tieto | Information Technology\n▫️ Ukraine | Lviv\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: pyspark, azure, mssql, tsql, python, spark\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer (Azure Synapse/PySpark /MS SQL) - Tieto Tech Consulting (m/f/d) Senio",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/tieto-senior-data-engineer-azure-synapse-pyspark-ms-sql-tieto-tech-consulting-m-f-d-753504",
-   "title": "Senior Data Engineer (Azure Synapse/PySpark /MS SQL) - Tieto Tech Consulting (m/f/d)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "do you have a strong senior data engineer background, passion for problem-solving, and want to join one of the largest tech companies in the nordics? then this is the role for you! we are looking for a senior data engineer (azure synapse/pyspark /ms sql) to join tieto tech consulting and work within an agile team delivering enterprise-scale data solutions for a leading global professional services organization. this role is ideal for an experienced data engineer who enjoys working with large-scale data processing, solving complex technical challenges, and building scalable data solutions using microsoft azure technologies. the candidate should combine strong hands-on engineering skills with analytical thinking, ownership, and the ability to work effectively in a collaborative, fast-paced environment. when joining tieto tech consulting as a senior data engineer (azure synapse/pyspark /ms sql) you will design, develop, and maintain scalable data pipelines and data processing solutions implement complex data transformations and integration processes using pyspark and sql work with azure synapse analytics, azure sql database, and azure data lake storage optimize data processing workloads, spark jobs, and sql queries to improve performance and resource utilization ensure data quality, consistency, reliability, and maintainability collaborate with architects, developers, business analysts, and other stakeholders participate in technical design discussions, code reviews, and agile ceremonies contribute to the continuous improvement of data engineering practices and solution quality who we are looking for strong hands-on experience with apache spark and pyspark experience designing, developing, and maintaining data pipelines using azure synapse analytics advanced knowledge of microsoft sql server / azure sql database and t-sql strong python programming skills experience with delta lake and delta tables experience with azure data lake storage (adls gen2) solid understanding of data engineering concepts, including etl/elt processes, data transformations, and data integration experience working with large datasets and distributed data processing knowledge of data lakehouse architectures and data warehousing concepts experience with parquet and other columnar data formats experience optimizing spark jobs and sql queries experience working within agile/scrum delivery teams strong problem-solving and analytical skills preferred skills familiarity with azure devops, git, and ci/cd pipelines familiarity with other azure cloud services and modern data platforms will be an advantage experience with .net / c# development we offer we offer you professional growth, meaningful projects, open culture, and an outstanding work-life balance! we offer you an opportunity to create the future of a growing, fast-developing, and important sector. we believe that our organizational culture is an important part of enabling you to be successful. we provide a flexible hybrid work "
-  }
- },
  "1002129026036_542446": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16992,5 +16781,152 @@
    "countries": [],
    "text": "we are looking for a senior data engineer to join our oracle netsuite team in brno. you will work in the product measurement systems and reporting team, building scalable solutions that help the product organization understand how customers use our products and how product changes affect their experience. you will partner with product leaders, product managers, ux researchers, and the product growth team to define what to measure and share findings that inform decisions across the organization. you will fit perfectly if you have a passion for data and curiosity about how customers use products a resourceful approach to problem-solving and the ability to get the most out of the tools available attention to detail when validating data, calculations, and assumptions sound statistical judgment and an appreciation for clear data visualization openness and transparency when collaborating and giving or receiving feedback the initiative to own your work from the initial question through delivery the ability to communicate clearly with technical and non-technical audiences 4+ years of relevant experience your qualifications & skills bachelor’s or master’s degree in a technical field practical experience with python, sql, data modeling, and building maintainable data pipelines experience using version control, testing data transformations, and participating in code reviews ability to use ai in engineering and analytics workflows and verify the results ability to trace data issues across systems and translate product questions into clear metric definitions strong communication and presentation skills, including the ability to explain findings and their limitations to stakeholders you’d have an advantage if you also have experience with product analytics, including measuring adoption, engagement, or feature usage experience in data science experience developing instrumentation with opentelemetry or similar frameworks, troubleshooting telemetry issues, or shaping telemetry standards experience with dbt, oracle cloud infrastructure, or oracle analytics cloud experience with opensearch, kibana, or similar tools for exploring telemetry data experience partnering with product management, ux research, or growth teams to inform product decisions we are an ai-first team and rely on ai to scale our work, from developing and testing code to automating recurring analyses and reporting. you will get to know the product, our opentelemetry-based telemetry frameworks, and the tools we use to collect, transform, and analyze data. you will build reusable data pipelines and models, review code, integrate solutions across systems, and contribute to our company-wide analytics platform. you will help shape telemetry strategy and contribute to the development of our telemetry frameworks. in partnership with the telemetry frameworks team, you will define what the product needs to capture, investigate issues such as missing events or inconsistent data, and propose enhancements. you"
   }
+ },
+ "1002129026036_542649": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542649,
+  "date": "2026-12-18T18:05:26+00:00",
+  "link": "https://t.me/revacancy_global/542649",
+  "text": "🟪 Software Engineer (AML), AI & Data Platforms (AiDP) | 3 year(s) | Middle\n▫️ Apple | Technology\n▫️ 150.4k - 225.3k USD Annually\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: pytorch, tensorflow\nTags: #purple #it #mlengineer\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer (AML), AI & Data Platforms (AiDP) 3 year(s) Middle",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1002129026036_542650": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542650,
+  "date": "2026-12-18T18:05:27+00:00",
+  "link": "https://t.me/revacancy_global/542650",
+  "text": "🟨 Software Engineer (Data Solutions), IS&T Ai & Data Platforms | 3 year(s) | Middle | IC\n▫️ Apple | Technology\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, scala, java, spark, kafka, snowflake, airflow, iceberg\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1002129026036_542651": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542651,
+  "date": "2026-12-18T18:05:27+00:00",
+  "link": "https://t.me/revacancy_global/542651",
+  "text": "🟨 Software Engineer (Data Solutions), IS&T Ai & Data Platforms | 3 year(s) | Middle | IC\n▫️ Apple | Technology\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, scala, java, spark, kafka, iceberg, airflow, snowflake\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1002129026036_542652": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542652,
+  "date": "2026-12-18T18:05:27+00:00",
+  "link": "https://t.me/revacancy_global/542652",
+  "text": "🟨 Software Engineer (Data Solutions), IS&T Ai & Data Platforms | 3 year(s) | Middle | IC\n▫️ Apple | Technology\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, scala, java, spark, kafka, snowflake, iceberg, airflow\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1002129026036_542654": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542654,
+  "date": "2026-12-18T18:05:57+00:00",
+  "link": "https://t.me/revacancy_global/542654",
+  "text": "🟨 Software Engineer (Data Solutions), IS&T Ai & Data Platforms | 3 year(s) | Middle | IC\n▫️ Apple | Technology\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, scala, java, sql, snowflake, spark, kafka, kubernetes\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1002129026036_542655": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542655,
+  "date": "2026-12-18T18:05:58+00:00",
+  "link": "https://t.me/revacancy_global/542655",
+  "text": "🟨 Software Engineer (Data Solutions), IS&T Ai & Data Platforms | 3 year(s) | Middle | IC\n▫️ Apple | Technology\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, scala, java, sql, snowflake, bigquery, spark, kafka\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "w_cff1403e6e62": {
+  "source": "web",
+  "title": "Аналитик данных, Группа аналитики контактного центра",
+  "company": "Ozon",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra",
+  "date": "2026-12-18T18:57:53.293737+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_542702": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 542702,
+  "date": "2026-12-18T18:40:01+00:00",
+  "link": "https://t.me/revacancy_global/542702",
+  "text": "⬜️ Data Analyst/Programmer | IC\n▫️ Milsoft | Software\n▫️ United States of America | Abilene\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, postgresql, mssql\nTags: #grey #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst/Programmer IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/milsoft-data-analyst-programmer-753840",
+   "title": "Data Analyst/Programmer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "data analyst/programmer department: implementation services reports to: manager of data operations hybrid/base: remote, with some travel to client sites and branch offices classification: salary/exempt/full-time job summary the data analyst/programmer will work closely with project managers, implementation specialists, and, when needed, clients to ensure the effective extraction, transformation, and loading of complex datasets from legacy systems into milsoft software solutions, maintaining data integrity and seamless migrations with minimal downtime. essential functions designs, develops, tests, and executes scripts to extract data from various source systems, transform it according to business logic, and load it into target databases within project timelines. analyzes source data structures, field mappings, and legacy databases to identify data quality issues, missing fields, or potential conversion bottlenecks. collaborates with business analysts and clients to define data mapping rules and runs validation scripts to verify completeness and accuracy pre- and post-migration. writes scalable scripts and automated tools to streamline repeatable migration processes and reduce manual intervention. maintains documentation of data conversion routines, mapping logic, and exception-handling procedures, and produces post-conversion reconciliation reports. efficiently diagnoses and resolves complex data discrepancies, transformation errors, and performance issues during testing and production cutovers. upholds, safeguards, and promotes milsoft’s values and philosophy regarding ethics, integrity, and corporate responsibility. maintains regular, consistent, and professional attendance, punctuality, personal appearance, and adherence to relevant health and safety procedures. any other duties that may be necessary or assigned occasionally. qualifications bachelor’s degree in computer science, information technology, data analytics, or equivalent hands-on experience. advanced scripting abilities in languages such as python for data parsing and file manipulation. proficiency in writing complex sql queries, stored procedures, joins, and indexing (e.g., postgresql, sql server). experience working with diverse file formats, including json, xml, csv, fixed-width files, and relational database dumps. experience building, running, and/or maintaining etl pipelines is desirable. excellent interpersonal, problem-solving, and communication skills to translate complex data mapping challenges into simple terms for non-technical stakeholders."
+  },
+  "archived": true
  }
 }
