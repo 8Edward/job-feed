@@ -5956,7 +5956,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139398107 | Xoxwe IT | Аналитик данных | Кулебаки | 120 000–145 000 ₽ | posted: 2026-11-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_c9c240b79539": {
   "source": "web",
@@ -16848,6 +16853,185 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c | Genesis | Software Engineer, Data Infrastructure | San Carlos, CA |  | posted: 2026-04-30",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "evergreen",
+   "why": "висит 231 дн., 12 копий сразу"
+  },
+  "archived": true
+ },
+ "w_047d34e32a17": {
+  "source": "web",
+  "title": "Data Engineer Lead - Databricks",
+  "company": "Muttdata",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31658622",
+  "date": "2026-12-17T22:44:04.859000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31658622 | Muttdata | Data Engineer Lead - Databricks | Удалённо · весь мир |  | posted: 2026-12-17",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_d036f2dbf2c4": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Dataroid",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31658562",
+  "date": "2026-12-17T22:43:18.425000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31658562 | Dataroid | Senior Data Engineer | Удалённо · весь мир |  | posted: 2026-12-17",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_bcb88001fce5": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Инновационные технологии",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555187/data-engineer",
+  "date": "2026-12-17T23:46:53.215236+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555187/data-engineer | Инновационные технологии | Data Engineer | Удалённо |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_0b23ca54c158": {
+  "source": "web",
+  "title": "Senior Data Engineer (DWH)",
+  "company": "АйСи Инвест",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555122/senior-data-engineer-dwh",
+  "date": "2026-12-17T23:46:53.215500+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555122/senior-data-engineer-dwh | АйСи Инвест | Senior Data Engineer (DWH) | Удалённо |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_4d1b11d69be5": {
+  "source": "web",
+  "title": "Инженер данных и корпоративной памяти / Data & Knowledge Engineer",
+  "company": "Carely",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555136/inzhener-dannyx-i-korporativnoj-pamyati-data-knowledge-engineer",
+  "date": "2026-12-17T23:46:53.216876+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555136/inzhener-dannyx-i-korporativnoj-pamyati-data-knowledge-engineer | Carely | Инженер данных и корпоративной памяти / Data & Knowledge Engineer | Удалённо |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_6a815b285f58": {
+  "source": "web",
+  "title": "Руководитель группы аналитических инженеров данных, Ozon Банк",
+  "company": "Ozon",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555043/rukovoditel-gruppy-analiticheskix-inzhenerov-dannyx-ozon-bank",
+  "date": "2026-12-17T23:46:53.217404+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555043/rukovoditel-gruppy-analiticheskix-inzhenerov-dannyx-ozon-bank | Ozon | Руководитель группы аналитических инженеров данных, Ozon Банк | Удалённо |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_12baf32fc793": {
+  "source": "web",
+  "title": "Инженер данных в продукте, Ozon Банк",
+  "company": "Ozon",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555046/inzhener-dannyx-v-produkte-ozon-bank",
+  "date": "2026-12-17T23:46:53.217677+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555046/inzhener-dannyx-v-produkte-ozon-bank | Ozon | Инженер данных в продукте, Ozon Банк | Удалённо |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_95eccdee6f44": {
+  "source": "web",
+  "title": "Системный аналитик DWH (Oracle, Informatica), банковская отчетность",
+  "company": "Технохранилище",
+  "location": "Удалённо · от 220 000 до 280 000 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555347/sistemnyj-analitik-dwh-oracle-informatica-bankovskaya-otchetnost",
+  "date": "2026-12-17T23:46:53.220800+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555347/sistemnyj-analitik-dwh-oracle-informatica-bankovskaya-otchetnost | Технохранилище | Системный аналитик DWH (Oracle, Informatica), банковская отчетность | Удалённо · от 220 000 до 280 000 руб. |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_afd9af6a0943": {
+  "source": "web",
+  "title": "ETL разработчик (в Банк)",
+  "company": "Сателл ИТ",
+  "location": "Удалённо · от 220 000 до 220 000 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555296/etl-razrabotchik-v-bank",
+  "date": "2026-12-17T23:46:53.221162+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555296/etl-razrabotchik-v-bank | Сателл ИТ | ETL разработчик (в Банк) | Удалённо · от 220 000 до 220 000 руб. |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_efa34ef991b4": {
+  "source": "web",
+  "title": "BI Analyst / Data Analyst",
+  "company": "Инновационные технологии",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555233/bi-analyst-data-analyst",
+  "date": "2026-12-17T23:46:53.221533+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555233/bi-analyst-data-analyst | Инновационные технологии | BI Analyst / Data Analyst | Удалённо |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_1287b8681c63": {
+  "source": "web",
+  "title": "Аналитик данных (HR аналитика)",
+  "company": "ВкусВилл",
+  "location": "Удалённо · от 230 000 до 230 000 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555134/analitik-dannyx-hr-analitika",
+  "date": "2026-12-17T23:46:53.223086+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555134/analitik-dannyx-hr-analitika | ВкусВилл | Аналитик данных (HR аналитика) | Удалённо · от 230 000 до 230 000 руб. |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_8d9fa5142aeb": {
+  "source": "web",
+  "title": "BI Аналитик",
+  "company": "Ventra",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1541236/bi-analitik",
+  "date": "2026-12-17T23:46:53.225359+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1541236/bi-analitik | Ventra | BI Аналитик | Удалённо |  | posted: 2026-12-17",
   "status": "new",
   "fav": false
  }
