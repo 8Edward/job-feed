@@ -14034,20 +14034,6 @@
   "status": "new",
   "fav": false
  },
- "w_a3437cbb611f": {
-  "source": "web",
-  "title": "Инженер данных ( Data Engineer )",
-  "company": "GO-TO-SPORT.RU",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1542899/inzhener-dannyx-data-engineer",
-  "date": "2026-12-16T14:27:27.194907+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1542899/inzhener-dannyx-data-engineer | GO-TO-SPORT.RU | Инженер данных ( Data Engineer ) | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false
- },
  "w_5ee254bf4367": {
   "source": "web",
   "title": "Senior/Tech Lead Data Engineer",
@@ -14187,20 +14173,6 @@
   "date": "2026-12-16T15:28:05.333785+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1547137/senior-ml-engineer-data-scientist | Назаренко Дмитрий Денисович | Senior ML Engineer / Data Scientist | Удалённо · от 400 000 до 400 000 руб. |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false
- },
- "w_134f7114ea72": {
-  "source": "web",
-  "title": "Инженер по качеству данных (Data Quality Engineer)",
-  "company": "ROSSKO",
-  "location": "Удалённо · от 230 000 до 260 000 руб.",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1548040/inzhener-po-kachestvu-dannyx-data-quality-engineer",
-  "date": "2026-12-16T15:28:05.334061+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1548040/inzhener-po-kachestvu-dannyx-data-quality-engineer | ROSSKO | Инженер по качеству данных (Data Quality Engineer) | Удалённо · от 230 000 до 260 000 руб. |  | posted: 2026-12-16",
   "status": "new",
   "fav": false
  },
@@ -14709,7 +14681,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1542872/analitik-dannyx-data-analyst | Selecty | Аналитик данных/ Data analyst | Удалённо · от 250 000 до 250 000 руб. |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_91f6a496b4f3": {
   "source": "web",
@@ -14725,7 +14702,12 @@
   ],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1543922/data-analyst-v-sortirovochnyj-czentr | Wildberries | Data Analyst в Сортировочный центр | Удалённо |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_68dcd6cca29d": {
   "source": "web",
@@ -14964,7 +14946,12 @@
   ],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1542946/analitik-dannyx-wildberries | ГЛОБАЛ ТРЕЙД СОЛЮШНС | Аналитик данных (Wildberries) | Удалённо · от 100 000 до 100 000 руб. |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_5a489a822355": {
   "source": "web",
@@ -16656,27 +16643,6 @@
   },
   "archived": true
  },
- "w_872c05a3ba9b": {
-  "source": "web",
-  "title": "Тимлид разработки в команду DWH",
-  "company": "Авито",
-  "location": "Удалённо · от 500 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168291",
-  "date": "2026-12-16T12:27:11+03:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
  "w_08a5d311ee6b": {
   "source": "web",
   "title": "Staff Data Engineer",
@@ -16899,6 +16865,81 @@
    "only": [],
    "countries": [],
    "text": "job title: data analyst - senior job category: information technology time type: full time minimum clearance required to start: secret employee type: regular percentage of travel required: up to 10% type of travel: local * * * the opportunity: caci’s agile solution factory (asf) is hiring a senior data analyst to lead enterprise data analysis, business intelligence, dashboard reporting, and data-driven storytelling across microsoft power platform and palantir foundry for a key department of war program. key responsibilities: analyze personnel, readiness, logistics, training, and financial data from dataverse, advana, vantage, and army national guard enterprise systems to identify trends, measure performance, and provide actionable insights that support operational and strategic decision-making. develop and maintain interactive dashboards, reports, and data visualizations using power bi, advana, vantage enabling government leadership to monitor key performance indicators, mission readiness, resource allocation, and program effectiveness. collaborate with government stakeholders, functional smes, and data management teams to validate data quality, document business requirements, and deliver accurate analytical products that support reporting, compliance, and dow data modernization initiatives. own end-to-end data analysis, kpi visualization, and dashboard development across microsoft power platform and palantir foundry (army vantage). design and maintain interactive power bi reports, embedded analytical tiles, and custom visualizations integrated with microsoft dataverse. utilize palantir foundry contour, quiver, and workshop to analyze large datasets, map analytical paths, and deliver executive dashboards. qualifications: required: must be a u.s. citizen, with an active secret dow security clearance (ability to attain interim will be considered). college degree (b.s., m.s.) in business analytics, statistics, computer science, mis, or related discipline. experience considered in lieu of education. minimum of 5 years of related experience in data analysis, business intelligence, dashboard development, or quantitative reporting. experience designing, building, and supporting production-grade dashboards and reporting suites. strong communication skills and the ability to operate independently in a fast-paced dow environment. advanced proficiency in power bi, including dax calculations, power query (m), data modeling, and custom visualizations. experience utilizing palantir foundry analytical modules (contour, quiver, workshop) to perform deep-dive data investigations and construct reports. strong sql developer experience for querying databases, profiling data, and validating backend business logic. desired: production experience with palantir foundry/army vantage platforms, including pipelines, ontologies, workshop, or contour/quiver. experience integrating dashboards with microsoft power apps, power automate, and custom dataverse structures. experien"
+  }
+ },
+ "1002129026036_543290": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543290,
+  "date": "2026-12-19T00:26:44+00:00",
+  "link": "https://t.me/revacancy_global/543290",
+  "text": "🟩 Data Analyst - Calgary, AB | 1 year(s) | Middle | IC\n▫️ Optiom | Insurance\n▫️ Canada | Calgary\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi, snowflake\nTags: #green #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst - Calgary, AB 1 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/optiom-data-analyst-calgary-ab-754506",
+   "title": "Data Analyst - Calgary, AB",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data analyst optiom inc. | driven by aviva calgary, ab — hybrid — full-time, permanent the role optiom is a specialty managing general agency and an aviva canada company, distributing specialty vehicle replacement and protection products through a national network of more than 330 dealerships and 900 broker offices embedded at the point of vehicle financing and leasing across canada. the business is in active transformation — moving to a customer- and partner-centric operating model and building a governed snowflake data platform with curated data products (customer 360, partner 360, policy 360, and claims 360) that give sales, claims, operations, and finance a single, trusted view of the business. this role sits inside that build. reporting to the manager, data architecture, the data analyst is the analytical delivery layer of the team. you write sql in snowflake, build power bi reports and dashboards that stakeholders act on, and support the data quality monitoring that makes those numbers trustworthy. you work with real insurance data — policies, claims, dealer and broker performance, premium financing — across three brands and a network that has sold more than 600,000 policies. the analytical backlog is real, the platform is new, and the work you produce shows up directly in decisions made at the leadership level. the right candidate may not have deep insurance experience yet. you bring one to three years of hands-on data analysis and bi work, strong sql, and the mindset that every number you put in front of a stakeholder should be one you would be comfortable defending. domain knowledge can be developed; a commitment to accuracy, a habit of checking your work, and genuine curiosity about the business behind the data will determine your success here. what your days look like reporting & dashboard production: you are the team’s primary reporting delivery point. you build and maintain power bi dashboards and reports for sales, claims, operations, and finance — covering dealer performance, broker activity, claims cycle time, service slas, and product revenue metrics across all three brands. you refresh standard kpi reports on schedule, respond to ad hoc data requests from business stakeholders with timely and accurate outputs, and maintain report documentation — measure definitions, data source notes, refresh schedules — so that everything you produce is reproducible and auditable. data querying & analysis: you write and maintain sql queries in snowflake against the governed data platform, extracting, transforming, and validating data for both scheduled reporting and exploratory analysis. you look at data before you share it — checking for anomalies, surfacing trends, and identifying patterns worth flagging. when you spot an inconsistency, you investigate before presenting. you also support the development and testing of curated data products by validating outputs against source data and business definitions before they reach stakeholders. data "
+  }
+ },
+ "1002129026036_543298": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543298,
+  "date": "2026-12-19T00:34:46+00:00",
+  "link": "https://t.me/revacancy_global/543298",
+  "text": "🟥 Senior Data Platform Engineer II (Snowflake) | Senior | IC\n▫️ Aledade PBC | Healthcare\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, databricks\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Platform Engineer II (Snowflake) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/aledade-pbc-senior-data-platform-engineer-ii-snowflake-754514",
+   "title": "Senior Data Platform Engineer II (Snowflake)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "as a senior data platform engineer ii, you will architect and manage the high-performance, distributed data environments that power our healthcare analytics. you will move beyond traditional administration to ensure our snowflake environment scales securely and cost-effectively alongside our databricks lakehouse. you will own the health, optimization, governance, and security of our snowflake platform, making complex data accessible and expressive for analytics, web applications, and ai."
+  },
+  "archived": true
+ },
+ "1002129026036_543299": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543299,
+  "date": "2026-12-19T00:37:16+00:00",
+  "link": "https://t.me/revacancy_global/543299",
+  "text": "🟩 Data Engineer | 1 year(s) | Middle | IC\n▫️ Tennessee Titans | Sports\n▫️ United States of America | Nashville\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, snowflake, dbt, airflow, aws, docker, git\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 1 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/tennessee-titans-data-engineer-754517",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: data engineer location: 460 great circle rd, nashville, tn 37228, usa the tennessee titans are looking for a data engineer to join our devops team. in this role you will own the pipelines and models that move data from source systems into our warehouse and make it usable for the business. working in a modern data stack (python, airflow, dbt, snowflake, aws, and docker) you will build and maintain ingestion into our layered warehouse, own the transformation models that turn raw source data into consumption-grade assets, and hold the line on the reliability and correctness of what analysts and applications depend on. you will work closely with analysts, product stakeholders, and other engineers, and a significant part of the role is collaborating to deliver their needs through the data warehouse. the tennessee titans are preparing to launch a new, innovative stadium in 2027, with new data sources across ticketing, concessions, access control, and fan engagement coming online as part of it. we are looking for individuals who thrive in a culture of collaboration, accountability, and continuous improvement, and who are driven to deliver meaningful results. primary responsibilities build and operate batch and incremental ingestion from source systems into snowflake, orchestrated in airflow. design and maintain dbt models across the ingestion, transformation, and consumption layers, with tests and documentation. promote analyst-built logic into the appropriate layer so it becomes tested, supported, and reusable. define consumer-facing data contracts (stable grain, stable naming) that analytics and applications can build on. own data quality: define expectations, catch failures before consumers do, and keep pipeline issues diagnosable. monitor pipeline runtime, freshness, and warehouse cost; troubleshoot failures and tune inefficient models. write production-grade python and sql and build internal tools and apis that serve data to business operations. implement and improve ci/cd and deployment for containerized data workloads (docker) across environments. qualifications required: 1-3+ years of experience in data engineering, analytics engineering, or software development with substantial data work. bachelor's or advanced degree in a relevant field such as computer science, data engineering, information systems, or equivalent practical experience. proficiency in python, including experience writing scripts, automating workflows, and building data pipelines. strong sql writing and tuning queries, transforming data, and working with structured datasets at scale. experience with a cloud data warehouse (e.g., snowflake, bigquery, redshift) and an understanding of how warehouse structure affects cost and performance. understanding of data modeling grain, keys, and where transformation logic belongs. exposure to ci/cd concepts, version control (git), and software development best practices. strong problem-solving skills and willingness to learn new techn"
   }
  }
 }
