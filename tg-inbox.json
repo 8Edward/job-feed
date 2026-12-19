@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -16606,7 +16606,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "w_16876032e5c9": {
   "source": "web",
@@ -16622,7 +16627,12 @@
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 43 дн."
+  },
+  "archived": true
  },
  "w_cc7fc1ea38b5": {
   "source": "web",
@@ -16639,7 +16649,12 @@
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 49 дн."
+  },
+  "archived": true
  },
  "w_c465fab30a07": {
   "source": "web",
@@ -16655,7 +16670,12 @@
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "w_df77986062f9": {
   "source": "web",
@@ -16671,7 +16691,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40550 | Wildberries (RWB) | Data Engineer | Удалённо · |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "w_2b4fbe2daabc": {
   "source": "web",
@@ -16687,7 +16712,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 52 дн."
+  },
+  "archived": true
  },
  "w_580e173d0091": {
   "source": "web",
@@ -16703,7 +16733,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 65 дн."
+  },
+  "archived": true
  },
  "w_3e1d7045d6d9": {
   "source": "web",
@@ -16719,7 +16754,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 65 дн."
+  },
+  "archived": true
  },
  "w_6a7cfabf3cf3": {
   "source": "web",
@@ -16735,7 +16775,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/32795 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 59 дн."
+  },
+  "archived": true
  },
  "w_b40fe09c2f0e": {
   "source": "web",
@@ -16751,7 +16796,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 56 дн."
+  },
+  "archived": true
  },
  "w_3c2887f71bb7": {
   "source": "web",
@@ -16767,7 +16817,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "w_521a91fc41fd": {
   "source": "web",
@@ -16783,7 +16838,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 43 дн."
+  },
+  "archived": true
  },
  "w_63abde86c7d4": {
   "source": "web",
@@ -16799,7 +16859,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_429f21d9e425": {
   "source": "web",
@@ -16815,50 +16880,68 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
- "w_720d72b699fb": {
+ "w_b7a38568b711": {
   "source": "web",
-  "title": "Аналитик DWH",
-  "company": "МКБ",
-  "location": "Удалённо · Россия",
+  "title": "Senior Data Quality Engineer - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
   "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35836-analitik-dwh",
-  "date": "2026-12-16T09:10:19.506304+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false
- },
- "w_80d04fbf583e": {
-  "source": "web",
-  "title": "Senior DevOps Engineer",
-  "company": "Data Driven Lab",
-  "location": "Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37560-senior-devops-engineer",
-  "date": "2026-12-14T08:57:14.124354+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37560-senior-devops-engineer | Data Driven Lab | Senior DevOps Engineer | Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false
- },
- "w_e7201517c347": {
-  "source": "web",
-  "title": "Старший инженер данных, Ozon Банк",
-  "company": "Ozon Банк",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank",
-  "date": "2026-12-09T09:10:16.622746+00:00",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31768064",
+  "date": "2026-12-19T08:34:30.789000+00:00",
   "tags": [
-   "ru-company"
+   "remote"
   ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank | Ozon Банк | Старший инженер данных, Ozon Банк | Удалённо · Москва |  | posted: 2026-12-09",
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31768064 | BairesDev | Senior Data Quality Engineer - Remote Work | Удалённо · весь мир |  | posted: 2026-12-19",
+  "countries": [],
   "status": "new",
   "fav": false
+ },
+ "1002129026036_543848": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543848,
+  "date": "2026-12-19T08:51:20+00:00",
+  "link": "https://t.me/revacancy_global/543848",
+  "text": "⬜️ Data Analyst - Customer Data Modeling (Contract) | IC\n▫️ CompassX Group | Business and technology consulting\n▫️ United States of America | Irvine, Los Angeles, San Diego\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "contract"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst - Customer Data Modeling (Contract) IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/compassx-group-data-analyst-customer-data-modeling-contract-755150",
+   "title": "Data Analyst - Customer Data Modeling (Contract)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "compassx is a boutique business and technology consulting firm. we help fortune 500 and high-growth clients deliver their most strategic initiatives, from enterprise transformations to digital and data-driven projects. with over 15 years of proven results, we’ve expanded across industries including financial services, pharmaceuticals, aerospace, consumer products, and quick service restaurants. we are honored to be recognized as a three-time winner of consulting magazine’s best boutique firms to work for, and previously recognized as a “best place to work” in southern california and one of inc.’s 5000 fastest-growing private companies in the u.s. compassx is partnering with one of our clients on a customer analytics layer on its snowflake data platform. the goal is a clear picture of how both members and guests behave. what they need first is a data analyst to define the data: what each customer measure means, how the pieces relate, and how it fits together in a conceptual data model the engineers can build from. you'll join the client's analytics team for an initial 4 to 6 months starting in january, working with analysts, business stakeholders and engineers. you'll run working sessions, ask a lot of questions, and turn the answers into definitions and models that people agree on and use."
+  }
+ },
+ "1001011903786_76595": {
+  "chat": "Хабр Карьера",
+  "chat_id": -1001011903786,
+  "msg_id": 76595,
+  "date": "2026-12-19T09:05:30+00:00",
+  "link": "https://t.me/habr_career/76595",
+  "text": "Свежие вакансии на Хабр Карьере.\n\nDevOps engineer в Top Selection. Можно удаленно. 270 000 — 280 000 ₽.\n\nСистемный аналитик Extyl. Можно удаленно. Москва, Санкт-Петербург, Екатеринбург.\n\nАвтотестировщик (C#) в ИТ-компанию Лоция. Можно удаленно. Москва.\n\nРазработчик 1С:Документооборот в Ростелеком. Можно удаленно.\n\nИнженер по обслуживанию систем безопасности, видеонаблюдения и СОТ в НАО Красная Поляна. Сочи. До 80 000 ₽.\n\nМетодолог в Aston. Екатеринбург. До 370 000 ₽.\n\nРазработчик Diasoft в Axenix (ex. Accenture). Можно удаленно.\n\nРазработчик C++ в DIS Group. Можно удаленно. Москва.\n\nAuto/Manual QA в Fix Price. Можно удаленно. Москва.\n\nАналитик данных в Лигу Цифровой Экономики. Можно удаленно. Москва.\n\nБольше вакансий\n\n#development",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Свежие вакансии на Хабр Карьере."
  }
 }
