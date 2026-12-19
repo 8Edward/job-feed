@@ -211,7 +211,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_09a0b196053c": {
@@ -245,7 +245,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_38ab9cd54244": {
@@ -3674,106 +3674,6 @@
   "status": "new",
   "fav": false
  },
- "w_ac236d2a18bf": {
-  "source": "web",
-  "title": "Senior Data Engineer Tech Foundations",
-  "company": "Airbnb",
-  "location": "Anywhere in the World",
-  "comp": "",
-  "site": "We Work Remotely",
-  "link": "https://weworkremotely.com/remote-jobs/airbnb-senior-data-engineer-tech-foundations",
-  "date": "2026-11-19T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/airbnb-senior-data-engineer-tech-foundations | Airbnb | Senior Data Engineer Tech Foundations | Anywhere in the World | posted: 2026-11-19",
-  "tags": [],
-  "status": "new",
-  "fav": false
- },
- "w_e1f4d44af980": {
-  "source": "web",
-  "title": "Senior Analytics Engineer",
-  "company": "Tebra",
-  "location": "Anywhere in the World",
-  "comp": "",
-  "site": "We Work Remotely",
-  "link": "https://weworkremotely.com/remote-jobs/tebra-senior-analytics-engineer",
-  "date": "2026-11-19T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/tebra-senior-analytics-engineer | Tebra | Senior Analytics Engineer | Anywhere in the World | posted: 2026-11-19",
-  "tags": [],
-  "status": "new",
-  "fav": false
- },
- "w_eb45bc40e84f": {
-  "source": "web",
-  "title": "Senior Fraud Data Scientist (Credit Card)",
-  "company": "Gemini",
-  "location": "Anywhere in the World",
-  "comp": "",
-  "site": "We Work Remotely",
-  "link": "https://weworkremotely.com/remote-jobs/gemini-senior-fraud-data-scientist-credit-card",
-  "date": "2026-11-19T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/gemini-senior-fraud-data-scientist-credit-card | Gemini | Senior Fraud Data Scientist (Credit Card) | Anywhere in the World | posted: 2026-11-19",
-  "tags": [],
-  "status": "new",
-  "fav": false
- },
- "w_67622951d402": {
-  "source": "web",
-  "title": "Power BI Technical Consultant",
-  "company": "Unify Dots",
-  "location": "Asia Only",
-  "comp": "",
-  "site": "We Work Remotely",
-  "link": "https://weworkremotely.com/remote-jobs/unify-dots-power-bi-technical-consultant",
-  "date": "2026-11-19T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/unify-dots-power-bi-technical-consultant | Unify Dots | Power BI Technical Consultant | Asia Only | posted: 2026-11-19",
-  "tags": [],
-  "status": "new",
-  "fav": false
- },
- "w_b0d412c5f67f": {
-  "source": "web",
-  "title": "Senior dbt Developer (Analytics Engineer)",
-  "company": "Proxify AB",
-  "location": "Anywhere in the World",
-  "comp": "",
-  "site": "We Work Remotely",
-  "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer",
-  "date": "2026-11-19T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer | Proxify AB | Senior dbt Developer (Analytics Engineer) | Anywhere in the World | posted: 2026-11-19",
-  "tags": [],
-  "status": "new",
-  "fav": false
- },
- "w_6b36e9d387b5": {
-  "source": "web",
-  "title": "Senior Data Scientist (m/f/d)",
-  "company": "autoscout24",
-  "location": "",
-  "comp": "",
-  "site": "Arbeitnow",
-  "link": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-data-scientist-499025",
-  "date": "2026-11-19T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/autoscout24/senior-data-scientist-499025 | autoscout24 | Senior Data Scientist (m/f/d) | posted: 2026-11-19",
-  "tags": [],
-  "status": "new",
-  "fav": false
- },
- "w_329a73cb45a1": {
-  "source": "web",
-  "title": "Data Analyst (Payment Performance and Optimization) - fully remote within Europe (m/f/d)",
-  "company": "JobLeads",
-  "location": "Remote",
-  "comp": "",
-  "site": "jobleads.jobs.personio.com",
-  "link": "https://jobleads.jobs.personio.com/job/2503008?language=en",
-  "date": "2026-11-19T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://jobleads.jobs.personio.com/job/2503008?language=en | JobLeads | Data Analyst (Payment Performance and Optimization) - fully remote within Europe (m/f/d) | Remote | posted: 2026-11-19",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false
- },
  "1002129026036_473803": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -5798,11 +5698,7 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169987 | ТЕХНОНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "reposted",
-   "why": "уже снималась и выкладывалась снова (1 раз)"
-  }
+  "fav": false
  },
  "w_bf8f33cb0493": {
   "source": "web",
@@ -6233,48 +6129,6 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139766712 | RWB (Wildberries & Russ) | Аналитик данных (Senior) | Москва |  | posted: 2026-11-23",
-  "status": "new",
-  "fav": false
- },
- "w_3ca60bf81036": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "Proxify AB",
-  "location": "Anywhere in the World",
-  "comp": "",
-  "site": "We Work Remotely",
-  "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-5",
-  "date": "2026-11-19T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-5 | Proxify AB | Senior Data Engineer | Anywhere in the World | posted: 2026-11-19",
-  "tags": [],
-  "status": "new",
-  "fav": false
- },
- "w_7be9b6703203": {
-  "source": "web",
-  "title": "Senior Microsoft Power BI Developer",
-  "company": "Proxify AB",
-  "location": "Anywhere in the World",
-  "comp": "",
-  "site": "We Work Remotely",
-  "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-6",
-  "date": "2026-11-19T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-6 | Proxify AB | Senior Microsoft Power BI Developer | Anywhere in the World | posted: 2026-11-19",
-  "tags": [],
-  "status": "new",
-  "fav": false
- },
- "w_2017707ad807": {
-  "source": "web",
-  "title": "Senior Data Scientist",
-  "company": "Proxify AB",
-  "location": "Anywhere in the World",
-  "comp": "",
-  "site": "We Work Remotely",
-  "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-scientist-3",
-  "date": "2026-11-19T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-scientist-3 | Proxify AB | Senior Data Scientist | Anywhere in the World | posted: 2026-11-19",
-  "tags": [],
   "status": "new",
   "fav": false
  },
@@ -15222,7 +15076,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1550203/analitik-bi | Компания АКФА | Аналитик BI | Удалённо · от 150 000 до 150 000 руб. |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_30511921ef03": {
   "source": "web",
@@ -15531,7 +15390,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1520636/analitik-dannyx | Your CodeReview | Аналитик данных | Удалённо · от 140 000 до 140 000 руб. |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "closed",
+   "why": "пропала с сайта"
+  },
+  "archived": true
  },
  "w_87c32218d206": {
   "source": "web",
@@ -16646,46 +16510,6 @@
   "source": "tg",
   "title": "Аналитик данных в ТЕХНОНИКОЛЬ"
  },
- "w_ff144ab3d65b": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "SimbirSoft",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168887",
-  "date": "2026-12-13T14:27:25+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-13",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
- "w_fdf5ffda668c": {
-  "source": "web",
-  "title": "Marketing Data Analyst (Bangkok Based, Relocation provided)",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/6219574",
-  "date": "2026-12-10T04:36:40-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/6219574 | Agoda (офис в Бангкоке) | Marketing Data Analyst (Bangkok Based, Relocation provided) | Bangkok |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
  "w_952209703f82": {
   "source": "web",
   "title": "Data Analyst",
@@ -16733,179 +16557,6 @@
   "status": "new",
   "fav": false
  },
- "w_b30b104db4fc": {
-  "source": "web",
-  "title": "Software Engineer, Data Infrastructure",
-  "company": "Genesis",
-  "location": "London",
-  "comp": "",
-  "site": "Genesis",
-  "link": "https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf",
-  "date": "2026-09-07T13:50:02.877000+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf | Genesis | Software Engineer, Data Infrastructure | London |  | posted: 2026-09-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "evergreen",
-   "why": "висит 102 дн., 12 копий сразу"
-  },
-  "archived": true
- },
- "w_7d8e9ac55eb4": {
-  "source": "web",
-  "title": "Senior Engineering Manager (Data Platform)",
-  "company": "Preply",
-  "location": "Barcelona",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6",
-  "date": "2026-10-09T13:09:21.652000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6 | Preply | Senior Engineering Manager (Data Platform) | Barcelona |  | posted: 2026-10-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 70 дн."
-  },
-  "archived": true
- },
- "w_dbb3f25c9824": {
-  "source": "web",
-  "title": "Senior Engineering Manager (Data Platform)",
-  "company": "Preply",
-  "location": "London",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/a3c62943-71ef-452e-9796-da02a99b21ec",
-  "date": "2026-10-09T13:11:16.656000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/a3c62943-71ef-452e-9796-da02a99b21ec | Preply | Senior Engineering Manager (Data Platform) | London |  | posted: 2026-10-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 70 дн."
-  },
-  "archived": true
- },
- "w_6fe507d33e8c": {
-  "source": "web",
-  "title": "Senior Engineering Manager (Data Platform)",
-  "company": "Preply",
-  "location": "Kyiv",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/2e759dd2-b123-48ed-bf05-150af3cd16bb",
-  "date": "2026-10-09T13:15:59.455000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/2e759dd2-b123-48ed-bf05-150af3cd16bb | Preply | Senior Engineering Manager (Data Platform) | Kyiv |  | posted: 2026-10-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 70 дн."
-  },
-  "archived": true
- },
- "w_4a5d71f03a2d": {
-  "source": "web",
-  "title": "Mid/Senior Marketing Data Analyst",
-  "company": "Surfshark",
-  "location": "Vilnius",
-  "comp": "",
-  "site": "Surfshark",
-  "link": "https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4",
-  "date": "2026-10-20T13:49:30.176000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4 | Surfshark | Mid/Senior Marketing Data Analyst | Vilnius |  | posted: 2026-10-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 59 дн."
-  },
-  "archived": true
- },
- "w_686c87ab66ba": {
-  "source": "web",
-  "title": "Mid/Senior User Data Analyst",
-  "company": "Surfshark",
-  "location": "Vilnius",
-  "comp": "",
-  "site": "Surfshark",
-  "link": "https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6",
-  "date": "2026-11-17T10:05:37.105000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6 | Surfshark | Mid/Senior User Data Analyst | Vilnius |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 31 дн."
-  },
-  "archived": true
- },
- "w_2b04b0ed1f0c": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Sigma Computing",
-  "location": "New York City, NY",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003",
-  "date": "2026-08-12T01:02:00-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003 | Sigma Computing | Data Engineer | New York City, NY |  | posted: 2026-08-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 128 дн."
-  },
-  "archived": true
- },
- "w_d8f993bb18d8": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Sigma Computing",
-  "location": "San Francisco, CA",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003",
-  "date": "2026-08-12T01:02:00-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003 | Sigma Computing | Data Engineer | San Francisco, CA |  | posted: 2026-08-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 128 дн."
-  },
-  "archived": true
- },
- "w_39f4f6ff8d69": {
-  "source": "web",
-  "title": "Senior Security Engineer - Data Security",
-  "company": "Sigma Computing",
-  "location": "San Francisco, CA and New York, New York",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003",
-  "date": "2026-08-27T10:27:15-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003 | Sigma Computing | Senior Security Engineer - Data Security | San Francisco, CA and New York, New York |  | posted: 2026-08-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 113 дн."
-  },
-  "archived": true
- },
  "w_d228e0298dab": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -16920,7 +16571,12 @@
   ],
   "pipeline_line": "- [ ] https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110 | inDrive | Senior Data Engineer | Cairo, Egypt · Hybrid |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "w_55a30f8a28ff": {
   "source": "web",
@@ -16936,7 +16592,12 @@
   ],
   "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 63 дн."
+  },
+  "archived": true
  },
  "w_0f69b04780e8": {
   "source": "web",
@@ -16950,7 +16611,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169561 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 51 дн."
+  },
+  "archived": true
  },
  "w_5a5729af4668": {
   "source": "web",
@@ -16964,7 +16630,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 51 дн."
+  },
+  "archived": true
  },
  "w_28c5e19813a3": {
   "source": "web",
@@ -16978,7 +16649,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 53 дн."
+  },
+  "archived": true
  },
  "w_872c05a3ba9b": {
   "source": "web",
@@ -16994,147 +16670,12 @@
   ],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
- },
- "w_2bc7268bec8d": {
-  "source": "web",
-  "title": "BI Analyst (Tableau)",
-  "company": "Marfatech",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000167974",
-  "date": "2026-12-16T11:37:44+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167974 | Marfatech | BI Analyst (Tableau) | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false
- },
- "w_87d7dded3da3": {
-  "source": "web",
-  "title": "Data Analyst / Data Engineer (LLM/AI, Data)",
-  "company": "Top Selection",
-  "location": "Удалённо · от 240 000 до 250 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169259",
-  "date": "2026-12-14T23:27:05+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false
- },
- "w_05f2dc4776ff": {
-  "source": "web",
-  "title": "Аналитик DWH",
-  "company": "Top Selection",
-  "location": "Удалённо · от 200 000 до 250 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000170935",
-  "date": "2026-12-14T13:30:41+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false
- },
- "w_5eee22a900d5": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Top Selection",
-  "location": "Удалённо · от 190 000 до 200 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000171101",
-  "date": "2026-12-14T01:52:37+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171101 | Top Selection | Data Engineer | Удалённо · от 190 000 до 200 000 ₽ |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false
- },
- "w_abf551a026fc": {
-  "source": "web",
-  "title": "Аналитик DWH",
-  "company": "Top Selection",
-  "location": "Удалённо · от 190 000 до 210 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000171029",
-  "date": "2026-12-14T01:12:59+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false
- },
- "w_ddc14a35520b": {
-  "source": "web",
-  "title": "Backend-разработчик BItrix/PHP (cтажер)",
-  "company": "ИТ-компания «Лоция»",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168358",
-  "date": "2026-12-13T10:27:58+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168358 | ИТ-компания «Лоция» | Backend-разработчик BItrix/PHP (cтажер) | Удалённо |  | posted: 2026-12-13",
-  "status": "new",
-  "fav": false
- },
- "w_7f17bfd7a7ff": {
-  "source": "web",
-  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
-  "company": "Extyl",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169643",
-  "date": "2026-12-12T14:27:13+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-12",
-  "status": "new",
-  "fav": false
- },
- "w_00fe6ed80716": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Top Selection",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000167921",
-  "date": "2026-12-12T11:27:23+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-12",
-  "status": "new",
-  "fav": false
- },
- "w_04cdd0953b0e": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169850",
-  "date": "2026-12-12T11:27:13+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169850 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-12",
-  "status": "new",
-  "fav": false
- },
- "w_4ed60acf5391": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "Джетлин",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169350",
-  "date": "2026-12-10T10:43:52+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "w_08a5d311ee6b": {
   "source": "web",
@@ -17194,5 +16735,170 @@
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555511/rukovoditel-proekta-data-platform-dwh | ITQuick | Руководитель проекта (Data Platform / DWH ) | Удалённо · от 400 000 до 400 000 руб. |  | posted: 2026-12-18",
   "status": "new",
   "fav": false
+ },
+ "w_fa1382a5dc05": {
+  "source": "web",
+  "title": "Junior Software/Data Engineer",
+  "company": "CoW DAO",
+  "location": "Remote, Remote",
+  "comp": "",
+  "site": "Arbeitnow",
+  "link": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
+  "date": "2026-12-18T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655 | CoW DAO | Junior Software/Data Engineer | Remote, Remote | posted: 2026-12-18",
+  "tags": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_1532c6ffbbb4": {
+  "source": "web",
+  "title": "Data Analytics Engineer (m/w/d)",
+  "company": "virtual7 GmbH",
+  "location": "Homeoffice, Remote",
+  "comp": "",
+  "site": "Arbeitnow",
+  "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-479589",
+  "date": "2026-12-18T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-479589 | virtual7 GmbH | Data Analytics Engineer (m/w/d) | Homeoffice, Remote | posted: 2026-12-18",
+  "tags": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_950f394f63e5": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "ТехноНИКОЛЬ",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1442887/data-engineer",
+  "date": "2026-12-19T00:00:35.253102+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_f8730a95fbcb": {
+  "source": "web",
+  "title": "Аналитик DWH (Импортозамещение)",
+  "company": "Bell Integrator",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555797/analitik-dwh-importozameshhenie",
+  "date": "2026-12-19T00:00:35.253717+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555797/analitik-dwh-importozameshhenie | Bell Integrator | Аналитик DWH (Импортозамещение) | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_9c2cff4a565f": {
+  "source": "web",
+  "title": "Системный аналитик DWH в Такси",
+  "company": "Wildberries",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555632/sistemnyj-analitik-dwh-v-taksi",
+  "date": "2026-12-19T00:00:35.253957+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555632/sistemnyj-analitik-dwh-v-taksi | Wildberries | Системный аналитик DWH в Такси | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_1c794a681f50": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Лента",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555466/analitik-dwh",
+  "date": "2026-12-19T00:00:35.254158+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555466/analitik-dwh | Лента | Аналитик DWH | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_2111f08011b0": {
+  "source": "web",
+  "title": "Data Analyst / Продуктовый аналитик (Senior)",
+  "company": "РостДжоб",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1551169/data-analyst-produktovyj-analitik-senior",
+  "date": "2026-12-19T00:00:35.254485+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1551169/data-analyst-produktovyj-analitik-senior | РостДжоб | Data Analyst / Продуктовый аналитик (Senior) | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_ded7eeb80a8e": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Kept (Кэпт)",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1184006/analitik-dannyx",
+  "date": "2026-12-19T00:00:35.254747+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1184006/analitik-dannyx | Kept (Кэпт) | Аналитик данных | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_efb917a4b96e": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "ROSSKO",
+  "location": "Удалённо · от 230 000 до 230 000 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1540476/analitik-dannyx",
+  "date": "2026-12-19T00:00:35.255022+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1540476/analitik-dannyx | ROSSKO | Аналитик данных | Удалённо · от 230 000 до 230 000 руб. |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_9f714a696a33": {
+  "source": "web",
+  "title": "Senior Data Engineer, Marketing & GTM",
+  "company": "Amplitude",
+  "location": "San Francisco",
+  "comp": "",
+  "site": "Amplitude",
+  "link": "https://jobs.ashbyhq.com/amplitude/32a5b52c-9e3b-46e2-8c3f-a843fa21bd48",
+  "date": "2026-12-18T21:42:00.667000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/amplitude/32a5b52c-9e3b-46e2-8c3f-a843fa21bd48 | Amplitude | Senior Data Engineer, Marketing & GTM | San Francisco |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_543269": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543269,
+  "date": "2026-12-18T23:53:11+00:00",
+  "link": "https://t.me/revacancy_global/543269",
+  "text": "🟪 Data Analyst - Senior | 5 year(s) | Senior | IC\n▫️ Caci | Government IT services\n▫️ 103.8k - 218.1k USD Annually\n▫️ United States of America | Ashburn\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, sql, dax, powerquery, power_automate\nTags: #purple #it #data_analysis\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst - Senior 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/caci-data-analyst-senior-754484",
+   "title": "Data Analyst - Senior",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job title: data analyst - senior job category: information technology time type: full time minimum clearance required to start: secret employee type: regular percentage of travel required: up to 10% type of travel: local * * * the opportunity: caci’s agile solution factory (asf) is hiring a senior data analyst to lead enterprise data analysis, business intelligence, dashboard reporting, and data-driven storytelling across microsoft power platform and palantir foundry for a key department of war program. key responsibilities: analyze personnel, readiness, logistics, training, and financial data from dataverse, advana, vantage, and army national guard enterprise systems to identify trends, measure performance, and provide actionable insights that support operational and strategic decision-making. develop and maintain interactive dashboards, reports, and data visualizations using power bi, advana, vantage enabling government leadership to monitor key performance indicators, mission readiness, resource allocation, and program effectiveness. collaborate with government stakeholders, functional smes, and data management teams to validate data quality, document business requirements, and deliver accurate analytical products that support reporting, compliance, and dow data modernization initiatives. own end-to-end data analysis, kpi visualization, and dashboard development across microsoft power platform and palantir foundry (army vantage). design and maintain interactive power bi reports, embedded analytical tiles, and custom visualizations integrated with microsoft dataverse. utilize palantir foundry contour, quiver, and workshop to analyze large datasets, map analytical paths, and deliver executive dashboards. qualifications: required: must be a u.s. citizen, with an active secret dow security clearance (ability to attain interim will be considered). college degree (b.s., m.s.) in business analytics, statistics, computer science, mis, or related discipline. experience considered in lieu of education. minimum of 5 years of related experience in data analysis, business intelligence, dashboard development, or quantitative reporting. experience designing, building, and supporting production-grade dashboards and reporting suites. strong communication skills and the ability to operate independently in a fast-paced dow environment. advanced proficiency in power bi, including dax calculations, power query (m), data modeling, and custom visualizations. experience utilizing palantir foundry analytical modules (contour, quiver, workshop) to perform deep-dive data investigations and construct reports. strong sql developer experience for querying databases, profiling data, and validating backend business logic. desired: production experience with palantir foundry/army vantage platforms, including pipelines, ontologies, workshop, or contour/quiver. experience integrating dashboards with microsoft power apps, power automate, and custom dataverse structures. experien"
+  }
  }
 }
