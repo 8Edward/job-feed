@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 99 дн."
+   "why": "висит 100 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 99 дн."
+   "why": "висит 100 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 99 дн."
+   "why": "висит 100 дн."
   }
  },
  "1002129026036_358300": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -16522,48 +16522,6 @@
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
  },
- "w_a065689e2d28": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "JBHired",
-  "location": "Thailand",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/jbhired/jobs/senior-data-engineer-9173046992?utm_source=api",
-  "date": "2026-12-19T12:10:09.441233+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/jbhired/jobs/senior-data-engineer-9173046992?utm_source=api | JBHired | Senior Data Engineer | Thailand |  | posted: 2026-12-19",
-  "countries": [
-   "Thailand"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
- "w_ecc2266c7d6d": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "RevenueBase Inc",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api",
-  "date": "2026-12-19T12:10:09.441446+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api | RevenueBase Inc | Data Engineer | Worldwide |  | posted: 2026-12-19",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
  "w_7143f33fb422": {
   "source": "web",
   "title": "#111 - Data Engineer",
@@ -17294,6 +17252,38 @@
    "dataengineering"
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117814146016664914 | @Remotely@mastodon.social | ⚡ Remote Staff/Senior Data Engineer at Simbe Robotics. ✅ Apply here: https:// jobicy.com/jobs/169992-staff-s enior-data-engineer | mastodon.world |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "1001454051708_1033": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1033,
+  "date": "2026-12-19T18:27:10+00:00",
+  "link": "https://t.me/dataeng_jobs/1033",
+  "text": "Head of Analytics Engineering\nClassDojo\n📍 Remote (United States) · United States\n💰 US$242.5k–320k / year\n🧰 dbt · Airflow\nClassDojo is hiring a Head of Analytics Engineering to lead a senior analytics engineering team while spending most of the week building data models and pipelines. The role owns core metric definitions, warehouse data governance, and trusted data for product, executive, and AI use cases. It is remote within the United States and requires 10+ years in data or analytics engineering with 3+ years…\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Head of Analytics Engineering",
+  "archived": true
+ },
+ "w_cff1403e6e62": {
+  "source": "web",
+  "title": "Аналитик данных, Группа аналитики контактного центра",
+  "company": "Ozon",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra",
+  "date": "2026-12-19T19:19:43.599109+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-19",
   "status": "new",
   "fav": false
  }
