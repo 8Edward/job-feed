@@ -52,7 +52,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   },
   "archived": true
  },
@@ -5875,24 +5875,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139730572 | QTECH | Инженер по продукту СХД (Системы хранения данных) | Москва |  | posted: 2026-11-23",
   "status": "new",
   "fav": false
- },
- "w_89ec2ab5316d": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "Островок",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37298-senior-data-engineer",
-  "date": "2026-11-19T06:00:58.225927+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37298-senior-data-engineer | Островок | Senior Data Engineer | Удалённо · Москва |  | posted: 2026-11-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "reposted",
-   "why": "уже снималась и выкладывалась снова (1 раз)"
-  }
  },
  "w_5964992a70ea": {
   "source": "web",
@@ -16958,22 +16940,6 @@
   },
   "archived": true
  },
- "w_93be7eb584c8": {
-  "source": "web",
-  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
-  "company": "@remoteornothing.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h",
-  "date": "2026-11-19T03:12:35.144000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-19",
-  "status": "new",
-  "fav": false
- },
  "w_2ec115681c5a": {
   "source": "web",
   "title": "Business Data Analyst II",
@@ -16985,6 +16951,20 @@
   "date": "2026-12-18T00:00:00+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4503911721 | DHL Supply Chain | Business Data Analyst II | Удалённо · San Jose, CA |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_89ec2ab5316d": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Островок",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37298-senior-data-engineer",
+  "date": "2026-11-19T06:00:58.225927+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37298-senior-data-engineer | Островок | Senior Data Engineer | Удалённо · Москва |  | posted: 2026-11-19",
   "status": "new",
   "fav": false
  }
