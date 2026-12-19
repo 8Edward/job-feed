@@ -13739,22 +13739,6 @@
   "status": "new",
   "fav": false
  },
- "w_93be7eb584c8": {
-  "source": "web",
-  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
-  "company": "@remoteornothing.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h",
-  "date": "2026-11-19T03:12:35.144000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-19",
-  "status": "new",
-  "fav": false
- },
  "w_1574c6e6d673": {
   "source": "web",
   "title": "Data Analyst Senior, Gerencia Walmart Tech",
@@ -14669,46 +14653,6 @@
   "status": "new",
   "fav": false
  },
- "w_cff06f91395c": {
-  "source": "web",
-  "title": "Аналитик данных/ Data analyst",
-  "company": "Selecty",
-  "location": "Удалённо · от 250 000 до 250 000 руб.",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1542872/analitik-dannyx-data-analyst",
-  "date": "2026-12-16T17:28:31.652111+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1542872/analitik-dannyx-data-analyst | Selecty | Аналитик данных/ Data analyst | Удалённо · от 250 000 до 250 000 руб. |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "closed",
-   "why": "пропала с сайта"
-  },
-  "archived": true
- },
- "w_91f6a496b4f3": {
-  "source": "web",
-  "title": "Data Analyst в Сортировочный центр",
-  "company": "Wildberries",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1543922/data-analyst-v-sortirovochnyj-czentr",
-  "date": "2026-12-16T17:28:31.652328+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1543922/data-analyst-v-sortirovochnyj-czentr | Wildberries | Data Analyst в Сортировочный центр | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "closed",
-   "why": "пропала с сайта"
-  },
-  "archived": true
- },
  "w_68dcd6cca29d": {
   "source": "web",
   "title": "Data Analyst (Trading) / Аналитик данных (Трейдинг)",
@@ -14932,27 +14876,6 @@
   "status": "new",
   "fav": false
  },
- "w_572b2b8da19f": {
-  "source": "web",
-  "title": "Аналитик данных (Wildberries)",
-  "company": "ГЛОБАЛ ТРЕЙД СОЛЮШНС",
-  "location": "Удалённо · от 100 000 до 100 000 руб.",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1542946/analitik-dannyx-wildberries",
-  "date": "2026-12-16T18:29:33.003220+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1542946/analitik-dannyx-wildberries | ГЛОБАЛ ТРЕЙД СОЛЮШНС | Аналитик данных (Wildberries) | Удалённо · от 100 000 до 100 000 руб. |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "closed",
-   "why": "пропала с сайта"
-  },
-  "archived": true
- },
  "w_5a489a822355": {
   "source": "web",
   "title": "Аналитик данных (MediaHills)",
@@ -15050,25 +14973,6 @@
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1467562/bi-analitik | Монетка | BI-аналитик | Удалённо |  | posted: 2026-12-16",
   "status": "new",
   "fav": false
- },
- "w_9a3c7207d4d2": {
-  "source": "web",
-  "title": "Аналитик BI",
-  "company": "Компания АКФА",
-  "location": "Удалённо · от 150 000 до 150 000 руб.",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1550203/analitik-bi",
-  "date": "2026-12-16T18:29:33.005369+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1550203/analitik-bi | Компания АКФА | Аналитик BI | Удалённо · от 150 000 до 150 000 руб. |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "closed",
-   "why": "пропала с сайта"
-  },
-  "archived": true
  },
  "w_30511921ef03": {
   "source": "web",
@@ -15364,21 +15268,6 @@
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554759/analitik-dannyx-bi-razrabotchik-1s-erp-upravlencheskaya-otchyotnost | Спортивные Технологии | Аналитик данных /BI-разработчик (1С:ERP, управленческая отчётность) | Удалённо |  | posted: 2026-12-16",
   "status": "new",
   "fav": false
- },
- "w_c83478c2a9a5": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Your CodeReview",
-  "location": "Удалённо · от 140 000 до 140 000 руб.",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1520636/analitik-dannyx",
-  "date": "2026-12-16T23:33:36.358535+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1520636/analitik-dannyx | Your CodeReview | Аналитик данных | Удалённо · от 140 000 до 140 000 руб. |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "archived": true
  },
  "w_87c32218d206": {
   "source": "web",
@@ -16493,25 +16382,6 @@
   "source": "tg",
   "title": "Аналитик данных в ТЕХНОНИКОЛЬ"
  },
- "w_952209703f82": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Haystack",
-  "location": "Удалённо · New York, NY",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502970621",
-  "date": "2026-12-18T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502970621 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 51 дн."
-  },
-  "archived": true
- },
  "w_602f94236a5e": {
   "source": "web",
   "title": "BI Data Analyst",
@@ -16598,44 +16468,6 @@
   "reality": {
    "kind": "stale",
    "why": "висит 51 дн."
-  },
-  "archived": true
- },
- "w_5a5729af4668": {
-  "source": "web",
-  "title": "Senior Аналитик DWH / Аналитик данных",
-  "company": "Top Selection",
-  "location": "Удалённо · от 210 000 до 225 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169560",
-  "date": "2026-12-18T13:27:14+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 51 дн."
-  },
-  "archived": true
- },
- "w_28c5e19813a3": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169529",
-  "date": "2026-12-16T16:27:17+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 53 дн."
   },
   "archived": true
  },
@@ -16966,5 +16798,148 @@
   "fav": false,
   "source": "tg",
   "title": "Middle Data Engineer"
+ },
+ "1001454051708_1032": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1032,
+  "date": "2026-12-19T03:10:49+00:00",
+  "link": "https://t.me/dataeng_jobs/1032",
+  "text": "Software Engineer 4 - Data Foundations\nNetflix\n📍 Remote (United States) · United States\n💰 US$250k–413k / year\n🧰 Kafka · Flink · Spark · Cassandra\nNetflix Data Foundations builds and operates high-scale distributed systems for ingesting, processing, storing, and serving telemetry data. The role also develops data quality, observability, metrics, and consumption tooling to make data trustworthy and easy to use. It is remote within the United States with a stated annual salary range of USD 250,000 to USD 413,000.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer 4 - Data Foundations",
+  "archived": true
+ },
+ "1002129026036_543397": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543397,
+  "date": "2026-12-19T03:17:03+00:00",
+  "link": "https://t.me/revacancy_global/543397",
+  "text": "🟥 Data Platform Lead | 5 year(s) | Senior | Lead\n▫️ Evismart | Dental technology\n▫️ Philippines | Taguig\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, mssql, databricks, fivetran\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Platform Lead 5 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/evismart-data-platform-lead-754628",
+   "title": "Data Platform Lead",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: data platform lead location: taguig data platform lead evismart | bgc, taguig | full-time, onsite we need someone who can make our data trustworthy — and keep it that way. at evismart, we're building ai-powered technology used by dental businesses across 28 countries. our products are already live, and the data behind them directly affects how our teams operate, how our customers are served, and how our ai performs. this is a governance and ownership role. we're not looking for someone to build the platform from zero. the systems, pipelines, and architecture are already in place. what we need is leadership: someone who sets the standards the team works to, reviews the work against them, and is accountable for two things — the data is right, and the pipeline is always on. this role also changes how the team thinks: outcomes, not tasks; root causes, not symptoms; long term and at scale, not quick fixes. what you'll own standards and governance. set the standards and protocols for how data is modeled, built, tested, released, and monitored. review the work against them before release. no release goes out until the team's own checks pass. you can stop a release that fails review. how the team thinks. challenge the team's thinking in plans and reviews. every task is tied to an outcome. find the root problem and fix it once. ask whether the work still holds at ten times the data, teams, and customers. choose the fix that removes the problem, not the one that hides it. execution means reaching the outcome, not finishing tasks. turn the plan into outcomes first, then tasks. every task names the outcome it serves and has an owner. track weekly against the outcome. if tasks are done but the outcome is not met, find out why and fix the cause. reconciliation checks between each layer — bronze to source, silver to bronze, gold to silver — every difference with a named owner, and a review queue for anything that does not match cleanly. uptime and access. monitoring, alerts, a recovery plan for each failure, and gold always readable by the presentation layers and ai. pipeline uptime target: 99% or higher. alerts acknowledged within 15 minutes during working hours. find it first. check the data and the pipeline before anyone else uses them, with tests at every layer, every day. a problem found by someone outside the team is a miss: find the root cause, fix it for good, add a check, and tell the people affected. a steady rhythm of updates inside the team and with partners. no single person holds a task or works in a silo. daily 15-minute check-ins, weekly planning and review, monthly reconciliation report to the cto. proposals tied to a business problem, with their cost, trade-offs, and long-term effect sent to the cto as written recommendations. what we're looking for 5 or more years in data engineering on a cloud platform, with enough depth to review and challenge the work. our current stack is azure, sql server, databricks, and fivetran. equal experienc"
+  }
+ },
+ "1002129026036_543400": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543400,
+  "date": "2026-12-19T03:29:33+00:00",
+  "link": "https://t.me/revacancy_global/543400",
+  "text": "🟪 Head of Analytics Engineering | 10 year(s) | Senior | Lead\n▫️ Classdojo | Education Technology\n▫️ 242.5k - 320k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, airflow\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Head of Analytics Engineering 10 year(s) Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/classdojo-head-of-analytics-engineering-754631",
+   "title": "Head of Analytics Engineering",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "classdojo's goal is to give every child on earth an education they love. we started by building a powerful network for communication. classdojo’s flagship app is the #1 communication app connecting k-12 teachers, children, and families globally. teachers use it to share what’s happening throughout the day through photos, videos, and messages that make parents feel like they’re there. it’s actively used in over 95% of us schools, reaching over 45 million children in 180 countries, with a team of just around 200 people [1]. we are now beginning to use this network to give kids the best learning experiences in the world, far beyond those a standard school can provide. we hire for talent density. our team comprises the most talented, entrepreneurial, and innovative teammates from around the world, with experience in education and large scale consumer internet companies, including instagram, netflix, dropbox, stripe, uber, y combinator, and more. we’re building a company where the most talented people want to work. we believe you’ll do the best work of your life here—and you’ll pioneer the future of education, too. what you’ll do: we are seeking a head of analytics engineering to lead our analytics engineering team as a hands-on player-manager. you will spend roughly 70–80% of your week building the models and pipelines yourself, and the rest giving a senior team of four direction, context and support. you will run one shared roadmap with our data platform engineers so the two teams plan and ship as one, own how we define our core metrics and how we handle personal data in the warehouse, and make sure the data that people and ai tools rely on can be trusted, so it becomes a lasting advantage for classdojo. you will partner closely with product, engineering and executive stakeholders so that data is a core part of how decisions get made across the company. you will be a match if: 10+ years experience with data / analytics engineering, with at least 3 years leading analytics engineering teams while still building hands-on. experience in the following areas: strategic influence and organizational partnership you lead cross-functional, high-impact initiatives that transform how the organization uses data to drive decision-making and product outcomes. you serve as a thought partner to executives, product leaders, and senior engineering counterparts, shaping long-term strategy and technical direction through deep data acumen and architectural foresight. you proactively align data strategy with product and engineering vision—operating at the planning and prioritization stage—to steer teams toward scalable, principled solutions. you are known as a force multiplier, not only through technical contributions, but by building the right team structure, fostering healthy cross-functional collaboration, and driving a culture of strategic clarity and quality. you mentor engineers, analysts, and cross-functional partners, and keep stakeholders aligned on data definiti"
+  },
+  "archived": true
+ },
+ "1002129026036_543409": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543409,
+  "date": "2026-12-19T03:32:39+00:00",
+  "link": "https://t.me/revacancy_global/543409",
+  "text": "🟥 Senior Consultant- Data Analyst/Business Analyst | Senior | IC\n▫️ NYS1500NYST | IT Consulting\n▫️ United States of America | Albany\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #business_analyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Consultant- Data Analyst/Business Analyst Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/nys1500nyst-senior-consultant-data-analyst-business-analyst-754640",
+   "title": "Senior Consultant- Data Analyst/Business Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: senior consultant- data analyst/business analyst location: albany office as a senior consultant - data analyst/business analyst at nystec, you will collaborate with developers, data engineers, analysts, and other stakeholders to support the development, testing, and enhancement of data products, including datamarts. in this role, you will combine business and data analysis with quality assurance activities to ensure data products meet business requirements and deliver accurate, reliable information. your day-to-day responsibilities will include developing and executing test cases, validating data, investigating discrepancies, documenting requirements, and supporting stakeholder engagement and technical working sessions."
+  }
+ },
+ "w_eb8b2945d48c": {
+  "source": "web",
+  "title": "Миддл / Сеньор Продуктовый аналитик / Data Analyst",
+  "company": "Клик",
+  "location": "Удалённо · весь мир · RUB250–0k / мес",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31759304",
+  "date": "2026-12-19T03:48:27.395000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31759304 | Клик | Миддл / Сеньор Продуктовый аналитик / Data Analyst | Удалённо · весь мир · RUB250–0k / мес |  | posted: 2026-12-19",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_c83478c2a9a5": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Your CodeReview",
+  "location": "Удалённо · от 140 000 до 140 000 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1520636/analitik-dannyx",
+  "date": "2026-12-19T04:02:44.640629+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1520636/analitik-dannyx | Your CodeReview | Аналитик данных | Удалённо · от 140 000 до 140 000 руб. |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_543420": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543420,
+  "date": "2026-12-19T04:00:41+00:00",
+  "link": "https://t.me/revacancy_global/543420",
+  "text": "🟨 Data Platform Engineer - (MinIO) | 3 year(s) | Middle | IC\n▫️ SyncreonConsulting\n▫️ United States of America | Plano\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, airflow, iceberg, python, mssql, oracle, trino\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Platform Engineer - (MinIO) 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/syncreonconsulting-data-platform-engineer-minio-754653",
+   "title": "Data Platform Engineer - (MinIO)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "4. required qualifications 3+ years of hands-on experience in production data engineering environments. strong sql skills, including window functions, ctes, and query optimization. practical experience with dbt, including data modeling, incremental strategies, macros, and testing. proficiency in python for data processing and automation (e.g., pandas). hands-on experience developing and managing apache airflow dags. experience with at least one analytical engine: trino/presto, spark, or duckdb. experience with at least one lakehouse table format: apache iceberg, delta lake, or hudi. understanding of medallion architecture and dimensional data modeling (star schema). experience integrating rdbms sources (ms sql server, oracle) through cdc. 3. key responsibilities data ingestion: build data pipelines to ingest data from ms sql server (boss), oracle, and other source systems into the bronze layer, supporting cdc-based incremental processing. data transformation: develop silver and gold data models using dbt, including data cleansing, standardization, deduplication, data quality testing, and migration of existing alteryx workflows. lakehouse management: implement and manage apache iceberg tables and rest catalog, supporting schema evolution and time-travel capabilities. workflow orchestration: develop and maintain apache airflow dags for scheduling, dependency management, and failure notifications. ai integration: develop mcp servers to enable ai agents to access gold data marts through catalog/metadata, ontology, and query execution interfaces. data governance & reporting: manage metadata and data lineage using openmetadata and automate excel-based reporting using python (openpyxl). regards, mohammed ilyas, all your information will be kept confidential according to eeo guidelines."
+  }
  }
 }
