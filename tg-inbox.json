@@ -4990,20 +4990,6 @@
   "status": "new",
   "fav": false
  },
- "w_45cb7db38fda": {
-  "source": "web",
-  "title": "Senior Data Analyst",
-  "company": "Top Selection",
-  "location": "Удалённо · от 195 000 до 210 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169927",
-  "date": "2026-11-20T00:53:33+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169927 | Top Selection | Senior Data Analyst | Удалённо · от 195 000 до 210 000 ₽ |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false
- },
  "w_4def40f1b8ae": {
   "source": "web",
   "title": "Аналитик данных",
@@ -16522,81 +16508,6 @@
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
  },
- "1002129026036_544173": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544173,
-  "date": "2026-12-19T13:02:40+00:00",
-  "link": "https://t.me/revacancy_global/544173",
-  "text": "🟪 Cleared Hybrid Data Engineer (5919) | 8 year(s) | Senior | IC\n▫️ SMX | Government Technology Services\n▫️ 135k - 227k USD Annually\n▫️ United States of America | Hanover\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, java, snowflake, redshift, airflow, spark, databricks\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Cleared Hybrid Data Engineer (5919) 8 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/smx-cleared-hybrid-data-engineer-5919-755533",
-   "title": "Cleared Hybrid Data Engineer (5919)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: cleared hybrid data engineer (5919) location: hanover, md smx is hiring a data engineer responsible for designing, building, and maintaining scalable data architecture that powers our ai, analytics and reporting. collaborate closely with analysts, ai engineers, and software engineers to transform raw, unstructured data into high-quality, accessible data pipelines. optimizing data systems, building them from the ground up, and ensuring peak data reliability and performance. this role is essential for making data accessible, reliable, and usable across the enterprise. essential duties and responsibilities design, construct, install, test, and maintain highly scalable data management systems and robust elt/etl pipelines across cloud and on-prem systems. build infrastructure required for optimal extraction, transformation, and loading of data from a wide variety of data sources using cloud technologies. support api strategy, data modeling, and domain-driven data structures. implement monitoring systems to ensure data integrity, quality, and security across all storage and processing layers. implement data quality checks, validation, lineage tracking, and metadata management. prepare and optimize data for ai/ml models, semantic search, analytics, and mission applications. identify, design, and implement internal process improvements, such as automating manual processes and optimizing data delivery for greater scalability. automate ingestion and transformation processes using industry-standard tools and patterns. troubleshoot pipeline issues and optimize for performance and cost. work with analytics and business teams to understand their data requirements and deliver production-ready datasets. collaborate with ai engineers and analysts to ensure datasets meet requirements. required skills & experience bachelor's degree in computer science, information technology, data engineering 8+ years of progressive professional experience in a data engineering or backend software engineering role security clearance required (secret or higher) strong proficiency in python, sql, java. experience with cloud data warehouses such as snowflake and aws redshift. familiarity with distributed computing tools like spark, databricks, and kafka. experience with azure data factory, aws glue, or similar data integration platforms. experience with workflow management tools like apache airflow. hands-on experience with aws, gcp, or azure cloud environments. familiarity with multi-cloud data ecosystem patterns. experience integrating structured and unstructured data sources. knowledge of schema design, data modeling, and cloud-based storage patterns. desired skills & experience experience supporting ai/ml pipelines, vectorization, or embedding generation experience with data governance, access controls, or sensitive data protection exposure to devops/ci-cd patterns for data workflows mulesoft implementation experience experience with real-time data streaming and event-drive"
-  }
- },
- "1002129026036_544174": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544174,
-  "date": "2026-12-19T13:03:40+00:00",
-  "link": "https://t.me/revacancy_global/544174",
-  "text": "🟪 Associate Manager, Marketing Data Strategy, Data Platforms & Measurement | 5 year(s) | Senior | IC\n▫️ DoorDash USA | Technology and logistics\n▫️ 108.8k - 160k USD Annually\n▫️ United States of America | Atlanta, Austin, Boston, Chicago, Denver, Los Angeles, Miami, New York City, San Francisco, Seattle, Sunnyvale, Washington\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python\nTags: #purple #marketing #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Associate Manager, Marketing Data Strategy, Data Platforms & Measurement 5 year(s) Senior ",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/doordash-usa-associate-manager-marketing-data-strategy-data-platforms-measurement-755535",
-   "title": "Associate Manager, Marketing Data Strategy, Data Platforms & Measurement",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: associate manager, marketing data strategy, data platforms & measurement location: atlanta, ga; austin, tx; boston, ma; chicago, il; denver, co; los angeles, ca; miami, fl; new york city, ny; san francisco, ca; seattle, wa; sunnyvale, ca; united states - remote; washington d.c. about the team the marketing technology team builds the data, tools, and systems that help doordash acquire and retain customers and grow across consumers, dashers, and merchants. we partner with marketing, ads, product, engineering, analytics, and data science to turn complex data into trusted products that power audience targeting, measurement, and more relevant customer experiences. our marketing data platforms team brings these capabilities together across brands and lines of business. we are building shared, governed data products that make it easier for teams to understand audiences, activate marketing, and make better decisions. about the role we are looking for a hands-on data practitioner to build the foundations of our audience intelligence platform and other marketing data products. you will turn first-party, behavioral, and approved partner data into reliable models, pipelines, and integrations that teams can use to understand and reach audiences. a core focus will be the audience and population graph: connecting identity and audience attributes to a shared account-level foundation, alongside our identity and platform teams. you will also support consent-aware event distribution and downstream activation, helping marketing signals reach the tools that use them. this is an individual-contributor role with end-to-end ownership of a defined set of data systems and workstreams. you will design and ship solutions, maintain them in production, and partner with marketing science, product, ads, engineering, analytics, legal, and privacy. you will build on shared internal platforms and collaborate with their owners rather than recreate their core services. you will build and operate the data and scoring pipelines that power these products. marketing science and data science define and validate models, while legal and privacy set the policy requirements you implement with platform partners. you’re excited about this opportunity because you will… build the marketing-owned audience graph and identity models, connecting account-level identity with approved first- and third-party attributes to support segmentation, targeting, suppression, and personalization. design and operate batch and event-driven pipelines that onboard, transform, and deliver marketing data. define schemas and data contracts with partners and build on shared platforms such as pedregal. build attribution-ready datasets that connect campaign and touchpoint data from ad platforms, mmps, crm, and web and app events with conversions. partner with marketing science and analytics on definitions and measurement requirements. operationalize propensity and customer-value models with marketing science and da"
-  },
-  "archived": true
- },
- "1002129026036_544200": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544200,
-  "date": "2026-12-19T13:10:15+00:00",
-  "link": "https://t.me/revacancy_global/544200",
-  "text": "🟥 Senior Data Engineer | 7 year(s) | Senior | Lead\n▫️ Scotiabank | Banking\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, pyspark, python, sql\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 7 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/scotiabank-senior-data-engineer-755561",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "requisition id: 282709 join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. the role: the senior data engineer designs, builds, and operates scalable data products and pipelines on microsoft azure and azure databricks, with a strategic focus on international banking initiatives. this role is pivotal in driving data-driven decision-making by delivering robust, efficient, and secure lakehouse-based data solutions. reporting to the director, data engineering, the incumbent is the hands-on technical authority for the solutions in scope while leading a small team of data engineers: owning design and implementation end-to-end, setting engineering standards, developing and mentoring the team, and ensuring data solutions comply with enterprise architecture, security, and regulatory requirements across international banking markets. is this role right for you? in this role you will: design, build, test, and optimize data pipelines and lakehouse solutions on azure and azure databricks (delta lake, medallion architecture) to support scalable data products for international banking. act as the hands-on technical lead for assigned initiatives: own the end-to-end solution design, produce the technical documentation, and deliver production-grade code. lead, mentor, and develop a team of data engineers, including work assignment, coaching, performance feedback, and participation in hiring; lead code and design reviews and promote a culture of engineering excellence, collaboration, and continuous improvement. provide effort estimates, technical risks, and dependencies to support delivery planning, allocate work across the team, and keep the director informed of progress and blockers. collaborate with cross-functional partners (data scientists, product owners, architecture, platform engineering, and software engineering) to translate business requirements into data products aligned with international business goals. apply and help enforce best practices for data governance, security, and compliance within azure environments, including unity catalog, role-based access control, data lineage, encryption, and key management. monitor and maintain data pipelines to ensure high availability, data quality, cost efficiency (finops), and efficient processing across international markets. champion the adoption of modern data engineering tools and methodologies, including etl/elt with azure data factory and databricks workflows, dimensional and data vault modelling, devops/dataops practices, and orchestration at scale. troubleshoot and resolve complex data pipeline and platform incidents, performing root-cause analysis and implementing permanent fixes to meet agreed service levels. support the migration and rationalization of legacy workloads (including existing google cloud platform estates) onto the azure databricks target platform, minimizing business and regulatory risk. evaluate and pilot new azure and databricks services"
-  }
- },
  "1002129026036_544208": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17008,5 +16919,145 @@
    "countries": [],
    "text": "we are rebuilding biotech for the ai era. when a breakthrough is delayed, the world waits. getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps. ai has the potential to change this, compressing decades of r&d work into years. but that only happens when clean, structured scientific data and ai are built into how science gets done. benchling is the ai platform for biotech r&d. scientists use benchling to design experiments, capture structured data, and run ai agents and models directly in their workflows. over 200,000 scientists around the world trust benchling to power their most important work, from academic labs to sanofi, moderna, and more than half of the world's top 50 biopharma. we’re building an ai scientist for our customers. we can’t do that if we haven’t built the muscle ourselves. ai fluency is the foundation we build on; it's core to how we work, and we're committed to helping every new hire integrate it into their day-to-day. as part of our interview process, you'll complete a brief ai-focused exercise or discussion so we can understand how you think about and use ai to drive impact in your role. feel free to reference any tools, platforms, or workflows you use today. role overview as one of benchling's data platform engineers, you'll join a rapidly growing engineering team and form the foundation of our data pillar, encompassing customer-facing products and internal-developer services/tools. you will build the next generation of our data platform services that enable internal developers to build multi-tenant applications/services that consume near real-time data-changes. benchling is growing quickly, and you'll set the bar for high-quality data and a metrics-driven culture as we scale. you'll serve as a key input and thought leader and work closely with the product teams to deliver data-driven capabilities to our internal and external customers. responsibilities build and maintain distributed data systems that stream, move, and transform benchling data at scale, for both internal teams and customers own well-scoped features end to end, from design and implementation through testing and production rollout help keep our pipelines reliable by adding monitoring and alerting, investigating issues, and joining the on-call rotation write clean, well-tested code and take part in code and design reviews to raise the bar for quality across the team partner with product engineers, pms, and customer-facing teams to understand their needs and turn them into platform improvements contribute to developer tools, documentation, and runbooks that make our platforms easier for other teams to use and operate learn and grow quickly with mentorship from senior engineers, taking on more scope and ownership over time qualifications 1+ years of professional software engineering experience a prior software engineering internship strong abilities in problem solving and iterating on f"
   }
+ },
+ "w_5f61a7ea273e": {
+  "source": "web",
+  "title": "Risk Data Analyst [Integrated Risk Management]",
+  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+  "location": "Worldwide",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api",
+  "date": "2026-12-19T22:23:46.285231+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api | Banco Plata, S.A., Institución de Banca Múltiple | Risk Data Analyst [Integrated Risk Management] | Worldwide |  | posted: 2026-12-19",
+  "countries": [],
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 48 дн."
+  },
+  "archived": true
+ },
+ "w_660ec1a8fb6e": {
+  "source": "web",
+  "title": "Аналитик данных (Data Scientist)",
+  "company": "МАГНИТ",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1555845/analitik-dannyx-data-scientist",
+  "date": "2026-12-19T22:23:46.322098+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555845/analitik-dannyx-data-scientist | МАГНИТ | Аналитик данных (Data Scientist) | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_544801": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544801,
+  "date": "2026-12-19T22:16:04+00:00",
+  "link": "https://t.me/revacancy_global/544801",
+  "text": "🟪 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Wellth | Digital health\n▫️ 150k - 180k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, dbt, redshift, airflow, aws, fivetran, circleci\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 5 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/wellth-senior-data-engineer-756225",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "wellth is a pioneering digital health company. wellth is a fast-growing, growth-stage digital health company headquartered in los angeles. our mission is to motivate people living with chronic conditions to make healthier choices, every single day. we use behavioral economics, habit science and technology to motivate lasting behavior change in some of the highest need and most underserved populations in the us (medicare and medicaid), drastically changing their quality of life and health outcomes. we have demonstrated results with several large insurers and health systems (e.g. reducing hospitalizations by over 40%), and are now rapidly scaling. our goal is to be the category leader in improving health outcomes for hard-to-engage populations. a key difference at wellth compared to other digital health companies is that our users (members) actually use wellth every single day - think tiktok tier daily engagement (and data generation!). but most importantly, our work quite literally saves lives by stabilizing chronic disease patients and preventing disease progression, hospitalization, and other bad outcomes. we are a mission-driven company where you work with incredible talent and see tangible differences directly from your impact. about the role: as a senior data engineer , you will be a technical cornerstone of the data team. you will join data and analytics engineers, analysts, and product leaders, as well as partner with other engineering teams to build and operate a data platform on aws (current stack: redshift, airflow, fivetran, dbt core, circleci). as a senior data engineer, you will help design and build the core infrastructure for data products that drive member experiences and deliver actionable insights. you will lead projects to evolve our modern data stack, moving us towards a more automated, resilient, and scalable architecture. as a senior-level individual contributor, you will have a high degree of autonomy in the execution of projects, from scoping and technical design to delivery. you will shape team technology, culture, ways of working, values, and technical standards through demonstration and mentorship. what you’ll own. some of your responsibilities will include: design and implementation of secure and scalable data pipelines to ingest, transform, and deliver vendor data into a data warehouse, with validation checks, automated error handling, observability, and alerting at each stage. data governance and quality assertion frameworks that validate completeness, freshness, and accuracy of data before it reaches downstream consumers. foundational data layers to drive patient experiences, generate insights, and demonstrate outcomes - incorporating new sources and extracting value from existing sources. technical vision for components of the data platform, influencing and executing on the data platform roadmap, leveraging modern tools and techniques to continue to scale, secure and improve the platform and developer experience, re"
+  },
+  "archived": true
+ },
+ "1002129026036_544802": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544802,
+  "date": "2026-12-19T22:16:04+00:00",
+  "link": "https://t.me/revacancy_global/544802",
+  "text": "🟪 Staff Data Engineer | 10 year(s) | Senior | IC\n▫️ Wellth | Digital health\n▫️ 190k - 225k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: aws, redshift, airflow, fivetran, dbt, circleci\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Data Engineer 10 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/wellth-staff-data-engineer-756224",
+   "title": "Staff Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "wellth is a pioneering digital health company. wellth is a fast-growing, growth-stage digital health company headquartered in los angeles. our mission is to motivate people living with chronic conditions to make healthier choices, every single day. we use behavioral economics, habit science and technology to motivate lasting behavior change in some of the highest need and most underserved populations in the us (medicare and medicaid), drastically changing their quality of life and health outcomes. we have demonstrated results with several large insurers and health systems (e.g. reducing hospitalizations by over 40%), and are now rapidly scaling. our goal is to be the category leader in improving health outcomes for hard-to-engage populations. a key difference at wellth compared to other digital health companies is that our users (members) actually use wellth every single day - think tiktok tier daily engagement (and data generation!). but most importantly, our work quite literally saves lives by stabilizing chronic disease patients and preventing disease progression, hospitalization, and other bad outcomes. we are a mission-driven company where you work with incredible talent and see tangible differences directly from your impact. about the role: as a staff data engineer , you will be a technical cornerstone of our engineering team. you will join data and analytics engineers, analysts, and product leaders, as well as partner with other engineering teams to build and operate a data platform on aws (current stack: redshift, airflow, fivetran, dbt core, circleci). as a staff data engineer, you will design and build the core infrastructure for data products that drive member experiences and deliver actionable insights. you will lead the evolution of our modern data stack, moving us towards a more automated, resilient, and scalable architecture. as a staff-level individual contributor, you will have a high degree of autonomy to identify technical debt, propose architectural shifts, and mentor a talented team of engineers to ensure we are building for the wellth of tomorrow, not just today. what you’ll own. some of your responsibilities will include: technical vision for the data platform , influencing and executing on the data platform roadmap, leveraging modern tools and techniques to continue to scale, secure and improve the platform and developer experience, reducing operational overhead. design and implementation of secure and scalable data pipelines to ingest, transform, and deliver vendor data into a data warehouse, with validation checks, automated error handling, observability, and alerting at each stage. data governance and quality assertion frameworks that validate completeness, freshness, and accuracy of data before it reaches downstream consumers. foundational data layers to drive patient experiences, generate insights, and demonstrate outcomes - incorporating new sources and extracting value from existing sources. you will be working cros"
+  },
+  "archived": true
+ },
+ "w_b39dc76d73c9": {
+  "source": "web",
+  "title": "Data Engineer | Plataformas de Datos para IA | Remoto LATAM y Europa | España",
+  "company": "Sapindex",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31785648",
+  "date": "2026-12-19T23:10:47.908000+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31785648 | Sapindex | Data Engineer / Plataformas de Datos para IA / Remoto LATAM y Europa / España | Удалённо · весь мир |  | posted: 2026-12-19",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_76b9cd733ae7": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Miratech",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31785095",
+  "date": "2026-12-19T22:44:29.828000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31785095 | Miratech | Senior Data Engineer | Удалённо · весь мир |  | posted: 2026-12-19",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_ef1d27f3e035": {
+  "source": "web",
+  "title": "Senior ML engineer / Data Scientist",
+  "company": "ЕКапуста",
+  "location": "Удалённо · от 400 000 до 400 000 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1543254/senior-ml-engineer-data-scientist",
+  "date": "2026-12-19T23:21:56.430964+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1543254/senior-ml-engineer-data-scientist | ЕКапуста | Senior ML engineer / Data Scientist | Удалённо · от 400 000 до 400 000 руб. |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
  }
 }
