@@ -16410,67 +16410,6 @@
   "status": "new",
   "fav": false
  },
- "w_d228e0298dab": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "inDrive",
-  "location": "Cairo, Egypt · Hybrid",
-  "comp": "",
-  "site": "inDrive",
-  "link": "https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110",
-  "date": "2026-12-18T23:00:08.380497+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110 | inDrive | Senior Data Engineer | Cairo, Egypt · Hybrid |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
- "w_55a30f8a28ff": {
-  "source": "web",
-  "title": "Data Quality Engineer в платформу данных",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "2ГИС",
-  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
-  "date": "2026-12-18T23:00:08.387583+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 63 дн."
-  },
-  "archived": true
- },
- "w_0f69b04780e8": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169561",
-  "date": "2026-12-18T13:51:07+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169561 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 51 дн."
-  },
-  "archived": true
- },
  "w_08a5d311ee6b": {
   "source": "web",
   "title": "Staff Data Engineer",
@@ -16941,5 +16880,112 @@
    "countries": [],
    "text": "4. required qualifications 3+ years of hands-on experience in production data engineering environments. strong sql skills, including window functions, ctes, and query optimization. practical experience with dbt, including data modeling, incremental strategies, macros, and testing. proficiency in python for data processing and automation (e.g., pandas). hands-on experience developing and managing apache airflow dags. experience with at least one analytical engine: trino/presto, spark, or duckdb. experience with at least one lakehouse table format: apache iceberg, delta lake, or hudi. understanding of medallion architecture and dimensional data modeling (star schema). experience integrating rdbms sources (ms sql server, oracle) through cdc. 3. key responsibilities data ingestion: build data pipelines to ingest data from ms sql server (boss), oracle, and other source systems into the bronze layer, supporting cdc-based incremental processing. data transformation: develop silver and gold data models using dbt, including data cleansing, standardization, deduplication, data quality testing, and migration of existing alteryx workflows. lakehouse management: implement and manage apache iceberg tables and rest catalog, supporting schema evolution and time-travel capabilities. workflow orchestration: develop and maintain apache airflow dags for scheduling, dependency management, and failure notifications. ai integration: develop mcp servers to enable ai agents to access gold data marts through catalog/metadata, ontology, and query execution interfaces. data governance & reporting: manage metadata and data lineage using openmetadata and automate excel-based reporting using python (openpyxl). regards, mohammed ilyas, all your information will be kept confidential according to eeo guidelines."
   }
+ },
+ "1002129026036_543436": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543436,
+  "date": "2026-12-19T04:11:49+00:00",
+  "link": "https://t.me/revacancy_global/543436",
+  "text": "🟪 Software Data Engineer | IC\n▫️ Booz Allen | Government consulting\n▫️ 61.9k - 141k USD Annually\n▫️ United States of America | Honolulu\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, pyspark\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Data Engineer IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/booz-allen-software-data-engineer-754670",
+   "title": "Software Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "software data engineer the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need an experienced data engineer like you to help our clients find answers in their data to impact important missions, from fraud detection to cancer research to national intelligence. as a data engineer at booz allen, you’ll help build advanced technology solutions and implement data engineering activities on some of the most mission-driven projects in the industry. you’ll deploy and develop pipelines and platforms that organize and make disparate data meaningful. if you're ready to deepen your expertise in databricks, maven smart system (mss), and foundry, contribute to modernizing data ecosystems across the dod, and work on meaningful national security related missions, there’s a place for you at booz allen. this position is located in honolulu, hi. work with us to use data for good. join us. the world can’t wait. you have: experience building data pipelines in databricks, including pyspark, delta livetables, or unity catalog experience designing and maintaining etl and elt pipelines across distributed compute platforms experience analyzing and managing data, including data visualization, data management, data governance, data strategy, and data engineering experience creating solutions within a collaborative, cross-functional team environment ability to obtain a secret clearance bachelor's degree nice if you have: experience integrating and transforming data within palantir foundry or maven smartsystem (mss) environments experience with the department of war (dow) experience migrating legacy etl logic into modern cloud platforms, including databricks, foundry, or fabric experience building business analytic visualizations experience working on agile teams experience with process improvement approaches and methodologies ability to synthesize results and deliver presentations to product owners or stakeholders ability to learn quickly and adapt to changing organizational processes clearance: applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information. compensation at booz allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in booz allen’s be"
+  }
+ },
+ "1002129026036_543443": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543443,
+  "date": "2026-12-19T04:12:27+00:00",
+  "link": "https://t.me/revacancy_global/543443",
+  "text": "🟪 Data Engineer | 4 year(s) | Middle | IC\n▫️ Booz Allen | Consulting/Government Services\n▫️ 77.5k - 176k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, r, sql, databricks, spark, hadoop, hive, kafka\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 4 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-754677",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer the opportunity: ever-expanding technology like iot, machine learning, and artifi cia l intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need an experience d data engineer like you to help our clients find answers in their data to impact important missions—from fraud detection to cancer research to national intelligence. as a data engineer at booz allen, you’ll help build advanced technology solutions and implement data engineering activities on some of the most mission-driven projects in the industry. you’ll deploy and develop pipelines and platforms that organize and make disparate data meaningful. here, you’ll work with and guide a multi-disciplinary team of analysts, data engineers, developers, and data consumers in a fast-paced, agile environment. you’ll use your experience in analytical exploration and data examination while you manage the assessment, design, building, and maintenance of scalable platforms for your clients. work with us to use data for good. join us. the world can’t wait. you have: 4+ years of experience with major data science languages such as python and r 4+ years of experience retrieving, merging, and analyzing structured and unstructured data sources from apis and databases through python, r, or sql 4+ years of experience designing, developing, operationalizing, and maintaining complex data applications at enterprise scale experience working with enterprise data and ai platforms, including enterprise data ecosystems such as mss, envision, or databricks experience with data analytics, data mining, statistical analysis, or ai and ml ability to develop scripts and programs for converting various types of data into usable formats and support project team to scale, monitor, and operate data platforms secret clearance bachelor’s degree nice if you have: experience with unix / linux, including basic commands and shell scripting experience with large language models ( llms ) and generative ai ( genai ) experience with the air force force generation ( afforgen ) model, deployment cycle phasing, and department of war ( dow ) or usaf operational planning and logistics requirements experience with distributed data or computing tools, including spark, databricks, hadoop, hive, aws emr, or kafka experience with agile engineering practices ts/sci clearance clearance: applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; secret clearance is required. compensation at booz allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life progra"
+  }
+ },
+ "1002129026036_543528": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543528,
+  "date": "2026-12-19T04:50:15+00:00",
+  "link": "https://t.me/revacancy_global/543528",
+  "text": "🟥 Analytics Engineer | 3 year(s) | Middle | IC\n▫️ Practice Better | Health and wellness software\n▫️ 110k - 130k CAD Annually\n▫️ North America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, snowflake\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics Engineer 3 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/practice-better-analytics-engineer-754770",
+   "title": "Analytics Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Canada",
+    "United States of America"
+   ],
+   "countries": [
+    "Canada",
+    "United States of America"
+   ],
+   "text": "title: analytics engineer location: remote - canada ready to make a real impact on global health and wellness care? practice better is an all-in-one platform helping health and wellness practitioners run their businesses, care for their clients, and scale their impact. founded by practitioners in 2016, we’re now the leading ehr and practice management platform in the wellness industry, trusted by tens of thousands of practitioners across 70+ countries. in 2023, we expanded our whole-practice care offering through the acquisition of that clean life, bringing nutrition planning into our platform. we’re a remote-first team headquartered in toronto, made up of curious, driven, and empathetic people building tools that help practitioners create sustainable, independent practices; and do the most meaningful work of their careers. while most of our work happens remotely, we come together regularly for off-sites and team events to stay connected and build together. important notice to our applicants and job seekers: we've become aware of fraudulent messages impersonating practice better's recruitment team. please note: practice better will never ask for payment, banking details, or personal financial information at any stage of the hiring process we will never ask you to purchase equipment, software, or gift cards we will never conduct interviews solely via text message or whatsapp thank you for helping us keep our hiring process safe and transparent. position summary we are looking for an analytics engineer to join our growing team. reporting to the head of ai, you will be the second person on the data side of ai labs and own the system that lets every team answer its own questions. you will build the reporting layer on top of our 360° customer view: governed tables, agreed metric definitions, and the ai skills teams use to build a dashboard or ask a question in plain english. when cx or marketing builds a dashboard, the right tables, definitions, and guardrails are already in place because you put them there. the ideal candidate is a clear communicator and systems thinker who brings deep experience in analytics engineering and self-serve reporting. this is a full-time, permanent position. note: practice better is a remote-first company with team members across north america. this role is open to candidates based in canada or the united states, and preference will be given to applicants based in canada. applicants must be legally authorized to work in the country where they are based. what you'll be doing build and run the self-serve reporting system: the governed reporting layer, the metric definitions, and the tooling teams use to build dashboards and ask questions encode what we know as reusable skills: each metric's definition, the right table, its caveats and common mistakes, so people and ai tools get it right the first time. when the same question comes up twice, it becomes a governed table, a definition, or a skill, not another custom report sup"
+  },
+  "archived": true
+ },
+ "w_93be7eb584c8": {
+  "source": "web",
+  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
+  "company": "@remoteornothing.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h",
+  "date": "2026-11-19T03:12:35.144000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_2ec115681c5a": {
+  "source": "web",
+  "title": "Business Data Analyst II",
+  "company": "DHL Supply Chain",
+  "location": "Удалённо · San Jose, CA",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4503911721",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4503911721 | DHL Supply Chain | Business Data Analyst II | Удалённо · San Jose, CA |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
  }
 }
