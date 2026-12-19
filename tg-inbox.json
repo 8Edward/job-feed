@@ -496,7 +496,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_f0cc4b56b0ab": {
@@ -16522,25 +16522,6 @@
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
  },
- "w_6fd7f365cf2e": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "X5 Tech",
-  "location": "Удалённо · Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37605-senior-data-engineer",
-  "date": "2026-12-17T06:02:15.488469+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37605-senior-data-engineer | X5 Tech | Senior Data Engineer | Удалённо · Россия |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 76 дн."
-  },
-  "archived": true
- },
  "w_b7d5b408ff39": {
   "source": "web",
   "title": "Data Engineer",
@@ -16557,7 +16538,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 67 дн."
+   "why": "висит 68 дн."
   },
   "archived": true
  },
@@ -17076,27 +17057,6 @@
    "text": "dni is seeking a highly qualified data engineer to support the joint warfare analysis center (jwac) under air force jwac it services (jits) task order 2. the data engineer will design, implement, secure, monitor, and optimize cloud-native data engineering solutions that support data science, artificial intelligence/machine learning (ai/ml), agentic services, hosted models, and large language model (llm) optimization. the role integrates data engineering, finops, zero trust security, and ai/ml infrastructure responsibilities within a single position. this position is expected to work onsite at jwac in dahlgren, virginia, supporting a ts/sci/sap environment. responsibilities design, build, troubleshoot, and tune end-to-end cloud-native data engineering solutions using aws platform and software services. develop and administer data ingestion, etl, integration, transformation, validation, publication, and lifecycle-management workflows. integrate structured and unstructured data from databases, web services, message traffic, data dumps, documents, and other sources. design data architectures and managed data stores that support analytics, feature engineering, model training, and real-time inference. develop solutions using aws services such as aws glue, amazon athena, amazon redshift, amazon kinesis, aws lake formation, aws glue data catalog, amazon rds, amazon aurora, and amazon dynamodb. create rest apis and web services to expose data to jwac-developed applications and analytical systems. support ai/ml infrastructure, including model hosting, model-ready datasets, agentic workflow orchestration, retrieval-augmented generation (rag), and llm integration and optimization. develop automation, monitoring, alerting, and self-healing capabilities using aws-native tools such as amazon cloudwatch and aws cloudtrail. implement data discovery and search capabilities using services such as amazon opensearch service, aws glue data catalog, and amazon kendra. apply finops practices, including resource tagging, cost allocation, right-sizing, storage tiering, query optimization, budget monitoring, cost-per-workload analysis, and ai/llm cost tracking. implement dod zero trust and nist sp 800-53 rev. 5 security controls across data engineering and ai service environments. configure identity and access management, least-privilege access, encryption at rest and in transit, network segmentation, certificate management, and security monitoring. support security assessments, compliance documentation, data-flow diagrams, control mappings, and authorization activities. gather requirements, evaluate data sources, communicate technical recommendations, and document architecture, processes, costs, risks, and implementation decisions. develop briefings, technical proposals, operating procedures, user documentation, training materials, and knowledge-transfer products. collaborate with government stakeholders, data scientists, analysts, cybersecurity personnel, cloud engineers"
   }
  },
- "w_f7daf013ea3e": {
-  "source": "web",
-  "title": "Senior Data Engineer / Data Analyst",
-  "company": "Сбер",
-  "location": "Москва · 250000–350000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst",
-  "date": "2026-12-17T09:10:19.577405+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst | Сбер | Senior Data Engineer / Data Analyst | Москва · 250000–350000 RUB |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 76 дн."
-  },
-  "archived": true
- },
  "1002129026036_544439": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17165,27 +17125,6 @@
    "countries": [],
    "text": "the core engineering the core engineering builds and operates the platforms, applications, data solutions, models, and analytics that power critical processes for the core divisions of the firm (e.g., risk, responsible for the risk profile of firm activities; controllers, responsible for the financial control and reporting obligations; compliance, responsible for the firm’s compliance, regulatory, and reputational risks; corporate treasury, responsible for the firm’s liquidity, funding, balance sheet, etc.; and human capital management, responsible for attracting, developing, and managing a global workforce). a centralized engineering structure in support of the core enables a common platform model and operating framework that promotes consistent governance and scalable solutions, leveraging cloud, ai, and machine learning for innovation and efficiency. the core engineering’s 2,000+ engineers and strats deliver engineering, data, analytics, and quantitative capabilities within six business units: metrics & analytics platforms: responsible for the measurement and management of the firm’s risk, capital, and liquidity for the core functions the core strats: responsible for the development and implementation of models and other quantitative methodologies, including the accuracy and attribution of modeled metrics financials & reporting: responsible for facilitating the production of the firm’s financials and a wide range of reporting functions non-financial risk & controls: responsible for non-financial risk and control processes enterprise platforms: responsible for platforms and applications that support critical operational processes across the core such as payments, people processes, and procurement shared services: responsible for driving the adoption of consistent engineering strategy, including data platforms, cloud, and ai enablement, as well as the management of technology risk who we look for: this vice president software engineer role is for a professional who is passionate about bringing business impact through digital transformation and deployment of scalable and reliable software solutions. the core divisions have a large footprint of software applications to ensure the firm complies with the controls set forth in its policies and risk appetite, meet its regulatory obligations, and to protect the firm’s reputation. to meet the demand of the business, driven by the size and complexity of the entire firm, the candidate will have the mandate to continuously increase the level of automation and to modernize and consolidate our software stacks. in addition, data is at the center of what we do. the successful candidate will have demonstrated experiences in and a passion for solving critical problems related to data modelling and data curation including data quality, warehousing, and analytics. how you will fulfill your potential: work in a dynamic, fast-paced environment that provides exposure to all areas of finance build strong relationships"
   }
- },
- "w_ef81b337a867": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i",
-  "date": "2026-12-16T14:01:13.841000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
  },
  "w_973f8fc86c31": {
   "source": "web",
@@ -17266,5 +17205,108 @@
    "why": "висит 44 дн."
   },
   "archived": true
+ },
+ "1002129026036_544561": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544561,
+  "date": "2026-12-19T16:47:56+00:00",
+  "link": "https://t.me/revacancy_global/544561",
+  "text": "🟪 NA Sales Representative, Data Platform Financial Services & Insurance | 8 year(s) | Senior | IC\n▫️ EEHO | Enterprise software and cloud technology\n▫️ 126.6k - 217.7k USD Annually\n▫️ United States of America | New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, azure, gcp\nTags: #purple #sales\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "NA Sales Representative, Data Platform Financial Services & Insurance 8 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/eeho-na-sales-representative-data-platform-financial-services-insurance-755969",
+   "title": "NA Sales Representative, Data Platform Financial Services & Insurance",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data platform account executive – financial services & insurance (multi-cloud) drive the future of financial services through data, ai, and multi-cloud innovation oracle is seeking a high-performing data platform account executive to help financial services and insurance organizations transform how they leverage data, analytics, ai, and cloud technologies. this role focuses on strategic enterprise accounts across banking, capital markets, wealth & asset management, payments, fintech, property & casualty insurance, life & annuities, reinsurance, and brokerage organizations. you will help customers modernize data architectures, accelerate ai adoption, strengthen risk management capabilities, and drive business transformation through oracle's industry-leading data platform and multi-cloud portfolio. if you thrive in complex enterprise sales, enjoy building executive relationships, and have a passion for helping customers solve critical business challenges, we'd love to meet you. what you'll do develop and grow strategic financial services and insurance accounts. build trusted relationships with c-level executives and key business stakeholders, including cios, ctos, cdos, cfos, chief risk officers, chief data officers, and line of business leaders. drive sales of oracle's data platform, database, analytics, ai, and cloud solutions. lead customer discussions around data modernization, ai adoption, analytics transformation, regulatory compliance, risk management, and digital innovation. position oracle as a strategic partner for multi-cloud and hybrid cloud initiatives spanning oracle cloud infrastructure (oci), aws, microsoft azure, and google cloud. generate, manage, and close complex enterprise opportunities while maintaining a strong sales pipeline and forecast. collaborate with oracle's cloud infrastructure, ai, industry, applications, and solution engineering teams to deliver customer success. develop account strategies that align oracle's technology portfolio with customers' growth, modernization, and transformation initiatives. industry focus this role is focused on helping financial services and insurance organizations modernize their data and analytics environments, improve operational efficiency, strengthen risk and compliance capabilities, enhance customer experiences, and accelerate ai-driven business transformation. you will work with customers to unlock greater value from enterprise data through secure, scalable, multi-cloud architectures while helping them address key business priorities such as digital banking transformation, customer and member intelligence, fraud detection and prevention, regulatory reporting, risk management, claims optimization, underwriting modernization, revenue growth, operational resilience, and ai-enabled decision making. as organizations increasingly leverage ai to personalize customer experiences, improve risk management, automate processes, and uncover new business opportunities, oracle's data platform, ana"
+  }
+ },
+ "1002129026036_544566": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544566,
+  "date": "2026-12-19T16:48:27+00:00",
+  "link": "https://t.me/revacancy_global/544566",
+  "text": "⬜️ NA Sales Representative, Data Platform - Manufacturing & Transportation\n▫️ EEHO | Enterprise software\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #grey #sales #remote\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "NA Sales Representative, Data Platform - Manufacturing & Transportation",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/eeho-na-sales-representative-data-platform-manufacturing-transportation-755973",
+   "title": "NA Sales Representative, Data Platform - Manufacturing & Transportation",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: na sales representative, data platform - manufacturing & transportation location: wi, united states data platform account executive – manufacturing & transportation (multi-cloud) drive the future of manufacturing & transportation with data, ai, and multi-cloud oracle is helping the world's leading manufacturers and transportation organizations unlock the power of their data to transform operations, accelerate innovation, and create competitive advantage. through oracle's market-leading data platform, ai, analytics, and cloud solutions, customers are modernizing their businesses with intelligent, secure, and scalable technologies. this is an opportunity to partner with some of the world's largest enterprises as they modernize data platforms, embrace ai, optimize supply chains, and accelerate digital transformation through oracle's differentiated multi-cloud strategy. remote role with ideal location of residence in wisconsin."
+  },
+  "archived": true
+ },
+ "1002129026036_544638": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544638,
+  "date": "2026-12-19T17:09:04+00:00",
+  "link": "https://t.me/revacancy_global/544638",
+  "text": "🟥 FS Technology Consulting - AI and Data - Data Engineer - Senior Consultant - Dublin | 3 year(s) | Senior | IC\n▫️ EY | Professional services (Financial Services consulting)\n▫️ Ireland | Dublin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, databricks, snowflake, spark, power_bi, python, azure_devops\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "FS Technology Consulting - AI and Data - Data Engineer - Senior Consultant - Dublin 3 year",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ey-fs-technology-consulting-ai-and-data-data-engineer-senior-consultant-dublin-756046",
+   "title": "FS Technology Consulting - AI and Data - Data Engineer - Senior Consultant - Dublin",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "at ey, we’re all in to shape your future with confidence. we’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. join ey and help to build a better working world. fs technology consulting – ai and data – data engineer - senior consultant - dublin general information location: dublin available for work visa sponsorship: yes business area: data & analytics contract type: full time - permanent the team and the opportunity ey is the only major professional services firm with an integrated financial services practice across europe, the middle east, india, and africa (emeia). we connect our asset management, banking and capital markets and insurance clients to 6,500 talented people from 12 countries and 35,000 financial services colleagues around the world. in ey fs ireland, we are expanding our consulting practice and building our technology consulting team as a key component of our all in strategy. all in is ey’s global strategy and ambition to create long-term value to all stakeholders by leveraging data and technology. it is designed to integrate transformative solutions across ey’s services, ensuring a comprehensive approach to our clients’ needs. we are actively recruiting high achieving individuals with technical data expertise within financial services: banking, insurance and wealth and asset management. we are seeking an experienced data engineer with a strong background in supporting business and analytics teams in financial services industry by designing, developing, and operating robust data pipelines. the ideal candidate will have experience in working with azure cloud and proficiency in using microsoft azure data services and platforms such as azure sql, data warehouse, data factory, data lakes, hdinsight, and stream analytics. core azure sql, mssql server. they will also have understanding of the underlying data flow architectures, will have supported finance, operations, privacy & security, compliance & regulatory projects in the past, have a functional understanding of the data sets used in the relevant business domain(s) they supported, as well be adept at data sourcing, data wrangling, issue gap and root cause analysis, etl and implementing data solutions for effective process change and improvement strategies. experience is agile software delivery is a must. your key responsibilities design, implement, and manage robust and scalable data pipelines and solutions for core systems and applications. collaborate with it and business teams to understand business and technical requirements in order to identify, prioritise and document data requirements for management and business insights. design, build, and maintain data solutions that transform raw data into structured formats suitable for analytics. develop and manage data models and etl processes to ensure effective and efficient data ingestion and transformation. analyse and conduct gap analysis in existing data arch"
+  }
+ },
+ "w_32bb5cd3b211": {
+  "source": "web",
+  "title": "Data Analyst | CDI | H/F",
+  "company": "Eulidia",
+  "location": "Удалённо · Greater Paris Metropolitan Region",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://fr.linkedin.com/jobs/view/data-analyst-cdi-h-f-at-eulidia-4499999071",
+  "date": "2026-12-14T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://fr.linkedin.com/jobs/view/data-analyst-cdi-h-f-at-eulidia-4499999071 | Eulidia | Data Analyst / CDI / H/F | Удалённо · Greater Paris Metropolitan Region |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_f6a11dcf503f": {
+  "source": "web",
+  "title": "Professional, BI Analyst (TCF)",
+  "company": "Concentrix",
+  "location": "Удалённо · Greater Kuala Lumpur",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://my.linkedin.com/jobs/view/professional-bi-analyst-tcf-at-concentrix-4449527648",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://my.linkedin.com/jobs/view/professional-bi-analyst-tcf-at-concentrix-4449527648 | Concentrix | Professional, BI Analyst (TCF) | Удалённо · Greater Kuala Lumpur |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
  }
 }
