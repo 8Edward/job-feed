@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -16593,52 +16593,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_543269": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 543269,
-  "date": "2026-12-18T23:53:11+00:00",
-  "link": "https://t.me/revacancy_global/543269",
-  "text": "🟪 Data Analyst - Senior | 5 year(s) | Senior | IC\n▫️ Caci | Government IT services\n▫️ 103.8k - 218.1k USD Annually\n▫️ United States of America | Ashburn\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, sql, dax, powerquery, power_automate\nTags: #purple #it #data_analysis\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst - Senior 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/caci-data-analyst-senior-754484",
-   "title": "Data Analyst - Senior",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job title: data analyst - senior job category: information technology time type: full time minimum clearance required to start: secret employee type: regular percentage of travel required: up to 10% type of travel: local * * * the opportunity: caci’s agile solution factory (asf) is hiring a senior data analyst to lead enterprise data analysis, business intelligence, dashboard reporting, and data-driven storytelling across microsoft power platform and palantir foundry for a key department of war program. key responsibilities: analyze personnel, readiness, logistics, training, and financial data from dataverse, advana, vantage, and army national guard enterprise systems to identify trends, measure performance, and provide actionable insights that support operational and strategic decision-making. develop and maintain interactive dashboards, reports, and data visualizations using power bi, advana, vantage enabling government leadership to monitor key performance indicators, mission readiness, resource allocation, and program effectiveness. collaborate with government stakeholders, functional smes, and data management teams to validate data quality, document business requirements, and deliver accurate analytical products that support reporting, compliance, and dow data modernization initiatives. own end-to-end data analysis, kpi visualization, and dashboard development across microsoft power platform and palantir foundry (army vantage). design and maintain interactive power bi reports, embedded analytical tiles, and custom visualizations integrated with microsoft dataverse. utilize palantir foundry contour, quiver, and workshop to analyze large datasets, map analytical paths, and deliver executive dashboards. qualifications: required: must be a u.s. citizen, with an active secret dow security clearance (ability to attain interim will be considered). college degree (b.s., m.s.) in business analytics, statistics, computer science, mis, or related discipline. experience considered in lieu of education. minimum of 5 years of related experience in data analysis, business intelligence, dashboard development, or quantitative reporting. experience designing, building, and supporting production-grade dashboards and reporting suites. strong communication skills and the ability to operate independently in a fast-paced dow environment. advanced proficiency in power bi, including dax calculations, power query (m), data modeling, and custom visualizations. experience utilizing palantir foundry analytical modules (contour, quiver, workshop) to perform deep-dive data investigations and construct reports. strong sql developer experience for querying databases, profiling data, and validating backend business logic. desired: production experience with palantir foundry/army vantage platforms, including pipelines, ontologies, workshop, or contour/quiver. experience integrating dashboards with microsoft power apps, power automate, and custom dataverse structures. experien"
-  }
- },
- "1002129026036_543290": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 543290,
-  "date": "2026-12-19T00:26:44+00:00",
-  "link": "https://t.me/revacancy_global/543290",
-  "text": "🟩 Data Analyst - Calgary, AB | 1 year(s) | Middle | IC\n▫️ Optiom | Insurance\n▫️ Canada | Calgary\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi, snowflake\nTags: #green #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst - Calgary, AB 1 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/optiom-data-analyst-calgary-ab-754506",
-   "title": "Data Analyst - Calgary, AB",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data analyst optiom inc. | driven by aviva calgary, ab — hybrid — full-time, permanent the role optiom is a specialty managing general agency and an aviva canada company, distributing specialty vehicle replacement and protection products through a national network of more than 330 dealerships and 900 broker offices embedded at the point of vehicle financing and leasing across canada. the business is in active transformation — moving to a customer- and partner-centric operating model and building a governed snowflake data platform with curated data products (customer 360, partner 360, policy 360, and claims 360) that give sales, claims, operations, and finance a single, trusted view of the business. this role sits inside that build. reporting to the manager, data architecture, the data analyst is the analytical delivery layer of the team. you write sql in snowflake, build power bi reports and dashboards that stakeholders act on, and support the data quality monitoring that makes those numbers trustworthy. you work with real insurance data — policies, claims, dealer and broker performance, premium financing — across three brands and a network that has sold more than 600,000 policies. the analytical backlog is real, the platform is new, and the work you produce shows up directly in decisions made at the leadership level. the right candidate may not have deep insurance experience yet. you bring one to three years of hands-on data analysis and bi work, strong sql, and the mindset that every number you put in front of a stakeholder should be one you would be comfortable defending. domain knowledge can be developed; a commitment to accuracy, a habit of checking your work, and genuine curiosity about the business behind the data will determine your success here. what your days look like reporting & dashboard production: you are the team’s primary reporting delivery point. you build and maintain power bi dashboards and reports for sales, claims, operations, and finance — covering dealer performance, broker activity, claims cycle time, service slas, and product revenue metrics across all three brands. you refresh standard kpi reports on schedule, respond to ad hoc data requests from business stakeholders with timely and accurate outputs, and maintain report documentation — measure definitions, data source notes, refresh schedules — so that everything you produce is reproducible and auditable. data querying & analysis: you write and maintain sql queries in snowflake against the governed data platform, extracting, transforming, and validating data for both scheduled reporting and exploratory analysis. you look at data before you share it — checking for anomalies, surfacing trends, and identifying patterns worth flagging. when you spot an inconsistency, you investigate before presenting. you also support the development and testing of curated data products by validating outputs against source data and business definitions before they reach stakeholders. data "
-  }
- },
  "1002129026036_543298": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16965,6 +16919,58 @@
   "date": "2026-11-19T06:00:58.225927+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37298-senior-data-engineer | Островок | Senior Data Engineer | Удалённо · Москва |  | posted: 2026-11-19",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_543656": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543656,
+  "date": "2026-12-19T07:04:04+00:00",
+  "link": "https://t.me/revacancy_global/543656",
+  "text": "🟥 Data Engineer | 5 year(s) | Senior | IC\n▫️ Aqilea | Retail\n▫️ Stockholm\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, bigquery, gcp, python, sql, cloud_run\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "w_e62702eeaba0": {
+  "source": "web",
+  "title": "Data Engineer в команду SMT",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
+  "date": "2026-12-19T07:08:04.534798+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_24e9fa592722": {
+  "source": "web",
+  "title": "Сеньор DevOps-инженер - Data Platform (Airflow, Spark & Kubernetes)",
+  "company": "Mayflower",
+  "location": "Лимасол (Кипр)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37634-senor-devops-inzhener-data-platform-airflow",
+  "date": "2026-12-19T06:02:14.433481+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37634-senor-devops-inzhener-data-platform-airflow | Mayflower | Сеньор DevOps-инженер - Data Platform (Airflow, Spark & Kubernetes) | Лимасол (Кипр) |  | posted: 2026-12-19",
   "status": "new",
   "fav": false
  }
