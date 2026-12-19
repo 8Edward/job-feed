@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -1209,7 +1209,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_213481c5409b": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1481,7 +1481,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "1002129026036_358704": {
@@ -16592,27 +16592,6 @@
   "status": "new",
   "fav": false
  },
- "w_3db66a597bfc": {
-  "source": "web",
-  "title": "Аналитик данных, Ozon Select",
-  "company": "Ozon",
-  "location": "Москва",
-  "comp": "",
-  "site": "Ozon",
-  "link": "https://hh.ru/vacancy/139281759",
-  "date": "2026-12-19T08:05:29.201509+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
  "w_16876032e5c9": {
   "source": "web",
   "title": "Аналитик данных",
@@ -16943,5 +16922,421 @@
   "fav": false,
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
+ },
+ "1002129026036_543874": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 543874,
+  "date": "2026-12-19T09:12:56+00:00",
+  "link": "https://t.me/revacancy_global/543874",
+  "text": "🟥 Director Analytics Engineering | 8 year(s) | Senior | Lead\n▫️ Texas Health | Healthcare\n▫️ United States of America | Arlington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: tableau, power_bi, alteryx, sql, aws, databricks, snowflake, microsoft_fabric\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Director Analytics Engineering 8 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/texas-health-director-analytics-engineering-755180",
+   "title": "Director Analytics Engineering",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "director analytics engineering are you looking for a rewarding career with top-notch benefits? we are looking for a qualified leader like you to join our texas health family. position highlights work location: texas health resources core work hours: monday – friday; 8:00a-5:00p; hybrid opportunity (typically 1 day a week in office; some more often if business needs dictate) position summary the director of analytics engineering leads the texas health function that turns enterprise data into the analytic products, data sets and self-service capability that leaders use to run the organization. this leader is accountable for how business intelligence content is modeled, built, validated, released and supported on the texas health cloud data platform, and for the certification, training and support model that lets analysts across the system build their own work safely. the role owns the path from a business question to a decision: how work enters the department, how it is prioritized against system priorities, how it is engineered and validated, how people are trained to use it, and how the organization confirms it was used. the scope includes the gold-layer analytic data models and data sets built on the enterprise data lake, the semantic standards and governed measure definitions, the enterprise visualization and data preparation tools, and production support for all business intelligence content. this leader builds relationships with business sponsors, data owners, clinical and operational leaders, vendors and joint venture partners, and leads a team of managers and senior technical staff. the work supports business decisions across consumer experience, clinical quality, hospital operations, supply chain, finance, regulatory reporting, population health and vendor contract fulfillment, etc. the director has the following duties and responsibilities: direct the design, modeling, development, validation and production operation of texas health's business intelligence content on the cloud data platform, including gold-layer analytic data models, data sets, reporting data marts, data preparation workflows and the visualization layer. work with data operations team on data handoffs: data operations acquire data (bronze) and cleanse data (silver), and this function creates purpose-built models (gold) for analytic products as well as manages measure definitions and business context (semantic layer). set and hold engineering standards for analytic code, including version control, peer review, automated testing and documented lineage. hold the team to a product model in which every analytic product has a named business owner, a stated decision it supports, a defined audience, a release process, a validation standard and a retirement trigger. own production support, release and change management, refresh reliability and incident response for all business intelligence content. lead tool rationalization, consolidation and migration work. own the self-service "
+  }
+ },
+ "w_781bc97cc8c2": {
+  "source": "web",
+  "title": "Инженер данных",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/42128",
+  "date": "2026-12-19T10:09:19.273214+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/42128 | Wildberries (RWB) | Инженер данных | Удалённо · Москва |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_f8dbc2c85276": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/38335",
+  "date": "2026-12-19T10:09:19.274183+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/38335 | Wildberries (RWB) | Аналитик данных | Москва |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_855bd3423e9f": {
+  "source": "web",
+  "title": "Senior ML Engineer / Data Scientist (Команда прогнозирования, направление Deep Learning)",
+  "company": "X5 Tech",
+  "location": "Удалённо · Москва (м. Добрынинская), Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/36145-senior-ml-engineer-data-scientist",
+  "date": "2026-12-08T09:10:15.728728+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36145-senior-ml-engineer-data-scientist | X5 Tech | Senior ML Engineer / Data Scientist (Команда прогнозирования, направление Deep Learning) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-08",
+  "status": "new",
+  "fav": false
+ },
+ "w_be3d2eb6b265": {
+  "source": "web",
+  "title": "Data Scientist / Data Analyst (Коммерция, Управление выгодой)",
+  "company": "X5 Tech",
+  "location": "Удалённо · Москва (м. Добрынинская), Москва, Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/36761-data-scientist-data-analyst-kommertsiia",
+  "date": "2026-12-03T12:59:51.398934+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36761-data-scientist-data-analyst-kommertsiia | X5 Tech | Data Scientist / Data Analyst (Коммерция, Управление выгодой) | Удалённо · Москва (м. Добрынинская), Москва, Россия |  | posted: 2026-12-03",
+  "status": "new",
+  "fav": false
+ },
+ "w_62604798b9bc": {
+  "source": "web",
+  "title": "Senior ML Engineer / Data Scientist (Пополнение, направление RL)",
+  "company": "X5 Tech",
+  "location": "Удалённо · Москва (м. Добрынинская), Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37155-senior-ml-engineer-data-scientist",
+  "date": "2026-12-02T09:05:50.603117+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37155-senior-ml-engineer-data-scientist | X5 Tech | Senior ML Engineer / Data Scientist (Пополнение, направление RL) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_2fa1afd9be39": {
+  "source": "web",
+  "title": "Data Engineer в команду SMT",
+  "company": "2ГИС",
+  "location": "Удалённо · Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37397-data-engineer-v-komandu-smt",
+  "date": "2026-11-27T10:25:18.510614+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37397-data-engineer-v-komandu-smt | 2ГИС | Data Engineer в команду SMT | Удалённо · Россия |  | posted: 2026-11-27",
+  "status": "new",
+  "fav": false
+ },
+ "w_ab13e15e3437": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Usetech",
+  "location": "Маскат (Оман) · 300000–340000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/36775-data-engineer",
+  "date": "2026-12-13T09:10:18.239150+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36775-data-engineer | Usetech | Data Engineer | Маскат (Оман) · 300000–340000 RUB |  | posted: 2026-12-13",
+  "status": "new",
+  "fav": false
+ },
+ "w_e848bb97b358": {
+  "source": "web",
+  "title": "Руководитель команды Data Platform (Team Lead)",
+  "company": "MAGNIT TECH",
+  "location": "Москва (Савёловская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37524-rukovoditel-komandy-data-platform-team-lead",
+  "date": "2026-12-09T09:42:16.072270+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37524-rukovoditel-komandy-data-platform-team-lead | MAGNIT TECH | Руководитель команды Data Platform (Team Lead) | Москва (Савёловская) |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_875dd54a4af4": {
+  "source": "web",
+  "title": "Data Analyst (Middle+)",
+  "company": "МегаФон",
+  "location": "Москва (м. Маяковская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37142-data-analyst-middle",
+  "date": "2026-12-03T09:08:50.043374+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37142-data-analyst-middle | МегаФон | Data Analyst (Middle+) | Москва (м. Маяковская) |  | posted: 2026-12-03",
+  "status": "new",
+  "fav": false
+ },
+ "w_d64f723cae00": {
+  "source": "web",
+  "title": "Data Engineer (фулл-тайм офис, со знанием англ. яз.)",
+  "company": "Сбер",
+  "location": "Москва (м. Тульская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/34691-data-engineer-full-taim-ofis-so-znaniem",
+  "date": "2026-12-01T09:09:44.426349+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34691-data-engineer-full-taim-ofis-so-znaniem | Сбер | Data Engineer (фулл-тайм офис, со знанием англ. яз.) | Москва (м. Тульская) |  | posted: 2026-12-01",
+  "status": "new",
+  "fav": false
+ },
+ "w_17e6b9cf5ce6": {
+  "source": "web",
+  "title": "BI Developer",
+  "company": "Usetech",
+  "location": "Оман · 200000–340000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/36321-bi-developer",
+  "date": "2026-11-28T09:01:58.653298+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36321-bi-developer | Usetech | BI Developer | Оман · 200000–340000 RUB |  | posted: 2026-11-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_d1ecad65889a": {
+  "source": "web",
+  "title": "Разработчик хранилищ данных",
+  "company": "Сбер",
+  "location": "Москва (м. Ленинский проспект) · 140000–200000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh",
+  "date": "2026-11-21T09:02:00.723947+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh | Сбер | Разработчик хранилищ данных | Москва (м. Ленинский проспект) · 140000–200000 RUB |  | posted: 2026-11-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_ad2dd31efc39": {
+  "source": "web",
+  "title": "Senior Data Engineer for VLM Training Data (GigaChat Vision)",
+  "company": "Сбер",
+  "location": "Москва",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training",
+  "date": "2026-11-21T09:01:56.083430+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training | Сбер | Senior Data Engineer for VLM Training Data (GigaChat Vision) | Москва |  | posted: 2026-11-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_0362ddb2c87c": {
+  "source": "web",
+  "title": "Data Engineer в команду GigaChat (TTS)",
+  "company": "Сбер",
+  "location": "Москва",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts",
+  "date": "2026-11-21T09:01:54.651155+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts | Сбер | Data Engineer в команду GigaChat (TTS) | Москва |  | posted: 2026-11-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_1bfa4ce43c95": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Сбер",
+  "location": "Москва (м. Кутузовская) · 250000–275000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/34504-data-analyst",
+  "date": "2026-11-20T09:05:15.766337+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34504-data-analyst | Сбер | Data Analyst | Москва (м. Кутузовская) · 250000–275000 RUB |  | posted: 2026-11-20",
+  "status": "new",
+  "fav": false
+ },
+ "w_44abdce9e1ce": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Commit Offshore",
+  "location": "",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/862621-senior-data-engineer/",
+  "date": "2026-12-15T16:46:25.442955+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/862621-senior-data-engineer/ | Commit Offshore | Senior Data Engineer |  |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_aa222f8b94bd": {
+  "source": "web",
+  "title": "BI Analyst",
+  "company": "Fountain Forward",
+  "location": "American Samoa, Anguilla, Antigua and Barbuda, Argentina +95",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/fountain-forward/jobs/bi-analyst?utm_source=api",
+  "date": "2026-12-19T10:09:19.284582+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/fountain-forward/jobs/bi-analyst?utm_source=api | Fountain Forward | BI Analyst | American Samoa, Anguilla, Antigua and Barbuda, Argentina +95 |  | posted: 2026-12-19",
+  "countries": [
+   "American Samoa",
+   "Anguilla",
+   "Antigua and Barbuda",
+   "Argentina",
+   "Aruba",
+   "Australia",
+   "Bahamas",
+   "Bangladesh",
+   "Barbados",
+   "Belize",
+   "Bermuda",
+   "Bhutan",
+   "Bolivia",
+   "Bonaire, Sint Eustatius and Saba",
+   "Brazil",
+   "British Indian Ocean Territory",
+   "Brunei Darussalam",
+   "Cambodia",
+   "Cayman Islands",
+   "Chile",
+   "China",
+   "Christmas Island",
+   "Cocos (Keeling) Islands",
+   "Colombia",
+   "Costa Rica",
+   "Cuba",
+   "Dominica",
+   "Dominican Republic",
+   "Ecuador",
+   "El Salvador",
+   "Falkland Islands (Malvinas)",
+   "Fiji",
+   "French Polynesia",
+   "Grenada",
+   "Guam",
+   "Guatemala",
+   "Guyana",
+   "Haiti",
+   "Honduras",
+   "Hong Kong",
+   "India",
+   "Indonesia",
+   "Jamaica",
+   "Japan",
+   "Kiribati",
+   "Lao People's Democratic Republic",
+   "Macao",
+   "Malaysia",
+   "Maldives",
+   "Marshall Islands",
+   "Mexico",
+   "Micronesia, Federated States of",
+   "Mongolia",
+   "Montserrat",
+   "Myanmar",
+   "Nauru",
+   "Nepal",
+   "New Caledonia",
+   "New Zealand",
+   "Nicaragua",
+   "Niue",
+   "Norfolk Island",
+   "Northern Mariana Islands",
+   "Pakistan",
+   "Palau",
+   "Panama",
+   "Papua New Guinea",
+   "Paraguay",
+   "Peru",
+   "Philippines",
+   "Pitcairn",
+   "Puerto Rico",
+   "Russian Federation",
+   "Saint Kitts and Nevis",
+   "Saint Lucia",
+   "Saint Vincent and the Grenadines",
+   "Samoa",
+   "Singapore",
+   "Solomon Islands",
+   "South Georgia and the South Sandwich Islands",
+   "South Korea",
+   "Sri Lanka",
+   "Suriname",
+   "Taiwan",
+   "Thailand",
+   "Timor-Leste",
+   "Tokelau",
+   "Tonga",
+   "Trinidad and Tobago",
+   "Turks and Caicos Islands",
+   "Tuvalu",
+   "United States Minor Outlying Islands",
+   "Uruguay",
+   "Vanuatu",
+   "Venezuela",
+   "Vietnam",
+   "Virgin Islands, British",
+   "Virgin Islands, U.S.",
+   "Wallis and Futuna"
+  ],
+  "status": "new",
+  "fav": false
+ },
+ "w_d11f4b0033d8": {
+  "source": "web",
+  "title": "Senior BI DATA ANALYST Manhattan WMS, MAWM.",
+  "company": "Kapres Technology, S.L.",
+  "location": "Argentina, Bangladesh, Brazil, Bulgaria +20",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-bi-data-analyst-manhattan-wms-mawm?utm_source=api",
+  "date": "2026-12-19T10:09:19.284827+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-bi-data-analyst-manhattan-wms-mawm?utm_source=api | Kapres Technology, S.L. | Senior BI DATA ANALYST Manhattan WMS, MAWM. | Argentina, Bangladesh, Brazil, Bulgaria +20 |  | posted: 2026-12-19",
+  "countries": [
+   "Argentina",
+   "Bangladesh",
+   "Brazil",
+   "Bulgaria",
+   "Colombia",
+   "Côte d'Ivoire",
+   "Egypt",
+   "India",
+   "Indonesia",
+   "Kenya",
+   "Lebanon",
+   "Malaysia",
+   "Mexico",
+   "Morocco",
+   "Panama",
+   "Peru",
+   "Philippines",
+   "South Africa",
+   "Thailand",
+   "Turkey",
+   "Uganda",
+   "Ukraine",
+   "Vietnam",
+   "Zimbabwe"
+  ],
+  "status": "new",
+  "fav": false
  }
 }
