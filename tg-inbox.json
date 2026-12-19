@@ -15378,10 +15378,6 @@
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1520636/analitik-dannyx | Your CodeReview | Аналитик данных | Удалённо · от 140 000 до 140 000 руб. |  | posted: 2026-12-16",
   "status": "new",
   "fav": false,
-  "reality": {
-   "kind": "closed",
-   "why": "пропала с сайта"
-  },
   "archived": true
  },
  "w_87c32218d206": {
@@ -16941,5 +16937,34 @@
    "countries": [],
    "text": "title: data engineer location: 460 great circle rd, nashville, tn 37228, usa the tennessee titans are looking for a data engineer to join our devops team. in this role you will own the pipelines and models that move data from source systems into our warehouse and make it usable for the business. working in a modern data stack (python, airflow, dbt, snowflake, aws, and docker) you will build and maintain ingestion into our layered warehouse, own the transformation models that turn raw source data into consumption-grade assets, and hold the line on the reliability and correctness of what analysts and applications depend on. you will work closely with analysts, product stakeholders, and other engineers, and a significant part of the role is collaborating to deliver their needs through the data warehouse. the tennessee titans are preparing to launch a new, innovative stadium in 2027, with new data sources across ticketing, concessions, access control, and fan engagement coming online as part of it. we are looking for individuals who thrive in a culture of collaboration, accountability, and continuous improvement, and who are driven to deliver meaningful results. primary responsibilities build and operate batch and incremental ingestion from source systems into snowflake, orchestrated in airflow. design and maintain dbt models across the ingestion, transformation, and consumption layers, with tests and documentation. promote analyst-built logic into the appropriate layer so it becomes tested, supported, and reusable. define consumer-facing data contracts (stable grain, stable naming) that analytics and applications can build on. own data quality: define expectations, catch failures before consumers do, and keep pipeline issues diagnosable. monitor pipeline runtime, freshness, and warehouse cost; troubleshoot failures and tune inefficient models. write production-grade python and sql and build internal tools and apis that serve data to business operations. implement and improve ci/cd and deployment for containerized data workloads (docker) across environments. qualifications required: 1-3+ years of experience in data engineering, analytics engineering, or software development with substantial data work. bachelor's or advanced degree in a relevant field such as computer science, data engineering, information systems, or equivalent practical experience. proficiency in python, including experience writing scripts, automating workflows, and building data pipelines. strong sql writing and tuning queries, transforming data, and working with structured datasets at scale. experience with a cloud data warehouse (e.g., snowflake, bigquery, redshift) and an understanding of how warehouse structure affects cost and performance. understanding of data modeling grain, keys, and where transformation logic belongs. exposure to ci/cd concepts, version control (git), and software development best practices. strong problem-solving skills and willingness to learn new techn"
   }
+ },
+ "1001454051708_1030": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1030,
+  "date": "2026-12-19T03:00:27+00:00",
+  "link": "https://t.me/dataeng_jobs/1030",
+  "text": "Software Engineer, Data Platform\nBenchling\n📍 Hybrid · San Francisco, CA\nBenchling is hiring a Software Engineer, Data Platform in San Francisco to build and maintain distributed data systems that stream, move, and transform data at scale. The role includes owning features end to end, improving pipeline reliability, adding monitoring and alerting, and collaborating with product teams. It is a hybrid position requiring employees to be on-site three days per week.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer, Data Platform",
+  "archived": true
+ },
+ "1001454051708_1031": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1031,
+  "date": "2026-12-19T03:00:46+00:00",
+  "link": "https://t.me/dataeng_jobs/1031",
+  "text": "Middle Data Engineer\nSigma Software\n📍 Remote · São Paulo, SP, Brazil\n🧰 Databricks · Spark · Snowflake · Airflow\nThis role involves designing, developing, and maintaining scalable data pipelines and ETL/ELT processes using Databricks, Snowflake, Python, and AWS. The engineer will optimize data workflows, support data quality and reliability, and contribute to cloud-native data platform modernization.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Middle Data Engineer"
  }
 }
