@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 95 дн."
+   "why": "висит 96 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -3571,7 +3571,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139671496 | RWB (Wildberries & Russ) | Data Analyst в Сортировочный центр | Москва |  | posted: 2026-11-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_a76d38868eff": {
   "source": "web",
@@ -3586,25 +3591,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139673907 | Кэтлоджик | Software/Data Engineer (Middle/Senior) | Минск | 2 000–3 500 $ | posted: 2026-11-19",
   "status": "new",
   "fav": false
- },
- "w_01a0b3f47160": {
-  "source": "web",
-  "title": "Data Engineer / Дата инженер / Разработчик API",
-  "company": "СИНЕРГИЯ",
-  "location": "Москва",
-  "comp": "180 000–200 000 ₽",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139481307",
-  "date": "2026-11-19T16:04:15.598000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139481307 | СИНЕРГИЯ | Data Engineer / Дата инженер / Разработчик API | Москва | 180 000–200 000 ₽ | posted: 2026-11-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "1002129026036_473803": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -5053,25 +5039,6 @@
   "status": "new",
   "fav": false
  },
- "w_538920f9a486": {
-  "source": "web",
-  "title": "Аналитик DWH",
-  "company": "TS Dev",
-  "location": "Москва",
-  "comp": "180 000–300 000 ₽",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139665523",
-  "date": "2026-11-19T16:19:21.523000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139665523 | TS Dev | Аналитик DWH | Москва | 180 000–300 000 ₽ | posted: 2026-11-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_4def40f1b8ae": {
   "source": "web",
   "title": "Аналитик данных",
@@ -5085,25 +5052,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139345139 | TRYNEXIS | Аналитик данных | Тбилиси |  | posted: 2026-11-20",
   "status": "new",
   "fav": false
- },
- "w_a397ae5e0b8e": {
-  "source": "web",
-  "title": "Главный аналитик данных MM",
-  "company": "МАГНИТ, Розничная сеть. IT",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139668176",
-  "date": "2026-11-19T16:34:44.120000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139668176 | МАГНИТ, Розничная сеть. IT | Главный аналитик данных MM | Москва |  | posted: 2026-11-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_c9c240b79539": {
   "source": "web",
@@ -16624,7 +16572,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   },
   "archived": true
  },
@@ -17180,25 +17128,6 @@
   },
   "archived": true
  },
- "w_a6c065be9791": {
-  "source": "web",
-  "title": "Senior Data Platform Engineer",
-  "company": "Fingerprint",
-  "location": "Remote",
-  "comp": "",
-  "site": "Тир B: удалённые компании (remoteintech, весь мир)",
-  "link": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6188236004",
-  "date": "2026-12-07T15:11:21-05:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://fingerprint.com/careers/jobs/apply/?gh_jid=6188236004 | Fingerprint | Senior Data Platform Engineer | Remote |  | posted: 2026-12-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
  "1002129026036_544208": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17258,6 +17187,328 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst | Сбер | Senior Data Engineer / Data Analyst | Москва · 250000–350000 RUB |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 76 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_544439": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544439,
+  "date": "2026-12-19T14:40:25+00:00",
+  "link": "https://t.me/revacancy_global/544439",
+  "text": "🟥 Senior Data Engineer (Data Warehouse) (m/f/d) - Tieto Tech Consulting | 5 year(s) | Senior | IC\n▫️ Tieto | Information Technology Consulting\n▫️ from 3954 EUR Monthly\n▫️ Austria | Vienna, Linz, Graz\n\nOffice 🏢\nRequired languages: 🇩🇪 🇬🇧\n\nSkills: mssql, tsql, ssis, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (Data Warehouse) (m/f/d) - Tieto Tech Consulting 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/tieto-senior-data-engineer-data-warehouse-m-f-d-tieto-tech-consulting-755830",
+   "title": "Senior Data Engineer (Data Warehouse) (m/f/d) - Tieto Tech Consulting",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "do you enjoy turning complex data into reliable, well-structured solutions? are you passionate about building data warehouses that help businesses make better decisions? if you have a strong background in data warehouse engineering and enjoy solving technical challenges, then this could be the role for you! we are looking for an experienced data engineer who wants to be part of tieto tech consulting. tieto tech consulting works as a true partner, solving customers’ toughest technology challenges and delivering reliable outcomes that drive measurable results. by merging data, cloud, ai and design with deep industry expertise, we create impactful yet intuitive digital solutions that empower people and move businesses forward. as part of our data & ai team, you will work with experienced colleagues on customer projects, designing, developing and optimizing reliable data warehouse solutions based on microsoft technologies. when joining tieto tech consulting as a senior data engineer, you will design, develop and maintain robust, scalable data warehouse solutions based on microsoft technologies build and optimize etl/elt processes to integrate data from multiple sources into structured data warehouse environments develop and maintain complex sql queries, stored procedures and data transformations using microsoft sql server and t-sql design and implement efficient data models to support reporting, analytics and business intelligence requirements ensure data quality, consistency and reliability across data integration and transformation processes monitor, troubleshoot and optimize data warehouse performance, including sql queries and data processing workflows collaborate closely with customers and cross-functional teams to understand business requirements and translate them into sustainable technical solutions contribute to the continuous improvement and modernization of existing data warehouse architectures and processes who we are looking for at least 5 years of professional experience in data warehouse engineering, including the design, development and maintenance of enterprise data warehouse solutions strong hands-on experience with microsoft sql server, t-sql and sql server integration services (ssis) solid knowledge of data warehouse architecture, dimensional data modeling and etl/elt concepts experience in developing, optimizing and troubleshooting complex sql queries, stored procedures and data integration workflows good understanding of data quality, performance optimization and database development best practices familiarity with version control systems such as git and modern software development practices a customer-oriented mindset and the ability to translate business requirements into effective technical solutions strong analytical and problem-solving skills, combined with a structured and independent way of working very good german (at least c1 level) and english skills as a person, we believe you are a collaborative team player who takes"
+  }
+ },
+ "1002129026036_544452": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544452,
+  "date": "2026-12-19T14:48:33+00:00",
+  "link": "https://t.me/revacancy_global/544452",
+  "text": "🟨 Asset & Wealth Management: Data Lakehouse and AI Data Platform Engineer - Associate - Athens | 3 year(s) | Middle | IC\n▫️ HDPC | Investment banking and asset management\n▫️ Greece | Athens\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, golang, java, javascript, aws, azure\nTags: #yellow #it #aiengineer\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Asset & Wealth Management: Data Lakehouse and AI Data Platform Engineer - Associate - Athe",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/hdpc-asset-wealth-management-data-lakehouse-and-ai-data-platform-engineer-associate-athens-755844",
+   "title": "Asset & Wealth Management: Data Lakehouse and AI Data Platform Engineer - Associate - Athens",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "what we do at goldman sachs, our engineers don’t just make things – we make things possible. change the world by connecting people and capital with ideas. solve the most challenging and pressing engineering problems for our clients. join our engineering teams that build massively scalable software and systems, architect low latency infrastructure solutions, proactively guard against cyber threats, and leverage machine learning alongside financial engineering to continuously turn data into action. create new businesses, transform finance, and explore a world of opportunity at the speed of markets . engineering, which is comprised of our technology division and global strategists’ groups, is at the critical center of our business, and our dynamic environment requires innovative strategic thinking and immediate, real solutions. want to push the limit of digital possibilities? start here. who we look for goldman sachs engineers are innovators and problem-solvers, building solutions in risk management, big data, mobile and more. we look for creative collaborators who evolve, adapt to change and thrive in a fast-paced global environment. asset and wealth management (awm) bringing together traditional and alternative investments, we provide clients around the world with a dedicated partnership and focus on long-term performance. as the firm’s primary investment area, we provide investment and advisory services for some of the world’s leading pension plans, sovereign wealth funds, insurance companies, endowments, foundations, financial advisors and individuals, for which we oversee more than $4 trillion in assets under supervision. working in a culture that values integrity and transparency, you will be part of a diverse team that is passionate about our craft, our clients, and building sustainable success. we are: investors , spanning traditional and alternative markets offering products and services advisors , understanding our clients’ priorities and poised to help provide investment advice and strategies that make sense for their portfolios thought leaders , providing timely insights across macro and secular themes to help inform our clients’ investment decisions innovators , using our suite of digital solutions to help our clients address complex challenges and meet their financial goal key responsibilities: in this role, you will use ai agents to modernize workflows, automate complex operational processes, analyze large-scale data, and more, turning ambiguous business needs into autonomous, production-grade solutions. agentic orchestration: design and deploy multi-agent systems (swarms) capable of autonomous planning, reasoning, and execution across distributed cloud environments. learning and feedback: build human-in-the-loop systems, evaluation frameworks, and observability mechanisms that enable continuous agent improvement. tool integration: design and build integrations with apis, developer tooling, ci/cd pipelines, data platforms, or operatio"
+  }
+ },
+ "1002129026036_544455": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544455,
+  "date": "2026-12-19T14:48:33+00:00",
+  "link": "https://t.me/revacancy_global/544455",
+  "text": "🟨 The Core Engineering, Shared Services, Data Engineering, Associate, Dallas: | 3 year(s) | Middle | IC\n▫️ HDPC | Financial services\n▫️ United States of America | Dallas\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, java, c++, sql\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "The Core Engineering, Shared Services, Data Engineering, Associate, Dallas: 3 year(s) Midd",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/hdpc-the-core-engineering-shared-services-data-engineering-associate-dallas-755847",
+   "title": "The Core Engineering, Shared Services, Data Engineering, Associate, Dallas:",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "the core engineering the core engineering builds and operates the platforms, applications, data solutions, models, and analytics that power critical processes for the core divisions of the firm (e.g., risk, responsible for the risk profile of firm activities; controllers, responsible for the financial control and reporting obligations; compliance, responsible for the firm’s compliance, regulatory, and reputational risks; corporate treasury, responsible for the firm’s liquidity, funding, balance sheet, etc.; and human capital management, responsible for attracting, developing, and managing a global workforce). a centralized engineering structure in support of the core enables a common platform model and operating framework that promotes consistent governance and scalable solutions, leveraging cloud, ai, and machine learning for innovation and efficiency. the core engineering’s 2,000+ engineers and strats deliver engineering, data, analytics, and quantitative capabilities within six business units: metrics & analytics platforms: responsible for the measurement and management of the firm’s risk, capital, and liquidity for the core functions the core strats: responsible for the development and implementation of models and other quantitative methodologies, including the accuracy and attribution of modeled metrics financials & reporting: responsible for facilitating the production of the firm’s financials and a wide range of reporting functions non-financial risk & controls: responsible for non-financial risk and control processes enterprise platforms: responsible for platforms and applications that support critical operational processes across the core such as payments, people processes, and procurement shared services: responsible for driving the adoption of consistent engineering strategy, including data platforms, cloud, and ai enablement, as well as the management of technology risk who we look for: this vice president software engineer role is for a professional who is passionate about bringing business impact through digital transformation and deployment of scalable and reliable software solutions. the core divisions have a large footprint of software applications to ensure the firm complies with the controls set forth in its policies and risk appetite, meet its regulatory obligations, and to protect the firm’s reputation. to meet the demand of the business, driven by the size and complexity of the entire firm, the candidate will have the mandate to continuously increase the level of automation and to modernize and consolidate our software stacks. in addition, data is at the center of what we do. the successful candidate will have demonstrated experiences in and a passion for solving critical problems related to data modelling and data curation including data quality, warehousing, and analytics. how you will fulfill your potential: work in a dynamic, fast-paced environment that provides exposure to all areas of finance build strong relationships"
+  }
+ },
+ "w_61fdac208281": {
+  "source": "web",
+  "title": "Senior Data Analytics Engineer",
+  "company": "MariaDB",
+  "location": "Remote -- Romania",
+  "comp": "",
+  "site": "Тир B: удалённые компании (remoteintech, весь мир)",
+  "link": "https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960498101",
+  "date": "2026-09-22T08:11:45-04:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960498101 | MariaDB | Senior Data Analytics Engineer | Remote -- Romania |  | posted: 2026-09-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_58dcc274b33f": {
+  "source": "web",
+  "title": "Senior Data Analytics Engineer",
+  "company": "MariaDB",
+  "location": "Remote - Bulgaria",
+  "comp": "",
+  "site": "Тир B: удалённые компании (remoteintech, весь мир)",
+  "link": "https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960497101",
+  "date": "2026-09-30T10:30:49-04:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960497101 | MariaDB | Senior Data Analytics Engineer | Remote - Bulgaria |  | posted: 2026-09-30",
+  "status": "new",
+  "fav": false
+ },
+ "w_f7402d6b0e1e": {
+  "source": "web",
+  "title": "FinOps Data Engineer",
+  "company": "Supabase",
+  "location": "Remote, Global",
+  "comp": "",
+  "site": "Тир B: удалённые компании (remoteintech, весь мир)",
+  "link": "https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
+  "date": "2026-10-14T16:54:28.658000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f | Supabase | FinOps Data Engineer | Remote, Global |  | posted: 2026-10-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_7600994d0184": {
+  "source": "web",
+  "title": "BI Analyst",
+  "company": "Fountain Forward",
+  "location": "Full Remote · Asia, Latin America · Full time",
+  "comp": "12000 USD/год",
+  "site": "Jobgether (удалёнка, официальный API)",
+  "link": "https://jobgether.com/offer/6ae2a1edd6c8b081a78d602b-bi-analyst",
+  "date": "2026-10-29T01:31:25.553000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobgether.com/offer/6ae2a1edd6c8b081a78d602b-bi-analyst | Fountain Forward | BI Analyst | Full Remote · Asia, Latin America · Full time | 12000 USD/год | posted: 2026-10-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_6146a57c4e8d": {
+  "source": "web",
+  "title": "Data BI Analyst (Entry Level)",
+  "company": "Outco Inc.",
+  "location": "Full Remote · Anywhere · Full time",
+  "comp": "56000–69000 USD/год",
+  "site": "Jobgether (удалёнка, официальный API)",
+  "link": "https://jobgether.com/offer/6a3dd6322da8cde35c740f4f-data-bi-analyst-entry-level",
+  "date": "2026-06-26T01:30:27.046000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobgether.com/offer/6a3dd6322da8cde35c740f4f-data-bi-analyst-entry-level | Outco Inc. | Data BI Analyst (Entry Level) | Full Remote · Anywhere · Full time | 56000–69000 USD/год | posted: 2026-06-26",
+  "status": "new",
+  "fav": false
+ },
+ "w_9a396ee027e8": {
+  "source": "web",
+  "title": "BI Analyst / BI Developer – Power BI, SQL & DAX (Remote, India)",
+  "company": "Gusti Leder Stores GmbH",
+  "location": "Full Remote · Asia, South Asia, APAC, India · Full time",
+  "comp": "",
+  "site": "Jobgether (удалёнка, официальный API)",
+  "link": "https://jobgether.com/offer/6b08c14a1870ab7f4ccec86e-bi-analyst-bi-developer---power-bi-sql-dax-remote-india",
+  "date": "2026-11-26T23:31:22.303000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobgether.com/offer/6b08c14a1870ab7f4ccec86e-bi-analyst-bi-developer---power-bi-sql-dax-remote-india | Gusti Leder Stores GmbH | BI Analyst / BI Developer – Power BI, SQL & DAX (Remote, India) | Full Remote · Asia, South Asia, APAC, India · Full time |  | posted: 2026-11-26",
+  "status": "new",
+  "fav": false,
+  "archived": true
+ },
+ "w_c35bf1c4cfd9": {
+  "source": "web",
+  "title": "Data & BI Analyst (1099)",
+  "company": "Palmetto Technology Group (PTG)",
+  "location": "Full Remote · Anywhere · Full time",
+  "comp": "",
+  "site": "Jobgether (удалёнка, официальный API)",
+  "link": "https://jobgether.com/offer/6a9671020875ca77c4b6218a-data-bi-analyst-1099",
+  "date": "2026-09-01T06:30:26.143000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobgether.com/offer/6a9671020875ca77c4b6218a-data-bi-analyst-1099 | Palmetto Technology Group (PTG) | Data & BI Analyst (1099) | Full Remote · Anywhere · Full time |  | posted: 2026-09-01",
+  "status": "new",
+  "fav": false
+ },
+ "w_172bf7c51950": {
+  "source": "web",
+  "title": "Dayforce is hiring a Data Analyst for its WorkWell research Contract, fully remote, pay discussed at screening ✅ Building Power BI…",
+  "company": "@nearskill",
+  "location": "mastodon.social",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@nearskill/117575790542958881",
+  "date": "2026-11-07T15:09:46.766000+00:00",
+  "tags": [
+   "contract",
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@nearskill/117575790542958881 | @nearskill | Dayforce is hiring a Data Analyst for its WorkWell research Contract, fully remote, pay discussed at screening ✅ Building Power BI… | mastodon.social |  | posted: 2026-11-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_ef81b337a867": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i",
+  "date": "2026-12-16T14:01:13.841000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_30f56584734b": {
+  "source": "web",
+  "title": "Data Analyst II",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n4cteddb352c",
+  "date": "2026-12-10T12:01:06.449000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4cteddb352c | @remote-work-app.bsky.social | Data Analyst II | Bluesky |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_b8ef921e68a3": {
+  "source": "web",
+  "title": "Senior Analytics Engineer",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n2j5vuqqf52i",
+  "date": "2026-11-17T13:35:27.697000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n2j5vuqqf52i | @remote-work-app.bsky.social | Senior Analytics Engineer | Bluesky |  | posted: 2026-11-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_36fc37634224": {
+  "source": "web",
+  "title": "Data Analyst (Python) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · Chile",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4501477997",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4501477997 | BairesDev | Data Analyst (Python) - Remote Work | Удалённо · Chile |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "w_973f8fc86c31": {
+  "source": "web",
+  "title": "Старший дата-инженер / DWH-инженер",
+  "company": "VK · VK Музыка",
+  "location": "Удалённо · Санкт-Петербург",
+  "comp": "",
+  "site": "VK",
+  "link": "https://team.vk.company/vacancy/52801/",
+  "date": "2026-12-19T15:17:24.374714+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://team.vk.company/vacancy/52801/ | VK · VK Музыка | Старший дата-инженер / DWH-инженер | Удалённо · Санкт-Петербург |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_1e403c0c21cf": {
+  "source": "web",
+  "title": "Старший инженер доступности баз данных",
+  "company": "VK · Дата-сервисы VK Tech",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "VK",
+  "link": "https://team.vk.company/vacancy/55034/",
+  "date": "2026-12-19T15:17:24.375044+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_9efa9030a215": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx",
+  "date": "2026-12-19T15:17:24.375966+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_03b91f84857e": {
+  "source": "web",
+  "title": "ML Engineer / Data Scientist (Data Quality)",
+  "company": "USETECH",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality",
+  "date": "2026-12-19T15:17:24.376218+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality | USETECH | ML Engineer / Data Scientist (Data Quality) | Удалённо |  | posted: 2026-12-19",
   "status": "new",
   "fav": false
  }
