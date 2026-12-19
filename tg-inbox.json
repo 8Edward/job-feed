@@ -975,7 +975,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_2488a2ab963c": {
@@ -1011,7 +1011,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_8456184ecd98": {
@@ -1047,7 +1047,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_b8e24b4bc5c6": {
@@ -1083,7 +1083,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_926accbe52d2": {
@@ -1130,7 +1130,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_fe72a8fe6731": {
@@ -16522,26 +16522,6 @@
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
  },
- "w_b7d5b408ff39": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Hivex",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api",
-  "date": "2026-12-19T12:10:09.441039+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2026-12-19",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
  "w_a065689e2d28": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -17295,17 +17275,25 @@
   "status": "new",
   "fav": false
  },
- "w_f6a11dcf503f": {
+ "w_79cf4953a6e7": {
   "source": "web",
-  "title": "Professional, BI Analyst (TCF)",
-  "company": "Concentrix",
-  "location": "Удалённо · Greater Kuala Lumpur",
+  "title": "⚡ Remote Staff/Senior Data Engineer at Simbe Robotics. ✅ Apply here: https:// jobicy.com/jobs/169992-staff-s enior-data-engineer",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
   "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://my.linkedin.com/jobs/view/professional-bi-analyst-tcf-at-concentrix-4449527648",
-  "date": "2026-12-19T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://my.linkedin.com/jobs/view/professional-bi-analyst-tcf-at-concentrix-4449527648 | Concentrix | Professional, BI Analyst (TCF) | Удалённо · Greater Kuala Lumpur |  | posted: 2026-12-19",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117814146016664914",
+  "date": "2026-12-19T17:26:42+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117814146016664914 | @Remotely@mastodon.social | ⚡ Remote Staff/Senior Data Engineer at Simbe Robotics. ✅ Apply here: https:// jobicy.com/jobs/169992-staff-s enior-data-engineer | mastodon.world |  | posted: 2026-12-19",
   "status": "new",
   "fav": false
  }
