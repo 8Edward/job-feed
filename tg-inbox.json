@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_39d461b606b1": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 107 дн."
+   "why": "висит 108 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 73 дн."
+   "why": "висит 74 дн."
   }
  },
  "1002129026036_467875": {
@@ -3599,7 +3599,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139481307 | СИНЕРГИЯ | Data Engineer / Дата инженер / Разработчик API | Москва | 180 000–200 000 ₽ | posted: 2026-11-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1002129026036_473803": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -5089,27 +5094,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139668176 | МАГНИТ, Розничная сеть. IT | Главный аналитик данных MM | Москва |  | posted: 2026-11-19",
   "status": "new",
   "fav": false
- },
- "w_5a9030b03965": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "RWB (Wildberries & Russ)",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139660367",
-  "date": "2026-11-19T14:51:53.964000+03:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139660367 | RWB (Wildberries & Russ) | Аналитик данных | Москва |  | posted: 2026-11-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_c9c240b79539": {
   "source": "web",
@@ -16583,195 +16567,6 @@
   "status": "new",
   "fav": false
  },
- "w_2b4fbe2daabc": {
-  "source": "web",
-  "title": "SOC Engineer ETL",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо ·",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40361",
-  "date": "2026-12-19T08:05:29.209371+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 52 дн."
-  },
-  "archived": true
- },
- "w_580e173d0091": {
-  "source": "web",
-  "title": "Data Engineer/Такси",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40730",
-  "date": "2026-12-19T08:05:29.209641+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 65 дн."
-  },
-  "archived": true
- },
- "w_3e1d7045d6d9": {
-  "source": "web",
-  "title": "Data Engineer/Такси",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40731",
-  "date": "2026-12-19T08:05:29.209873+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 65 дн."
-  },
-  "archived": true
- },
- "w_6a7cfabf3cf3": {
-  "source": "web",
-  "title": "Аналитик данных Такси",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/32795",
-  "date": "2026-12-19T08:05:29.210117+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/32795 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 59 дн."
-  },
-  "archived": true
- },
- "w_b40fe09c2f0e": {
-  "source": "web",
-  "title": "Data analyst (Внутренний контроль)",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40199",
-  "date": "2026-12-19T08:05:29.210664+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 57 дн."
-  },
-  "archived": true
- },
- "w_3c2887f71bb7": {
-  "source": "web",
-  "title": "Data Analyst в Сортировочный Центр",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/39905",
-  "date": "2026-12-19T08:05:29.210922+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
- "w_521a91fc41fd": {
-  "source": "web",
-  "title": "Data analyst в ПВЗ",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/36886",
-  "date": "2026-12-19T08:05:29.211405+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 43 дн."
-  },
-  "archived": true
- },
- "w_63abde86c7d4": {
-  "source": "web",
-  "title": "Аналитик данных (BI)",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40370",
-  "date": "2026-12-19T08:05:29.212015+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 66 дн."
-  },
-  "archived": true
- },
- "w_429f21d9e425": {
-  "source": "web",
-  "title": "BI-аналитик в ПВЗ",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/36877",
-  "date": "2026-12-19T08:05:29.212242+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
  "w_b7a38568b711": {
   "source": "web",
   "title": "Senior Data Quality Engineer - Remote Work",
@@ -16789,31 +16584,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_543848": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 543848,
-  "date": "2026-12-19T08:51:20+00:00",
-  "link": "https://t.me/revacancy_global/543848",
-  "text": "⬜️ Data Analyst - Customer Data Modeling (Contract) | IC\n▫️ CompassX Group | Business and technology consulting\n▫️ United States of America | Irvine, Los Angeles, San Diego\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "contract"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst - Customer Data Modeling (Contract) IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/compassx-group-data-analyst-customer-data-modeling-contract-755150",
-   "title": "Data Analyst - Customer Data Modeling (Contract)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "compassx is a boutique business and technology consulting firm. we help fortune 500 and high-growth clients deliver their most strategic initiatives, from enterprise transformations to digital and data-driven projects. with over 15 years of proven results, we’ve expanded across industries including financial services, pharmaceuticals, aerospace, consumer products, and quick service restaurants. we are honored to be recognized as a three-time winner of consulting magazine’s best boutique firms to work for, and previously recognized as a “best place to work” in southern california and one of inc.’s 5000 fastest-growing private companies in the u.s. compassx is partnering with one of our clients on a customer analytics layer on its snowflake data platform. the goal is a clear picture of how both members and guests behave. what they need first is a data analyst to define the data: what each customer measure means, how the pieces relate, and how it fits together in a conceptual data model the engineers can build from. you'll join the client's analytics team for an initial 4 to 6 months starting in january, working with analysts, business stakeholders and engineers. you'll run working sessions, ask a lot of questions, and turn the answers into definitions and models that people agree on and use."
-  }
- },
  "1001011903786_76595": {
   "chat": "Хабр Карьера",
   "chat_id": -1001011903786,
@@ -16829,259 +16599,6 @@
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
  },
- "1002129026036_543874": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 543874,
-  "date": "2026-12-19T09:12:56+00:00",
-  "link": "https://t.me/revacancy_global/543874",
-  "text": "🟥 Director Analytics Engineering | 8 year(s) | Senior | Lead\n▫️ Texas Health | Healthcare\n▫️ United States of America | Arlington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: tableau, power_bi, alteryx, sql, aws, databricks, snowflake, microsoft_fabric\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Director Analytics Engineering 8 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/texas-health-director-analytics-engineering-755180",
-   "title": "Director Analytics Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "director analytics engineering are you looking for a rewarding career with top-notch benefits? we are looking for a qualified leader like you to join our texas health family. position highlights work location: texas health resources core work hours: monday – friday; 8:00a-5:00p; hybrid opportunity (typically 1 day a week in office; some more often if business needs dictate) position summary the director of analytics engineering leads the texas health function that turns enterprise data into the analytic products, data sets and self-service capability that leaders use to run the organization. this leader is accountable for how business intelligence content is modeled, built, validated, released and supported on the texas health cloud data platform, and for the certification, training and support model that lets analysts across the system build their own work safely. the role owns the path from a business question to a decision: how work enters the department, how it is prioritized against system priorities, how it is engineered and validated, how people are trained to use it, and how the organization confirms it was used. the scope includes the gold-layer analytic data models and data sets built on the enterprise data lake, the semantic standards and governed measure definitions, the enterprise visualization and data preparation tools, and production support for all business intelligence content. this leader builds relationships with business sponsors, data owners, clinical and operational leaders, vendors and joint venture partners, and leads a team of managers and senior technical staff. the work supports business decisions across consumer experience, clinical quality, hospital operations, supply chain, finance, regulatory reporting, population health and vendor contract fulfillment, etc. the director has the following duties and responsibilities: direct the design, modeling, development, validation and production operation of texas health's business intelligence content on the cloud data platform, including gold-layer analytic data models, data sets, reporting data marts, data preparation workflows and the visualization layer. work with data operations team on data handoffs: data operations acquire data (bronze) and cleanse data (silver), and this function creates purpose-built models (gold) for analytic products as well as manages measure definitions and business context (semantic layer). set and hold engineering standards for analytic code, including version control, peer review, automated testing and documented lineage. hold the team to a product model in which every analytic product has a named business owner, a stated decision it supports, a defined audience, a release process, a validation standard and a retirement trigger. own production support, release and change management, refresh reliability and incident response for all business intelligence content. lead tool rationalization, consolidation and migration work. own the self-service "
-  }
- },
- "w_781bc97cc8c2": {
-  "source": "web",
-  "title": "Инженер данных",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/42128",
-  "date": "2026-12-19T10:09:19.273214+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/42128 | Wildberries (RWB) | Инженер данных | Удалённо · Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 52 дн."
-  },
-  "archived": true
- },
- "w_f8dbc2c85276": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/38335",
-  "date": "2026-12-19T10:09:19.274183+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/38335 | Wildberries (RWB) | Аналитик данных | Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 66 дн."
-  },
-  "archived": true
- },
- "w_aa222f8b94bd": {
-  "source": "web",
-  "title": "BI Analyst",
-  "company": "Fountain Forward",
-  "location": "American Samoa, Anguilla, Antigua and Barbuda, Argentina +95",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/fountain-forward/jobs/bi-analyst?utm_source=api",
-  "date": "2026-12-19T10:09:19.284582+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/fountain-forward/jobs/bi-analyst?utm_source=api | Fountain Forward | BI Analyst | American Samoa, Anguilla, Antigua and Barbuda, Argentina +95 |  | posted: 2026-12-19",
-  "countries": [
-   "American Samoa",
-   "Anguilla",
-   "Antigua and Barbuda",
-   "Argentina",
-   "Aruba",
-   "Australia",
-   "Bahamas",
-   "Bangladesh",
-   "Barbados",
-   "Belize",
-   "Bermuda",
-   "Bhutan",
-   "Bolivia",
-   "Bonaire, Sint Eustatius and Saba",
-   "Brazil",
-   "British Indian Ocean Territory",
-   "Brunei Darussalam",
-   "Cambodia",
-   "Cayman Islands",
-   "Chile",
-   "China",
-   "Christmas Island",
-   "Cocos (Keeling) Islands",
-   "Colombia",
-   "Costa Rica",
-   "Cuba",
-   "Dominica",
-   "Dominican Republic",
-   "Ecuador",
-   "El Salvador",
-   "Falkland Islands (Malvinas)",
-   "Fiji",
-   "French Polynesia",
-   "Grenada",
-   "Guam",
-   "Guatemala",
-   "Guyana",
-   "Haiti",
-   "Honduras",
-   "Hong Kong",
-   "India",
-   "Indonesia",
-   "Jamaica",
-   "Japan",
-   "Kiribati",
-   "Lao People's Democratic Republic",
-   "Macao",
-   "Malaysia",
-   "Maldives",
-   "Marshall Islands",
-   "Mexico",
-   "Micronesia, Federated States of",
-   "Mongolia",
-   "Montserrat",
-   "Myanmar",
-   "Nauru",
-   "Nepal",
-   "New Caledonia",
-   "New Zealand",
-   "Nicaragua",
-   "Niue",
-   "Norfolk Island",
-   "Northern Mariana Islands",
-   "Pakistan",
-   "Palau",
-   "Panama",
-   "Papua New Guinea",
-   "Paraguay",
-   "Peru",
-   "Philippines",
-   "Pitcairn",
-   "Puerto Rico",
-   "Russian Federation",
-   "Saint Kitts and Nevis",
-   "Saint Lucia",
-   "Saint Vincent and the Grenadines",
-   "Samoa",
-   "Singapore",
-   "Solomon Islands",
-   "South Georgia and the South Sandwich Islands",
-   "South Korea",
-   "Sri Lanka",
-   "Suriname",
-   "Taiwan",
-   "Thailand",
-   "Timor-Leste",
-   "Tokelau",
-   "Tonga",
-   "Trinidad and Tobago",
-   "Turks and Caicos Islands",
-   "Tuvalu",
-   "United States Minor Outlying Islands",
-   "Uruguay",
-   "Vanuatu",
-   "Venezuela",
-   "Vietnam",
-   "Virgin Islands, British",
-   "Virgin Islands, U.S.",
-   "Wallis and Futuna"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 50 дн."
-  },
-  "archived": true
- },
- "w_d11f4b0033d8": {
-  "source": "web",
-  "title": "Senior BI DATA ANALYST Manhattan WMS, MAWM.",
-  "company": "Kapres Technology, S.L.",
-  "location": "Argentina, Bangladesh, Brazil, Bulgaria +20",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-bi-data-analyst-manhattan-wms-mawm?utm_source=api",
-  "date": "2026-12-19T10:09:19.284827+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-bi-data-analyst-manhattan-wms-mawm?utm_source=api | Kapres Technology, S.L. | Senior BI DATA ANALYST Manhattan WMS, MAWM. | Argentina, Bangladesh, Brazil, Bulgaria +20 |  | posted: 2026-12-19",
-  "countries": [
-   "Argentina",
-   "Bangladesh",
-   "Brazil",
-   "Bulgaria",
-   "Colombia",
-   "Côte d'Ivoire",
-   "Egypt",
-   "India",
-   "Indonesia",
-   "Kenya",
-   "Lebanon",
-   "Malaysia",
-   "Mexico",
-   "Morocco",
-   "Panama",
-   "Peru",
-   "Philippines",
-   "South Africa",
-   "Thailand",
-   "Turkey",
-   "Uganda",
-   "Ukraine",
-   "Vietnam",
-   "Zimbabwe"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
- "1002129026036_544011": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544011,
-  "date": "2026-12-19T11:11:00+00:00",
-  "link": "https://t.me/revacancy_global/544011",
-  "text": "🟥 Senior BI Developer | 5 year(s) | Senior | IC\n▫️ Globaldev Group\n▫️ Ukraine\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, microsoft_fabric, dax, powerquery, sql, github\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior BI Developer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/globaldev-group-senior-bi-developer-755350",
-   "title": "Senior BI Developer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "the enterprise systems department at nova is looking for an experienced bi developer to support our business and drive its growth. as part of this role, you will own our bi solutions end to end, from back-end data pipelines to the power bi reports our users rely on every day. this is a pivotal role in a strategic, long-term project where we are building our next-generation analytics platform on microsoft fabric. responsibilities: take ownership of bi projects end to end, from gathering requirements and data ingestion to developing and delivering power bi reports; design and develop power bi semantic models, dax measures, reports, and dashboards, ensuring usability and performance; build and maintain back-end data pipelines and data transformations using microsoft fabric, including data factory and notebooks; collaborate with business users and cross-functional teams to translate business requirements into scalable and reliable bi solutions; ensure data quality, governance, and performance optimization across data pipelines, semantic models, and reports; troubleshoot technical issues and identify opportunities to improve bi solutions and data architecture. requirements: 5+ years of experience in bi development, including end-to-end project delivery, from back-end data pipelines to power bi reports; strong expertise in power bi, including data modeling (star schema), dax, power query, and report development; strong sql skills, with the ability to write and optimize complex queries; hands-on experience with data factory and notebooks in microsoft fabric or azure; experience working with github as part of the development process; fluent english (both written and spoken) - mandatory; strong analytical and logical thinking, attention to detail, and problem-solving skills; ability to work independently, take ownership of technical deliverables, and collaborate effectively with cross-functional teams. will be a plus: experience with github copilot or other ai-assisted development tools; advanced pyspark skills; experience with oracle db or oracle fusion data. what we offer: help and support from our caring hr tea; 20 working days of annual paid leave; health insurance coverage (ukraine); public holidays; last but not least - valuable compensation for your efforts."
-  }
- },
  "w_6fd7f365cf2e": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -17094,7 +16611,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37605-senior-data-engineer | X5 Tech | Senior Data Engineer | Удалённо · Россия |  | posted: 2026-12-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "w_b7d5b408ff39": {
   "source": "web",
@@ -17109,7 +16631,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2026-12-19",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_a065689e2d28": {
   "source": "web",
@@ -17126,7 +16653,12 @@
    "Thailand"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "w_ecc2266c7d6d": {
   "source": "web",
@@ -17141,7 +16673,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api | RevenueBase Inc | Data Engineer | Worldwide |  | posted: 2026-12-19",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
  },
  "w_7143f33fb422": {
   "source": "web",
@@ -17359,7 +16896,12 @@
    "Åland Islands"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 69 дн."
+  },
+  "archived": true
  },
  "w_2848878ec8ca": {
   "source": "web",
@@ -17431,7 +16973,12 @@
    "Wallis and Futuna"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 47 дн."
+  },
+  "archived": true
  },
  "w_627a43198ffe": {
   "source": "web",
@@ -17447,7 +16994,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7693151003 | OKX (APAC, часть remote) | Data Engineering Director | APAC |  | posted: 2026-08-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 134 дн."
+  },
+  "archived": true
  },
  "w_b782fb18efec": {
   "source": "web",
@@ -17463,7 +17015,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7686177003 | OKX (APAC, часть remote) | Senior Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-08-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 134 дн."
+  },
+  "archived": true
  },
  "w_a5da05773ae8": {
   "source": "web",
@@ -17479,21 +17036,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7673457003 | OKX (APAC, часть remote) | Senior Market & Trading Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-09-30",
   "status": "new",
-  "fav": false
- },
- "w_ea90f5b42d72": {
-  "source": "web",
-  "title": "Engineering Manager - Data Platform",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Home based - Worldwide",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/5667860",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5667860 | Canonical (Home based, весь мир) | Engineering Manager - Data Platform | Home based - Worldwide |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 80 дн."
+  },
+  "archived": true
  },
  "w_63ca98deec3c": {
   "source": "web",
@@ -17507,7 +17055,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5703396 | Canonical (Home based, весь мир) | Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics | Home based - Worldwide |  | posted: 2026-08-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 135 дн."
+  },
+  "archived": true
  },
  "w_aae21ca084dd": {
   "source": "web",
@@ -17521,7 +17074,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/4536726 | Canonical (Home based, весь мир) | Python Engineer - Data Center Hardware Integration (Taipei) | Office Based - Taipei, Taiwan |  | posted: 2026-08-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 135 дн."
+  },
+  "archived": true
  },
  "w_e718e8366dab": {
   "source": "web",
@@ -17536,6 +17094,184 @@
    "офис_бангкок"
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/8194692 | Agoda (офис в Бангкоке) | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) | Bangkok |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 75 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_544170": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544170,
+  "date": "2026-12-19T13:02:09+00:00",
+  "link": "https://t.me/revacancy_global/544170",
+  "text": "🟥 Sr. Data Engineer | Senior | IC\n▫️ BambooHR | HR software\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, databricks, snowflake, bigquery, s3, rds, github\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Sr. Data Engineer Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/bamboohr-sr-data-engineer-755530",
+   "title": "Sr. Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: sr. data engineer location: utah | hybrid please note: this is a utah-based hybrid position which will require some regular in-office days each week. additionally, employment with bamboohr is contingent on passing both a background and credit check. ai at bamboohr at bamboohr, we’re all about setting people free to do great work, and we believe ai is a powerful partner in that mission. we’re leaning into intelligent tools to streamline our workflows, giving us more time for high-impact innovation. we look for curious, forward-thinking people who are ready to explore how ai can elevate their work and help us reimagine the future of hr. essential job duties as a data engineer on the data platform team, we'll rely on your expertise across multiple disciplines to develop, deploy and support data systems, data pipelines, data lakes, and lakehouses. your ability to leverage ai to automate, operate, performance tune, and scale the data platform will be key to your success. you will: collaborate with stakeholders to make effective use of core data assets use ai to build integrations and pipelines loading both streaming and batched data leverage a combination of ai, tools, engines, libraries, and code to build data integrations use your development skills and expertise to judge and take ownership of ai code generation development of data platform and data pipeline operational and administrative tools in python become an integrations and python framework subject matter expert load data to support defined data patterns and use cases build pipeline unit, integration, quality, and performance tests automate continuous deployment and testing of integrations and data pipelines monitor, operate, and optimize tools, systems, integrations, and pipelines participate in peer code reviews, code approvals, and pull requests help ensure appropriate data privacy and security identify, recommend, and implement opportunities for improvement in efficiency, resilience, scale, security, and performance what you need to get the job done experience using ai coding agents and workflows ability to use ai when developing data integrations, tools, and pipelines in python understanding of data lake, lakehouse, and data warehouse systems, and related technologies knowledge and understanding of data formats, data patterns, models, and methodologies deep experience working with databricks, snowflake, or big query experience working with apis ability to work with cloud infrastructure including resource scaling, s3, rds, iam, security groups, amis, cloudwatch, cloudtrail, and secrets manager experience with gitflow and github automation git-based team coding workflows ability to multi-task and efficiently drive high quality outcomes clear communicators with team members and stakeholders analytical and perceptive of patterns creative in coding detail-oriented and persistent productive in a dynamic setting you'll likely have a bachelor's degree in computer science, information syst"
+  }
+ },
+ "1002129026036_544171": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544171,
+  "date": "2026-12-19T13:02:09+00:00",
+  "link": "https://t.me/revacancy_global/544171",
+  "text": "🟥 Senior Data Engineer | Senior | IC\n▫️ CreateFuture | IT consulting\n▫️ Bulgaria\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, databricks, python, pyspark, aws, redshift, s3\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/createfuture-senior-data-engineer-755531",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Bulgaria"
+   ],
+   "countries": [
+    "Bulgaria"
+   ],
+   "text": "title: senior data engineer location: bulgaria; kosovo working at createfuture createfuture is an ai-native consulting partner where people do work that matters and are supported to do it well. we work alongside organisations such as paypal, adidas, natwest, fanduel and money saving expert, building digital products and services that make a difference while always putting people first. we’re a team of creators. we write code, shape delivery, build go-to-market strategies, develop ai solutions and create the practices that support our people. we work side by side with our clients, challenging what’s not working and helping them to build the future. our commitment to craft, quality, and culture has helped us scale to over 600 people in just a few years. createfuture is a great place to work-certified™ company and has won best workplaces uk multiple years in a row. join us on our journey. let’s create tomorrow, together, today. about the role and team: we are looking for a senior data engineer to join our data team, taking ownership of the design, delivery, and reliability of production data pipelines built on platforms like snowflake / databricks, python, and pyspark. you'll work with a high degree of autonomy, taking on the more complex and ambiguous data engineering challenges across client engagements, while mentoring junior engineers and helping to raise the bar on engineering practice. you'll collaborate closely with architects, product teams, and client stakeholders to translate data requirements into robust, maintainable solutions. what you'll be doing: take ownership of designing, building, and maintaining scalable, production-ready data pipelines using aws data services (e.g., aws glue, emr, s3, redshift, athena), python, and pyspark, with minimal supervision make sound technical decisions on pipeline architecture, data modelling, and tooling, weighing up trade-offs in performance, cost, and maintainability mentor and support junior and mid-level data engineers, reviewing code and sharing knowledge to raise the standard of delivery across the team own and continuously improve ci/cd pipelines for data engineering workflows, ensuring reliable, repeatable deployments troubleshoot and resolve complex issues in live data pipelines, acting as a point of escalation for the wider team partner with cross-functional teams and client stakeholders to understand data requirements and shape them into technical solutions we'd love to talk to you if you: have designed and operated production data pipelines on a modern cloud data platform, aws (glue, emr, redshift, s3/lake formation), databricks, snowflake or comparable, and can talk about which of those decisions would travel to a different one, and which wouldn't. have owned orchestration in production, dependency design, retries, slas, and the observability that tells you a pipeline failed before the client does. have landed data from awkward sources: apis, cdc off operational databases, files that chan"
+  },
+  "archived": true
+ },
+ "1002129026036_544173": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544173,
+  "date": "2026-12-19T13:02:40+00:00",
+  "link": "https://t.me/revacancy_global/544173",
+  "text": "🟪 Cleared Hybrid Data Engineer (5919) | 8 year(s) | Senior | IC\n▫️ SMX | Government Technology Services\n▫️ 135k - 227k USD Annually\n▫️ United States of America | Hanover\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, java, snowflake, redshift, airflow, spark, databricks\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Cleared Hybrid Data Engineer (5919) 8 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/smx-cleared-hybrid-data-engineer-5919-755533",
+   "title": "Cleared Hybrid Data Engineer (5919)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: cleared hybrid data engineer (5919) location: hanover, md smx is hiring a data engineer responsible for designing, building, and maintaining scalable data architecture that powers our ai, analytics and reporting. collaborate closely with analysts, ai engineers, and software engineers to transform raw, unstructured data into high-quality, accessible data pipelines. optimizing data systems, building them from the ground up, and ensuring peak data reliability and performance. this role is essential for making data accessible, reliable, and usable across the enterprise. essential duties and responsibilities design, construct, install, test, and maintain highly scalable data management systems and robust elt/etl pipelines across cloud and on-prem systems. build infrastructure required for optimal extraction, transformation, and loading of data from a wide variety of data sources using cloud technologies. support api strategy, data modeling, and domain-driven data structures. implement monitoring systems to ensure data integrity, quality, and security across all storage and processing layers. implement data quality checks, validation, lineage tracking, and metadata management. prepare and optimize data for ai/ml models, semantic search, analytics, and mission applications. identify, design, and implement internal process improvements, such as automating manual processes and optimizing data delivery for greater scalability. automate ingestion and transformation processes using industry-standard tools and patterns. troubleshoot pipeline issues and optimize for performance and cost. work with analytics and business teams to understand their data requirements and deliver production-ready datasets. collaborate with ai engineers and analysts to ensure datasets meet requirements. required skills & experience bachelor's degree in computer science, information technology, data engineering 8+ years of progressive professional experience in a data engineering or backend software engineering role security clearance required (secret or higher) strong proficiency in python, sql, java. experience with cloud data warehouses such as snowflake and aws redshift. familiarity with distributed computing tools like spark, databricks, and kafka. experience with azure data factory, aws glue, or similar data integration platforms. experience with workflow management tools like apache airflow. hands-on experience with aws, gcp, or azure cloud environments. familiarity with multi-cloud data ecosystem patterns. experience integrating structured and unstructured data sources. knowledge of schema design, data modeling, and cloud-based storage patterns. desired skills & experience experience supporting ai/ml pipelines, vectorization, or embedding generation experience with data governance, access controls, or sensitive data protection exposure to devops/ci-cd patterns for data workflows mulesoft implementation experience experience with real-time data streaming and event-drive"
+  }
+ },
+ "1002129026036_544174": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544174,
+  "date": "2026-12-19T13:03:40+00:00",
+  "link": "https://t.me/revacancy_global/544174",
+  "text": "🟪 Associate Manager, Marketing Data Strategy, Data Platforms & Measurement | 5 year(s) | Senior | IC\n▫️ DoorDash USA | Technology and logistics\n▫️ 108.8k - 160k USD Annually\n▫️ United States of America | Atlanta, Austin, Boston, Chicago, Denver, Los Angeles, Miami, New York City, San Francisco, Seattle, Sunnyvale, Washington\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python\nTags: #purple #marketing #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Associate Manager, Marketing Data Strategy, Data Platforms & Measurement 5 year(s) Senior ",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/doordash-usa-associate-manager-marketing-data-strategy-data-platforms-measurement-755535",
+   "title": "Associate Manager, Marketing Data Strategy, Data Platforms & Measurement",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: associate manager, marketing data strategy, data platforms & measurement location: atlanta, ga; austin, tx; boston, ma; chicago, il; denver, co; los angeles, ca; miami, fl; new york city, ny; san francisco, ca; seattle, wa; sunnyvale, ca; united states - remote; washington d.c. about the team the marketing technology team builds the data, tools, and systems that help doordash acquire and retain customers and grow across consumers, dashers, and merchants. we partner with marketing, ads, product, engineering, analytics, and data science to turn complex data into trusted products that power audience targeting, measurement, and more relevant customer experiences. our marketing data platforms team brings these capabilities together across brands and lines of business. we are building shared, governed data products that make it easier for teams to understand audiences, activate marketing, and make better decisions. about the role we are looking for a hands-on data practitioner to build the foundations of our audience intelligence platform and other marketing data products. you will turn first-party, behavioral, and approved partner data into reliable models, pipelines, and integrations that teams can use to understand and reach audiences. a core focus will be the audience and population graph: connecting identity and audience attributes to a shared account-level foundation, alongside our identity and platform teams. you will also support consent-aware event distribution and downstream activation, helping marketing signals reach the tools that use them. this is an individual-contributor role with end-to-end ownership of a defined set of data systems and workstreams. you will design and ship solutions, maintain them in production, and partner with marketing science, product, ads, engineering, analytics, legal, and privacy. you will build on shared internal platforms and collaborate with their owners rather than recreate their core services. you will build and operate the data and scoring pipelines that power these products. marketing science and data science define and validate models, while legal and privacy set the policy requirements you implement with platform partners. you’re excited about this opportunity because you will… build the marketing-owned audience graph and identity models, connecting account-level identity with approved first- and third-party attributes to support segmentation, targeting, suppression, and personalization. design and operate batch and event-driven pipelines that onboard, transform, and deliver marketing data. define schemas and data contracts with partners and build on shared platforms such as pedregal. build attribution-ready datasets that connect campaign and touchpoint data from ad platforms, mmps, crm, and web and app events with conversions. partner with marketing science and analytics on definitions and measurement requirements. operationalize propensity and customer-value models with marketing science and da"
+  },
+  "archived": true
+ },
+ "1002129026036_544200": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544200,
+  "date": "2026-12-19T13:10:15+00:00",
+  "link": "https://t.me/revacancy_global/544200",
+  "text": "🟥 Senior Data Engineer | 7 year(s) | Senior | Lead\n▫️ Scotiabank | Banking\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, pyspark, python, sql\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 7 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/scotiabank-senior-data-engineer-755561",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "requisition id: 282709 join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. the role: the senior data engineer designs, builds, and operates scalable data products and pipelines on microsoft azure and azure databricks, with a strategic focus on international banking initiatives. this role is pivotal in driving data-driven decision-making by delivering robust, efficient, and secure lakehouse-based data solutions. reporting to the director, data engineering, the incumbent is the hands-on technical authority for the solutions in scope while leading a small team of data engineers: owning design and implementation end-to-end, setting engineering standards, developing and mentoring the team, and ensuring data solutions comply with enterprise architecture, security, and regulatory requirements across international banking markets. is this role right for you? in this role you will: design, build, test, and optimize data pipelines and lakehouse solutions on azure and azure databricks (delta lake, medallion architecture) to support scalable data products for international banking. act as the hands-on technical lead for assigned initiatives: own the end-to-end solution design, produce the technical documentation, and deliver production-grade code. lead, mentor, and develop a team of data engineers, including work assignment, coaching, performance feedback, and participation in hiring; lead code and design reviews and promote a culture of engineering excellence, collaboration, and continuous improvement. provide effort estimates, technical risks, and dependencies to support delivery planning, allocate work across the team, and keep the director informed of progress and blockers. collaborate with cross-functional partners (data scientists, product owners, architecture, platform engineering, and software engineering) to translate business requirements into data products aligned with international business goals. apply and help enforce best practices for data governance, security, and compliance within azure environments, including unity catalog, role-based access control, data lineage, encryption, and key management. monitor and maintain data pipelines to ensure high availability, data quality, cost efficiency (finops), and efficient processing across international markets. champion the adoption of modern data engineering tools and methodologies, including etl/elt with azure data factory and databricks workflows, dimensional and data vault modelling, devops/dataops practices, and orchestration at scale. troubleshoot and resolve complex data pipeline and platform incidents, performing root-cause analysis and implementing permanent fixes to meet agreed service levels. support the migration and rationalization of legacy workloads (including existing google cloud platform estates) onto the azure databricks target platform, minimizing business and regulatory risk. evaluate and pilot new azure and databricks services"
+  }
+ },
+ "w_61c1d3c4ab6a": {
+  "source": "web",
+  "title": "Senior / Staff Data Engineer (BI) – CEG Team",
+  "company": "Agoda (офис в Бангкоке)",
+  "location": "Bangkok",
+  "comp": "",
+  "site": "Agoda (офис в Бангкоке)",
+  "link": "https://job-boards.greenhouse.io/agoda/jobs/7529815",
+  "date": "2026-12-14T22:32:19-05:00",
+  "tags": [
+   "офис_бангкок"
+  ],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/7529815 | Agoda (офис в Бангкоке) | Senior / Staff Data Engineer (BI) – CEG Team | Bangkok |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_20e6c937716d": {
+  "source": "web",
+  "title": "Staff / Lead Data Engineer - Bidding (Bangkok based, relocation provided)",
+  "company": "Agoda (офис в Бангкоке)",
+  "location": "Bangkok",
+  "comp": "",
+  "site": "Agoda (офис в Бангкоке)",
+  "link": "https://job-boards.greenhouse.io/agoda/jobs/7282375",
+  "date": "2026-12-10T04:36:40-05:00",
+  "tags": [
+   "офис_бангкок"
+  ],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/7282375 | Agoda (офис в Бангкоке) | Staff / Lead Data Engineer - Bidding (Bangkok based, relocation provided) | Bangkok |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_a6c065be9791": {
+  "source": "web",
+  "title": "Senior Data Platform Engineer",
+  "company": "Fingerprint",
+  "location": "Remote",
+  "comp": "",
+  "site": "Тир B: удалённые компании (remoteintech, весь мир)",
+  "link": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6188236004",
+  "date": "2026-12-07T15:11:21-05:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://fingerprint.com/careers/jobs/apply/?gh_jid=6188236004 | Fingerprint | Senior Data Platform Engineer | Remote |  | posted: 2026-12-07",
   "status": "new",
   "fav": false
  }
