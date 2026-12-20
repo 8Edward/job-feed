@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 100 дн."
+   "why": "висит 101 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 100 дн."
+   "why": "висит 101 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 100 дн."
+   "why": "висит 101 дн."
   }
  },
  "1002129026036_358300": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -16873,44 +16873,6 @@
   },
   "archived": true
  },
- "w_0f69b04780e8": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169561",
-  "date": "2026-12-18T13:51:07+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169561 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 53 дн."
-  },
-  "archived": true
- },
- "w_5a5729af4668": {
-  "source": "web",
-  "title": "Senior Аналитик DWH / Аналитик данных",
-  "company": "Top Selection",
-  "location": "Удалённо · от 210 000 до 225 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169560",
-  "date": "2026-12-18T13:27:14+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-18",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 53 дн."
-  },
-  "archived": true
- },
  "w_df10e6102e48": {
   "source": "web",
   "title": "Аналитик данных",
@@ -16969,25 +16931,6 @@
   "fav": false,
   "source": "tg",
   "title": "Data Analyst"
- },
- "w_4ed60acf5391": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "Джетлин",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169350",
-  "date": "2026-12-19T10:27:22+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 60 дн."
-  },
-  "archived": true
  },
  "w_d52769a13626": {
   "source": "web",
