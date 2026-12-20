@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_39d461b606b1": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -4910,25 +4910,6 @@
    "text": "the role & the team as a senior data/product analyst, you will play a crucial role in shaping and delivering data products that meet the needs of various product domains within our organization. you will be responsible for ensuring that these products adhere to agreed standards and leverage cutting-edge technology. your expertise will help coordinate and enforce best practices, enabling stakeholders to perform self-service analytics and reporting efficiently. in this position you will be closely collaborating with product managers, embedded product analysts and data engineers. if you are passionate about building advanced data products and working with leading technology, we would love to hear from you! while being closely connected to your stakeholders, you will benefit from working in a team of data and product analysts who share similar challenges across the company. this will allow you to learn and develop your skills in a collaborative and supportive environment. inclusive by design at zalando, our vision is to be the starting point for fashion - one that is inclusive by design. we only assess candidates based on qualifications, merit, and business needs. we welcome applications from people of all gender identities, sexual orientations, personal expressions, racial identities, ethnicities, religious beliefs, and disability statuses. we only want to know why you’re great for this role, so please avoid including your picture, age, and marital status in your cv as well. we want to provide you with a great candidate experience. please feel free to inform us of any accommodations you may need, so we can best support and assist you throughout the hiring process. do.better - our diversity & inclusion strategy: our employee resource groups: where your expertise is needed produce overarching data products for use across product domains, ensuring alignment with agreed standards and technology coordinate and enforce best practices in the production of data products, tailored to meet stakeholders’ specific needs empower embedded product analysts and their stakeholders to utilize self-service analytics and reporting tools, including the maintenance of these tools maintain trust in our data products by defining and implementing customized data quality tests streamline central reporting initiatives originating from embedded product analytics teams, ensuring consistency and efficiency continuously assess the impact of our data products and make necessary adjustments to enhance their effectiveness what we’re looking for have 4+ years of relevant working experience in a data-intensive analytics role where you learned how to work with raw data, such as in analyticsops, digital analytics, product analytics, or business intelligence, preferably in e-commerce ba/bs or master's degree in a quantitative field such as statistics, computer science, mathematics, data science or similar have experience working with a diverse range of stakeholders and have excellent com"
   }
  },
- "w_c9c240b79539": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "Lemon.io",
-  "location": "Global",
-  "comp": "",
-  "site": "Working Nomads",
-  "link": "https://www.workingnomads.com/job/go/2032572/",
-  "date": "2026-11-23T03:49:55.303804+00:00",
-  "pipeline_line": "- [ ] https://www.workingnomads.com/job/go/2032572/ | Lemon.io | Senior Data Engineer | Global",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_f416361c6f14": {
   "source": "web",
   "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
@@ -5282,25 +5263,6 @@
    "text": "tradingview is the world's largest financial analysis platform with more than 100m users across 180+ countries. we build tools that help traders and investors make informed decisions — from advanced charting and market data to collaboration and publishing features. our products are used daily by millions of individuals and trusted by companies like revolut, binance, and cme group. we're continuing to grow and scale our platform, and we're looking for people who care about product quality, take ownership of their work, and want to build systems used by a global audience. about the team we are looking for a data analyst to join the team responsible for trading analytics at tradingview. more than 100 brokers are integrated into the platform, and millions of users trade stocks, futures, forex and crypto through them. the team measures how people trade on tradingview — from connecting a broker to placing and executing orders — and helps product teams and broker partners understand what works and what doesn't. trading analytics is growing, and you will help make it more structured and complete. you will work with amazon redshift, dbt, snowplow, metabase and python. responsibilities build and own metrics across the trading funnel — from opening the trading panel and connecting a broker to placing and executing orders design event tracking for new trading features together with product managers and developers, and validate data quality from release to dashboard build data models in dbt and turn them into clear metabase dashboards with meaningful commentary evaluate new trading features, paper trading and trading competitions through a/b tests and baseline analysis prepare and automate reporting for broker partners: placements, clicks, trading activity and user segments handle ad-hoc requests from product teams and leadership — quick estimates, forecasts and hypothesis checks present your results to product teams and stakeholders in clear, simple language what makes you the perfect fit 1+ years of experience in product or data analytics, ideally in a mid-size or large product company experience working with large datasets in an analytical data warehouse such as redshift, clickhouse, bigquery or snowflake solid sql: complex aggregations, window functions and query optimization hands-on experience using ai agents such as claude code or cursor in everyday analytics work, and the ability to review their output and tell good work from bad understanding of product metrics: engagement, retention and conversion funnels ability to explain your findings clearly to product managers and partner teams comfortable handling several tasks a day and prioritizing them on your own curiosity and a habit of learning new tools and approaches will be a plus experience with dbt and git (merge requests, code review) basic understanding of trading: order types, asset classes, live vs demo accounts experience with brokerage, exchange or fintech data, or personal trading experience "
   }
  },
- "w_5fcf81ce8c7f": {
-  "source": "web",
-  "title": "Lead Data Analyst / Руководитель направления аналитики данных",
-  "company": "Дата Дженерейшн",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139693875",
-  "date": "2026-11-20T13:12:16.047000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139693875 | Дата Дженерейшн | Lead Data Analyst / Руководитель направления аналитики данных | Москва |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_deda8b64fde5": {
   "source": "web",
   "title": "Data Scientist / ML Engineer (Trust & Safety)",
@@ -5315,63 +5277,6 @@
   "status": "new",
   "fav": false
  },
- "w_764a5a031a22": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "RedLab",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139695200",
-  "date": "2026-11-20T13:38:42.059000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139695200 | RedLab | Senior Data Engineer | Москва |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_08f0276158eb": {
-  "source": "web",
-  "title": "Data engineer (РСХБ-Автоматизация)",
-  "company": "РСХБ-Интех",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139691425",
-  "date": "2026-11-20T12:24:53.150000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139691425 | РСХБ-Интех | Data engineer (РСХБ-Автоматизация) | Москва |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_8d01e616e4be": {
-  "source": "web",
-  "title": "Дата-аналитик",
-  "company": "Альфа-Банк. ИТ-специалисты",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139688241",
-  "date": "2026-11-20T11:20:43.079000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139688241 | Альфа-Банк. ИТ-специалисты | Дата-аналитик | Москва |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_0db1b06418a8": {
   "source": "web",
   "title": "Ведущий инженер данных",
@@ -5385,63 +5290,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139706905 | БЮРО 1440 | Ведущий инженер данных | Москва |  | posted: 2026-11-20",
   "status": "new",
   "fav": false
- },
- "w_0c0535100637": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "ТЕХНОНИКОЛЬ",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000170077",
-  "date": "2026-11-20T16:21:16+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170077 | ТЕХНОНИКОЛЬ | Аналитик данных | Удалённо |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_2c8413eb23be": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "ТЕХНОНИКОЛЬ",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169987",
-  "date": "2026-11-20T11:49:20+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169987 | ТЕХНОНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_bf8f33cb0493": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "ВсеИнструменты.ру",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169941",
-  "date": "2026-11-20T11:02:20+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169941 | ВсеИнструменты.ру | Data Engineer | Удалённо |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_678017b03e42": {
   "source": "web",
@@ -5544,27 +5392,6 @@
   "pipeline_line": "- [ ] https://finder.work/vacancies/38041285 | Finder.work (удалёнка) | Дата-аналитик | Удалённо |  | posted: 2026-11-23",
   "status": "new",
   "fav": false
- },
- "w_3bad1916ee0f": {
-  "source": "web",
-  "title": "Аналитик данных (группа возвратного потока)",
-  "company": "Ozon",
-  "location": "Москва",
-  "comp": "",
-  "site": "Ozon",
-  "link": "https://hh.ru/vacancy/139572257",
-  "date": "2026-11-23T05:46:33.009297+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139572257 | Ozon | Аналитик данных (группа возвратного потока) | Москва |  | posted: 2026-11-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_64cd4eea4d3e": {
   "source": "web",
@@ -9730,25 +9557,6 @@
   "status": "new",
   "fav": false
  },
- "w_ef81b66a864c": {
-  "source": "web",
-  "title": "Infrastructure Engineers, Data & ML Platform (London, relocation)",
-  "company": "Aгентство NEWHR",
-  "location": "",
-  "comp": "",
-  "site": "GeekJob (IT)",
-  "link": "https://geekjob.ru/vacancy/6afc9e7db5cda35eff0031e6",
-  "date": "2026-12-07T16:07:53.906347+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://geekjob.ru/vacancy/6afc9e7db5cda35eff0031e6 | Aгентство NEWHR | Infrastructure Engineers, Data & ML Platform (London, relocation) |  |  | posted: 2026-12-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_b809f42b96ad": {
   "source": "web",
   "title": "Data Engineer",
@@ -12435,25 +12243,6 @@
   "status": "new",
   "fav": false
  },
- "w_cbb9f835110b": {
-  "source": "web",
-  "title": "BI-аналитик",
-  "company": "Иви",
-  "location": "Москва (Дмитровская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37221-bi-analitik",
-  "date": "2026-12-10T09:10:18.748385+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37221-bi-analitik | Иви | BI-аналитик | Москва (Дмитровская) |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "1001454051708_1012": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -12942,33 +12731,6 @@
   "status": "new",
   "fav": false
  },
- "w_55d5352c14e6": {
-  "source": "web",
-  "title": "⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines…",
-  "company": "@Remotely@mastodon.social",
-  "location": "mastodon.world",
-  "comp": "",
-  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
-  "link": "https://mastodon.social/@Remotely/117795651736019559",
-  "date": "2026-12-16T11:03:22+00:00",
-  "tags": [
-   "remote",
-   "hiring",
-   "dataanalyst",
-   "datajobs",
-   "remotejobs",
-   "remotework",
-   "dataengineering"
-  ],
-  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117795651736019559 | @Remotely@mastodon.social | ⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines… | mastodon.world |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_eef0ce7b9579": {
   "source": "web",
   "title": "⚡ Remote Senior Fullstack Data Analyst (Commercial Analytics) at Pleo. ✅ Apply here: https:// jobicy.com/jobs/169202-senior-…",
@@ -12990,33 +12752,6 @@
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117792426351403138 | @Remotely@mastodon.social | ⚡ Remote Senior Fullstack Data Analyst (Commercial Analytics) at Pleo. ✅ Apply here: https:// jobicy.com/jobs/169202-senior-… | mastodon.world |  | posted: 2026-12-15",
   "status": "new",
   "fav": false
- },
- "w_6ca5df5d9e0c": {
-  "source": "web",
-  "title": "⚡ Remote Senior Analytics Engineer (Data Modeling & BI) at Fever. ✅ Apply here: https:// jobicy.com/jobs/161738-senior-…",
-  "company": "@Remotely@mastodon.social",
-  "location": "mastodon.world",
-  "comp": "",
-  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
-  "link": "https://mastodon.social/@Remotely/117783311255468468",
-  "date": "2026-12-14T06:45:01+00:00",
-  "tags": [
-   "remote",
-   "hiring",
-   "dataanalyst",
-   "datajobs",
-   "remotejobs",
-   "remotework",
-   "dataengineering"
-  ],
-  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117783311255468468 | @Remotely@mastodon.social | ⚡ Remote Senior Analytics Engineer (Data Modeling & BI) at Fever. ✅ Apply here: https:// jobicy.com/jobs/161738-senior-… | mastodon.world |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_2f5623fd41ac": {
   "source": "web",
@@ -14682,25 +14417,6 @@
   "status": "new",
   "fav": false
  },
- "w_c51943b5b1f1": {
-  "source": "web",
-  "title": "BI-аналитик",
-  "company": "Монетка",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1467562/bi-analitik",
-  "date": "2026-12-16T18:29:33.005140+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1467562/bi-analitik | Монетка | BI-аналитик | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_30511921ef03": {
   "source": "web",
   "title": "Chief Power Engineer (Data Centers)",
@@ -15204,46 +14920,6 @@
   "orig": {
    "none": true
   }
- },
- "w_a18d0b56bb98": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Top Selection",
-  "location": "Удалённо · от 265 000 до 280 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000170238",
-  "date": "2026-12-17T14:27:06+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170238 | Top Selection | Data Analyst | Удалённо · от 265 000 до 280 000 ₽ |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_ae054ed781e4": {
-  "source": "web",
-  "title": "Аналитик данных (группа возвратного потока)",
-  "company": "Ozon",
-  "location": "Москва",
-  "comp": "",
-  "site": "Ozon",
-  "link": "https://hh.ru/vacancy/140616544",
-  "date": "2026-12-17T12:40:19.393601+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/140616544 | Ozon | Аналитик данных (группа возвратного потока) | Москва |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_cbc33d8db58d": {
   "source": "web",
@@ -16234,25 +15910,6 @@
   "status": "new",
   "fav": false
  },
- "w_950f394f63e5": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "ТехноНИКОЛЬ",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1442887/data-engineer",
-  "date": "2026-12-19T00:00:35.253102+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_f8730a95fbcb": {
   "source": "web",
   "title": "Аналитик DWH (Импортозамещение)",
@@ -16457,81 +16114,6 @@
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
  },
- "1002129026036_544561": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544561,
-  "date": "2026-12-19T16:47:56+00:00",
-  "link": "https://t.me/revacancy_global/544561",
-  "text": "🟪 NA Sales Representative, Data Platform Financial Services & Insurance | 8 year(s) | Senior | IC\n▫️ EEHO | Enterprise software and cloud technology\n▫️ 126.6k - 217.7k USD Annually\n▫️ United States of America | New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, azure, gcp\nTags: #purple #sales\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "NA Sales Representative, Data Platform Financial Services & Insurance 8 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/eeho-na-sales-representative-data-platform-financial-services-insurance-755969",
-   "title": "NA Sales Representative, Data Platform Financial Services & Insurance",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data platform account executive – financial services & insurance (multi-cloud) drive the future of financial services through data, ai, and multi-cloud innovation oracle is seeking a high-performing data platform account executive to help financial services and insurance organizations transform how they leverage data, analytics, ai, and cloud technologies. this role focuses on strategic enterprise accounts across banking, capital markets, wealth & asset management, payments, fintech, property & casualty insurance, life & annuities, reinsurance, and brokerage organizations. you will help customers modernize data architectures, accelerate ai adoption, strengthen risk management capabilities, and drive business transformation through oracle's industry-leading data platform and multi-cloud portfolio. if you thrive in complex enterprise sales, enjoy building executive relationships, and have a passion for helping customers solve critical business challenges, we'd love to meet you. what you'll do develop and grow strategic financial services and insurance accounts. build trusted relationships with c-level executives and key business stakeholders, including cios, ctos, cdos, cfos, chief risk officers, chief data officers, and line of business leaders. drive sales of oracle's data platform, database, analytics, ai, and cloud solutions. lead customer discussions around data modernization, ai adoption, analytics transformation, regulatory compliance, risk management, and digital innovation. position oracle as a strategic partner for multi-cloud and hybrid cloud initiatives spanning oracle cloud infrastructure (oci), aws, microsoft azure, and google cloud. generate, manage, and close complex enterprise opportunities while maintaining a strong sales pipeline and forecast. collaborate with oracle's cloud infrastructure, ai, industry, applications, and solution engineering teams to deliver customer success. develop account strategies that align oracle's technology portfolio with customers' growth, modernization, and transformation initiatives. industry focus this role is focused on helping financial services and insurance organizations modernize their data and analytics environments, improve operational efficiency, strengthen risk and compliance capabilities, enhance customer experiences, and accelerate ai-driven business transformation. you will work with customers to unlock greater value from enterprise data through secure, scalable, multi-cloud architectures while helping them address key business priorities such as digital banking transformation, customer and member intelligence, fraud detection and prevention, regulatory reporting, risk management, claims optimization, underwriting modernization, revenue growth, operational resilience, and ai-enabled decision making. as organizations increasingly leverage ai to personalize customer experiences, improve risk management, automate processes, and uncover new business opportunities, oracle's data platform, ana"
-  }
- },
- "1002129026036_544566": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544566,
-  "date": "2026-12-19T16:48:27+00:00",
-  "link": "https://t.me/revacancy_global/544566",
-  "text": "⬜️ NA Sales Representative, Data Platform - Manufacturing & Transportation\n▫️ EEHO | Enterprise software\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #grey #sales #remote\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "NA Sales Representative, Data Platform - Manufacturing & Transportation",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/eeho-na-sales-representative-data-platform-manufacturing-transportation-755973",
-   "title": "NA Sales Representative, Data Platform - Manufacturing & Transportation",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: na sales representative, data platform - manufacturing & transportation location: wi, united states data platform account executive – manufacturing & transportation (multi-cloud) drive the future of manufacturing & transportation with data, ai, and multi-cloud oracle is helping the world's leading manufacturers and transportation organizations unlock the power of their data to transform operations, accelerate innovation, and create competitive advantage. through oracle's market-leading data platform, ai, analytics, and cloud solutions, customers are modernizing their businesses with intelligent, secure, and scalable technologies. this is an opportunity to partner with some of the world's largest enterprises as they modernize data platforms, embrace ai, optimize supply chains, and accelerate digital transformation through oracle's differentiated multi-cloud strategy. remote role with ideal location of residence in wisconsin."
-  },
-  "archived": true
- },
- "1002129026036_544638": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544638,
-  "date": "2026-12-19T17:09:04+00:00",
-  "link": "https://t.me/revacancy_global/544638",
-  "text": "🟥 FS Technology Consulting - AI and Data - Data Engineer - Senior Consultant - Dublin | 3 year(s) | Senior | IC\n▫️ EY | Professional services (Financial Services consulting)\n▫️ Ireland | Dublin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, databricks, snowflake, spark, power_bi, python, azure_devops\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "FS Technology Consulting - AI and Data - Data Engineer - Senior Consultant - Dublin 3 year",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ey-fs-technology-consulting-ai-and-data-data-engineer-senior-consultant-dublin-756046",
-   "title": "FS Technology Consulting - AI and Data - Data Engineer - Senior Consultant - Dublin",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "at ey, we’re all in to shape your future with confidence. we’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. join ey and help to build a better working world. fs technology consulting – ai and data – data engineer - senior consultant - dublin general information location: dublin available for work visa sponsorship: yes business area: data & analytics contract type: full time - permanent the team and the opportunity ey is the only major professional services firm with an integrated financial services practice across europe, the middle east, india, and africa (emeia). we connect our asset management, banking and capital markets and insurance clients to 6,500 talented people from 12 countries and 35,000 financial services colleagues around the world. in ey fs ireland, we are expanding our consulting practice and building our technology consulting team as a key component of our all in strategy. all in is ey’s global strategy and ambition to create long-term value to all stakeholders by leveraging data and technology. it is designed to integrate transformative solutions across ey’s services, ensuring a comprehensive approach to our clients’ needs. we are actively recruiting high achieving individuals with technical data expertise within financial services: banking, insurance and wealth and asset management. we are seeking an experienced data engineer with a strong background in supporting business and analytics teams in financial services industry by designing, developing, and operating robust data pipelines. the ideal candidate will have experience in working with azure cloud and proficiency in using microsoft azure data services and platforms such as azure sql, data warehouse, data factory, data lakes, hdinsight, and stream analytics. core azure sql, mssql server. they will also have understanding of the underlying data flow architectures, will have supported finance, operations, privacy & security, compliance & regulatory projects in the past, have a functional understanding of the data sets used in the relevant business domain(s) they supported, as well be adept at data sourcing, data wrangling, issue gap and root cause analysis, etl and implementing data solutions for effective process change and improvement strategies. experience is agile software delivery is a must. your key responsibilities design, implement, and manage robust and scalable data pipelines and solutions for core systems and applications. collaborate with it and business teams to understand business and technical requirements in order to identify, prioritise and document data requirements for management and business insights. design, build, and maintain data solutions that transform raw data into structured formats suitable for analytics. develop and manage data models and etl processes to ensure effective and efficient data ingestion and transformation. analyse and conduct gap analysis in existing data arch"
-  }
- },
  "w_32bb5cd3b211": {
   "source": "web",
   "title": "Data Analyst | CDI | H/F",
@@ -16568,134 +16150,6 @@
   "status": "new",
   "fav": false
  },
- "1001454051708_1033": {
-  "chat": "Data Engineering Jobs",
-  "chat_id": -1001454051708,
-  "msg_id": 1033,
-  "date": "2026-12-19T18:27:10+00:00",
-  "link": "https://t.me/dataeng_jobs/1033",
-  "text": "Head of Analytics Engineering\nClassDojo\n📍 Remote (United States) · United States\n💰 US$242.5k–320k / year\n🧰 dbt · Airflow\nClassDojo is hiring a Head of Analytics Engineering to lead a senior analytics engineering team while spending most of the week building data models and pipelines. The role owns core metric definitions, warehouse data governance, and trusted data for product, executive, and AI use cases. It is remote within the United States and requires 10+ years in data or analytics engineering with 3+ years…\n🔗 View the job",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Head of Analytics Engineering",
-  "archived": true
- },
- "w_cff1403e6e62": {
-  "source": "web",
-  "title": "Аналитик данных, Группа аналитики контактного центра",
-  "company": "Ozon",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra",
-  "date": "2026-12-19T19:19:43.599109+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 76 дн."
-  },
-  "archived": true
- },
- "1002129026036_544754": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544754,
-  "date": "2026-12-19T19:37:14+00:00",
-  "link": "https://t.me/revacancy_global/544754",
-  "text": "🟪 Senior Software Engineer, Data-In | Senior | IC\n▫️ Xero | Accounting software\n▫️ 155k - 205k CAD Annually\n▫️ Canada | Vancouver\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: java, kotlin, golang, python, ruby, c++\nTags: #purple #it #aiengineer\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Software Engineer, Data-In Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/xero-senior-software-engineer-data-in-756173",
-   "title": "Senior Software Engineer, Data-In",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about the role every business runs on documents: bills, receipts, invoices, bank statements. data-in is building the platform that brings them into xero and uses ai to turn them into accurate, trusted accounting data, so businesses and their advisors spend less time on data entry and more time running the business. our ambition is for the books to keep themselves: a customer sends a document from anywhere, and xero does the rest. the work combines applied ai with complex engineering problems in correctness, resilience and scale, on a platform that the rest of xero builds on. as a senior engineer on the new vancouver team, you'll own initiatives end-to-end, from design through to production. you'll build new ai-powered document capabilities and the platform other xero products depend on. you'll stay hands-on and work closely with product, applied science and other engineering teams. as a founding member of the team, you'll lay its foundations and set the practices for ai-first engineering that others will follow. the technical challenges ai document extraction customers can trust: build and evolve llm-based pipelines that classify documents and extract their data, balancing accuracy, coverage, latency and cost per document. evaluation and safety for ai systems: treat every document as untrusted input. build evaluation sets and release gates that catch regressions, tampered documents and prompt injection before customers do. resilience by design: build a platform the rest of xero can depend on: one that keeps serving customers through failures, recovers on its own, and never loses a document as volumes grow. one platform, many products and channels: build reusable extraction, search and document apis that web, mobile, partners, other xero product teams and ai agents can all use. impact in your first six months, you'll ship ai-powered document capabilities to customers and take ownership of a core part of the document platform. within twelve months, the platform you help build will carry a growing share of the documents that flow into xero, with accuracy customers trust, and other xero product teams will be building on it. ownership you'll be accountable for the initiatives you lead, from design through rollout, production validation and on-call. you'll make the technical decisions within them, including trade-offs across accuracy, cost, latency and long-term maintainability, and you'll write those decisions down so others can examine and build on them. we work in small teams that own their services from design to on-call. important decisions are written down so the reasoning can be examined and improved. ai agents take part in our delivery, code review and operations, and engineers remain responsible for decisions and outcomes. who you'll work with you'll work alongside principal engineers, product and applied science who build the ai models behind document extraction you will join a team led by ilya dvorestki , engineering manager, and mark zontak"
-  }
- },
- "1002129026036_544755": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544755,
-  "date": "2026-12-19T19:37:15+00:00",
-  "link": "https://t.me/revacancy_global/544755",
-  "text": "🟪 Senior Engineer - Data-In | Senior | IC\n▫️ Xero | Accounting software\n▫️ 155k - 205k CAD Annually\n▫️ Canada | Vancouver\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: java, kotlin, golang, python, ruby, c++\nTags: #purple #it #aiengineer\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Engineer - Data-In Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/xero-senior-engineer-data-in-756174",
-   "title": "Senior Engineer - Data-In",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about the role every business runs on documents: bills, receipts, invoices, bank statements. data-in is building the platform that brings them into xero and uses ai to turn them into accurate, trusted accounting data, so businesses and their advisors spend less time on data entry and more time running the business. our ambition is for the books to keep themselves: a customer sends a document from anywhere, and xero does the rest. the work combines applied ai with complex engineering problems in correctness, resilience and scale, on a platform that the rest of xero builds on. as a senior engineer on the new vancouver team, you'll own initiatives end to end, from design through to production. you'll build new ai-powered document capabilities and the platform other xero products depend on. you'll stay hands-on and work closely with product, applied science and other engineering teams. as a founding member of the team, you'll lay its foundations and set the practices for ai-first engineering that others will follow. the technical challenges ai document extraction customers can trust: build and evolve llm-based pipelines that classify documents and extract their data, balancing accuracy, coverage, latency and cost per document. evaluation and safety for ai systems: treat every document as untrusted input. build evaluation sets and release gates that catch regressions, tampered documents and prompt injection before customers do. resilience by design: build a platform the rest of xero can depend on: one that keeps serving customers through failures, recovers on its own, and never loses a document as volumes grow. one platform, many products and channels: build reusable extraction, search and document apis that web, mobile, partners, other xero product teams and ai agents can all use. impact in your first six months, you'll ship ai-powered document capabilities to customers and take ownership of a core part of the document platform. within twelve months, the platform you help build will carry a growing share of the documents that flow into xero, with accuracy customers trust, and other xero product teams will be building on it. ownership you'll be accountable for the initiatives you lead, from design through rollout, production validation and on-call. you'll make the technical decisions within them, including trade-offs across accuracy, cost, latency and long-term maintainability, and you'll write those decisions down so others can examine and build on them. we work in small teams that own their services from design to on-call. important decisions are written down so the reasoning can be examined and improved. ai agents take part in our delivery, code review and operations, and engineers remain responsible for decisions and outcomes. who you'll work with you'll work alongside principal engineers, product and applied science who build the ai models behind document extraction you will join a team led by ilya dvorestki , engineering manager, and mark zontak"
-  }
- },
- "1002129026036_544761": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544761,
-  "date": "2026-12-19T19:53:46+00:00",
-  "link": "https://t.me/revacancy_global/544761",
-  "text": "🟩 Software Engineer, Data Platform | 1 year(s) | Junior | IC\n▫️ Benchling | Biotech software\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Software Engineer, Data Platform 1 year(s) Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/benchling-software-engineer-data-platform-756181",
-   "title": "Software Engineer, Data Platform",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are rebuilding biotech for the ai era. when a breakthrough is delayed, the world waits. getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps. ai has the potential to change this, compressing decades of r&d work into years. but that only happens when clean, structured scientific data and ai are built into how science gets done. benchling is the ai platform for biotech r&d. scientists use benchling to design experiments, capture structured data, and run ai agents and models directly in their workflows. over 200,000 scientists around the world trust benchling to power their most important work, from academic labs to sanofi, moderna, and more than half of the world's top 50 biopharma. we’re building an ai scientist for our customers. we can’t do that if we haven’t built the muscle ourselves. ai fluency is the foundation we build on; it's core to how we work, and we're committed to helping every new hire integrate it into their day-to-day. as part of our interview process, you'll complete a brief ai-focused exercise or discussion so we can understand how you think about and use ai to drive impact in your role. feel free to reference any tools, platforms, or workflows you use today. role overview as one of benchling's data platform engineers, you'll join a rapidly growing engineering team and form the foundation of our data pillar, encompassing customer-facing products and internal-developer services/tools. you will build the next generation of our data platform services that enable internal developers to build multi-tenant applications/services that consume near real-time data-changes. benchling is growing quickly, and you'll set the bar for high-quality data and a metrics-driven culture as we scale. you'll serve as a key input and thought leader and work closely with the product teams to deliver data-driven capabilities to our internal and external customers. responsibilities build and maintain distributed data systems that stream, move, and transform benchling data at scale, for both internal teams and customers own well-scoped features end to end, from design and implementation through testing and production rollout help keep our pipelines reliable by adding monitoring and alerting, investigating issues, and joining the on-call rotation write clean, well-tested code and take part in code and design reviews to raise the bar for quality across the team partner with product engineers, pms, and customer-facing teams to understand their needs and turn them into platform improvements contribute to developer tools, documentation, and runbooks that make our platforms easier for other teams to use and operate learn and grow quickly with mentorship from senior engineers, taking on more scope and ownership over time qualifications 1+ years of professional software engineering experience a prior software engineering internship strong abilities in problem solving and iterating on f"
-  }
- },
- "w_5f61a7ea273e": {
-  "source": "web",
-  "title": "Risk Data Analyst [Integrated Risk Management]",
-  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api",
-  "date": "2026-12-19T22:23:46.285231+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api | Banco Plata, S.A., Institución de Banca Múltiple | Risk Data Analyst [Integrated Risk Management] | Worldwide |  | posted: 2026-12-19",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 48 дн."
-  },
-  "archived": true
- },
  "w_660ec1a8fb6e": {
   "source": "web",
   "title": "Аналитик данных (Data Scientist)",
@@ -16709,64 +16163,6 @@
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1555845/analitik-dannyx-data-scientist | МАГНИТ | Аналитик данных (Data Scientist) | Удалённо |  | posted: 2026-12-19",
   "status": "new",
   "fav": false
- },
- "1002129026036_544801": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544801,
-  "date": "2026-12-19T22:16:04+00:00",
-  "link": "https://t.me/revacancy_global/544801",
-  "text": "🟪 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Wellth | Digital health\n▫️ 150k - 180k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, dbt, redshift, airflow, aws, fivetran, circleci\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/wellth-senior-data-engineer-756225",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "wellth is a pioneering digital health company. wellth is a fast-growing, growth-stage digital health company headquartered in los angeles. our mission is to motivate people living with chronic conditions to make healthier choices, every single day. we use behavioral economics, habit science and technology to motivate lasting behavior change in some of the highest need and most underserved populations in the us (medicare and medicaid), drastically changing their quality of life and health outcomes. we have demonstrated results with several large insurers and health systems (e.g. reducing hospitalizations by over 40%), and are now rapidly scaling. our goal is to be the category leader in improving health outcomes for hard-to-engage populations. a key difference at wellth compared to other digital health companies is that our users (members) actually use wellth every single day - think tiktok tier daily engagement (and data generation!). but most importantly, our work quite literally saves lives by stabilizing chronic disease patients and preventing disease progression, hospitalization, and other bad outcomes. we are a mission-driven company where you work with incredible talent and see tangible differences directly from your impact. about the role: as a senior data engineer , you will be a technical cornerstone of the data team. you will join data and analytics engineers, analysts, and product leaders, as well as partner with other engineering teams to build and operate a data platform on aws (current stack: redshift, airflow, fivetran, dbt core, circleci). as a senior data engineer, you will help design and build the core infrastructure for data products that drive member experiences and deliver actionable insights. you will lead projects to evolve our modern data stack, moving us towards a more automated, resilient, and scalable architecture. as a senior-level individual contributor, you will have a high degree of autonomy in the execution of projects, from scoping and technical design to delivery. you will shape team technology, culture, ways of working, values, and technical standards through demonstration and mentorship. what you’ll own. some of your responsibilities will include: design and implementation of secure and scalable data pipelines to ingest, transform, and deliver vendor data into a data warehouse, with validation checks, automated error handling, observability, and alerting at each stage. data governance and quality assertion frameworks that validate completeness, freshness, and accuracy of data before it reaches downstream consumers. foundational data layers to drive patient experiences, generate insights, and demonstrate outcomes - incorporating new sources and extracting value from existing sources. technical vision for components of the data platform, influencing and executing on the data platform roadmap, leveraging modern tools and techniques to continue to scale, secure and improve the platform and developer experience, re"
-  },
-  "archived": true
- },
- "1002129026036_544802": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544802,
-  "date": "2026-12-19T22:16:04+00:00",
-  "link": "https://t.me/revacancy_global/544802",
-  "text": "🟪 Staff Data Engineer | 10 year(s) | Senior | IC\n▫️ Wellth | Digital health\n▫️ 190k - 225k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: aws, redshift, airflow, fivetran, dbt, circleci\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Data Engineer 10 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/wellth-staff-data-engineer-756224",
-   "title": "Staff Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "wellth is a pioneering digital health company. wellth is a fast-growing, growth-stage digital health company headquartered in los angeles. our mission is to motivate people living with chronic conditions to make healthier choices, every single day. we use behavioral economics, habit science and technology to motivate lasting behavior change in some of the highest need and most underserved populations in the us (medicare and medicaid), drastically changing their quality of life and health outcomes. we have demonstrated results with several large insurers and health systems (e.g. reducing hospitalizations by over 40%), and are now rapidly scaling. our goal is to be the category leader in improving health outcomes for hard-to-engage populations. a key difference at wellth compared to other digital health companies is that our users (members) actually use wellth every single day - think tiktok tier daily engagement (and data generation!). but most importantly, our work quite literally saves lives by stabilizing chronic disease patients and preventing disease progression, hospitalization, and other bad outcomes. we are a mission-driven company where you work with incredible talent and see tangible differences directly from your impact. about the role: as a staff data engineer , you will be a technical cornerstone of our engineering team. you will join data and analytics engineers, analysts, and product leaders, as well as partner with other engineering teams to build and operate a data platform on aws (current stack: redshift, airflow, fivetran, dbt core, circleci). as a staff data engineer, you will design and build the core infrastructure for data products that drive member experiences and deliver actionable insights. you will lead the evolution of our modern data stack, moving us towards a more automated, resilient, and scalable architecture. as a staff-level individual contributor, you will have a high degree of autonomy to identify technical debt, propose architectural shifts, and mentor a talented team of engineers to ensure we are building for the wellth of tomorrow, not just today. what you’ll own. some of your responsibilities will include: technical vision for the data platform , influencing and executing on the data platform roadmap, leveraging modern tools and techniques to continue to scale, secure and improve the platform and developer experience, reducing operational overhead. design and implementation of secure and scalable data pipelines to ingest, transform, and deliver vendor data into a data warehouse, with validation checks, automated error handling, observability, and alerting at each stage. data governance and quality assertion frameworks that validate completeness, freshness, and accuracy of data before it reaches downstream consumers. foundational data layers to drive patient experiences, generate insights, and demonstrate outcomes - incorporating new sources and extracting value from existing sources. you will be working cros"
-  },
-  "archived": true
  },
  "w_b39dc76d73c9": {
   "source": "web",
@@ -16963,25 +16359,6 @@
   },
   "archived": true
  },
- "w_ff144ab3d65b": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "SimbirSoft",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168887",
-  "date": "2026-12-13T14:27:25+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-13",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 76 дн."
-  },
-  "archived": true
- },
  "w_36e0dfed2390": {
   "source": "web",
   "title": "Product Manager, Data Platform",
@@ -17124,5 +16501,504 @@
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-senior-at-caci-international-inc-4502511585 | CACI International Inc | Data Analyst - Senior | Удалённо · Ashburn, VA |  | posted: 2026-12-18",
   "status": "new",
   "fav": false
+ },
+ "w_7bd6f8895f79": {
+  "source": "web",
+  "title": "Junior Data Engineer",
+  "company": "VeraData",
+  "location": "Удалённо · UA",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/258643-junior-data-engineer/",
+  "date": "2026-12-20T13:26:29.638487+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/258643-junior-data-engineer/ | VeraData | Junior Data Engineer | Удалённо · UA |  | posted: 2026-12-20",
+  "status": "new",
+  "fav": false
+ },
+ "w_fdf5ffda668c": {
+  "source": "web",
+  "title": "Marketing Data Analyst (Bangkok Based, Relocation provided)",
+  "company": "Agoda (офис в Бангкоке)",
+  "location": "Bangkok",
+  "comp": "",
+  "site": "Agoda (офис в Бангкоке)",
+  "link": "https://job-boards.greenhouse.io/agoda/jobs/6219574",
+  "date": "2026-12-10T04:36:40-05:00",
+  "tags": [
+   "офис_бангкок"
+  ],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/6219574 | Agoda (офис в Бангкоке) | Marketing Data Analyst (Bangkok Based, Relocation provided) | Bangkok |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_952209703f82": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Haystack",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502970621",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502970621 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_b30b104db4fc": {
+  "source": "web",
+  "title": "Software Engineer, Data Infrastructure",
+  "company": "Genesis",
+  "location": "London",
+  "comp": "",
+  "site": "Genesis",
+  "link": "https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf",
+  "date": "2026-09-07T13:50:02.877000+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf | Genesis | Software Engineer, Data Infrastructure | London |  | posted: 2026-09-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_9e2964ac2cf1": {
+  "source": "web",
+  "title": "Senior Manager, Data Engineering",
+  "company": "Headway",
+  "location": "New York City",
+  "comp": "",
+  "site": "Headway",
+  "link": "https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671",
+  "date": "2026-06-12T17:18:34.801000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671 | Headway | Senior Manager, Data Engineering | New York City |  | posted: 2026-06-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_94a9c70a7477": {
+  "source": "web",
+  "title": "Senior Analytics Engineer",
+  "company": "Preply",
+  "location": "Barcelona",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/c0af4bdc-108c-405c-9425-2a15e9dc4c94",
+  "date": "2025-07-07T11:16:55.755000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/c0af4bdc-108c-405c-9425-2a15e9dc4c94 | Preply | Senior Analytics Engineer | Barcelona |  | posted: 2025-07-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_a8a9a93b4433": {
+  "source": "web",
+  "title": "Staff Analytics Engineer",
+  "company": "Preply",
+  "location": "Barcelona",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/8d2613dd-75de-4207-9296-af994e4f10e6",
+  "date": "2026-02-02T10:26:27.109000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/8d2613dd-75de-4207-9296-af994e4f10e6 | Preply | Staff Analytics Engineer | Barcelona |  | posted: 2026-02-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_9b20ee84c2e2": {
+  "source": "web",
+  "title": "Staff Analytics Engineer",
+  "company": "Preply",
+  "location": "Kyiv",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/a8b5d008-40d5-446e-9751-ffea8573a2ce",
+  "date": "2026-02-02T10:26:29.657000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/a8b5d008-40d5-446e-9751-ffea8573a2ce | Preply | Staff Analytics Engineer | Kyiv |  | posted: 2026-02-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_fd772ef62659": {
+  "source": "web",
+  "title": "Staff Analytics Engineer",
+  "company": "Preply",
+  "location": "London",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/0c6adbe0-6eaa-49c4-8e56-eb5135552b63",
+  "date": "2026-02-02T10:26:39.162000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/0c6adbe0-6eaa-49c4-8e56-eb5135552b63 | Preply | Staff Analytics Engineer | London |  | posted: 2026-02-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_52cc46019f36": {
+  "source": "web",
+  "title": "Senior Analytics Engineer",
+  "company": "Preply",
+  "location": "Kyiv",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/d91310bd-dd8a-4184-a9b7-0c7d3d959a90",
+  "date": "2026-04-09T11:46:18.935000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/d91310bd-dd8a-4184-a9b7-0c7d3d959a90 | Preply | Senior Analytics Engineer | Kyiv |  | posted: 2026-04-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_7d8e9ac55eb4": {
+  "source": "web",
+  "title": "Senior Engineering Manager (Data Platform)",
+  "company": "Preply",
+  "location": "Barcelona",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6",
+  "date": "2026-10-09T13:09:21.652000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6 | Preply | Senior Engineering Manager (Data Platform) | Barcelona |  | posted: 2026-10-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_dbb3f25c9824": {
+  "source": "web",
+  "title": "Senior Engineering Manager (Data Platform)",
+  "company": "Preply",
+  "location": "London",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/a3c62943-71ef-452e-9796-da02a99b21ec",
+  "date": "2026-10-09T13:11:16.656000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/a3c62943-71ef-452e-9796-da02a99b21ec | Preply | Senior Engineering Manager (Data Platform) | London |  | posted: 2026-10-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_6fe507d33e8c": {
+  "source": "web",
+  "title": "Senior Engineering Manager (Data Platform)",
+  "company": "Preply",
+  "location": "Kyiv",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/2e759dd2-b123-48ed-bf05-150af3cd16bb",
+  "date": "2026-10-09T13:15:59.455000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/2e759dd2-b123-48ed-bf05-150af3cd16bb | Preply | Senior Engineering Manager (Data Platform) | Kyiv |  | posted: 2026-10-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_4a5d71f03a2d": {
+  "source": "web",
+  "title": "Mid/Senior Marketing Data Analyst",
+  "company": "Surfshark",
+  "location": "Vilnius",
+  "comp": "",
+  "site": "Surfshark",
+  "link": "https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4",
+  "date": "2026-10-20T13:49:30.176000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4 | Surfshark | Mid/Senior Marketing Data Analyst | Vilnius |  | posted: 2026-10-20",
+  "status": "new",
+  "fav": false
+ },
+ "w_686c87ab66ba": {
+  "source": "web",
+  "title": "Mid/Senior User Data Analyst",
+  "company": "Surfshark",
+  "location": "Vilnius",
+  "comp": "",
+  "site": "Surfshark",
+  "link": "https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6",
+  "date": "2026-11-17T10:05:37.105000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6 | Surfshark | Mid/Senior User Data Analyst | Vilnius |  | posted: 2026-11-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_d8f993bb18d8": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Sigma Computing",
+  "location": "San Francisco, CA",
+  "comp": "",
+  "site": "Sigma Computing",
+  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003",
+  "date": "2026-08-12T01:02:00-04:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003 | Sigma Computing | Data Engineer | San Francisco, CA |  | posted: 2026-08-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_2b04b0ed1f0c": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Sigma Computing",
+  "location": "New York City, NY",
+  "comp": "",
+  "site": "Sigma Computing",
+  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003",
+  "date": "2026-08-12T01:02:00-04:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003 | Sigma Computing | Data Engineer | New York City, NY |  | posted: 2026-08-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_39f4f6ff8d69": {
+  "source": "web",
+  "title": "Senior Security Engineer - Data Security",
+  "company": "Sigma Computing",
+  "location": "San Francisco, CA and New York, New York",
+  "comp": "",
+  "site": "Sigma Computing",
+  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003",
+  "date": "2026-08-27T10:27:15-04:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003 | Sigma Computing | Senior Security Engineer - Data Security | San Francisco, CA and New York, New York |  | posted: 2026-08-27",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_545028": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545028,
+  "date": "2026-12-20T12:24:37+00:00",
+  "link": "https://t.me/revacancy_global/545028",
+  "text": "⬜️ Data Engineer-Data Integration\n▫️ IBM | IT Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: informatica, snowflake\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Data Integration",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-data-integration-756513",
+   "title": "Data Engineer-Data Integration",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data integration, you will design and build solutions to transfer data from operational and external environments to the business intelligence environment. you will utilize various tools to create and implement extract, transform, and load (etl) processes, ensuring the seamless flow of data throughout the business intelligence solution's lifecycle. your primary responsibilities will include: • design data integration solutions: create solutions to transfer data from operational and external environments to the business intelligence environment, utilizing tools such as informatica, ab initio software, and datastage. • implement etl processes: develop and implement extract, transform, and load (etl) processes to ensure the seamless flow of data throughout the business intelligence solution's lifecycle. • utilize data integration tools: apply knowledge of informatica, ab initio software, and datastage to design and build data integration solutions. • ensure seamless data flow: ensure the smooth flow of data throughout the business intelligence solution's lifecycle by creating and implementing efficient etl processes. • support business intelligence: support the business intelligence environment by designing and building solutions to transfer data from operational and external environments. required education bachelor's degree required technical and professional expertise • exposure to data integration tools: familiarity with tools such as informatica, ab initio software, and datastage, with the ability to apply this knowledge to design and build data integration solutions. • experience with etl processes: understanding of extract, transform, and load (etl) processes, with the ability to develop and implement these processes to ensure seamless data flow. • data solution design: exposure to designing solutions to transfer data from operational and external environments to the business intel"
+  }
+ },
+ "1002129026036_545037": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545037,
+  "date": "2026-12-20T12:25:16+00:00",
+  "link": "https://t.me/revacancy_global/545037",
+  "text": "⬜️ Data Engineer-Business Intelligence | IC\n▫️ IBM | IT Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: tableau, python, sql\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Business Intelligence IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-business-intelligence-756521",
+   "title": "Data Engineer-Business Intelligence",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer: business intelligence, you will design, build, and manage solutions using web-based bi reporting technology to provide personalized features and intuitive designs. this role involves integrating business intelligence platforms to enable seamless toggling between reporting and analysis tasks. your primary responsibilities will include: • design and build solutions: design and build web-based bi reporting solutions that offer personalized features, such as drill-down capabilities and intuitive design kits, to enhance user experience. • integrate bi platforms: integrate business intelligence platforms to enable users to easily toggle between reporting and analysis tasks, promoting efficient workflows. • develop reports: develop reports that can be distributed over the web, via email, or through portals or file servers, ensuring flexibility in report sharing and access. • implement reporting tools: implement reporting tools, such as cognos, actuate, microstrategy, and tableau, to create interactive dashboards and scorecards that support business decision-making. required education bachelor's degree required technical and professional expertise • exposure to business intelligence: familiarity with designing, building, and managing solutions using web-based bi reporting technology, including personalized features and intuitive designs. • experience with reporting tools: hands-on experience with reporting tools such as cognos, actuate, microstrategy, and tableau, including creating interactive dashboards and scorecards. • integration expertise: experience with integrating business intelligence platforms to enable seamless toggling between reporting and analysis tasks. • report development skills: ability to develop reports that can be distributed over the web, via email, or through portals or file servers. • dashboard development: experience with developing dashboards and scorecards using tools like click a"
+  }
+ },
+ "1002129026036_545038": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545038,
+  "date": "2026-12-20T12:25:23+00:00",
+  "link": "https://t.me/revacancy_global/545038",
+  "text": "⬜️ Data Engineer-Data Platforms | IC\n▫️ IBM | IT Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Data Platforms IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-data-platforms-756522",
+   "title": "Data Engineer-Data Platforms",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data platforms, you will develop applications on big data technologies, including api development. this role requires a strong foundation in traditional application development, along with knowledge of analytics libraries, open-source natural language processing, and statistical and big data computing libraries. your primary responsibilities will include: • design and develop applications: design, write, and debug complex code for applications on big data technologies, including api development. • leverage technical expertise: utilize exceptional technical abilities to understand and develop applications using analytics libraries, open-source natural language processing, and statistical and big data computing libraries. • lead code development: lead the development of complex code, ensuring high-quality and efficient solutions. • optimize application performance: optimize application performance, scalability, and reliability on big data technologies. • collaborate on solution delivery: collaborate with teams to deliver solutions that meet business requirements and stakeholder expectations. required education bachelor's degree required technical and professional expertise • big data technologies expertise: experience with developing applications on big data technologies, including api development, and a strong foundation in traditional application development. • analytics libraries knowledge: experience with analytics libraries, open-source natural language processing, and statistical and big data computing libraries, with the ability to apply this knowledge to develop complex applications. • complex code development: experience in designing, writing, and debugging complex code, with a focus on delivering high-quality and efficient solutions. • technical leadership: experience leading code development, leveraging exceptional technical abilities to guide teams and ensure high-quality sol"
+  }
+ },
+ "1002129026036_545040": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545040,
+  "date": "2026-12-20T12:25:23+00:00",
+  "link": "https://t.me/revacancy_global/545040",
+  "text": "⬜️ Data Engineer-Data Platforms-Azure | IC\n▫️ IBM | IT Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, airflow, dbt\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Data Platforms-Azure IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-data-platforms-azure-756525",
+   "title": "Data Engineer-Data Platforms-Azure",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data platforms on azure, you will advise on, develop, and maintain data engineering solutions on the azure cloud ecosystem. you will design, build, and operate batch and real-time data pipelines using various azure services. your primary responsibilities will include: • design and build data pipelines: design, build, and operate batch and real-time data pipelines using azure services such as azure synapse analytics, azure data factory, azure databricks, and event hub. • develop data layer: design, build, and operate the data layer on azure synapse analytics, sql dw, and cosmos db. • implement azure data platform: implement and maintain azure data platform components, including adls2, blob storage, sqldw, synapse analytics with spark and sql, azure functions with python, azure purview, and cosmos db. • utilize open source technologies: apply proficiency in open source technologies like apache airflow and dbt, spark / python, or spark / scala to support data engineering solutions. • ensure seamless operations: operate and maintain data engineering solutions to ensure seamless batch and real-time data processing. required education bachelor's degree required technical and professional expertise • exposure to azure toolset: proficiency in azure services such as azure synapse analytics, azure data factory, azure databricks, and event hub to design, build, and operate batch and real-time data pipelines. • data engineering on azure: experience working with azure data platform components, including adls2, blob storage, sqldw, synapse analytics with spark and sql, azure functions with python, azure purview, and cosmos db. • open source technologies: exposure to open source technologies like apache airflow and dbt, spark / python, or spark / scala to support data engineering solutions. • data pipeline development: experience developing and maintaining data engineering solutions on the azure clou"
+  }
+ },
+ "1002129026036_545051": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545051,
+  "date": "2026-12-20T12:26:00+00:00",
+  "link": "https://t.me/revacancy_global/545051",
+  "text": "⬜️ Data Engineer-Data Integration | IC\n▫️ IBM | IT services and consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: informatica\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Data Integration IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-data-integration-756536",
+   "title": "Data Engineer-Data Integration",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data integration, you will design and build solutions to transfer data from operational and external environments to the business intelligence environment. you will utilize various tools to create and implement extract, transform, and load (etl) processes, ensuring the seamless flow of data throughout the business intelligence solution's lifecycle. your primary responsibilities will include: • design data integration solutions: create solutions to transfer data from operational and external environments to the business intelligence environment, utilizing tools such as informatica, ab initio software, and datastage. • implement etl processes: develop and implement extract, transform, and load (etl) processes to ensure the seamless flow of data throughout the business intelligence solution's lifecycle. • utilize data integration tools: apply knowledge of informatica, ab initio software, and datastage to design and build data integration solutions. • ensure seamless data flow: ensure the smooth flow of data throughout the business intelligence solution's lifecycle by creating and implementing efficient etl processes. • support business intelligence: support the business intelligence environment by designing and building solutions to transfer data from operational and external environments. required education bachelor's degree required technical and professional expertise • exposure to data integration tools: familiarity with tools such as informatica, ab initio software, and datastage, with the ability to apply this knowledge to design and build data integration solutions. • experience with etl processes: understanding of extract, transform, and load (etl) processes, with the ability to develop and implement these processes to ensure seamless data flow. • data solution design: exposure to designing solutions to transfer data from operational and external environments to the business intel"
+  }
+ },
+ "1002129026036_545060": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545060,
+  "date": "2026-12-20T12:26:39+00:00",
+  "link": "https://t.me/revacancy_global/545060",
+  "text": "⬜️ Data Engineer-Business Intelligence | IC\n▫️ IBM | Information Technology and Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: tableau\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Business Intelligence IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-business-intelligence-756551",
+   "title": "Data Engineer-Business Intelligence",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer: business intelligence, you will design, build, and manage solutions using web-based bi reporting technology to provide personalized features and intuitive designs. this role involves integrating business intelligence platforms to enable seamless toggling between reporting and analysis tasks. your primary responsibilities will include: • design and build solutions: design and build web-based bi reporting solutions that offer personalized features, such as drill-down capabilities and intuitive design kits, to enhance user experience. • integrate bi platforms: integrate business intelligence platforms to enable users to easily toggle between reporting and analysis tasks, promoting efficient workflows. • develop reports: develop reports that can be distributed over the web, via email, or through portals or file servers, ensuring flexibility in report sharing and access. • implement reporting tools: implement reporting tools, such as cognos, actuate, microstrategy, and tableau, to create interactive dashboards and scorecards that support business decision-making. required education bachelor's degree required technical and professional expertise • exposure to business intelligence: familiarity with designing, building, and managing solutions using web-based bi reporting technology, including personalized features and intuitive designs. • experience with reporting tools: hands-on experience with reporting tools such as cognos, actuate, microstrategy, and tableau, including creating interactive dashboards and scorecards. • integration expertise: experience with integrating business intelligence platforms to enable seamless toggling between reporting and analysis tasks. • report development skills: ability to develop reports that can be distributed over the web, via email, or through portals or file servers. • dashboard development: experience with developing dashboards and scorecards using tools like click a"
+  }
+ },
+ "1002129026036_545063": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545063,
+  "date": "2026-12-20T12:27:09+00:00",
+  "link": "https://t.me/revacancy_global/545063",
+  "text": "⬜️ Data Engineer-Data Integration | IC\n▫️ IBM | Information technology and consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: informatica\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Data Integration IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-data-integration-756560",
+   "title": "Data Engineer-Data Integration",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data integration, you will design and build solutions to transfer data from operational and external environments to the business intelligence environment. you will utilize various tools to create and implement extract, transform, and load (etl) processes, ensuring the seamless flow of data throughout the business intelligence solution's lifecycle. your primary responsibilities will include: • design data integration solutions: create solutions to transfer data from operational and external environments to the business intelligence environment, utilizing tools such as informatica, ab initio software, and datastage. • implement etl processes: develop and implement extract, transform, and load (etl) processes to ensure the seamless flow of data throughout the business intelligence solution's lifecycle. • utilize data integration tools: apply knowledge of informatica, ab initio software, and datastage to design and build data integration solutions. • ensure seamless data flow: ensure the smooth flow of data throughout the business intelligence solution's lifecycle by creating and implementing efficient etl processes. • support business intelligence: support the business intelligence environment by designing and building solutions to transfer data from operational and external environments. required education bachelor's degree required technical and professional expertise • exposure to data integration tools: familiarity with tools such as informatica, ab initio software, and datastage, with the ability to apply this knowledge to design and build data integration solutions. • experience with etl processes: understanding of extract, transform, and load (etl) processes, with the ability to develop and implement these processes to ensure seamless data flow. • data solution design: exposure to designing solutions to transfer data from operational and external environments to the business intel"
+  }
+ },
+ "1002129026036_545093": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545093,
+  "date": "2026-12-20T12:29:04+00:00",
+  "link": "https://t.me/revacancy_global/545093",
+  "text": "⬜️ Quality Engineer-Data\n▫️ IBM | IT services and consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #qa_general\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Quality Engineer-Data",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ibm-quality-engineer-data-756586",
+   "title": "Quality Engineer-Data",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a quality engineer: data, you will design and execute comprehensive data quality testing strategies for various data-intensive applications. you will develop a deep understanding of business requirements and design optimized test scenarios to ensure data quality and integrity. your primary responsibilities will include: • design testing strategies: design and execute comprehensive data quality testing strategies for etl, big data, and data-intensive applications, including bao, mdm, and data migrations. • plan testing activities: plan and execute testing activities, estimate work efforts, create test cases, and identify test environment and test data requirements. • execute test cases: utilize manual and automation solutions to execute test cases, report test status, and perform defect creation, triage, and resolution. • analyze test outcomes: analyze test outcomes for continuous improvements using analytical and cognitive techniques and tools. • optimize test scenarios: develop a deep understanding of business requirements and design optimized test scenarios to ensure data quality and integrity. required education bachelor's degree required technical and professional expertise • data quality testing exposure: exposure to designing and executing comprehensive data quality testing strategies for etl, big data, and data-intensive applications, including bao, mdm, and data migrations. • test planning and execution experience: experience working with planning and executing testing activities, estimating work efforts, creating test cases, and identifying test environment and test data requirements. • manual and automation testing: exposure to utilizing manual and automation solutions to execute test cases, report test status, and perform defect creation, triage, and resolution. • analytical techniques application: experience applying analytical and cognitive techniques and tools to analyze test outcomes for continuous imp"
+  }
+ },
+ "1002129026036_545101": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545101,
+  "date": "2026-12-20T12:29:10+00:00",
+  "link": "https://t.me/revacancy_global/545101",
+  "text": "⬜️ Data Engineer-Data Integration | IC\n▫️ IBM | IT Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: informatica, python, langgraph, snowflake, azure, aws\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Data Integration IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-data-integration-756584",
+   "title": "Data Engineer-Data Integration",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data integration, you will design and build solutions to transfer data from operational and external environments to the business intelligence environment. you will utilize various tools to create and implement extract, transform, and load (etl) processes, ensuring the seamless flow of data throughout the business intelligence solution's lifecycle. your primary responsibilities will include: • design data integration solutions: create solutions to transfer data from operational and external environments to the business intelligence environment, utilizing tools such as informatica, ab initio software, and datastage. • implement etl processes: develop and implement extract, transform, and load (etl) processes to ensure the seamless flow of data throughout the business intelligence solution's lifecycle. • utilize data integration tools: apply knowledge of informatica, ab initio software, and datastage to design and build data integration solutions. • ensure seamless data flow: ensure the smooth flow of data throughout the business intelligence solution's lifecycle by creating and implementing efficient etl processes. • support business intelligence: support the business intelligence environment by designing and building solutions to transfer data from operational and external environments. required education bachelor's degree required technical and professional expertise • exposure to data integration tools: familiarity with tools such as informatica, ab initio software, and datastage, with the ability to apply this knowledge to design and build data integration solutions. • experience with etl processes: understanding of extract, transform, and load (etl) processes, with the ability to develop and implement these processes to ensure seamless data flow. • data solution design: exposure to designing solutions to transfer data from operational and external environments to the business intel"
+  }
+ },
+ "1002129026036_545128": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545128,
+  "date": "2026-12-20T12:31:00+00:00",
+  "link": "https://t.me/revacancy_global/545128",
+  "text": "⬜️ Data Engineer | IC\n▫️ IBM | IT Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: informatica, snowflake\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-756611",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data integration, you will design and build solutions to transfer data from operational and external environments to the business intelligence environment. you will utilize various tools to create and implement extract, transform, and load (etl) processes, ensuring the seamless flow of data throughout the business intelligence solution's lifecycle. your primary responsibilities will include: • design data integration solutions: create solutions to transfer data from operational and external environments to the business intelligence environment, utilizing tools such as informatica, ab initio software, and datastage. • implement etl processes: develop and implement extract, transform, and load (etl) processes to ensure the seamless flow of data throughout the business intelligence solution's lifecycle. • utilize data integration tools: apply knowledge of informatica, ab initio software, and datastage to design and build data integration solutions. • ensure seamless data flow: ensure the smooth flow of data throughout the business intelligence solution's lifecycle by creating and implementing efficient etl processes. • support business intelligence: support the business intelligence environment by designing and building solutions to transfer data from operational and external environments. required education bachelor's degree required technical and professional expertise • exposure to data integration tools: familiarity with tools such as informatica, ab initio software, and datastage, with the ability to apply this knowledge to design and build data integration solutions. • experience with etl processes: understanding of extract, transform, and load (etl) processes, with the ability to develop and implement these processes to ensure seamless data flow. • data solution design: exposure to designing solutions to transfer data from operational and external environments to the business intel"
+  }
+ },
+ "1001454051708_1035": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1035,
+  "date": "2026-12-20T12:43:10+00:00",
+  "link": "https://t.me/dataeng_jobs/1035",
+  "text": "Spatial Data Engineer I\nEsri\n📍 Redlands, CA, USA\n💰 US$70.3k–109.2k / year\nEsri is hiring a Spatial Data Engineer I on the ArcGIS World Geocoding team in Redlands, California. The role involves preparing, transforming, and loading large spatial datasets into normalized databases using Python and SQL ETL processes. It also includes evaluating data sources, reviewing specifications, and supporting continuous data quality improvements.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Spatial Data Engineer I"
  }
 }
