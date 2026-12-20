@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 108 дн."
+   "why": "висит 109 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "1002129026036_467875": {
@@ -16530,7 +16530,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/6219574 | Agoda (офис в Бангкоке) | Marketing Data Analyst (Bangkok Based, Relocation provided) | Bangkok |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 76 дн."
+  },
+  "archived": true
  },
  "w_952209703f82": {
   "source": "web",
@@ -16544,7 +16549,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4502970621 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 53 дн."
+  },
+  "archived": true
  },
  "w_b30b104db4fc": {
   "source": "web",
@@ -16560,91 +16570,12 @@
   ],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf | Genesis | Software Engineer, Data Infrastructure | London |  | posted: 2026-09-07",
   "status": "new",
-  "fav": false
- },
- "w_9e2964ac2cf1": {
-  "source": "web",
-  "title": "Senior Manager, Data Engineering",
-  "company": "Headway",
-  "location": "New York City",
-  "comp": "",
-  "site": "Headway",
-  "link": "https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671",
-  "date": "2026-06-12T17:18:34.801000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671 | Headway | Senior Manager, Data Engineering | New York City |  | posted: 2026-06-12",
-  "status": "new",
-  "fav": false
- },
- "w_94a9c70a7477": {
-  "source": "web",
-  "title": "Senior Analytics Engineer",
-  "company": "Preply",
-  "location": "Barcelona",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/c0af4bdc-108c-405c-9425-2a15e9dc4c94",
-  "date": "2025-07-07T11:16:55.755000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/c0af4bdc-108c-405c-9425-2a15e9dc4c94 | Preply | Senior Analytics Engineer | Barcelona |  | posted: 2025-07-07",
-  "status": "new",
-  "fav": false
- },
- "w_a8a9a93b4433": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "Preply",
-  "location": "Barcelona",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/8d2613dd-75de-4207-9296-af994e4f10e6",
-  "date": "2026-02-02T10:26:27.109000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/8d2613dd-75de-4207-9296-af994e4f10e6 | Preply | Staff Analytics Engineer | Barcelona |  | posted: 2026-02-02",
-  "status": "new",
-  "fav": false
- },
- "w_9b20ee84c2e2": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "Preply",
-  "location": "Kyiv",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/a8b5d008-40d5-446e-9751-ffea8573a2ce",
-  "date": "2026-02-02T10:26:29.657000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/a8b5d008-40d5-446e-9751-ffea8573a2ce | Preply | Staff Analytics Engineer | Kyiv |  | posted: 2026-02-02",
-  "status": "new",
-  "fav": false
- },
- "w_fd772ef62659": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "Preply",
-  "location": "London",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/0c6adbe0-6eaa-49c4-8e56-eb5135552b63",
-  "date": "2026-02-02T10:26:39.162000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/0c6adbe0-6eaa-49c4-8e56-eb5135552b63 | Preply | Staff Analytics Engineer | London |  | posted: 2026-02-02",
-  "status": "new",
-  "fav": false
- },
- "w_52cc46019f36": {
-  "source": "web",
-  "title": "Senior Analytics Engineer",
-  "company": "Preply",
-  "location": "Kyiv",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/d91310bd-dd8a-4184-a9b7-0c7d3d959a90",
-  "date": "2026-04-09T11:46:18.935000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/d91310bd-dd8a-4184-a9b7-0c7d3d959a90 | Preply | Senior Analytics Engineer | Kyiv |  | posted: 2026-04-09",
-  "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "evergreen",
+   "why": "висит 103 дн., 12 копий сразу"
+  },
+  "archived": true
  },
  "w_7d8e9ac55eb4": {
   "source": "web",
@@ -16658,7 +16589,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6 | Preply | Senior Engineering Manager (Data Platform) | Barcelona |  | posted: 2026-10-09",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_dbb3f25c9824": {
   "source": "web",
@@ -16672,7 +16608,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/a3c62943-71ef-452e-9796-da02a99b21ec | Preply | Senior Engineering Manager (Data Platform) | London |  | posted: 2026-10-09",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_6fe507d33e8c": {
   "source": "web",
@@ -16686,7 +16627,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/2e759dd2-b123-48ed-bf05-150af3cd16bb | Preply | Senior Engineering Manager (Data Platform) | Kyiv |  | posted: 2026-10-09",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_4a5d71f03a2d": {
   "source": "web",
@@ -16700,7 +16646,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4 | Surfshark | Mid/Senior Marketing Data Analyst | Vilnius |  | posted: 2026-10-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 60 дн."
+  },
+  "archived": true
  },
  "w_686c87ab66ba": {
   "source": "web",
@@ -16714,49 +16665,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6 | Surfshark | Mid/Senior User Data Analyst | Vilnius |  | posted: 2026-11-17",
   "status": "new",
-  "fav": false
- },
- "w_d8f993bb18d8": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Sigma Computing",
-  "location": "San Francisco, CA",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003",
-  "date": "2026-08-12T01:02:00-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003 | Sigma Computing | Data Engineer | San Francisco, CA |  | posted: 2026-08-12",
-  "status": "new",
-  "fav": false
- },
- "w_2b04b0ed1f0c": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Sigma Computing",
-  "location": "New York City, NY",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003",
-  "date": "2026-08-12T01:02:00-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003 | Sigma Computing | Data Engineer | New York City, NY |  | posted: 2026-08-12",
-  "status": "new",
-  "fav": false
- },
- "w_39f4f6ff8d69": {
-  "source": "web",
-  "title": "Senior Security Engineer - Data Security",
-  "company": "Sigma Computing",
-  "location": "San Francisco, CA and New York, New York",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003",
-  "date": "2026-08-27T10:27:15-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003 | Sigma Computing | Senior Security Engineer - Data Security | San Francisco, CA and New York, New York |  | posted: 2026-08-27",
-  "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 33 дн."
+  },
+  "archived": true
  },
  "1002129026036_545028": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17000,5 +16914,161 @@
   "fav": false,
   "source": "tg",
   "title": "Spatial Data Engineer I"
+ },
+ "w_d228e0298dab": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "inDrive",
+  "location": "Cairo, Egypt · Hybrid",
+  "comp": "",
+  "site": "inDrive",
+  "link": "https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110",
+  "date": "2026-12-20T13:29:59.862693+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110 | inDrive | Senior Data Engineer | Cairo, Egypt · Hybrid |  | posted: 2026-12-20",
+  "status": "new",
+  "fav": false
+ },
+ "w_55a30f8a28ff": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
+  "date": "2026-12-20T13:29:59.870604+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-20",
+  "status": "new",
+  "fav": false
+ },
+ "w_a18d0b56bb98": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Top Selection",
+  "location": "Удалённо · от 265 000 до 280 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000170238",
+  "date": "2026-12-17T14:27:06+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170238 | Top Selection | Data Analyst | Удалённо · от 265 000 до 280 000 ₽ |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_ae054ed781e4": {
+  "source": "web",
+  "title": "Аналитик данных (группа возвратного потока)",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/140616544",
+  "date": "2026-12-20T13:29:59.884083+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/140616544 | Ozon | Аналитик данных (группа возвратного потока) | Москва |  | posted: 2026-12-20",
+  "status": "new",
+  "fav": false
+ },
+ "w_cbb9f835110b": {
+  "source": "web",
+  "title": "BI-аналитик",
+  "company": "Иви",
+  "location": "Москва (Дмитровская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37221-bi-analitik",
+  "date": "2026-12-10T09:10:18.748385+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37221-bi-analitik | Иви | BI-аналитик | Москва (Дмитровская) |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_55d5352c14e6": {
+  "source": "web",
+  "title": "⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117795651736019559",
+  "date": "2026-12-16T11:03:22+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117795651736019559 | @Remotely@mastodon.social | ⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines… | mastodon.world |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_6ca5df5d9e0c": {
+  "source": "web",
+  "title": "⚡ Remote Senior Analytics Engineer (Data Modeling & BI) at Fever. ✅ Apply here: https:// jobicy.com/jobs/161738-senior-…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117783311255468468",
+  "date": "2026-12-14T06:45:01+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117783311255468468 | @Remotely@mastodon.social | ⚡ Remote Senior Analytics Engineer (Data Modeling & BI) at Fever. ✅ Apply here: https:// jobicy.com/jobs/161738-senior-… | mastodon.world |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_c51943b5b1f1": {
+  "source": "web",
+  "title": "BI-аналитик",
+  "company": "Монетка",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1467562/bi-analitik",
+  "date": "2026-12-20T13:29:59.926677+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1467562/bi-analitik | Монетка | BI-аналитик | Удалённо |  | posted: 2026-12-20",
+  "status": "new",
+  "fav": false
+ },
+ "1001913125963_5201": {
+  "chat": "Data Analyst Jobs",
+  "chat_id": -1001913125963,
+  "msg_id": 5201,
+  "date": "2026-12-20T13:29:06+00:00",
+  "link": "https://t.me/jobs_sql/5201",
+  "text": "Philips!\nPosition: Design Quality Engineer/ Data Analytics\nQualifications: Bachelor’s Degree\nExperience: Freshers\nLocation: Bangalore, India\n\n📌Apply Now: https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Design-Quality-Engineer---Data-Analytics_593207\n\nLike for more job opportunities ❤️",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Philips",
+  "orig": {
+   "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Design-Quality-Engineer---Data-Analytics_593207",
+   "title": "Design Quality Engineer - Data Analytics",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job title design quality engineer - data analytics job description job title : design quality engineer - data analytics role summary responsible for analyzing post-market complaint and product performance data to identify emerging quality, safety, and reliability signals. this role supports ongoing product safety surveillance through complaint trending, statistical analysis, periodic safety update report (psur) preparation and maintenance, and periodic risk management file reviews to determine whether field experience warrants updates to existing product risk assessments. key responsibilities complaint data analytics and signal detection: analyze field complaint data using statistical methods, trending techniques, and data visualization tools to identify emerging product quality and safety signals, adverse trends, and potential changes in product risk profiles. post-market surveillance and reporting: prepare, maintain, and update periodic safety update reports (psurs), integrating complaint trends, field performance data, and relevant post-market surveillance information to support ongoing product safety evaluations. risk management file review: conduct periodic and signal-driven reviews of post-market data against existing product risk management files to identify potential new hazards, changes in the frequency or severity of known hazardous situations, and opportunities to update risk assessments or risk controls. quality data reporting: develop and maintain dashboards, trending reports, and analytical summaries that provide visibility into product quality performance, emerging safety concerns, and potential risk management implications. signal evaluation and escalation: evaluate identified quality and safety signals, document analytical findings, and coordinate with risk management, complaint handling, product investigation, and other relevant functions to determine appropriate follow-up and escalation. continuous improvement: improve the efficiency, consistency, and effectiveness of post-market surveillance activities through enhanced data analytics, automated reporting, and standardized signal detection methodologies. minimum required education: bachelor's degree in mechanical engineering, electronics engineering minimum required experience: bachelor's degree with minimum 5-7 years of experience in quality engineering, safety engineering, r&d engineering preferred certification: six sigma green belt preferred skills: • design quality management • data analysis & interpretation - mandatory • design for quality (dfq) • root cause analysis (rca) • capa methodologies • regulatory requirements • privacy, safety and security risk assessment • technical documentation • continuous improvement • product quality and reliability • defect management • design verification planning • design validation planning • product test design how we work together we believe that we are better together than apart. for our office-based teams, this means working in-per"
+  }
  }
 }
