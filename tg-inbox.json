@@ -16999,5 +16999,19 @@
    "countries": [],
    "text": "the people here at apple don't just create products; they create the kind of wonder that's revolutionized entire industries. it's the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. join apple and help us leave the world better than we found it. the video engineering group is looking for a data engineering lead to guide a team that builds and runs the data collection software, firmware, and hardware test environments powering next-generation apple products. working at the intersection of engineering, operations, and vendor management, you'll set the technical direction for our test infrastructure and data pipelines, drive cross-functional execution, and help the team deliver high-quality data at scale. our team bridges engineering, test operations, and external partners to keep our data collection systems and test environments running smoothly and scaling with the needs of the business. as the data engineering lead on this team, you will keep our test stations and data pipelines healthy day to day, plan capacity, unblock and coordinate a team of engineers and technical staff, and work with vendors and suppliers to source, onboard, and maintain the equipment and services our team relies on. you'll work closely with engineering, safety/compliance, and business partners to plan and execute projects, review technical plans, and ensure our team has what it needs to deliver high-quality test data and results that support ml model and algorithm testing and validation. this role requires a minimum of 5 days per week working on-site in the office. bs and a minimum of 10 years relevant industry experience. 5+ years in an engineering/technical role and 5+ years in a technical lead or team lead capacity. experience with internal data collection software, firmware, and hardware test environments, including working knowledge of test methodologies, automation, and hardware bring-up workflows sufficient to understand test setups, review technical plans, and ask informed questions. understanding of ml model/algorithm testing and validation, including how test data quality and collection methodology impact model evaluation, along with experience in data acquisition pipelines (sensor/instrumentation data collection, data quality/validation, and storage/pipeline infrastructure) and data management practices. ability to interpret and communicate data-driven insights to guide operational decisions and report to engineering and business stakeholders, and to translate technical requirements into plans, timelines, and deliverables for technical and non-technical audiences. proven hands-on use of ai-assisted development for debugging, automation, analysis and architectural trade-offs, and experience leading a team’s adoption of agentic workflows. experience directing engineering or technical teams within a hardware development, test/validation, or "
   }
+ },
+ "w_8e3488ff922d": {
+  "source": "web",
+  "title": "Data Platform Engineer",
+  "company": "orcristtechnologies",
+  "location": "",
+  "comp": "",
+  "site": "Arbeitnow",
+  "link": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-platform-engineer-210583",
+  "date": "2026-12-20T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-platform-engineer-210583 | orcristtechnologies | Data Platform Engineer | posted: 2026-12-20",
+  "tags": [],
+  "status": "new",
+  "fav": false
  }
 }
