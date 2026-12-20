@@ -16494,109 +16494,6 @@
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
  },
- "1002129026036_544455": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544455,
-  "date": "2026-12-19T14:48:33+00:00",
-  "link": "https://t.me/revacancy_global/544455",
-  "text": "🟨 The Core Engineering, Shared Services, Data Engineering, Associate, Dallas: | 3 year(s) | Middle | IC\n▫️ HDPC | Financial services\n▫️ United States of America | Dallas\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, java, c++, sql\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "The Core Engineering, Shared Services, Data Engineering, Associate, Dallas: 3 year(s) Midd",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/hdpc-the-core-engineering-shared-services-data-engineering-associate-dallas-755847",
-   "title": "The Core Engineering, Shared Services, Data Engineering, Associate, Dallas:",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "the core engineering the core engineering builds and operates the platforms, applications, data solutions, models, and analytics that power critical processes for the core divisions of the firm (e.g., risk, responsible for the risk profile of firm activities; controllers, responsible for the financial control and reporting obligations; compliance, responsible for the firm’s compliance, regulatory, and reputational risks; corporate treasury, responsible for the firm’s liquidity, funding, balance sheet, etc.; and human capital management, responsible for attracting, developing, and managing a global workforce). a centralized engineering structure in support of the core enables a common platform model and operating framework that promotes consistent governance and scalable solutions, leveraging cloud, ai, and machine learning for innovation and efficiency. the core engineering’s 2,000+ engineers and strats deliver engineering, data, analytics, and quantitative capabilities within six business units: metrics & analytics platforms: responsible for the measurement and management of the firm’s risk, capital, and liquidity for the core functions the core strats: responsible for the development and implementation of models and other quantitative methodologies, including the accuracy and attribution of modeled metrics financials & reporting: responsible for facilitating the production of the firm’s financials and a wide range of reporting functions non-financial risk & controls: responsible for non-financial risk and control processes enterprise platforms: responsible for platforms and applications that support critical operational processes across the core such as payments, people processes, and procurement shared services: responsible for driving the adoption of consistent engineering strategy, including data platforms, cloud, and ai enablement, as well as the management of technology risk who we look for: this vice president software engineer role is for a professional who is passionate about bringing business impact through digital transformation and deployment of scalable and reliable software solutions. the core divisions have a large footprint of software applications to ensure the firm complies with the controls set forth in its policies and risk appetite, meet its regulatory obligations, and to protect the firm’s reputation. to meet the demand of the business, driven by the size and complexity of the entire firm, the candidate will have the mandate to continuously increase the level of automation and to modernize and consolidate our software stacks. in addition, data is at the center of what we do. the successful candidate will have demonstrated experiences in and a passion for solving critical problems related to data modelling and data curation including data quality, warehousing, and analytics. how you will fulfill your potential: work in a dynamic, fast-paced environment that provides exposure to all areas of finance build strong relationships"
-  }
- },
- "w_973f8fc86c31": {
-  "source": "web",
-  "title": "Старший дата-инженер / DWH-инженер",
-  "company": "VK · VK Музыка",
-  "location": "Удалённо · Санкт-Петербург",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/52801/",
-  "date": "2026-12-19T15:17:24.374714+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/52801/ | VK · VK Музыка | Старший дата-инженер / DWH-инженер | Удалённо · Санкт-Петербург |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 76 дн."
-  },
-  "archived": true
- },
- "w_1e403c0c21cf": {
-  "source": "web",
-  "title": "Старший инженер доступности баз данных",
-  "company": "VK · Дата-сервисы VK Tech",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/55034/",
-  "date": "2026-12-19T15:17:24.375044+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 61 дн."
-  },
-  "archived": true
- },
- "w_9efa9030a215": {
-  "source": "web",
-  "title": "Data Quality Engineer в платформу данных",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx",
-  "date": "2026-12-19T15:17:24.375966+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 64 дн."
-  },
-  "archived": true
- },
- "w_03b91f84857e": {
-  "source": "web",
-  "title": "ML Engineer / Data Scientist (Data Quality)",
-  "company": "USETECH",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality",
-  "date": "2026-12-19T15:17:24.376218+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality | USETECH | ML Engineer / Data Scientist (Data Quality) | Удалённо |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 44 дн."
-  },
-  "archived": true
- },
  "1002129026036_544561": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17013,5 +16910,97 @@
   "tags": [],
   "status": "new",
   "fav": false
+ },
+ "w_9890ee7dcdef": {
+  "source": "web",
+  "title": "Software Engineer, Data Infrastructure",
+  "company": "Genesis",
+  "location": "San Carlos, CA",
+  "comp": "",
+  "site": "Genesis",
+  "link": "https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c",
+  "date": "2026-04-30T18:37:18.519000+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c | Genesis | Software Engineer, Data Infrastructure | San Carlos, CA |  | posted: 2026-04-30",
+  "status": "new",
+  "fav": false
+ },
+ "w_f3cc8ebfb0da": {
+  "source": "web",
+  "title": "Software Engineer, Data Infrastructure",
+  "company": "Genesis",
+  "location": "Paris",
+  "comp": "",
+  "site": "Genesis",
+  "link": "https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553",
+  "date": "2026-04-30T18:37:05.871000+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553 | Genesis | Software Engineer, Data Infrastructure | Paris |  | posted: 2026-04-30",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_544855": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544855,
+  "date": "2026-12-20T03:34:47+00:00",
+  "link": "https://t.me/revacancy_global/544855",
+  "text": "🟨 Data Quality Analyst, Measurement Operations | 2 year(s) | Middle | IC\n▫️ Testlio | Software testing\n▫️ North America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: charles, postman\nTags: #yellow #operations #remote #qa_general\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Quality Analyst, Measurement Operations 2 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/testlio-data-quality-analyst-measurement-operations-756285",
+   "title": "Data Quality Analyst, Measurement Operations",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Canada",
+    "United States of America"
+   ],
+   "countries": [
+    "Canada",
+    "United States of America"
+   ],
+   "text": "title: data quality analyst, measurement operations location: remote in amer location: this is a 100% remote, full-time contract role through december 31, 2027, with possible extension. it's open to candidates based in the us, canada, or latin america who can work us business hours (any us time zone). about the job testlio helps companies ship better software, faster. our fully managed crowdsourced testing platform, powered by our proprietary intelligence technology, leoai enginetm, brings expert, on-demand testers into our clients’ release processes, with global coverage across 600,000+ devices, 800+ payment methods, 150+ countries, and 100+ languages. to learn more, visit testlio.com . we are hiring a data quality analyst to join the measurement operations team of a major media and entertainment client whose streaming and digital products reach audiences worldwide. you'll make sure the analytics and measurement data behind the client's key business decisions is accurate, complete, and trustworthy, catching issues before they reach a report. this is a future opportunity: we're building a pool of candidates for upcoming openings on this team, and we'll reach out as roles open. what would your day look like? validate analytics and measurement implementations across web, mobile, and connected tv, so every event the client relies on is captured correctly inspect network traffic and api calls with charles proxy, postman, and browser dev tools to confirm events, parameters, and payloads fire as specified analyze logs and session-level data to find gaps, duplicates, and anomalies, and trace each one to its root cause document defects with reproducible steps, evidence, and expected vs. actual behavior, then work with engineering, product, and analytics teams to retest each fix through release build and improve test plans, validation checklists, and data quality reporting, using automation and ai tools to make validation faster what do you need to succeed? technical skills you have 2+ years of experience in qa, data validation, or analytics operations, working with qa, product, and engineering teams you've done hands-on api testing with charles proxy, postman, or similar tools, and you're comfortable analyzing network traffic and call-response data you've analyzed raw logs or session-level data to find and explain data discrepancies you've used ai tools to speed up your testing or analysis work you have your own 2023 or newer macbook, plus a test device for your project, such as a chromecast, iphone, or android phone (ideally an iphone 15 or newer, or a 2023 or newer android) human skills you write bug reports that an engineer can reproduce without follow-up questions you explain technical data issues clearly in written and spoken english to qa, product, and engineering stakeholders you keep digging into a discrepancy until you find the root cause, not just the symptom you manage your own priorities on a remote team and flag blockers as soon as you see t"
+  },
+  "archived": true
+ },
+ "1002129026036_544865": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544865,
+  "date": "2026-12-20T03:50:49+00:00",
+  "link": "https://t.me/revacancy_global/544865",
+  "text": "🟥 Data Engineer | IC\n▫️ Think of Us | Social services (child welfare nonprofit)\n▫️ 80k - 100k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, pyspark, databricks, dbt, azure, git, ci/cd\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/think-of-us-data-engineer-756293",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: data engineer location: remote data engineer about think of us think of us is a systems change organization helping accelerate the transformation of the child welfare system into a child and family well-being system — one that helps youth and families heal, develop, and thrive. we focus on driving structural change and cultural transformation across the ecosystem — shifting how government systems operate, make decisions, and define success. this work builds on a series of national and state laws, regulations, and policy directions that have created the opportunity for child welfare systems to operate in drastically different, more family-centered ways. our work spans innovation, collaboration, and implementation to strengthen reform efforts that help children, youth, and families build stability, connection, and well-being. we partner with government, philanthropy, and communities nationwide to accelerate reform — grounding every effort in lived experience, guided by data, and strengthened by technology. we translate lived experience into actionable insights, embed those with firsthand experience in the work of change, and co-design strategies that bridge practice and policy. when gaps appear in the ecosystem, we develop — or help others develop — proof points that show how the system can work differently. and when we learn what works (or what doesn’t), we bring those lessons to policymakers and leaders to shape new laws, regulations, and practices that make lasting change possible. we tackle the most challenging problems and innovation risks that others can’t - working to make child and family well-being the organizing goal of the nation’s child welfare system. here’s what this looks like: built the lived experience engine into the largest dataset of its kind (51,000+ voices), powering ai tools and shaping reforms helped secure passage of the stop institutional child abuse act and the protecting america’s children act, landmark federal reforms partnered with california to launch the kinship accelerator in 8 counties, backed by $150m and a budget increase from $317m → $896m partner to drive a national kin-first shift: 39 states (plus 5 tribes) adopting kinship standards, unlocking $3b for families operate direct resource networks, connecting 1,827 families to $28m+ in support our team members share a commitment to driving systems change through creative problem-solving, obsessive curiosity, and a love of quickly driving innovative, measurable, and impactful results. position overview department : technology & innovation reports to : data architect direct reports : none location : remote category : full-time, exempt data is one of think of us’ most powerful strategic assets. the lived experience engine holds the perspectives of more than 51,000 people impacted by the child welfare system. connectme generates product and service data every day. program, operational, and finance systems carry the record of what the organization does, and fede"
+  },
+  "archived": true
  }
 }
