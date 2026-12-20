@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_21438d9126b0": {
@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 92 дн."
+   "why": "висит 93 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 74 дн."
+   "why": "висит 75 дн."
   }
  },
  "w_076b08a90289": {
@@ -5369,7 +5369,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139686803 | X5 Tech | Data Engineer (разработчик DWH) | Москва |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_e59a556983a1": {
   "source": "web",
@@ -5402,7 +5407,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139688241 | Альфа-Банк. ИТ-специалисты | Дата-аналитик | Москва |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_0db1b06418a8": {
   "source": "web",
@@ -17113,5 +17123,20 @@
    "countries": [],
    "text": "title: sports science data analyst location: eugene, or the sports science data analyst plays a key role in supporting research, quality improvement, and operational initiatives across oregon athletics by turning complex data into meaningful insights. working with a high degree of independence, this position designs and manages data solutions, conducts statistical analyses, develops reports and visualizations, and helps stakeholders use data to make informed decisions. the role partners closely with faculty, staff, students, and collaborators across the bowerman sports science center, knight campus, and oregon athletics to support interdisciplinary work focused on athlete health, performance, recovery, and injury mitigation. success in this position requires initiative, strong analytical skills, and the ability to clearly communicate findings to both technical and non-technical audiences."
   }
+ },
+ "1001011903786_76598": {
+  "chat": "Хабр Карьера",
+  "chat_id": -1001011903786,
+  "msg_id": 76598,
+  "date": "2026-12-20T09:10:25+00:00",
+  "link": "https://t.me/habr_career/76598",
+  "text": "Свежие вакансии на Хабр Карьере.\n\nСистемный аналитик в ЛБА Консалтинг. Можно удаленно. Санкт-Петербург. От 150 000 ₽.\n\nИнженер-схемотехник в НИИСТИС. Можно удаленно. Уфа. 100 000 — 200 000 ₽.\n\nAI инженерия, LLM в СОВ ГРУПП. Можно удаленно. Москва. До 100 000 ₽.\n\nИнженер отдела сетей передачи данных в Это рекрутинг. Москва. 150 000 — 200 000 ₽.\n\nСтарший разработчик серверной части (C#) в МТС Web Services. Можно удаленно.\n\nИнженер по сетевой безопасности в Альфа-Деньги. Можно удаленно. Москва.\n\nСпециалист по медийной рекламе в E-Promo. Можно удаленно. Санкт-Петербург.\n\nАналитик 1С (финансы: РСБУ, МСФО, 1С:ДО) в BGStaff. Можно удаленно.\n\nDevOps engineer в Marfatech. Можно удаленно.\n\nDevOps & Kubernetes Engineer в Джетлин. Можно удаленно.\n\nБольше вакансий\n\n#development",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Свежие вакансии на Хабр Карьере."
  }
 }
