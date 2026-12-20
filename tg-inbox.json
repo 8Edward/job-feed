@@ -16925,23 +16925,12 @@
   ],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c | Genesis | Software Engineer, Data Infrastructure | San Carlos, CA |  | posted: 2026-04-30",
   "status": "new",
-  "fav": false
- },
- "w_f3cc8ebfb0da": {
-  "source": "web",
-  "title": "Software Engineer, Data Infrastructure",
-  "company": "Genesis",
-  "location": "Paris",
-  "comp": "",
-  "site": "Genesis",
-  "link": "https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553",
-  "date": "2026-04-30T18:37:05.871000+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553 | Genesis | Software Engineer, Data Infrastructure | Paris |  | posted: 2026-04-30",
-  "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "evergreen",
+   "why": "висит 233 дн., 12 копий сразу"
+  },
+  "archived": true
  },
  "1002129026036_544855": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17000,6 +16989,35 @@
     "United States of America"
    ],
    "text": "title: data engineer location: remote data engineer about think of us think of us is a systems change organization helping accelerate the transformation of the child welfare system into a child and family well-being system — one that helps youth and families heal, develop, and thrive. we focus on driving structural change and cultural transformation across the ecosystem — shifting how government systems operate, make decisions, and define success. this work builds on a series of national and state laws, regulations, and policy directions that have created the opportunity for child welfare systems to operate in drastically different, more family-centered ways. our work spans innovation, collaboration, and implementation to strengthen reform efforts that help children, youth, and families build stability, connection, and well-being. we partner with government, philanthropy, and communities nationwide to accelerate reform — grounding every effort in lived experience, guided by data, and strengthened by technology. we translate lived experience into actionable insights, embed those with firsthand experience in the work of change, and co-design strategies that bridge practice and policy. when gaps appear in the ecosystem, we develop — or help others develop — proof points that show how the system can work differently. and when we learn what works (or what doesn’t), we bring those lessons to policymakers and leaders to shape new laws, regulations, and practices that make lasting change possible. we tackle the most challenging problems and innovation risks that others can’t - working to make child and family well-being the organizing goal of the nation’s child welfare system. here’s what this looks like: built the lived experience engine into the largest dataset of its kind (51,000+ voices), powering ai tools and shaping reforms helped secure passage of the stop institutional child abuse act and the protecting america’s children act, landmark federal reforms partnered with california to launch the kinship accelerator in 8 counties, backed by $150m and a budget increase from $317m → $896m partner to drive a national kin-first shift: 39 states (plus 5 tribes) adopting kinship standards, unlocking $3b for families operate direct resource networks, connecting 1,827 families to $28m+ in support our team members share a commitment to driving systems change through creative problem-solving, obsessive curiosity, and a love of quickly driving innovative, measurable, and impactful results. position overview department : technology & innovation reports to : data architect direct reports : none location : remote category : full-time, exempt data is one of think of us’ most powerful strategic assets. the lived experience engine holds the perspectives of more than 51,000 people impacted by the child welfare system. connectme generates product and service data every day. program, operational, and finance systems carry the record of what the organization does, and fede"
+  },
+  "archived": true
+ },
+ "1002129026036_544881": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544881,
+  "date": "2026-12-20T05:16:56+00:00",
+  "link": "https://t.me/revacancy_global/544881",
+  "text": "🟥 Principal AI & Data Engineer | 8 year(s) | Senior | IC\n▫️ Answerrocket | Artificial Intelligence\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: typescript, javascript, python, node_js, react, langchain, databricks, snowflake\nTags: #red #it #remote #aiengineer\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Principal AI & Data Engineer 8 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/answerrocket-principal-ai-data-engineer-756311",
+   "title": "Principal AI & Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: principal ai & data engineer location: us - remote at answerrocket, we build transformative ai solutions that drive measurable results for fortune 2000 enterprises. for over a decade, we’ve helped industry leaders across sectors from consumer goods and construction to healthcare and financial services, harness ai to achieve tangible business outcomes. our strength is the composition of our team: developers, data scientists, designers, architects, and ai/ml experts working alongside senior-level consultants. this combination allows us to solve enterprise ai challenges from strategy through implementation and optimization, and it is why some of the world’s largest companies seek us out. at answerrocket, we build transformative ai solutions that drive measurable results for fortune 2000 enterprises. for over a decade, we've helped industry leaders across sectors—from consumer goods and retail to healthcare and financial services—harness ai to achieve tangible business outcomes. we're hiring a principal ai engineer to serve as a senior technical leader on our most strategic enterprise engagements. in this role, you'll set the technical direction for ai-powered applications, architect end-to-end solutions across the full stack, and serve as a trusted advisor to client executives and engineering leaders. you'll mentor engineers across the team, shape our engineering standards, and personally own the hardest technical problems-from agentic ai orchestration to semantic layer integration to infrastructure & production-grade llm deployment. this is a fully remote role, supported by an atlanta-based team, and requires occasional travel to client sites based on project needs. what you'll do: own end-to-end technical architecture for complex enterprise ai engagements, from initial scoping through production deployment lead the design and implementation of agentic ai systems, including orchestration patterns, tool integration, semantic layers, and evaluation frameworks serve as the senior engineering voice in client conversations, translating between executive stakeholders and delivery teams set technical direction and engineering standards across multiple concurrent projects and engineering pods mentor and develop full stack engineers, conducting code reviews, design reviews, and career coaching architect scalable backend services and intuitive frontend experiences that bring ai capabilities to enterprise users drive technical decisions on llm selection, orchestration frameworks, data platform integration, and deployment patterns partner with sales and practice leadership on technical pre-sales, solution shaping, and proposal development contribute to answerrocket's internal frameworks, reusable components, and engineering best practices represent answerrocket externally through thought leadership, conference talks, partner engagements, and client workshops what you'll bring: bachelor's degree in computer science, software engineering, or related field"
   },
   "archived": true
  }
