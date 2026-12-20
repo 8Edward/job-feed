@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1209,7 +1209,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_213481c5409b": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1481,7 +1481,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "1002129026036_358704": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -4910,25 +4910,6 @@
    "text": "the role & the team as a senior data/product analyst, you will play a crucial role in shaping and delivering data products that meet the needs of various product domains within our organization. you will be responsible for ensuring that these products adhere to agreed standards and leverage cutting-edge technology. your expertise will help coordinate and enforce best practices, enabling stakeholders to perform self-service analytics and reporting efficiently. in this position you will be closely collaborating with product managers, embedded product analysts and data engineers. if you are passionate about building advanced data products and working with leading technology, we would love to hear from you! while being closely connected to your stakeholders, you will benefit from working in a team of data and product analysts who share similar challenges across the company. this will allow you to learn and develop your skills in a collaborative and supportive environment. inclusive by design at zalando, our vision is to be the starting point for fashion - one that is inclusive by design. we only assess candidates based on qualifications, merit, and business needs. we welcome applications from people of all gender identities, sexual orientations, personal expressions, racial identities, ethnicities, religious beliefs, and disability statuses. we only want to know why you’re great for this role, so please avoid including your picture, age, and marital status in your cv as well. we want to provide you with a great candidate experience. please feel free to inform us of any accommodations you may need, so we can best support and assist you throughout the hiring process. do.better - our diversity & inclusion strategy: our employee resource groups: where your expertise is needed produce overarching data products for use across product domains, ensuring alignment with agreed standards and technology coordinate and enforce best practices in the production of data products, tailored to meet stakeholders’ specific needs empower embedded product analysts and their stakeholders to utilize self-service analytics and reporting tools, including the maintenance of these tools maintain trust in our data products by defining and implementing customized data quality tests streamline central reporting initiatives originating from embedded product analytics teams, ensuring consistency and efficiency continuously assess the impact of our data products and make necessary adjustments to enhance their effectiveness what we’re looking for have 4+ years of relevant working experience in a data-intensive analytics role where you learned how to work with raw data, such as in analyticsops, digital analytics, product analytics, or business intelligence, preferably in e-commerce ba/bs or master's degree in a quantitative field such as statistics, computer science, mathematics, data science or similar have experience working with a diverse range of stakeholders and have excellent com"
   }
  },
- "w_4def40f1b8ae": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "TRYNEXIS",
-  "location": "Тбилиси",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139345139",
-  "date": "2026-11-20T08:04:57.125000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139345139 | TRYNEXIS | Аналитик данных | Тбилиси |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_c9c240b79539": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -5355,7 +5336,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139691425 | РСХБ-Интех | Data engineer (РСХБ-Автоматизация) | Москва |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_ebc311a5febe": {
   "source": "web",
@@ -17138,5 +17124,19 @@
   "fav": false,
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
+ },
+ "1001454051708_1034": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1034,
+  "date": "2026-12-20T09:48:55+00:00",
+  "link": "https://t.me/dataeng_jobs/1034",
+  "text": "Senior Data Engineer (Data Warehouse)\nTieto\n📍 Hybrid · Graz, Styria, Austria · Vienna, Austria · +1 locations\n💰 From €3,954 / month\n🧰 SQL Server · Git · Azure Data Factory · Microsoft Fabric\nTieto is hiring a Senior Data Engineer to design, develop, and optimize Microsoft-based data warehouse solutions for customer projects. The role includes building ETL/ELT processes, writing complex SQL and T-SQL, modeling data, and ensuring data quality and performance. It is a full-time hybrid position based in Austria.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (Data Warehouse)",
+  "archived": true
  }
 }
