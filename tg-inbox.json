@@ -211,7 +211,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_09a0b196053c": {
@@ -245,7 +245,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_38ab9cd54244": {
@@ -14119,20 +14119,6 @@
   "status": "new",
   "fav": false
  },
- "w_e1861e870054": {
-  "source": "web",
-  "title": "Аналитик DWH",
-  "company": "TS Dev",
-  "location": "Удалённо · от 180 000 до 300 000 руб.",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1543962/analitik-dwh",
-  "date": "2026-12-16T16:30:36.507674+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1543962/analitik-dwh | TS Dev | Аналитик DWH | Удалённо · от 180 000 до 300 000 руб. |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false
- },
  "w_67f137d93172": {
   "source": "web",
   "title": "Системный аналитик DWH /OLAP",
@@ -16507,52 +16493,6 @@
   "fav": false,
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
- },
- "1002129026036_544208": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544208,
-  "date": "2026-12-19T13:12:54+00:00",
-  "link": "https://t.me/revacancy_global/544208",
-  "text": "🟪 Senior Director of Engineering, Abacus - PDEGO | Senior | IC\n▫️ Sony Music Global Job Board | Music and entertainment\n▫️ 245k - 270k USD Annually\n▫️ United States of America | New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Director of Engineering, Abacus - PDEGO Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/sony-music-global-job-board-senior-director-of-engineering-abacus-pdego-755571",
-   "title": "Senior Director of Engineering, Abacus - PDEGO",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: senior director of engineering, abacus - pdego location: united states, new york, new york about sony music entertainment at sony music entertainment, we fuel the creative journey. we’ve played a pioneering role in music history, from the first-ever music label to the invention of the flat disc record. we’ve nurtured some of music’s most iconic artists and produced some of the most influential recordings of all time. today, we work in more than 70 countries, supporting a diverse roster of international superstars, developing and independent artists, and visionary creators. from our position at the intersection of music, entertainment, and technology, we bring imagination and expertise to the newest products and platforms, embrace new business models, employ breakthrough tools, and provide powerful insights that help our artists push creative boundaries and reach new audiences. in everything we do, we’re committed to artistic integrity, transparency, and entrepreneurship. sony music entertainment is a member of the sony family of global companies. sony music’s product, design, engineering & global operations (pdego) organization is seeking a principal software engineer for our data products team in our 25 madison office in new york city. our data products team builds and evolves shared data capabilities that help sony music teams turn information into useful, dependable products. our data spans areas such as streaming, fan engagement, social and creator activity, and commerce. you’ll help shape the technical foundations that make data understandable, reliable, and useful across products and teams. in this role, you’ll set technical direction and build alongside product, design, and engineering partners. you’ll work on complex problems where the right solution is still taking shape, balancing strong engineering practices with the needs of the people who use our data products. what you'll do: lead the design, implementation, and evolution of shared data products and the systems that support them, from early discovery through launch and continued development. work across product and engineering teams to build reusable datasets and capabilities that support multiple business and product use cases. partner with product, design, data engineering, and business stakeholders to understand user needs, challenge assumptions, and shape practical technical solutions. establish technical approaches for data ingestion, transformation, modelling, and downstream consumption. lead data modelling decisions, creating clear and consistent representations of important business concepts and relationships. build systems that support dependable data quality, freshness, access, and observability. shape and communicate the technical vision for data products in collaboration with engineering and product leadership. guide architecture and engineering practices across teams, helping ensure systems are scalable, reliable, secure, and maintainable. contribute hands-on acr"
-  }
- },
- "1002129026036_544319": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544319,
-  "date": "2026-12-19T14:03:01+00:00",
-  "link": "https://t.me/revacancy_global/544319",
-  "text": "🟪 AWS Cloud Data Engineer 3065-20 | 3 year(s) | Middle | IC\n▫️ Delaware Nation Industries | Government/Defense\n▫️ 150k - 170k USD Annually\n▫️ United States of America | Dahlgren\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, redshift, rds\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "AWS Cloud Data Engineer 3065-20 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/delaware-nation-industries-aws-cloud-data-engineer-3065-20-755697",
-   "title": "AWS Cloud Data Engineer 3065-20",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "dni is seeking a highly qualified data engineer to support the joint warfare analysis center (jwac) under air force jwac it services (jits) task order 2. the data engineer will design, implement, secure, monitor, and optimize cloud-native data engineering solutions that support data science, artificial intelligence/machine learning (ai/ml), agentic services, hosted models, and large language model (llm) optimization. the role integrates data engineering, finops, zero trust security, and ai/ml infrastructure responsibilities within a single position. this position is expected to work onsite at jwac in dahlgren, virginia, supporting a ts/sci/sap environment. responsibilities design, build, troubleshoot, and tune end-to-end cloud-native data engineering solutions using aws platform and software services. develop and administer data ingestion, etl, integration, transformation, validation, publication, and lifecycle-management workflows. integrate structured and unstructured data from databases, web services, message traffic, data dumps, documents, and other sources. design data architectures and managed data stores that support analytics, feature engineering, model training, and real-time inference. develop solutions using aws services such as aws glue, amazon athena, amazon redshift, amazon kinesis, aws lake formation, aws glue data catalog, amazon rds, amazon aurora, and amazon dynamodb. create rest apis and web services to expose data to jwac-developed applications and analytical systems. support ai/ml infrastructure, including model hosting, model-ready datasets, agentic workflow orchestration, retrieval-augmented generation (rag), and llm integration and optimization. develop automation, monitoring, alerting, and self-healing capabilities using aws-native tools such as amazon cloudwatch and aws cloudtrail. implement data discovery and search capabilities using services such as amazon opensearch service, aws glue data catalog, and amazon kendra. apply finops practices, including resource tagging, cost allocation, right-sizing, storage tiering, query optimization, budget monitoring, cost-per-workload analysis, and ai/llm cost tracking. implement dod zero trust and nist sp 800-53 rev. 5 security controls across data engineering and ai service environments. configure identity and access management, least-privilege access, encryption at rest and in transit, network segmentation, certificate management, and security monitoring. support security assessments, compliance documentation, data-flow diagrams, control mappings, and authorization activities. gather requirements, evaluate data sources, communicate technical recommendations, and document architecture, processes, costs, risks, and implementation decisions. develop briefings, technical proposals, operating procedures, user documentation, training materials, and knowledge-transfer products. collaborate with government stakeholders, data scientists, analysts, cybersecurity personnel, cloud engineers"
-  }
  },
  "1002129026036_544439": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
