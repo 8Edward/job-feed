@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -5327,7 +5327,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139695200 | RedLab | Senior Data Engineer | Москва |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_08f0276158eb": {
   "source": "web",
@@ -5340,25 +5345,6 @@
   "date": "2026-11-20T12:24:53.150000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139691425 | РСХБ-Интех | Data engineer (РСХБ-Автоматизация) | Москва |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_ebc311a5febe": {
-  "source": "web",
-  "title": "Data Engineer (разработчик DWH)",
-  "company": "X5 Tech",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139686803",
-  "date": "2026-11-20T10:50:24.349000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139686803 | X5 Tech | Data Engineer (разработчик DWH) | Москва |  | posted: 2026-11-20",
   "status": "new",
   "fav": false,
   "reality": {
