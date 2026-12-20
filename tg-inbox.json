@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_983610b51830": {
@@ -4910,48 +4910,6 @@
    "text": "the role & the team as a senior data/product analyst, you will play a crucial role in shaping and delivering data products that meet the needs of various product domains within our organization. you will be responsible for ensuring that these products adhere to agreed standards and leverage cutting-edge technology. your expertise will help coordinate and enforce best practices, enabling stakeholders to perform self-service analytics and reporting efficiently. in this position you will be closely collaborating with product managers, embedded product analysts and data engineers. if you are passionate about building advanced data products and working with leading technology, we would love to hear from you! while being closely connected to your stakeholders, you will benefit from working in a team of data and product analysts who share similar challenges across the company. this will allow you to learn and develop your skills in a collaborative and supportive environment. inclusive by design at zalando, our vision is to be the starting point for fashion - one that is inclusive by design. we only assess candidates based on qualifications, merit, and business needs. we welcome applications from people of all gender identities, sexual orientations, personal expressions, racial identities, ethnicities, religious beliefs, and disability statuses. we only want to know why you’re great for this role, so please avoid including your picture, age, and marital status in your cv as well. we want to provide you with a great candidate experience. please feel free to inform us of any accommodations you may need, so we can best support and assist you throughout the hiring process. do.better - our diversity & inclusion strategy: our employee resource groups: where your expertise is needed produce overarching data products for use across product domains, ensuring alignment with agreed standards and technology coordinate and enforce best practices in the production of data products, tailored to meet stakeholders’ specific needs empower embedded product analysts and their stakeholders to utilize self-service analytics and reporting tools, including the maintenance of these tools maintain trust in our data products by defining and implementing customized data quality tests streamline central reporting initiatives originating from embedded product analytics teams, ensuring consistency and efficiency continuously assess the impact of our data products and make necessary adjustments to enhance their effectiveness what we’re looking for have 4+ years of relevant working experience in a data-intensive analytics role where you learned how to work with raw data, such as in analyticsops, digital analytics, product analytics, or business intelligence, preferably in e-commerce ba/bs or master's degree in a quantitative field such as statistics, computer science, mathematics, data science or similar have experience working with a diverse range of stakeholders and have excellent com"
   }
  },
- "w_29a08541a635": {
-  "source": "web",
-  "title": "Аналитик данных в команду Спецтехники",
-  "company": "Авито",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Авито",
-  "link": "https://career.avito.com/vacancies/analitika-dannykh/20956/",
-  "date": "2026-11-20T05:57:22.762015+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.avito.com/vacancies/analitika-dannykh/20956/ | Авито | Аналитик данных в команду Спецтехники | Удалённо · Москва |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_ee1e7e6fd76d": {
-  "source": "web",
-  "title": "Старший Data Engineer в команду Analytics Infrastructure",
-  "company": "Авито",
-  "location": "Москва",
-  "comp": "",
-  "site": "Авито",
-  "link": "https://career.avito.com/vacancies/razrabotka/20961/",
-  "date": "2026-11-20T05:57:22.764013+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.avito.com/vacancies/razrabotka/20961/ | Авито | Старший Data Engineer в команду Analytics Infrastructure | Москва |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_4def40f1b8ae": {
   "source": "web",
   "title": "Аналитик данных",
@@ -5425,7 +5383,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139684507 | TS Dev | ETL Developer | Москва | 180 000–300 000 ₽ | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_8d01e616e4be": {
   "source": "web",
@@ -17103,6 +17066,52 @@
    "only": [],
    "countries": [],
    "text": "are you ready to turn complex raw data into a trusted foundation for an entire company? as our analytics engineer , you’ll build and maintain the core data models that power analytics, reporting, and data science across bridgefund. your role as an analytics engineer, you help build the central data foundation that makes reliable analytics possible at bridgefund. working alongside a diverse team of analytics engineers, data engineers, data analysts, and data scientists, your mission is to eliminate \"multiple truths\" and turn raw data into trusted, production-ready datasets. you’ll work within databricks to design, build, and maintain robust data models, collaborating closely with data analysts to translate business questions into clean data products, and partnering with platform engineers to keep pipelines and schemas aligned. you won’t just write transformations. you’ll apply solid software engineering practices like version control, automated testing, and ci/cd to everything you ship. while you’ll start by building within clear standards with coaching and code reviews from experienced engineers, you’ll quickly take ownership of your own pipelines and grow toward independent architecture design. your responsibilities build and maintain reliable, production-grade data models in databricks using the medallion architecture (bronze, silver, gold), following team standards. transform raw data from our lending platform and business systems into trusted datasets that serve as a single source of truth across bridgefund. partner with data analysts and business stakeholders to understand what they need and translate business logic into well-structured, documented data models. act as a close link between data analysts and the platform team so pipelines, schemas, and models stay aligned. implement and monitor data quality checks. including automated tests, freshness checks, and source reconciliations, to catch issues before they reach dashboards. apply software engineering best practices, including version control, code reviews, automated testing, and ci/cd pipelines, to everything you build. develop and improve data pipelines, refactor existing workflows, and maintain clear documentation using naming conventions, unity catalog tags, and a shared business glossary. contribute ideas to improve our standards and architecture while growing through regular feedback and coaching from senior teammates. what you bring roughly 2 to 4 years of hands-on experience in analytics engineering, data engineering, or bi development, building and maintaining reusable data models. working proficiency in sql and python is a must-have experience with databricks, pyspark, or delta live tables is a plus, and hands-on experience with comparable platforms (such as dbt, snowflake, bigquery, or fabric) works just as well. practical experience with git, automated testing, and ci/cd pipelines, with an eye for clean, modular code. a strong focus on data quality: you reconcile numbers aga"
+  }
+ },
+ "1002129026036_544923": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544923,
+  "date": "2026-12-20T07:25:05+00:00",
+  "link": "https://t.me/revacancy_global/544923",
+  "text": "🟥 Software Engineer — Data Infrastructure & Tooling | 5 year(s) | Senior | IC\n▫️ 1X | Robotics\n▫️ United States of America | San Carlos\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, airflow, spark\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer — Data Infrastructure & Tooling 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/1x-software-engineer-data-infrastructure-tooling-756368",
+   "title": "Software Engineer — Data Infrastructure & Tooling",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about 1x we’re building a general-purpose humanoid robot - one that does the work, handles the tasks, and gives people their time back. simple, but it’s not. to do this right, we have to solve robotics, ai, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. if you’re inspired by this, you’ll thrive here. we’ve been at this since 2014 and we’re at the point where the hard problems are behind us and the hard work is in front of us. neo is our flagship - a home robot designed to move, learn, and operate in the real world alongside real people. we’re not demoing it - we’re shipping it. we’re excited to meet you, if this excites you. if you’ve spent your career working on problems that matter and want to see them actually reach the world - this is that moment. we’re scaling, we’re hiring with intention, and we need people who want to build something that will genuinely change how humans spend their time - safely creating abundance for all. about the team the 1x world model lab is the embodied ai research group pretraining the foundation models behind neo. our thesis is simple: robotics is not a fine-tuning problem, so we pretrain on the most important data from the very beginning, including web-scale video, human experience, and on-policy data from neo in real homes. every capability neo ships runs through the models, data, and infrastructure this lab builds. your charter the mission of this role is to build the data engine that turns everything neo and the internet produce into the next training run, automatically, reliably, and fast. you will own the path from on-robot log upload through storage, processing, chunking, annotation, and curation to the dataloaders that feed distributed training, as the fleet grows from hundreds of robots to tens of thousands. every model 1x trains is only as good as its data and how fast that data reaches the gpus. key outcomes build a continuous data flywheel where robot logs are collected, processed, annotated, and filtered, then flow into the next training run with no manual handoffs deliver curation, annotation, and chunking pipelines, including model-based auto-labeling, that measurably raise the quality of every dataset the lab trains on build scraping and ingestion for web-scale video so a new data source reaches training in days, not weeks design high-performance streaming dataloaders for multimodal data so data loading is never the bottleneck in large-scale training own versioned datasets and validated data mixtures that researchers trust, so new experiments never disrupt production training runs key competencies multimodal data depth: understands video, audio, language, and robot sensor data, why each pipeline is built the way it is, and where it breaks distributed processing at scale: maps a complex graph of transforms onto the compute available, efficiently data quality judgment: knows which filtering and labeling choices change what a model lea"
+  }
+ },
+ "1002129026036_544924": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 544924,
+  "date": "2026-12-20T07:26:36+00:00",
+  "link": "https://t.me/revacancy_global/544924",
+  "text": "⬜️ Sports Science Data Analyst | IC\n▫️ UO HR Website | Higher Education\n▫️ United States of America | Eugene\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #operations #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Sports Science Data Analyst IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/uo-hr-website-sports-science-data-analyst-756369",
+   "title": "Sports Science Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: sports science data analyst location: eugene, or the sports science data analyst plays a key role in supporting research, quality improvement, and operational initiatives across oregon athletics by turning complex data into meaningful insights. working with a high degree of independence, this position designs and manages data solutions, conducts statistical analyses, develops reports and visualizations, and helps stakeholders use data to make informed decisions. the role partners closely with faculty, staff, students, and collaborators across the bowerman sports science center, knight campus, and oregon athletics to support interdisciplinary work focused on athlete health, performance, recovery, and injury mitigation. success in this position requires initiative, strong analytical skills, and the ability to clearly communicate findings to both technical and non-technical audiences."
   }
  }
 }
