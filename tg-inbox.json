@@ -496,7 +496,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_f0cc4b56b0ab": {
@@ -16792,25 +16792,6 @@
   },
   "archived": true
  },
- "w_a18d0b56bb98": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Top Selection",
-  "location": "Удалённо · от 265 000 до 280 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000170238",
-  "date": "2026-12-17T14:27:06+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170238 | Top Selection | Data Analyst | Удалённо · от 265 000 до 280 000 ₽ |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_ae054ed781e4": {
   "source": "web",
   "title": "Аналитик данных (группа возвратного потока)",
@@ -16949,25 +16930,6 @@
   },
   "archived": true
  },
- "w_28c5e19813a3": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169529",
-  "date": "2026-12-16T16:27:17+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 55 дн."
-  },
-  "archived": true
- },
  "w_df10e6102e48": {
   "source": "web",
   "title": "Аналитик данных",
@@ -17103,7 +17065,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4503608654 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 53 дн."
+  },
+  "archived": true
  },
  "1002074546081_815": {
   "chat": "Data Engineer Jobs",
