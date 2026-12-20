@@ -5002,7 +5002,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139345139 | TRYNEXIS | Аналитик данных | Тбилиси |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_c9c240b79539": {
   "source": "web",
@@ -17020,5 +17025,34 @@
    "text": "title: principal ai & data engineer location: us - remote at answerrocket, we build transformative ai solutions that drive measurable results for fortune 2000 enterprises. for over a decade, we’ve helped industry leaders across sectors from consumer goods and construction to healthcare and financial services, harness ai to achieve tangible business outcomes. our strength is the composition of our team: developers, data scientists, designers, architects, and ai/ml experts working alongside senior-level consultants. this combination allows us to solve enterprise ai challenges from strategy through implementation and optimization, and it is why some of the world’s largest companies seek us out. at answerrocket, we build transformative ai solutions that drive measurable results for fortune 2000 enterprises. for over a decade, we've helped industry leaders across sectors—from consumer goods and retail to healthcare and financial services—harness ai to achieve tangible business outcomes. we're hiring a principal ai engineer to serve as a senior technical leader on our most strategic enterprise engagements. in this role, you'll set the technical direction for ai-powered applications, architect end-to-end solutions across the full stack, and serve as a trusted advisor to client executives and engineering leaders. you'll mentor engineers across the team, shape our engineering standards, and personally own the hardest technical problems-from agentic ai orchestration to semantic layer integration to infrastructure & production-grade llm deployment. this is a fully remote role, supported by an atlanta-based team, and requires occasional travel to client sites based on project needs. what you'll do: own end-to-end technical architecture for complex enterprise ai engagements, from initial scoping through production deployment lead the design and implementation of agentic ai systems, including orchestration patterns, tool integration, semantic layers, and evaluation frameworks serve as the senior engineering voice in client conversations, translating between executive stakeholders and delivery teams set technical direction and engineering standards across multiple concurrent projects and engineering pods mentor and develop full stack engineers, conducting code reviews, design reviews, and career coaching architect scalable backend services and intuitive frontend experiences that bring ai capabilities to enterprise users drive technical decisions on llm selection, orchestration frameworks, data platform integration, and deployment patterns partner with sales and practice leadership on technical pre-sales, solution shaping, and proposal development contribute to answerrocket's internal frameworks, reusable components, and engineering best practices represent answerrocket externally through thought leadership, conference talks, partner engagements, and client workshops what you'll bring: bachelor's degree in computer science, software engineering, or related field"
   },
   "archived": true
+ },
+ "w_ff144ab3d65b": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "SimbirSoft",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168887",
+  "date": "2026-12-13T14:27:25+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-13",
+  "status": "new",
+  "fav": false
+ },
+ "w_36e0dfed2390": {
+  "source": "web",
+  "title": "Product Manager, Data Platform",
+  "company": "Enveritas",
+  "location": "Worldwide",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/enveritas/jobs/product-manager-data-platform?utm_source=api",
+  "date": "2026-12-20T05:25:44.716718+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/enveritas/jobs/product-manager-data-platform?utm_source=api | Enveritas | Product Manager, Data Platform | Worldwide |  | posted: 2026-12-20",
+  "countries": [],
+  "status": "new",
+  "fav": false
  }
 }
