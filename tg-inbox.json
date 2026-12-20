@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 96 дн."
+   "why": "висит 97 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 106 дн."
+   "why": "висит 107 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -5275,7 +5275,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139705909 | Twinby | Data Scientist / ML Engineer (Trust & Safety) | Санкт-Петербург |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_0db1b06418a8": {
   "source": "web",
@@ -16573,7 +16578,7 @@
   "fav": false,
   "reality": {
    "kind": "evergreen",
-   "why": "висит 103 дн., 12 копий сразу"
+   "why": "висит 104 дн., 12 копий сразу"
   },
   "archived": true
  },
@@ -16649,7 +16654,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 60 дн."
+   "why": "висит 61 дн."
   },
   "archived": true
  },
@@ -16929,7 +16934,12 @@
   ],
   "pipeline_line": "- [ ] https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110 | inDrive | Senior Data Engineer | Cairo, Egypt · Hybrid |  | posted: 2026-12-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 76 дн."
+  },
+  "archived": true
  },
  "w_55a30f8a28ff": {
   "source": "web",
@@ -16945,7 +16955,12 @@
   ],
   "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 65 дн."
+  },
+  "archived": true
  },
  "w_a18d0b56bb98": {
   "source": "web",
@@ -16959,7 +16974,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170238 | Top Selection | Data Analyst | Удалённо · от 265 000 до 280 000 ₽ |  | posted: 2026-12-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_ae054ed781e4": {
   "source": "web",
@@ -16975,7 +16995,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/140616544 | Ozon | Аналитик данных (группа возвратного потока) | Москва |  | posted: 2026-12-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_cbb9f835110b": {
   "source": "web",
@@ -16989,7 +17014,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37221-bi-analitik | Иви | BI-аналитик | Москва (Дмитровская) |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_55d5352c14e6": {
   "source": "web",
@@ -17011,7 +17041,12 @@
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117795651736019559 | @Remotely@mastodon.social | ⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines… | mastodon.world |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_6ca5df5d9e0c": {
   "source": "web",
@@ -17033,7 +17068,12 @@
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117783311255468468 | @Remotely@mastodon.social | ⚡ Remote Senior Analytics Engineer (Data Modeling & BI) at Fever. ✅ Apply here: https:// jobicy.com/jobs/161738-senior-… | mastodon.world |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_c51943b5b1f1": {
   "source": "web",
@@ -17047,7 +17087,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1467562/bi-analitik | Монетка | BI-аналитик | Удалённо |  | posted: 2026-12-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1001913125963_5201": {
   "chat": "Data Analyst Jobs",
@@ -17070,5 +17115,248 @@
    "countries": [],
    "text": "job title design quality engineer - data analytics job description job title : design quality engineer - data analytics role summary responsible for analyzing post-market complaint and product performance data to identify emerging quality, safety, and reliability signals. this role supports ongoing product safety surveillance through complaint trending, statistical analysis, periodic safety update report (psur) preparation and maintenance, and periodic risk management file reviews to determine whether field experience warrants updates to existing product risk assessments. key responsibilities complaint data analytics and signal detection: analyze field complaint data using statistical methods, trending techniques, and data visualization tools to identify emerging product quality and safety signals, adverse trends, and potential changes in product risk profiles. post-market surveillance and reporting: prepare, maintain, and update periodic safety update reports (psurs), integrating complaint trends, field performance data, and relevant post-market surveillance information to support ongoing product safety evaluations. risk management file review: conduct periodic and signal-driven reviews of post-market data against existing product risk management files to identify potential new hazards, changes in the frequency or severity of known hazardous situations, and opportunities to update risk assessments or risk controls. quality data reporting: develop and maintain dashboards, trending reports, and analytical summaries that provide visibility into product quality performance, emerging safety concerns, and potential risk management implications. signal evaluation and escalation: evaluate identified quality and safety signals, document analytical findings, and coordinate with risk management, complaint handling, product investigation, and other relevant functions to determine appropriate follow-up and escalation. continuous improvement: improve the efficiency, consistency, and effectiveness of post-market surveillance activities through enhanced data analytics, automated reporting, and standardized signal detection methodologies. minimum required education: bachelor's degree in mechanical engineering, electronics engineering minimum required experience: bachelor's degree with minimum 5-7 years of experience in quality engineering, safety engineering, r&d engineering preferred certification: six sigma green belt preferred skills: • design quality management • data analysis & interpretation - mandatory • design for quality (dfq) • root cause analysis (rca) • capa methodologies • regulatory requirements • privacy, safety and security risk assessment • technical documentation • continuous improvement • product quality and reliability • defect management • design verification planning • design validation planning • product test design how we work together we believe that we are better together than apart. for our office-based teams, this means working in-per"
   }
+ },
+ "w_7f17bfd7a7ff": {
+  "source": "web",
+  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
+  "company": "Extyl",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169643",
+  "date": "2026-12-19T14:27:09+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_04cdd0953b0e": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169850",
+  "date": "2026-12-19T11:37:20+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169850 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_0f69b04780e8": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169561",
+  "date": "2026-12-18T13:51:07+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169561 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_5a5729af4668": {
+  "source": "web",
+  "title": "Senior Аналитик DWH / Аналитик данных",
+  "company": "Top Selection",
+  "location": "Удалённо · от 210 000 до 225 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169560",
+  "date": "2026-12-18T13:27:14+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_28c5e19813a3": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169529",
+  "date": "2026-12-16T16:27:17+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_872c05a3ba9b": {
+  "source": "web",
+  "title": "Тимлид разработки в команду DWH",
+  "company": "Авито",
+  "location": "Удалённо · от 500 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168291",
+  "date": "2026-12-16T12:27:11+03:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_2bc7268bec8d": {
+  "source": "web",
+  "title": "BI Analyst (Tableau)",
+  "company": "Marfatech",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000167974",
+  "date": "2026-12-16T11:37:44+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167974 | Marfatech | BI Analyst (Tableau) | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_87d7dded3da3": {
+  "source": "web",
+  "title": "Data Analyst / Data Engineer (LLM/AI, Data)",
+  "company": "Top Selection",
+  "location": "Удалённо · от 240 000 до 250 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169259",
+  "date": "2026-12-14T23:27:05+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_05f2dc4776ff": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 200 000 до 250 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000170935",
+  "date": "2026-12-14T13:30:41+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_5eee22a900d5": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Top Selection",
+  "location": "Удалённо · от 190 000 до 200 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171101",
+  "date": "2026-12-14T01:52:37+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171101 | Top Selection | Data Engineer | Удалённо · от 190 000 до 200 000 ₽ |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_abf551a026fc": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 190 000 до 210 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171029",
+  "date": "2026-12-14T01:12:59+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_ddc14a35520b": {
+  "source": "web",
+  "title": "Backend-разработчик BItrix/PHP (cтажер)",
+  "company": "ИТ-компания «Лоция»",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168358",
+  "date": "2026-12-13T10:27:58+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168358 | ИТ-компания «Лоция» | Backend-разработчик BItrix/PHP (cтажер) | Удалённо |  | posted: 2026-12-13",
+  "status": "new",
+  "fav": false
+ },
+ "w_00fe6ed80716": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Top Selection",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000167921",
+  "date": "2026-12-12T11:27:23+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_df10e6102e48": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Runello",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31794191",
+  "date": "2026-12-20T13:26:43.066000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31794191 | Runello | Аналитик данных | Удалённо · весь мир |  | posted: 2026-12-20",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_fc87eb082b9d": {
+  "source": "web",
+  "title": "Data analyst",
+  "company": "Runello",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31794185",
+  "date": "2026-12-20T13:26:37.070000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31794185 | Runello | Data analyst | Удалённо · весь мир |  | posted: 2026-12-20",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_9078b06de6ca": {
+  "source": "web",
+  "title": "Data Analyst H/F",
+  "company": "umake",
+  "location": "Удалённо · Greater Toulouse Metropolitan Area",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://fr.linkedin.com/jobs/view/data-analyst-h-f-at-umake-4502655143",
+  "date": "2026-12-15T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://fr.linkedin.com/jobs/view/data-analyst-h-f-at-umake-4502655143 | umake | Data Analyst H/F | Удалённо · Greater Toulouse Metropolitan Area |  | posted: 2026-12-15",
+  "status": "new",
+  "fav": false
+ },
+ "1001454051708_1036": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1036,
+  "date": "2026-12-20T14:27:20+00:00",
+  "link": "https://t.me/dataeng_jobs/1036",
+  "text": "Data Analyst\nEvermore\n📍 Remote (Georgia) · United States\n💰 US$115k–145k / year\n🧰 dbt · Metabase · Airflow\nevermore is seeking a senior individual contributor to build and maintain dbt SQL models, warehouse datasets, Airflow pipelines, and Metabase dashboards for internal and external reporting. The role focuses on metric definitions, curated datasets, and analytics products for state partners, sponsors, operations, finance, and executive teams. It is remote within specified US states and requires US…\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst"
  }
 }
