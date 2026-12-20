@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_82d342147843": {
@@ -5294,7 +5294,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139693875 | Дата Дженерейшн | Lead Data Analyst / Руководитель направления аналитики данных | Москва |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_deda8b64fde5": {
   "source": "web",
@@ -5354,25 +5359,6 @@
   "date": "2026-11-20T10:50:24.349000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139686803 | X5 Tech | Data Engineer (разработчик DWH) | Москва |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_e59a556983a1": {
-  "source": "web",
-  "title": "ETL Developer",
-  "company": "TS Dev",
-  "location": "Москва",
-  "comp": "180 000–300 000 ₽",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139684507",
-  "date": "2026-11-20T10:04:55.681000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139684507 | TS Dev | ETL Developer | Москва | 180 000–300 000 ₽ | posted: 2026-11-20",
   "status": "new",
   "fav": false,
   "reality": {
@@ -17138,5 +17124,19 @@
   "source": "tg",
   "title": "Senior Data Engineer (Data Warehouse)",
   "archived": true
+ },
+ "w_465c8b81742d": {
+  "source": "web",
+  "title": "Data Analyst - Senior",
+  "company": "CACI International Inc",
+  "location": "Удалённо · Ashburn, VA",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-senior-at-caci-international-inc-4502511585",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-senior-at-caci-international-inc-4502511585 | CACI International Inc | Data Analyst - Senior | Удалённо · Ashburn, VA |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
  }
 }
