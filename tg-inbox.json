@@ -1948,7 +1948,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "w_4bba52a08409": {
@@ -16832,33 +16832,6 @@
   },
   "archived": true
  },
- "w_55d5352c14e6": {
-  "source": "web",
-  "title": "⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines…",
-  "company": "@Remotely@mastodon.social",
-  "location": "mastodon.world",
-  "comp": "",
-  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
-  "link": "https://mastodon.social/@Remotely/117795651736019559",
-  "date": "2026-12-16T11:03:22+00:00",
-  "tags": [
-   "remote",
-   "hiring",
-   "dataanalyst",
-   "datajobs",
-   "remotejobs",
-   "remotework",
-   "dataengineering"
-  ],
-  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117795651736019559 | @Remotely@mastodon.social | ⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines… | mastodon.world |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_c51943b5b1f1": {
   "source": "web",
   "title": "BI-аналитик",
@@ -16995,46 +16968,6 @@
   },
   "archived": true
  },
- "w_872c05a3ba9b": {
-  "source": "web",
-  "title": "Тимлид разработки в команду DWH",
-  "company": "Авито",
-  "location": "Удалённо · от 500 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168291",
-  "date": "2026-12-16T12:27:11+03:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 77 дн."
-  },
-  "archived": true
- },
- "w_2bc7268bec8d": {
-  "source": "web",
-  "title": "BI Analyst (Tableau)",
-  "company": "Marfatech",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000167974",
-  "date": "2026-12-16T11:37:44+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167974 | Marfatech | BI Analyst (Tableau) | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 77 дн."
-  },
-  "archived": true
- },
  "w_df10e6102e48": {
   "source": "web",
   "title": "Аналитик данных",
@@ -17106,7 +17039,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 60 дн."
+  },
+  "archived": true
  },
  "w_d52769a13626": {
   "source": "web",
@@ -17129,5 +17067,55 @@
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117819152686693301 | @Remotely@mastodon.social | ⚡ Remote Senior Data Engineer at Mom’s Meals. ✅ Apply here: https:// jobicy.com/jobs/170096-senior- data-engineer-14 | mastodon.world |  | posted: 2026-12-20",
   "status": "new",
   "fav": false
+ },
+ "1002129026036_545239": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545239,
+  "date": "2026-12-20T16:06:47+00:00",
+  "link": "https://t.me/revacancy_global/545239",
+  "text": "🟪 Senior Physical AI Data Engineer | 8 year(s) | Senior | IC\n▫️ NVIDIA | Semiconductors\n▫️ 232.5k - 546k USD Annually\n▫️ United States of America | Santa Clara\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, c++\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Physical AI Data Engineer 8 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/nvidia-senior-physical-ai-data-engineer-756758",
+   "title": "Senior Physical AI Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "nvidia is building the next generation of ai and advanced data technologies for physical ai. our mlops ground truth (gt) team develops large-scale data infrastructure, tooling, ai-based gt generation systems, dnn auto labeling, vlm labeling, and agentic workflows for global automotive and robotics partners. we are looking for a senior physical ai data engineer to architect, build, and scale this global data ecosystem. in this role, you will drive the development of large scale automated labeling systems, and llm- and agent-powered workflows that transform multimodal sensor data into high-quality datasets for model training and validation. you will collaborate closely with human operations and research teams to deliver reliable, scalable and ultra high quality gt data for autonomous driving and robotics. what you’ll be doing develop and productionize ai-powered auto-labeling workflows using computer vision models, vision-language models, and ai agents, integrating human review where needed. design and implement mlops capabilities for reproducible training and inference, model and dataset versioning, evaluation, deployment, and lifecycle management. build observability and data quality frameworks covering pipeline health, job execution, labeling quality, data lineage, and gt release readiness. optimize distributed processing and gpu inference workloads to improve throughput, resource utilization, cost efficiency, and release turnaround time. drive technical decisions and cross-functional execution with perception, autolabeling modeling, data operations, and partner-facing teams to translate requirements into production solutions. establish engineering best practices while leading complex technical initiatives. what we need to see bs, ms, or phd in computer science, software engineering, data engineering, or a related field, or equivalent experience. 8+ years of relevant industry experience building production data infrastructure, mlops platforms, or large-scale machine learning systems. strong programming skills in python and c++, with experience designing maintainable, well-tested software and troubleshooting complex production systems. a solid understanding of computer vision, machine learning, vlms, and ai agent development, including evaluation and production integration. experience building reliable data pipelines with data validation, versioning, lineage, and monitoring. demonstrated ability to independently lead complex projects, make sound architectural decisions, and deliver measurable improvements in scalability, reliability, or performance. strong communication and collaboration skills, with the ability to work effectively across global, multidisciplinary teams. ways to stand out from the crowd experience with physical ai, autonomous driving, or robotics data platforms, particularly multimodal sensor processing and gt generation. hands-on experience developing and evaluating ai agents for auto-labeling, quality assurance, or workflow aut"
+  }
+ },
+ "w_a7f62e51e66a": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Haystack",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4503608654",
+  "date": "2026-12-20T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4503608654 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-20",
+  "status": "new",
+  "fav": false
+ },
+ "1002074546081_815": {
+  "chat": "Data Engineer Jobs",
+  "chat_id": -1002074546081,
+  "msg_id": 815,
+  "date": "2026-12-20T16:45:28+00:00",
+  "link": "https://t.me/data_engineer_jobs/815",
+  "text": "🚀 Hiring: Lead Data Engineer\n📍 Dubai, UAE\n\nThe project:\nLead data engineering for high-profile client programmes: production data platforms, lakehouses and pipelines supporting analytics, ML and GenAI.\n\nWhat you’ll do:\n• Build end-to-end pipelines, lakehouses and analytics-ready datasets\n• Turn business problems into designs and roadmaps\n• Stay hands-on: code reviews and production issues\n• Set standards for code quality, testing, CI/CD, documentation and governance\n• Own monitoring, version control and runbooks\n• Mentor engineers and advise client stakeholders\n\nMust have:\n• Advanced Python and SQL; end-to-end ETL/ELT\n• AWS, Azure or GCP\n• Databricks, Snowflake, Microsoft Fabric, Synapse, BigQuery or Redshift\n• Data lakes, lakehouses, warehouses, batch and streaming, orchestration\n• Data privacy, access control, encryption, schema and data quality management\n• Strong client-facing communication\n\nBenefits:\n✅ Competitive salary ✅ Health insurance ✅ Visa sponsorship\n✅ Training and certifications ✅ Subscription reimbursement\n✅ Monthly incentives ✅ Cutting-edge AI projects ✅ Career growth\n\n📩 Apply: Send me your updated CV, notice period, and expected salary.\n\nSOURCE",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Hiring: Lead Data Engineer"
  }
 }
