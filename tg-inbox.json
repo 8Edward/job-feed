@@ -211,7 +211,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_09a0b196053c": {
@@ -245,7 +245,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_38ab9cd54244": {
@@ -13168,25 +13168,6 @@
   "status": "new",
   "fav": false
  },
- "w_0dd2d266d205": {
-  "source": "web",
-  "title": "Analytics Engineer",
-  "company": "@remoteitjobs.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c",
-  "date": "2026-11-20T22:35:54.602000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c | @remoteitjobs.bsky.social | Analytics Engineer | Bluesky |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_1574c6e6d673": {
   "source": "web",
   "title": "Data Analyst Senior, Gerencia Walmart Tech",
@@ -13929,20 +13910,6 @@
   "date": "2026-12-16T16:30:36.510387+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1551053/fulstek-analitik-greenplum | РСХБ-Интех | Фулстек аналитик Greenplum | Удалённо |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false
- },
- "w_3a117598873d": {
-  "source": "web",
-  "title": "ETL Developer",
-  "company": "TS Dev",
-  "location": "Удалённо · от 180 000 до 300 000 руб.",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1544027/etl-developer",
-  "date": "2026-12-16T16:30:36.510584+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1544027/etl-developer | TS Dev | ETL Developer | Удалённо · от 180 000 до 300 000 руб. |  | posted: 2026-12-16",
   "status": "new",
   "fav": false
  },
@@ -15931,20 +15898,6 @@
   "status": "new",
   "fav": false
  },
- "w_2111f08011b0": {
-  "source": "web",
-  "title": "Data Analyst / Продуктовый аналитик (Senior)",
-  "company": "РостДжоб",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1551169/data-analyst-produktovyj-analitik-senior",
-  "date": "2026-12-19T00:00:35.254485+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1551169/data-analyst-produktovyj-analitik-senior | РостДжоб | Data Analyst / Продуктовый аналитик (Senior) | Удалённо |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false
- },
  "w_ded7eeb80a8e": {
   "source": "web",
   "title": "Аналитик данных",
@@ -16813,8 +16766,8 @@
   "status": "new",
   "fav": false,
   "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
+   "kind": "closed",
+   "why": "пропала с сайта"
   },
   "archived": true
  },
@@ -16856,25 +16809,6 @@
   "reality": {
    "kind": "stale",
    "why": "висит 77 дн."
-  },
-  "archived": true
- },
- "w_04cdd0953b0e": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169850",
-  "date": "2026-12-19T11:37:20+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169850 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 53 дн."
   },
   "archived": true
  },
@@ -17115,5 +17049,42 @@
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1550203/analitik-bi | Компания АКФА | Аналитик BI | Удалённо · от 150 000 до 150 000 руб. |  | posted: 2026-12-20",
   "status": "new",
   "fav": false
+ },
+ "w_0dd2d266d205": {
+  "source": "web",
+  "title": "Analytics Engineer",
+  "company": "@remoteitjobs.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c",
+  "date": "2026-11-20T22:35:54.602000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c | @remoteitjobs.bsky.social | Analytics Engineer | Bluesky |  | posted: 2026-11-20",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_545303": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545303,
+  "date": "2026-12-21T00:42:12+00:00",
+  "link": "https://t.me/revacancy_global/545303",
+  "text": "⬜️ AI Data Engineer\n▫️ Duranta | Artificial Intelligence\n▫️ United States of America | Seattle, Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "AI Data Engineer",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/duranta-ai-data-engineer-756858",
+   "title": "AI Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about duranta & what we're looking for duranta is an applied ai lab changing the way the world sees the world. our flagship foundation computer vision model, aidan, measures and understands the world in 4d, redefining how industries interact with the physical world through artificial spatial intelligence. duranta's founding team have built unicorns, had successful exits and published groundbreaking research within the field of computer vision. who you'll be working with: dr. amir zamir - maker of 4m, taskonomy, flextok, winner of best paper award (cvpr, siggraph) dr. konrad schindler - maker of marigold, motchallenge, winner of the frederick j. doyle award and best paper award candidates (cvprw, isprs) dr. romann bachmann - maker of multimae, collaborator on modus, winner young investigator award a team of engineers and scientists with backgrounds from university of toronto, stanford, epfl, asu, hebrew university and nyu responsibilities & focus areas as part of the ai team, you will work to identify, source, curate, and automate the data pipelines powering our 4d spatial intelligence systems, and evaluate the outputs of that model. model evaluation and benchmarking: execute existing and develop comprehensive model evaluations for our suite of proprietary computer vision models. dataset discovery & strategy: proactively explore, source, and vet high-value datasets for computer vision and geospatial intelligence tasks, aligning data acquisition with both customer use cases and internal research directions. pipeline automation & data management: build, scale, and maintain automated data ingestion, curation, and management pipelines alongside robust evaluation frameworks to systematically measure data quality and model readiness. cross-functional collaboration: work with product team and founders to implement and monitor evaluations for the various products. you will thrive if you have foundational ai/cv fluency: a strong understanding of how computer vision and multimodal ai models learn, allowing you to intuitively know what data, annotations, and formats will actually move the needle on model performance. data engineering & analysis skills: proven experience building data management/analysis pipelines and writing clean code (e.g., python, sql) to automate workflows and run data evaluations at scale. project & vendor leadership: experience managing annotation teams, external partners, or complex data operations projects—balancing quality, speed, and budget. startup velocity & automation mindset: you have worked in startups or fast-moving teams, wear many hats comfortably, and default to using ai and automation to eliminate manual bottlenecks. strategic instinct: ability to collaborate directly with scientists and founders to tie data investments directly to research breakthroughs and commercial value. and for extra credit… deep geospatial data expertise: comprehensive knowledge of the geospatial data ecosystem—including open and commercial data so"
+  }
  }
 }
