@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1209,7 +1209,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_213481c5409b": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1481,7 +1481,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "1002129026036_358704": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -17096,5 +17096,50 @@
   "source": "tg",
   "title": "В команду ищем Senior Data Analyst (Pharma) (remote)",
   "archived": true
+ },
+ "w_f8c7680bd366": {
+  "source": "web",
+  "title": "Senior DevOps Engineer — Data Platform (Airflow, Spark & Kubernetes)",
+  "company": "Mayflower",
+  "location": "Лимасол (Кипр)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37634-senior-devops-engineer-data-platform",
+  "date": "2026-12-19T06:02:14.433481+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37634-senior-devops-engineer-data-platform | Mayflower | Senior DevOps Engineer — Data Platform (Airflow, Spark & Kubernetes) | Лимасол (Кипр) |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "1001454051708_1037": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1037,
+  "date": "2026-12-21T09:50:49+00:00",
+  "link": "https://t.me/dataeng_jobs/1037",
+  "text": "Senior Analytics Engineer\nInfinite Lambda\n📍 Remote (Vietnam) · Vietnam\n🧰 dbt · Git · Tableau · Power BI\nInfinite Lambda is hiring a Senior Analytics Engineer to build and maintain dbt-based ELT data pipelines and automated reporting solutions for client projects. The role requires advanced SQL, hands-on dbt experience, version control with Git, and strong BI tooling experience, with Snowflake or Databricks desirable. The position is remote in Vietnam and expects fluent English communication in a…\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Analytics Engineer"
+ },
+ "1001292405242_8212": {
+  "chat": "Python Job | Вакансии | Стажировки",
+  "chat_id": -1001292405242,
+  "msg_id": 8212,
+  "date": "2026-12-21T10:10:03+00:00",
+  "link": "https://t.me/job_python/8212",
+  "text": "#middle #удаленка\n\nBrandquad\nPython разработчик AI-агентов\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-Проектирование и разработка AI-агентов для аналитики DSA (сценарии, промпты, цепочки вызовов инструментов, работа с контекстом)\n-Разработка MCP-сервера (Model Context Protocol) с набором инструментов для ClickHouse: безопасное выполнение запросов, получение схем и метаданных, типовые аналитические выборки\n-Обеспечение безопасности и контроля доступа к данным при работе агентов (ограничения запросов, разграничение данных клиентов, защита от некорректных и тяжёлых запросов)\n-Оптимизация запросов агентов к ClickHouse по скорости и стоимости\n-Построение системы оценки качества агентов (eval-наборы, метрики, регрессионное тестирование)\n-Интеграция агентов с существующими сервисами и REST API платформы\n-Мониторинг и логирование работы агентов (трейсинг вызовов LLM и инструментов, расход токенов)\n-Подготовка unit-тестов (pytest) и технической документации (Confluence)\n-Участие в Scrum-мероприятиях (дейли, грумминги, техническое ревью) и code review\n-Участие в технических дежурствах в течение рабочего дня\n\n☑️ Наши пожелания к кандидатам\n-Вам предстоит создавать AI-агентов, которые помогут пользователям получать аналитику из наших данных на естественном языке, и разрабатывать MCP-сервер с набором инструментов для работы с ClickHouse\n-Коммерческая разработка на Python от 3 лет\n-Отличное знание Python, включая asyncio\n-Практический опыт разработки LLM-приложений или AI-агентов, которые дошли до продакшена\n-Опыт работы с API LLM (Anthropic, OpenAI или аналоги): tool use / function calling, structured outputs\n-Понимание Model Context Protocol (MCP) и опыт разработки MCP-серверов или аналогичных tool-интерфейсов для LLM\n-Обязателен опыт работы с ClickHouse: уверенный SQL, понимание движков таблиц и оптимизации запросов\n-Опыт работы с PostgreSQL\n-Опыт проектирования и разработки REST API (FastAPI, aiohttp или DRF)\n-Навыки промпт-инжиниринга и умение системно оценивать качество ответов моделей\n-Linux на уровне продвинутого пользователя\n-Умение и желание писать и поддерживать тесты\n-Эффективное использование AI-инструментов в собственной разработке\n\n☑️ Будет плюсом\n-Опыт с фреймворками для агентов (LangGraph, LangChain, PydanticAI, Claude Agent SDK и др.)\n-Опыт построения Text-to-SQL решений\n-Опыт с инструментами наблюдаемости LLM (Langfuse, LangSmith, Phoenix)\n-Опыт работы с RAG и векторными базами данных\n-Опыт работы с ETL и оркестраторами (желательно Prefect)\n-Опыт работы с Apache Kafka, Celery\n-Знание Go\n\nКонтакты: k.shishkin@brandquad.ru\n\nPython Job  в Telegram | в VK | в Max",
+  "tags": [
+   "remote",
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Brandquad"
  }
 }
