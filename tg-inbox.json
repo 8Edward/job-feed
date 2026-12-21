@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_82d342147843": {
@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -16154,95 +16154,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_544855": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544855,
-  "date": "2026-12-20T03:34:47+00:00",
-  "link": "https://t.me/revacancy_global/544855",
-  "text": "🟨 Data Quality Analyst, Measurement Operations | 2 year(s) | Middle | IC\n▫️ Testlio | Software testing\n▫️ North America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: charles, postman\nTags: #yellow #operations #remote #qa_general\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Quality Analyst, Measurement Operations 2 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/testlio-data-quality-analyst-measurement-operations-756285",
-   "title": "Data Quality Analyst, Measurement Operations",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Canada",
-    "United States of America"
-   ],
-   "countries": [
-    "Canada",
-    "United States of America"
-   ],
-   "text": "title: data quality analyst, measurement operations location: remote in amer location: this is a 100% remote, full-time contract role through december 31, 2027, with possible extension. it's open to candidates based in the us, canada, or latin america who can work us business hours (any us time zone). about the job testlio helps companies ship better software, faster. our fully managed crowdsourced testing platform, powered by our proprietary intelligence technology, leoai enginetm, brings expert, on-demand testers into our clients’ release processes, with global coverage across 600,000+ devices, 800+ payment methods, 150+ countries, and 100+ languages. to learn more, visit testlio.com . we are hiring a data quality analyst to join the measurement operations team of a major media and entertainment client whose streaming and digital products reach audiences worldwide. you'll make sure the analytics and measurement data behind the client's key business decisions is accurate, complete, and trustworthy, catching issues before they reach a report. this is a future opportunity: we're building a pool of candidates for upcoming openings on this team, and we'll reach out as roles open. what would your day look like? validate analytics and measurement implementations across web, mobile, and connected tv, so every event the client relies on is captured correctly inspect network traffic and api calls with charles proxy, postman, and browser dev tools to confirm events, parameters, and payloads fire as specified analyze logs and session-level data to find gaps, duplicates, and anomalies, and trace each one to its root cause document defects with reproducible steps, evidence, and expected vs. actual behavior, then work with engineering, product, and analytics teams to retest each fix through release build and improve test plans, validation checklists, and data quality reporting, using automation and ai tools to make validation faster what do you need to succeed? technical skills you have 2+ years of experience in qa, data validation, or analytics operations, working with qa, product, and engineering teams you've done hands-on api testing with charles proxy, postman, or similar tools, and you're comfortable analyzing network traffic and call-response data you've analyzed raw logs or session-level data to find and explain data discrepancies you've used ai tools to speed up your testing or analysis work you have your own 2023 or newer macbook, plus a test device for your project, such as a chromecast, iphone, or android phone (ideally an iphone 15 or newer, or a 2023 or newer android) human skills you write bug reports that an engineer can reproduce without follow-up questions you explain technical data issues clearly in written and spoken english to qa, product, and engineering stakeholders you keep digging into a discrepancy until you find the root cause, not just the symptom you manage your own priorities on a remote team and flag blockers as soon as you see t"
-  },
-  "archived": true
- },
- "1002129026036_544865": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544865,
-  "date": "2026-12-20T03:50:49+00:00",
-  "link": "https://t.me/revacancy_global/544865",
-  "text": "🟥 Data Engineer | IC\n▫️ Think of Us | Social services (child welfare nonprofit)\n▫️ 80k - 100k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, pyspark, databricks, dbt, azure, git, ci/cd\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/think-of-us-data-engineer-756293",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: data engineer location: remote data engineer about think of us think of us is a systems change organization helping accelerate the transformation of the child welfare system into a child and family well-being system — one that helps youth and families heal, develop, and thrive. we focus on driving structural change and cultural transformation across the ecosystem — shifting how government systems operate, make decisions, and define success. this work builds on a series of national and state laws, regulations, and policy directions that have created the opportunity for child welfare systems to operate in drastically different, more family-centered ways. our work spans innovation, collaboration, and implementation to strengthen reform efforts that help children, youth, and families build stability, connection, and well-being. we partner with government, philanthropy, and communities nationwide to accelerate reform — grounding every effort in lived experience, guided by data, and strengthened by technology. we translate lived experience into actionable insights, embed those with firsthand experience in the work of change, and co-design strategies that bridge practice and policy. when gaps appear in the ecosystem, we develop — or help others develop — proof points that show how the system can work differently. and when we learn what works (or what doesn’t), we bring those lessons to policymakers and leaders to shape new laws, regulations, and practices that make lasting change possible. we tackle the most challenging problems and innovation risks that others can’t - working to make child and family well-being the organizing goal of the nation’s child welfare system. here’s what this looks like: built the lived experience engine into the largest dataset of its kind (51,000+ voices), powering ai tools and shaping reforms helped secure passage of the stop institutional child abuse act and the protecting america’s children act, landmark federal reforms partnered with california to launch the kinship accelerator in 8 counties, backed by $150m and a budget increase from $317m → $896m partner to drive a national kin-first shift: 39 states (plus 5 tribes) adopting kinship standards, unlocking $3b for families operate direct resource networks, connecting 1,827 families to $28m+ in support our team members share a commitment to driving systems change through creative problem-solving, obsessive curiosity, and a love of quickly driving innovative, measurable, and impactful results. position overview department : technology & innovation reports to : data architect direct reports : none location : remote category : full-time, exempt data is one of think of us’ most powerful strategic assets. the lived experience engine holds the perspectives of more than 51,000 people impacted by the child welfare system. connectme generates product and service data every day. program, operational, and finance systems carry the record of what the organization does, and fede"
-  },
-  "archived": true
- },
- "1002129026036_544881": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544881,
-  "date": "2026-12-20T05:16:56+00:00",
-  "link": "https://t.me/revacancy_global/544881",
-  "text": "🟥 Principal AI & Data Engineer | 8 year(s) | Senior | IC\n▫️ Answerrocket | Artificial Intelligence\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: typescript, javascript, python, node_js, react, langchain, databricks, snowflake\nTags: #red #it #remote #aiengineer\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Principal AI & Data Engineer 8 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/answerrocket-principal-ai-data-engineer-756311",
-   "title": "Principal AI & Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: principal ai & data engineer location: us - remote at answerrocket, we build transformative ai solutions that drive measurable results for fortune 2000 enterprises. for over a decade, we’ve helped industry leaders across sectors from consumer goods and construction to healthcare and financial services, harness ai to achieve tangible business outcomes. our strength is the composition of our team: developers, data scientists, designers, architects, and ai/ml experts working alongside senior-level consultants. this combination allows us to solve enterprise ai challenges from strategy through implementation and optimization, and it is why some of the world’s largest companies seek us out. at answerrocket, we build transformative ai solutions that drive measurable results for fortune 2000 enterprises. for over a decade, we've helped industry leaders across sectors—from consumer goods and retail to healthcare and financial services—harness ai to achieve tangible business outcomes. we're hiring a principal ai engineer to serve as a senior technical leader on our most strategic enterprise engagements. in this role, you'll set the technical direction for ai-powered applications, architect end-to-end solutions across the full stack, and serve as a trusted advisor to client executives and engineering leaders. you'll mentor engineers across the team, shape our engineering standards, and personally own the hardest technical problems-from agentic ai orchestration to semantic layer integration to infrastructure & production-grade llm deployment. this is a fully remote role, supported by an atlanta-based team, and requires occasional travel to client sites based on project needs. what you'll do: own end-to-end technical architecture for complex enterprise ai engagements, from initial scoping through production deployment lead the design and implementation of agentic ai systems, including orchestration patterns, tool integration, semantic layers, and evaluation frameworks serve as the senior engineering voice in client conversations, translating between executive stakeholders and delivery teams set technical direction and engineering standards across multiple concurrent projects and engineering pods mentor and develop full stack engineers, conducting code reviews, design reviews, and career coaching architect scalable backend services and intuitive frontend experiences that bring ai capabilities to enterprise users drive technical decisions on llm selection, orchestration frameworks, data platform integration, and deployment patterns partner with sales and practice leadership on technical pre-sales, solution shaping, and proposal development contribute to answerrocket's internal frameworks, reusable components, and engineering best practices represent answerrocket externally through thought leadership, conference talks, partner engagements, and client workshops what you'll bring: bachelor's degree in computer science, software engineering, or related field"
-  },
-  "archived": true
- },
  "w_36e0dfed2390": {
   "source": "web",
   "title": "Product Manager, Data Platform",
@@ -16273,29 +16184,6 @@
   "fav": false,
   "source": "tg",
   "title": "2ГИС.RnD"
- },
- "1002129026036_544921": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544921,
-  "date": "2026-12-20T07:15:05+00:00",
-  "link": "https://t.me/revacancy_global/544921",
-  "text": "🟥 Analytics Engineer | 2 year(s) | Middle | IC\n▫️ BridgeFund | Financial services\n▫️ 5054 - 5484 EUR Monthly\n▫️ Netherlands | Amsterdam\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, databricks, pyspark, dbt, snowflake, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer 2 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/bridgefund-analytics-engineer-756364",
-   "title": "Analytics Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "are you ready to turn complex raw data into a trusted foundation for an entire company? as our analytics engineer , you’ll build and maintain the core data models that power analytics, reporting, and data science across bridgefund. your role as an analytics engineer, you help build the central data foundation that makes reliable analytics possible at bridgefund. working alongside a diverse team of analytics engineers, data engineers, data analysts, and data scientists, your mission is to eliminate \"multiple truths\" and turn raw data into trusted, production-ready datasets. you’ll work within databricks to design, build, and maintain robust data models, collaborating closely with data analysts to translate business questions into clean data products, and partnering with platform engineers to keep pipelines and schemas aligned. you won’t just write transformations. you’ll apply solid software engineering practices like version control, automated testing, and ci/cd to everything you ship. while you’ll start by building within clear standards with coaching and code reviews from experienced engineers, you’ll quickly take ownership of your own pipelines and grow toward independent architecture design. your responsibilities build and maintain reliable, production-grade data models in databricks using the medallion architecture (bronze, silver, gold), following team standards. transform raw data from our lending platform and business systems into trusted datasets that serve as a single source of truth across bridgefund. partner with data analysts and business stakeholders to understand what they need and translate business logic into well-structured, documented data models. act as a close link between data analysts and the platform team so pipelines, schemas, and models stay aligned. implement and monitor data quality checks. including automated tests, freshness checks, and source reconciliations, to catch issues before they reach dashboards. apply software engineering best practices, including version control, code reviews, automated testing, and ci/cd pipelines, to everything you build. develop and improve data pipelines, refactor existing workflows, and maintain clear documentation using naming conventions, unity catalog tags, and a shared business glossary. contribute ideas to improve our standards and architecture while growing through regular feedback and coaching from senior teammates. what you bring roughly 2 to 4 years of hands-on experience in analytics engineering, data engineering, or bi development, building and maintaining reusable data models. working proficiency in sql and python is a must-have experience with databricks, pyspark, or delta live tables is a plus, and hands-on experience with comparable platforms (such as dbt, snowflake, bigquery, or fabric) works just as well. practical experience with git, automated testing, and ci/cd pipelines, with an eye for clean, modular code. a strong focus on data quality: you reconcile numbers aga"
-  }
  },
  "1002129026036_544923": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17141,5 +17029,49 @@
   "fav": false,
   "source": "tg",
   "title": "Brandquad"
+ },
+ "1001011903786_76603": {
+  "chat": "Хабр Карьера",
+  "chat_id": -1001011903786,
+  "msg_id": 76603,
+  "date": "2026-12-21T10:13:11+00:00",
+  "link": "https://t.me/habr_career/76603",
+  "text": "Вакансии для аналитиков.\n\nСистемный аналитик (mobile) во Вкусно — и точка. Москва.\n\nБизнес-аналитик (AI-трансформация) в SM Lab. Можно удаленно. Москва.\n\nАналитик DWH в Лигу Цифровой Экономики. Москва.\n\nData Analyst/Продуктовый аналитик в Employ City. Москва.\n\nСистемный аналитик в ИТ Контакт. Санкт-Петербург.\n\nБольше вакансий\n\n#analytics",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Вакансии для аналитиков."
+ },
+ "1001654483967_20633": {
+  "chat": "CY IT HR Vacancy",
+  "chat_id": -1001654483967,
+  "msg_id": 20633,
+  "date": "2026-12-21T10:48:06+00:00",
+  "link": "https://t.me/cyithr/20633",
+  "text": "#vacancy #fulltime #iGaming #office #limassol #SQL\n\n🚀️SQL Developer | iGaming \n\nНаш клиент - международная продуктовая IT-компания в сфере iGaming находится в поиске SQL Developer\n\nЧто предстоит делать:\n• Развивать архитектуру баз данных, повышать надежность и отказоустойчивость существующих и новых продуктов\n• Разрабатывать хранимые процедуры на SQL с использованием различных алгоритмических возможностей: циклов, курсоров, рекурсивных алгоритмов и других механизмов\n• Проектировать и развивать отказоустойчивые системы на базе MySQL и других реляционных СУБД\n• Оптимизировать SQL-запросы и индексы, анализировать планы выполнения запросов с помощью EXPLAIN, EXPLAIN ANALYZE и SHOW PROFILE\n• Разрабатывать и оптимизировать схемы данных, выполнять изменения с минимальным простоем\n• Работать с механизмами репликации баз данных, включая Master-Slave, Master-Master и GTID\n• Снижать технический долг и повышать производительность баз данных\n• Выполнять задачи в установленные сроки и ориентироваться на достижение результата\n\nОжидания от кандидата:\n• Уверенное владение MySQL 8.0+ и понимание особенностей InnoDB\n• Уверенное владение SQL\n• Опыт разработки хранимых процедур, функций, триггеров и событий (Events)\n• Навыки проектирования реляционных баз данных\n• Опыт оптимизации SQL-запросов и индексов\n• Умение работать с EXPLAIN и EXPLAIN ANALYZE\n• Понимание транзакций, уровней изоляции, блокировок, Deadlock и MVCC\n• Понимание принципов репликации и партиционирования\n• Опыт работы с высоконагруженными базами данных\n• Опыт работы с dbForge Studio, DBeaver, DataGrip или аналогичными инструментами\n• Умение работать на результат, самостоятельно организовывать работу и соблюдать сроки\n• Высшее образование\n\nБудет преимуществом:\n• Опыт работы с Percona Monitoring and Management (PMM), Grafana, Prometheus\n• Знание Performance Schema, Information Schema и Sys Schema\n• Опыт работы с Liquibase и CI/CD\n• Знание ProxySQL и Percona Toolkit\n• Опыт работы с MySQL GTID и Semi-Synchronous Replication\n• Опыт работы с ClickHouse и Greenplum\n• Знание Git и GitLab\n• Опыт работы с Apache Superset и Power BI\n• Понимание серверной инфраструктуры: CPU, RAM, SSD, NVMe, RAID, дисковая подсистема и сетевое взаимодействие\n\nУсловия:\n• Официальное оформление по ТК Кипра\n• Офисный формат работы в г. Лимасол\n• График 5/2 с гибким началом рабочего дня с 8:00 до 10:00\n• Отпуск — 21 рабочий день\n• 4 дополнительных day off в году\n• Возможности профессионального обучения и карьерного развития\n• Частичная компенсация занятий английским и греческим языками (SkyEng)\n• Корпоративные завтраки и обеды в офисе\n• Корпоративные занятия спортом\n• Корпоративные мероприятия для сотрудников, а также членов семьи\n\n📩 Для отклика – @nm_recruiter",
+  "tags": [
+   "part-time"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "SQL Developer iGaming",
+  "archived": true
+ },
+ "1001804835860_4518": {
+  "chat": "Connectable Jobs",
+  "chat_id": -1001804835860,
+  "msg_id": 4518,
+  "date": "2026-12-21T11:02:04+00:00",
+  "link": "https://t.me/zarubezhom_jobs/4518",
+  "text": "Data Analyst (Couriers) в inDrive\n\n💙Уже несколько наших читателей получили оффер в эту компанию\n📍Казахстан\n💎3+ года опыта, Python, SQL, BI-инструменты, Professional English\n🚀CEO и фаундер — Арсен Томский \n\nInDrive — международная технологическая платформа транспортных и бытовых услуг, работающая в 46 странах мира. \n\nРазмер команды — 2700+ | Компания оценивается в $1B+🔥\n\nУзнать подробнее и откликнуться: тут\n\n🤝Ещё 150+ вакансий аналитиков в компаниях с русскоговорящими фаундерами / командами — в нашей рассылке  \n\nБольше вакансий в компании: \n— CRM Marketing Analyst\n— Analytics Team Leader — Intercity",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst (Couriers) в inDrive"
  }
 }
