@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_39d461b606b1": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 109 дн."
+   "why": "висит 110 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 75 дн."
+   "why": "висит 76 дн."
   }
  },
  "1002129026036_467875": {
@@ -16228,98 +16228,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_545028": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 545028,
-  "date": "2026-12-20T12:24:37+00:00",
-  "link": "https://t.me/revacancy_global/545028",
-  "text": "⬜️ Data Engineer-Data Integration\n▫️ IBM | IT Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: informatica, snowflake\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer-Data Integration",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-data-integration-756513",
-   "title": "Data Engineer-Data Integration",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data integration, you will design and build solutions to transfer data from operational and external environments to the business intelligence environment. you will utilize various tools to create and implement extract, transform, and load (etl) processes, ensuring the seamless flow of data throughout the business intelligence solution's lifecycle. your primary responsibilities will include: • design data integration solutions: create solutions to transfer data from operational and external environments to the business intelligence environment, utilizing tools such as informatica, ab initio software, and datastage. • implement etl processes: develop and implement extract, transform, and load (etl) processes to ensure the seamless flow of data throughout the business intelligence solution's lifecycle. • utilize data integration tools: apply knowledge of informatica, ab initio software, and datastage to design and build data integration solutions. • ensure seamless data flow: ensure the smooth flow of data throughout the business intelligence solution's lifecycle by creating and implementing efficient etl processes. • support business intelligence: support the business intelligence environment by designing and building solutions to transfer data from operational and external environments. required education bachelor's degree required technical and professional expertise • exposure to data integration tools: familiarity with tools such as informatica, ab initio software, and datastage, with the ability to apply this knowledge to design and build data integration solutions. • experience with etl processes: understanding of extract, transform, and load (etl) processes, with the ability to develop and implement these processes to ensure seamless data flow. • data solution design: exposure to designing solutions to transfer data from operational and external environments to the business intel"
-  }
- },
- "1002129026036_545037": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 545037,
-  "date": "2026-12-20T12:25:16+00:00",
-  "link": "https://t.me/revacancy_global/545037",
-  "text": "⬜️ Data Engineer-Business Intelligence | IC\n▫️ IBM | IT Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: tableau, python, sql\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer-Business Intelligence IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-business-intelligence-756521",
-   "title": "Data Engineer-Business Intelligence",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer: business intelligence, you will design, build, and manage solutions using web-based bi reporting technology to provide personalized features and intuitive designs. this role involves integrating business intelligence platforms to enable seamless toggling between reporting and analysis tasks. your primary responsibilities will include: • design and build solutions: design and build web-based bi reporting solutions that offer personalized features, such as drill-down capabilities and intuitive design kits, to enhance user experience. • integrate bi platforms: integrate business intelligence platforms to enable users to easily toggle between reporting and analysis tasks, promoting efficient workflows. • develop reports: develop reports that can be distributed over the web, via email, or through portals or file servers, ensuring flexibility in report sharing and access. • implement reporting tools: implement reporting tools, such as cognos, actuate, microstrategy, and tableau, to create interactive dashboards and scorecards that support business decision-making. required education bachelor's degree required technical and professional expertise • exposure to business intelligence: familiarity with designing, building, and managing solutions using web-based bi reporting technology, including personalized features and intuitive designs. • experience with reporting tools: hands-on experience with reporting tools such as cognos, actuate, microstrategy, and tableau, including creating interactive dashboards and scorecards. • integration expertise: experience with integrating business intelligence platforms to enable seamless toggling between reporting and analysis tasks. • report development skills: ability to develop reports that can be distributed over the web, via email, or through portals or file servers. • dashboard development: experience with developing dashboards and scorecards using tools like click a"
-  }
- },
- "1002129026036_545038": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 545038,
-  "date": "2026-12-20T12:25:23+00:00",
-  "link": "https://t.me/revacancy_global/545038",
-  "text": "⬜️ Data Engineer-Data Platforms | IC\n▫️ IBM | IT Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer-Data Platforms IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-data-platforms-756522",
-   "title": "Data Engineer-Data Platforms",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data platforms, you will develop applications on big data technologies, including api development. this role requires a strong foundation in traditional application development, along with knowledge of analytics libraries, open-source natural language processing, and statistical and big data computing libraries. your primary responsibilities will include: • design and develop applications: design, write, and debug complex code for applications on big data technologies, including api development. • leverage technical expertise: utilize exceptional technical abilities to understand and develop applications using analytics libraries, open-source natural language processing, and statistical and big data computing libraries. • lead code development: lead the development of complex code, ensuring high-quality and efficient solutions. • optimize application performance: optimize application performance, scalability, and reliability on big data technologies. • collaborate on solution delivery: collaborate with teams to deliver solutions that meet business requirements and stakeholder expectations. required education bachelor's degree required technical and professional expertise • big data technologies expertise: experience with developing applications on big data technologies, including api development, and a strong foundation in traditional application development. • analytics libraries knowledge: experience with analytics libraries, open-source natural language processing, and statistical and big data computing libraries, with the ability to apply this knowledge to develop complex applications. • complex code development: experience in designing, writing, and debugging complex code, with a focus on delivering high-quality and efficient solutions. • technical leadership: experience leading code development, leveraging exceptional technical abilities to guide teams and ensure high-quality sol"
-  }
- },
- "1002129026036_545040": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 545040,
-  "date": "2026-12-20T12:25:23+00:00",
-  "link": "https://t.me/revacancy_global/545040",
-  "text": "⬜️ Data Engineer-Data Platforms-Azure | IC\n▫️ IBM | IT Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, airflow, dbt\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer-Data Platforms-Azure IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-data-platforms-azure-756525",
-   "title": "Data Engineer-Data Platforms-Azure",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data platforms on azure, you will advise on, develop, and maintain data engineering solutions on the azure cloud ecosystem. you will design, build, and operate batch and real-time data pipelines using various azure services. your primary responsibilities will include: • design and build data pipelines: design, build, and operate batch and real-time data pipelines using azure services such as azure synapse analytics, azure data factory, azure databricks, and event hub. • develop data layer: design, build, and operate the data layer on azure synapse analytics, sql dw, and cosmos db. • implement azure data platform: implement and maintain azure data platform components, including adls2, blob storage, sqldw, synapse analytics with spark and sql, azure functions with python, azure purview, and cosmos db. • utilize open source technologies: apply proficiency in open source technologies like apache airflow and dbt, spark / python, or spark / scala to support data engineering solutions. • ensure seamless operations: operate and maintain data engineering solutions to ensure seamless batch and real-time data processing. required education bachelor's degree required technical and professional expertise • exposure to azure toolset: proficiency in azure services such as azure synapse analytics, azure data factory, azure databricks, and event hub to design, build, and operate batch and real-time data pipelines. • data engineering on azure: experience working with azure data platform components, including adls2, blob storage, sqldw, synapse analytics with spark and sql, azure functions with python, azure purview, and cosmos db. • open source technologies: exposure to open source technologies like apache airflow and dbt, spark / python, or spark / scala to support data engineering solutions. • data pipeline development: experience developing and maintaining data engineering solutions on the azure clou"
-  }
- },
  "1002129026036_545051": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16859,7 +16767,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 62 дн."
+   "why": "висит 63 дн."
   },
   "archived": true
  },
@@ -17048,22 +16956,6 @@
   "date": "2026-12-21T12:43:06.163859+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://djinni.co/jobs/863205-data-analyst-reconciliation-specialist/ | Morvella | Data Analyst/ Reconciliation Specialist | Удалённо · |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false
- },
- "w_93be7eb584c8": {
-  "source": "web",
-  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
-  "company": "@remoteornothing.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h",
-  "date": "2026-11-19T03:12:35.144000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-19",
   "status": "new",
   "fav": false
  },
