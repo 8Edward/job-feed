@@ -16793,25 +16793,6 @@
    "text": "job title design quality engineer - data analytics job description job title : design quality engineer - data analytics role summary responsible for analyzing post-market complaint and product performance data to identify emerging quality, safety, and reliability signals. this role supports ongoing product safety surveillance through complaint trending, statistical analysis, periodic safety update report (psur) preparation and maintenance, and periodic risk management file reviews to determine whether field experience warrants updates to existing product risk assessments. key responsibilities complaint data analytics and signal detection: analyze field complaint data using statistical methods, trending techniques, and data visualization tools to identify emerging product quality and safety signals, adverse trends, and potential changes in product risk profiles. post-market surveillance and reporting: prepare, maintain, and update periodic safety update reports (psurs), integrating complaint trends, field performance data, and relevant post-market surveillance information to support ongoing product safety evaluations. risk management file review: conduct periodic and signal-driven reviews of post-market data against existing product risk management files to identify potential new hazards, changes in the frequency or severity of known hazardous situations, and opportunities to update risk assessments or risk controls. quality data reporting: develop and maintain dashboards, trending reports, and analytical summaries that provide visibility into product quality performance, emerging safety concerns, and potential risk management implications. signal evaluation and escalation: evaluate identified quality and safety signals, document analytical findings, and coordinate with risk management, complaint handling, product investigation, and other relevant functions to determine appropriate follow-up and escalation. continuous improvement: improve the efficiency, consistency, and effectiveness of post-market surveillance activities through enhanced data analytics, automated reporting, and standardized signal detection methodologies. minimum required education: bachelor's degree in mechanical engineering, electronics engineering minimum required experience: bachelor's degree with minimum 5-7 years of experience in quality engineering, safety engineering, r&d engineering preferred certification: six sigma green belt preferred skills: • design quality management • data analysis & interpretation - mandatory • design for quality (dfq) • root cause analysis (rca) • capa methodologies • regulatory requirements • privacy, safety and security risk assessment • technical documentation • continuous improvement • product quality and reliability • defect management • design verification planning • design validation planning • product test design how we work together we believe that we are better together than apart. for our office-based teams, this means working in-per"
   }
  },
- "w_7f17bfd7a7ff": {
-  "source": "web",
-  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
-  "company": "Extyl",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169643",
-  "date": "2026-12-19T14:27:09+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 77 дн."
-  },
-  "archived": true
- },
  "w_df10e6102e48": {
   "source": "web",
   "title": "Аналитик данных",
@@ -17112,6 +17093,11 @@
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117821810346049345 | @Remotely@mastodon.social | ⚡ Remote Sr. Data Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/153597-sr-data -engineer-3 | mastodon.world |  | posted: 2026-12-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 62 дн."
+  },
+  "archived": true
  }
 }
