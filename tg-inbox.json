@@ -1948,7 +1948,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_4bba52a08409": {
@@ -16228,52 +16228,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_545063": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 545063,
-  "date": "2026-12-20T12:27:09+00:00",
-  "link": "https://t.me/revacancy_global/545063",
-  "text": "⬜️ Data Engineer-Data Integration | IC\n▫️ IBM | Information technology and consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: informatica\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer-Data Integration IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-data-integration-756560",
-   "title": "Data Engineer-Data Integration",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data integration, you will design and build solutions to transfer data from operational and external environments to the business intelligence environment. you will utilize various tools to create and implement extract, transform, and load (etl) processes, ensuring the seamless flow of data throughout the business intelligence solution's lifecycle. your primary responsibilities will include: • design data integration solutions: create solutions to transfer data from operational and external environments to the business intelligence environment, utilizing tools such as informatica, ab initio software, and datastage. • implement etl processes: develop and implement extract, transform, and load (etl) processes to ensure the seamless flow of data throughout the business intelligence solution's lifecycle. • utilize data integration tools: apply knowledge of informatica, ab initio software, and datastage to design and build data integration solutions. • ensure seamless data flow: ensure the smooth flow of data throughout the business intelligence solution's lifecycle by creating and implementing efficient etl processes. • support business intelligence: support the business intelligence environment by designing and building solutions to transfer data from operational and external environments. required education bachelor's degree required technical and professional expertise • exposure to data integration tools: familiarity with tools such as informatica, ab initio software, and datastage, with the ability to apply this knowledge to design and build data integration solutions. • experience with etl processes: understanding of extract, transform, and load (etl) processes, with the ability to develop and implement these processes to ensure seamless data flow. • data solution design: exposure to designing solutions to transfer data from operational and external environments to the business intel"
-  }
- },
- "1002129026036_545093": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 545093,
-  "date": "2026-12-20T12:29:04+00:00",
-  "link": "https://t.me/revacancy_global/545093",
-  "text": "⬜️ Quality Engineer-Data\n▫️ IBM | IT services and consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #qa_general\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Quality Engineer-Data",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ibm-quality-engineer-data-756586",
-   "title": "Quality Engineer-Data",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a quality engineer: data, you will design and execute comprehensive data quality testing strategies for various data-intensive applications. you will develop a deep understanding of business requirements and design optimized test scenarios to ensure data quality and integrity. your primary responsibilities will include: • design testing strategies: design and execute comprehensive data quality testing strategies for etl, big data, and data-intensive applications, including bao, mdm, and data migrations. • plan testing activities: plan and execute testing activities, estimate work efforts, create test cases, and identify test environment and test data requirements. • execute test cases: utilize manual and automation solutions to execute test cases, report test status, and perform defect creation, triage, and resolution. • analyze test outcomes: analyze test outcomes for continuous improvements using analytical and cognitive techniques and tools. • optimize test scenarios: develop a deep understanding of business requirements and design optimized test scenarios to ensure data quality and integrity. required education bachelor's degree required technical and professional expertise • data quality testing exposure: exposure to designing and executing comprehensive data quality testing strategies for etl, big data, and data-intensive applications, including bao, mdm, and data migrations. • test planning and execution experience: experience working with planning and executing testing activities, estimating work efforts, creating test cases, and identifying test environment and test data requirements. • manual and automation testing: exposure to utilizing manual and automation solutions to execute test cases, report test status, and perform defect creation, triage, and resolution. • analytical techniques application: experience applying analytical and cognitive techniques and tools to analyze test outcomes for continuous imp"
-  }
- },
  "1002129026036_545101": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17005,7 +16959,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 78 дн."
+  },
+  "archived": true
  },
  "w_16876032e5c9": {
   "source": "web",
@@ -17020,6 +16979,322 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 46 дн."
+  },
+  "archived": true
+ },
+ "w_cc7fc1ea38b5": {
+  "source": "web",
+  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
+  "company": "ООО МТС Веб Сервисы",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/722771772289581355",
+  "date": "2026-12-21T15:49:32.977592+00:00",
+  "tags": [
+   "contract",
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_c465fab30a07": {
+  "source": "web",
+  "title": "PHP-разработчик Bitrix24",
+  "company": "ПАО МГТС",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/624857696176182816",
+  "date": "2026-12-21T15:49:32.979163+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_df77986062f9": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40550",
+  "date": "2026-12-21T15:49:32.979764+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40550 | Wildberries (RWB) | Data Engineer | Удалённо · |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_2b4fbe2daabc": {
+  "source": "web",
+  "title": "SOC Engineer ETL",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40361",
+  "date": "2026-12-21T15:49:32.979990+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_580e173d0091": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40730",
+  "date": "2026-12-21T15:49:32.980257+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_3e1d7045d6d9": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40731",
+  "date": "2026-12-21T15:49:32.980475+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_6a7cfabf3cf3": {
+  "source": "web",
+  "title": "Аналитик данных Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/32795",
+  "date": "2026-12-21T15:49:32.980696+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/32795 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_b40fe09c2f0e": {
+  "source": "web",
+  "title": "Data analyst (Внутренний контроль)",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40199",
+  "date": "2026-12-21T15:49:32.981285+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_3c2887f71bb7": {
+  "source": "web",
+  "title": "Data Analyst в Сортировочный Центр",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39905",
+  "date": "2026-12-21T15:49:32.981521+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_521a91fc41fd": {
+  "source": "web",
+  "title": "Data analyst в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36886",
+  "date": "2026-12-21T15:49:32.982016+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_63abde86c7d4": {
+  "source": "web",
+  "title": "Аналитик данных (BI)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40370",
+  "date": "2026-12-21T15:49:32.982637+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_429f21d9e425": {
+  "source": "web",
+  "title": "BI-аналитик в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36877",
+  "date": "2026-12-21T15:49:32.982876+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_d7c9f067aef5": {
+  "source": "web",
+  "title": "Аналитик данных в закупки",
+  "company": "Lamoda",
+  "location": "Москва",
+  "comp": "",
+  "site": "Lamoda",
+  "link": "https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377",
+  "date": "2026-10-26T12:53:18+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377 | Lamoda | Аналитик данных в закупки | Москва |  | posted: 2026-10-26",
+  "status": "new",
+  "fav": false
+ },
+ "w_720d72b699fb": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "МКБ",
+  "location": "Удалённо · Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35836-analitik-dwh",
+  "date": "2026-12-16T09:10:19.506304+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_80d04fbf583e": {
+  "source": "web",
+  "title": "Senior DevOps Engineer",
+  "company": "Data Driven Lab",
+  "location": "Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37560-senior-devops-engineer",
+  "date": "2026-12-14T08:57:14.124354+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37560-senior-devops-engineer | Data Driven Lab | Senior DevOps Engineer | Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_e7201517c347": {
+  "source": "web",
+  "title": "Старший инженер данных, Ozon Банк",
+  "company": "Ozon Банк",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank",
+  "date": "2026-12-09T09:10:16.622746+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank | Ozon Банк | Старший инженер данных, Ozon Банк | Удалённо · Москва |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_979a34c82d33": {
+  "source": "web",
+  "title": "Software Data Engineer",
+  "company": "Booz Allen Hamilton",
+  "location": "Удалённо · Honolulu, HI",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/software-data-engineer-at-booz-allen-hamilton-4487791145",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/software-data-engineer-at-booz-allen-hamilton-4487791145 | Booz Allen Hamilton | Software Data Engineer | Удалённо · Honolulu, HI |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_b020f2285a9c": {
+  "source": "web",
+  "title": "Data Engineer, People Innovation Labs",
+  "company": "OpenAI",
+  "location": "Удалённо · San Francisco, CA",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-engineer-people-innovation-labs-at-openai-4501254702",
+  "date": "2026-12-14T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-engineer-people-innovation-labs-at-openai-4501254702 | OpenAI | Data Engineer, People Innovation Labs | Удалённо · San Francisco, CA |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_a4f6cdfe6f40": {
+  "source": "web",
+  "title": "Data Engineer Confirmé (Microsoft Fabric)",
+  "company": "Inetum",
+  "location": "Удалённо · Mechouar, Casablanca-Settat, Morocco",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://ma.linkedin.com/jobs/view/data-engineer-confirm%C3%A9-microsoft-fabric-at-inetum-4425999880",
+  "date": "2026-12-21T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://ma.linkedin.com/jobs/view/data-engineer-confirm%C3%A9-microsoft-fabric-at-inetum-4425999880 | Inetum | Data Engineer Confirmé (Microsoft Fabric) | Удалённо · Mechouar, Casablanca-Settat, Morocco |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_90bb18c215ff": {
+  "source": "web",
+  "title": "Werkstudent:in Data Engineering / Medizininformatik (m/w/d) – 100 % remote",
+  "company": "Firemetrics GmbH",
+  "location": "Berlin, Remote",
+  "comp": "",
+  "site": "Arbeitnow",
+  "link": "https://www.arbeitnow.com/jobs/companies/firemetrics-gmbh/werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729",
+  "date": "2026-12-21T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/firemetrics-gmbh/werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729 | Firemetrics GmbH | Werkstudent:in Data Engineering / Medizininformatik (m/w/d) – 100 % remote | Berlin, Remote | posted: 2026-12-21",
+  "tags": [
+   "remote"
+  ],
   "status": "new",
   "fav": false
  }
