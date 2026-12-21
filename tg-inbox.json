@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 97 дн."
+   "why": "висит 98 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 107 дн."
+   "why": "висит 108 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -16228,52 +16228,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_545051": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 545051,
-  "date": "2026-12-20T12:26:00+00:00",
-  "link": "https://t.me/revacancy_global/545051",
-  "text": "⬜️ Data Engineer-Data Integration | IC\n▫️ IBM | IT services and consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: informatica\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer-Data Integration IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-data-integration-756536",
-   "title": "Data Engineer-Data Integration",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer specializing in data integration, you will design and build solutions to transfer data from operational and external environments to the business intelligence environment. you will utilize various tools to create and implement extract, transform, and load (etl) processes, ensuring the seamless flow of data throughout the business intelligence solution's lifecycle. your primary responsibilities will include: • design data integration solutions: create solutions to transfer data from operational and external environments to the business intelligence environment, utilizing tools such as informatica, ab initio software, and datastage. • implement etl processes: develop and implement extract, transform, and load (etl) processes to ensure the seamless flow of data throughout the business intelligence solution's lifecycle. • utilize data integration tools: apply knowledge of informatica, ab initio software, and datastage to design and build data integration solutions. • ensure seamless data flow: ensure the smooth flow of data throughout the business intelligence solution's lifecycle by creating and implementing efficient etl processes. • support business intelligence: support the business intelligence environment by designing and building solutions to transfer data from operational and external environments. required education bachelor's degree required technical and professional expertise • exposure to data integration tools: familiarity with tools such as informatica, ab initio software, and datastage, with the ability to apply this knowledge to design and build data integration solutions. • experience with etl processes: understanding of extract, transform, and load (etl) processes, with the ability to develop and implement these processes to ensure seamless data flow. • data solution design: exposure to designing solutions to transfer data from operational and external environments to the business intel"
-  }
- },
- "1002129026036_545060": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 545060,
-  "date": "2026-12-20T12:26:39+00:00",
-  "link": "https://t.me/revacancy_global/545060",
-  "text": "⬜️ Data Engineer-Business Intelligence | IC\n▫️ IBM | Information Technology and Consulting\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: tableau\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer-Business Intelligence IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ibm-data-engineer-business-intelligence-756551",
-   "title": "Data Engineer-Business Intelligence",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "introduction a career in ibm consulting is built on long-term client relationships and close collaboration worldwide. you'll work with leading companies across industries, helping them shape their hybrid cloud and ai journeys. with support from our strategic partners, robust ibm technology, and red hat, you'll have the tools to drive meaningful change and accelerate client impact. at ibm consulting, curiosity fuels success. you'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as a data engineer: business intelligence, you will design, build, and manage solutions using web-based bi reporting technology to provide personalized features and intuitive designs. this role involves integrating business intelligence platforms to enable seamless toggling between reporting and analysis tasks. your primary responsibilities will include: • design and build solutions: design and build web-based bi reporting solutions that offer personalized features, such as drill-down capabilities and intuitive design kits, to enhance user experience. • integrate bi platforms: integrate business intelligence platforms to enable users to easily toggle between reporting and analysis tasks, promoting efficient workflows. • develop reports: develop reports that can be distributed over the web, via email, or through portals or file servers, ensuring flexibility in report sharing and access. • implement reporting tools: implement reporting tools, such as cognos, actuate, microstrategy, and tableau, to create interactive dashboards and scorecards that support business decision-making. required education bachelor's degree required technical and professional expertise • exposure to business intelligence: familiarity with designing, building, and managing solutions using web-based bi reporting technology, including personalized features and intuitive designs. • experience with reporting tools: hands-on experience with reporting tools such as cognos, actuate, microstrategy, and tableau, including creating interactive dashboards and scorecards. • integration expertise: experience with integrating business intelligence platforms to enable seamless toggling between reporting and analysis tasks. • report development skills: ability to develop reports that can be distributed over the web, via email, or through portals or file servers. • dashboard development: experience with developing dashboards and scorecards using tools like click a"
-  }
- },
  "1002129026036_545063": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16396,7 +16350,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   },
   "archived": true
  },
@@ -17015,7 +16969,12 @@
   ],
   "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 78 дн."
+  },
+  "archived": true
  },
  "1001454051708_1038": {
   "chat": "Data Engineering Jobs",
@@ -17031,5 +16990,37 @@
   "fav": false,
   "source": "tg",
   "title": "Middle Data Engineer"
+ },
+ "w_3db66a597bfc": {
+  "source": "web",
+  "title": "Аналитик данных, Ozon Select",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/139281759",
+  "date": "2026-12-21T14:48:51.849667+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_16876032e5c9": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "ПАО МТС-Банк",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/724201952522534984",
+  "date": "2026-12-21T14:48:51.851595+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
  }
 }
