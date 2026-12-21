@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 101 дн."
+   "why": "висит 102 дн."
   }
  },
  "1002129026036_358300": {
@@ -17238,63 +17238,6 @@
   },
   "archived": true
  },
- "w_ea90f5b42d72": {
-  "source": "web",
-  "title": "Engineering Manager - Data Platform",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Home based - Worldwide",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/5667860",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5667860 | Canonical (Home based, весь мир) | Engineering Manager - Data Platform | Home based - Worldwide |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "evergreen",
-   "why": "висит 137 дн., 17 копий сразу"
-  },
-  "archived": true
- },
- "w_63ca98deec3c": {
-  "source": "web",
-  "title": "Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Home based - Worldwide",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/5703396",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5703396 | Canonical (Home based, весь мир) | Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics | Home based - Worldwide |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 137 дн."
-  },
-  "archived": true
- },
- "w_aae21ca084dd": {
-  "source": "web",
-  "title": "Python Engineer - Data Center Hardware Integration (Taipei)",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Office Based - Taipei, Taiwan",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/4536726",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/4536726 | Canonical (Home based, весь мир) | Python Engineer - Data Center Hardware Integration (Taipei) | Office Based - Taipei, Taiwan |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 137 дн."
-  },
-  "archived": true
- },
  "w_135bd11b321b": {
   "source": "web",
   "title": "⚡ Remote Data Engineer at Solace. ✅ Apply here: https:// jobicy.com/jobs/170303-data-en gineer-9",
@@ -17354,6 +17297,109 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/8194692 | Agoda (офис в Бангкоке) | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) | Bangkok |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 77 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_545760": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545760,
+  "date": "2026-12-21T19:34:45+00:00",
+  "link": "https://t.me/revacancy_global/545760",
+  "text": "⬜️ Fraud Analyst (Data Analyst) | IC\n▫️ Group-IB | Cybersecurity\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, pandas, numpy\nTags: #grey #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Fraud Analyst (Data Analyst) IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/group-ib-fraud-analyst-data-analyst-757477",
+   "title": "Fraud Analyst (Data Analyst)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany"
+   ],
+   "countries": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany",
+    "France",
+    "Spain",
+    "Italy",
+    "Netherlands",
+    "Ireland",
+    "Portugal",
+    "Poland",
+    "Sweden",
+    "Finland",
+    "Denmark",
+    "Norway",
+    "Belgium",
+    "Austria",
+    "Switzerland",
+    "Czech Republic",
+    "Estonia",
+    "Latvia",
+    "Lithuania",
+    "Greece",
+    "Romania",
+    "Bulgaria",
+    "Hungary",
+    "Croatia",
+    "Slovenia",
+    "Slovakia",
+    "Cyprus",
+    "Malta",
+    "Iceland",
+    "Luxembourg",
+    "Ukraine",
+    "Georgia",
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Israel",
+    "South Africa",
+    "Egypt",
+    "Kenya",
+    "Nigeria"
+   ],
+   "text": "title: fraud analyst (data analyst) location: remote founded in 2003 and headquartered in singapore, group-ib is a leading creator of cybersecurity technologies to investigate, prevent, and fight digital crime. combating cybercrime is in the company’s dna, shaping its technological capabilities to defend businesses, citizens, and support law enforcement operations. group-ib’s digital crime resistance centers (dcrcs) are located in the middle east, europe, central asia, and asia-pacific to help critically analyze and promptly mitigate regional and country-specific threats. these mission-critical units help group-ib strengthen its contribution to global cybercrime prevention and continually expand its threat-hunting capabilities. about the role group-ib is a partner of interpol, europol, and a leading cybersecurity and digital identity protection solutions provider. we are protecting the largest organizations and financial institutions worldwide from online fraud, threat actors and scam campaigns. our work helps secure the lives of over 300 million users of online banking, ecommerce and e-government portals. our day-to-day routine consists of cyber fraud cases investigations, deep research on fraud activity and constant development of solution capabilities and detection mechanisms. we invite you to fight cybercrime together with us! your mission analyze suspicious events and user sessions for fraud behavior; successfully utilize the latest technologies of fraud detection and come up with new methods; participate in the development of a digital identity protection system and fraud detection; prepare fraud activity reports and conduct research of malicious activity. support customers with fraud analysis, investigations, and usage of the fraud protection platform. what we are looking for good communication and presentation skills, problem-solving, strong analytical skills, and great computer skills proficiency in python and data analysis frameworks (pandas, numpy) experience working with databases basic knowledge of the web and mobile applications technologies bachelor degree in cybersecurity, computer science/engineering what sets you apart proficiency in javascript basic knowledge of ml proficiency in data visualization frameworks/tools (plotly, dash, matplotlib) experience in banking/ecommerce anti-fraud or background in cybersecurity why choose group-ib group-ib is a global leader in cybersecurity technologies that investigate, predict, prevent, and fight digital crime. we help organizations reduce risk and protect trust. trusted by governments, major industries, and law enforcement, we deliver adversary-focused, predictive threat intelligence and cyber fraud fusion solutions that detect, analyse, and mitigate regional and country-specific digital crimes. work with real stakes. group-ib investigates active cybercriminal groups, responds to breaches affecting critical infrastructure, and develops technologies used by law enforcement agencies includ"
+  },
+  "archived": true
+ },
+ "1002129026036_545762": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545762,
+  "date": "2026-12-21T19:34:45+00:00",
+  "link": "https://t.me/revacancy_global/545762",
+  "text": "🟥 Senior Data Engineer | Senior | IC\n▫️ Momentum Financial Services Group | Financial services\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, aws, dbt, nifi\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/momentum-financial-services-group-senior-data-engineer-757478",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: senior data engineer location: toronto, canada who we are at momentum financial services group, we help people move forward by reimagining how money works for those who need it most. with more than 40 years of experience, we’re the team behind money mart—canada’s largest non-bank branch network—and a leader in financial solutions for underserved communities.from short-term loans to money transfers and prepaid cards, we power the products, technology, and operations that connect over a million customers a year to the money they need, when they need it.at mfsg, we come together across teams and departments to create something bigger than ourselves: solutions that remove barriers and give people access to money they might not get anywhere else. whether you're solving problems, building systems, or shaping strategy, your work fuels real support for real people. we’ve got you covered compensation philosophy: our strategy is designed to attract and retain top talent by offering competitive, fair, and performance-driven rewards. we benchmark against the market, recognize strong performance and continuously evolve to meet the needs of our people and our business. discretionary annual bonus: enjoy the opportunity for a discretionary bonus based on individual performance and company success. comprehensive benefits: our benefits include health and dental plans with 100% of the premiums covered. we also offer an employee assistance program to support your mental well-being and provide resources for personal challenges. retirement plans: plan for your future with our robust retirement savings options, ensuring you’re set for the long haul. hybrid work environment: experience the best of both worlds with our hybrid work model, allowing you to balance remote work with in-office. perks and rewards: enjoy reimbursement for tuition assistance and professional development, discounts through perkopolis and participate in our rewards and recognition programs to celebrate your contributions. what you’ll do the job: senior data engineer the opportunity at momentum financial services group (mfsg), we're looking for a hands-on senior data engineer to help build and strengthen the data solutions powering our business.in this role, you'll play a key part in delivering enterprise data migration, integration, and engineering initiatives, leveraging snowflake, aws, and modern data engineering tools to create reliable pipelines and trusted datasets.you'll initially support critical business transformation programs, including collections and loanpro, while contributing to broader initiatives such as a single view of customer, enterprise data models, and ai-enabled analytics.this is an opportunity to work across business and technology teams, solve complex data challenges, and make a meaningful impact on how data supports business decisions. what you'll do data engineering & integration design, develop, and maintain scalable batch and change data capture (cdc) pipelines i"
+  }
  }
 }
