@@ -16185,52 +16185,6 @@
   "source": "tg",
   "title": "2ГИС.RnD"
  },
- "1002129026036_544923": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544923,
-  "date": "2026-12-20T07:25:05+00:00",
-  "link": "https://t.me/revacancy_global/544923",
-  "text": "🟥 Software Engineer — Data Infrastructure & Tooling | 5 year(s) | Senior | IC\n▫️ 1X | Robotics\n▫️ United States of America | San Carlos\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, airflow, spark\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Software Engineer — Data Infrastructure & Tooling 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/1x-software-engineer-data-infrastructure-tooling-756368",
-   "title": "Software Engineer — Data Infrastructure & Tooling",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about 1x we’re building a general-purpose humanoid robot - one that does the work, handles the tasks, and gives people their time back. simple, but it’s not. to do this right, we have to solve robotics, ai, manufacturing - at the same time, at scale, in a form factor that has to be safe enough to live with your family. if you’re inspired by this, you’ll thrive here. we’ve been at this since 2014 and we’re at the point where the hard problems are behind us and the hard work is in front of us. neo is our flagship - a home robot designed to move, learn, and operate in the real world alongside real people. we’re not demoing it - we’re shipping it. we’re excited to meet you, if this excites you. if you’ve spent your career working on problems that matter and want to see them actually reach the world - this is that moment. we’re scaling, we’re hiring with intention, and we need people who want to build something that will genuinely change how humans spend their time - safely creating abundance for all. about the team the 1x world model lab is the embodied ai research group pretraining the foundation models behind neo. our thesis is simple: robotics is not a fine-tuning problem, so we pretrain on the most important data from the very beginning, including web-scale video, human experience, and on-policy data from neo in real homes. every capability neo ships runs through the models, data, and infrastructure this lab builds. your charter the mission of this role is to build the data engine that turns everything neo and the internet produce into the next training run, automatically, reliably, and fast. you will own the path from on-robot log upload through storage, processing, chunking, annotation, and curation to the dataloaders that feed distributed training, as the fleet grows from hundreds of robots to tens of thousands. every model 1x trains is only as good as its data and how fast that data reaches the gpus. key outcomes build a continuous data flywheel where robot logs are collected, processed, annotated, and filtered, then flow into the next training run with no manual handoffs deliver curation, annotation, and chunking pipelines, including model-based auto-labeling, that measurably raise the quality of every dataset the lab trains on build scraping and ingestion for web-scale video so a new data source reaches training in days, not weeks design high-performance streaming dataloaders for multimodal data so data loading is never the bottleneck in large-scale training own versioned datasets and validated data mixtures that researchers trust, so new experiments never disrupt production training runs key competencies multimodal data depth: understands video, audio, language, and robot sensor data, why each pipeline is built the way it is, and where it breaks distributed processing at scale: maps a complex graph of transforms onto the compute available, efficiently data quality judgment: knows which filtering and labeling choices change what a model lea"
-  }
- },
- "1002129026036_544924": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544924,
-  "date": "2026-12-20T07:26:36+00:00",
-  "link": "https://t.me/revacancy_global/544924",
-  "text": "⬜️ Sports Science Data Analyst | IC\n▫️ UO HR Website | Higher Education\n▫️ United States of America | Eugene\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #operations #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sports Science Data Analyst IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/uo-hr-website-sports-science-data-analyst-756369",
-   "title": "Sports Science Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: sports science data analyst location: eugene, or the sports science data analyst plays a key role in supporting research, quality improvement, and operational initiatives across oregon athletics by turning complex data into meaningful insights. working with a high degree of independence, this position designs and manages data solutions, conducts statistical analyses, develops reports and visualizations, and helps stakeholders use data to make informed decisions. the role partners closely with faculty, staff, students, and collaborators across the bowerman sports science center, knight campus, and oregon athletics to support interdisciplinary work focused on athlete health, performance, recovery, and injury mitigation. success in this position requires initiative, strong analytical skills, and the ability to clearly communicate findings to both technical and non-technical audiences."
-  }
- },
  "1001011903786_76598": {
   "chat": "Хабр Карьера",
   "chat_id": -1001011903786,
@@ -16245,20 +16199,6 @@
   "fav": false,
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
- },
- "1001454051708_1034": {
-  "chat": "Data Engineering Jobs",
-  "chat_id": -1001454051708,
-  "msg_id": 1034,
-  "date": "2026-12-20T09:48:55+00:00",
-  "link": "https://t.me/dataeng_jobs/1034",
-  "text": "Senior Data Engineer (Data Warehouse)\nTieto\n📍 Hybrid · Graz, Styria, Austria · Vienna, Austria · +1 locations\n💰 From €3,954 / month\n🧰 SQL Server · Git · Azure Data Factory · Microsoft Fabric\nTieto is hiring a Senior Data Engineer to design, develop, and optimize Microsoft-based data warehouse solutions for customer projects. The role includes building ETL/ELT processes, writing complex SQL and T-SQL, modeling data, and ensuring data quality and performance. It is a full-time hybrid position based in Austria.\n🔗 View the job",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer (Data Warehouse)",
-  "archived": true
  },
  "w_465c8b81742d": {
   "source": "web",
@@ -17073,5 +17013,100 @@
   "fav": false,
   "source": "tg",
   "title": "Data Analyst (Couriers) в inDrive"
+ },
+ "1002129026036_545438": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545438,
+  "date": "2026-12-21T11:36:55+00:00",
+  "link": "https://t.me/revacancy_global/545438",
+  "text": "🟩 Associate Data Engineer - Data Integration | Junior | IC\n▫️ IBM | IT consulting\n▫️ Canada | Calgary\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, java, sql\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Associate Data Engineer - Data Integration Junior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ibm-associate-data-engineer-data-integration-757054",
+   "title": "Associate Data Engineer - Data Integration",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "introduction as an associate at ibm, you'll work with clients to help solve real-world business challenges through technology, innovation, and consulting. from day one, you'll gain hands-on experience on real client projects while receiving professional and technical mentorship, career coaching, and access to certification opportunities. at ibm, ai is part of how we deliver solutions, accelerate development, analyse data, automate business processes, and help clients solve complex business challenges. you'll also develop the consulting, communication, and collaboration skills needed to work effectively with clients and multidisciplinary teams throughout your career. in this role, you'll work in one of our ibm consulting futurenow centers , where we deliver deep technical and industry expertise to a wide range of public and private sector clients around the world. our delivery centers offer our clients locally based skills and technical expertise to drive innovation and adoption of new technology. your role and responsibilities as an associate data engineer at ibm, you'll help clients design, develop, and support data integration solutions that enable the reliable movement, transformation, and delivery of data across operational systems, enterprise applications, cloud platforms, and business intelligence environments. you'll work alongside experienced data engineers, data architects, analytics specialists, and consultants while developing expertise in data engineering, enterprise data integration, cloud technologies, and ai-enabled data solutions. through your growth path at ibm, you will develop skills to: develop data integration solutions: build and support scalable data pipelines and extract, transform, and load (etl/elt) processes that enable the efficient movement and integration of data across enterprise systems. build modern data platforms: contribute to the development and maintenance of data warehouses, data lakes, and cloud-based data solutions using modern data engineering technologies. develop data models and integration services: support logical and physical data modelling, database development, apis, and data services that enable secure and reliable access to information. ensure data quality and reliability: collect, cleanse, transform, validate, and monitor structured and unstructured data while applying data governance, security, privacy, and performance best practices. enable analytics and ai solutions: prepare and integrate data to support business intelligence, reporting, advanced analytics, machine learning, and generative ai applications. collaborate on enterprise data initiatives: work with business stakeholders, data engineers, analysts, and technology teams to understand requirements, develop and test solutions, troubleshoot integration issues, and maintain technical documentation. you'll gain exposure to enterprise data integration technologies such as ibm datastage, informatica, and ab initio, as well as modern cloud dat"
+  }
+ },
+ "w_f3c89edc653b": {
+  "source": "web",
+  "title": "Data Analyst/ Reconciliation Specialist",
+  "company": "Morvella",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/863205-data-analyst-reconciliation-specialist/",
+  "date": "2026-12-21T12:43:06.163859+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/863205-data-analyst-reconciliation-specialist/ | Morvella | Data Analyst/ Reconciliation Specialist | Удалённо · |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_93be7eb584c8": {
+  "source": "web",
+  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
+  "company": "@remoteornothing.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h",
+  "date": "2026-11-19T03:12:35.144000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_e493da7c03d9": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Empresa confidencial",
+  "location": "Удалённо · Santiago, Santiago Metropolitan Region, Chile",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://cl.linkedin.com/jobs/view/data-analyst-at-empresa-confidencial-4502927898",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-at-empresa-confidencial-4502927898 | Empresa confidencial | Data Analyst | Удалённо · Santiago, Santiago Metropolitan Region, Chile |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_05738486ab91": {
+  "source": "web",
+  "title": "Commercial Data Analyst",
+  "company": "Lyreco Thailand",
+  "location": "Удалённо · Bang Na, Bangkok City, Thailand",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://th.linkedin.com/jobs/view/commercial-data-analyst-at-lyreco-thailand-4504563448",
+  "date": "2026-12-21T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://th.linkedin.com/jobs/view/commercial-data-analyst-at-lyreco-thailand-4504563448 | Lyreco Thailand | Commercial Data Analyst | Удалённо · Bang Na, Bangkok City, Thailand |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_cf2399041443": {
+  "source": "web",
+  "title": "Senior Data Engineer, Pipelines and Sources",
+  "company": "American Red Cross",
+  "location": "Удалённо · Washington, DC",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/senior-data-engineer-pipelines-and-sources-at-american-red-cross-4504575868",
+  "date": "2026-12-21T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-data-engineer-pipelines-and-sources-at-american-red-cross-4504575868 | American Red Cross | Senior Data Engineer, Pipelines and Sources | Удалённо · Washington, DC |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
  }
 }
