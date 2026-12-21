@@ -13180,7 +13180,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c | @remoteitjobs.bsky.social | Analytics Engineer | Bluesky |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_1574c6e6d673": {
   "source": "web",
@@ -17079,6 +17084,35 @@
   "date": "2026-12-20T00:00:00+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-analytics-engineer-ai-dx-analytics-at-block-4471815087 | Block | Senior Analytics Engineer, AI & DX Analytics | Удалённо · New York, NY |  | posted: 2026-12-20",
+  "status": "new",
+  "fav": false
+ },
+ "w_a3ac95c92bdf": {
+  "source": "web",
+  "title": "Release Engineer - Data Plane Internal Tooling and Productivity",
+  "company": "ClickHouse",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31798931",
+  "date": "2026-12-20T22:42:00.618000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31798931 | ClickHouse | Release Engineer - Data Plane Internal Tooling and Productivity | Удалённо · весь мир |  | posted: 2026-12-20",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_9a3c7207d4d2": {
+  "source": "web",
+  "title": "Аналитик BI",
+  "company": "Компания АКФА",
+  "location": "Удалённо · от 150 000 до 150 000 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1550203/analitik-bi",
+  "date": "2026-12-20T23:34:57.529811+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1550203/analitik-bi | Компания АКФА | Аналитик BI | Удалённо · от 150 000 до 150 000 руб. |  | posted: 2026-12-20",
   "status": "new",
   "fav": false
  }
