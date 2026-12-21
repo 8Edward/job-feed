@@ -16140,29 +16140,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_544827": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 544827,
-  "date": "2026-12-20T00:35:39+00:00",
-  "link": "https://t.me/revacancy_global/544827",
-  "text": "🟩 Associate Data Engineer (R-20378) | Junior | IC\n▫️ Dnb | Business data and analytics\n▫️ Ireland | Dublin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Associate Data Engineer (R-20378) Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/dnb-associate-data-engineer-r-20378-756256",
-   "title": "Associate Data Engineer (R-20378)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "shape the future with dun & bradstreet at dun & bradstreet, we believe data has the power to create a better tomorrow. as a global leader in business decisioning data and analytics, we help companies worldwide grow, manage risk, and innovate. since 1841, businesses have trusted us to turn uncertainty into opportunity. we’re a diverse, global team that values creativity, collaboration, and bold ideas. are you ready to make an impact and help shape what’s next? join us! explore opportunities at dnb.com/careers . the associate data engineer is an early-career role that will support the design and implementation of data systems and pipelines under the guidance of senior data engineers. this role will work with other team members to analyze and fix performance, throughput and quality issues. they will assist in the creation of reusable business intelligence reports and accessible data for analysis."
-  }
- },
  "1002129026036_544840": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16897,25 +16874,6 @@
    "text": "nvidia is building the next generation of ai and advanced data technologies for physical ai. our mlops ground truth (gt) team develops large-scale data infrastructure, tooling, ai-based gt generation systems, dnn auto labeling, vlm labeling, and agentic workflows for global automotive and robotics partners. we are looking for a senior physical ai data engineer to architect, build, and scale this global data ecosystem. in this role, you will drive the development of large scale automated labeling systems, and llm- and agent-powered workflows that transform multimodal sensor data into high-quality datasets for model training and validation. you will collaborate closely with human operations and research teams to deliver reliable, scalable and ultra high quality gt data for autonomous driving and robotics. what you’ll be doing develop and productionize ai-powered auto-labeling workflows using computer vision models, vision-language models, and ai agents, integrating human review where needed. design and implement mlops capabilities for reproducible training and inference, model and dataset versioning, evaluation, deployment, and lifecycle management. build observability and data quality frameworks covering pipeline health, job execution, labeling quality, data lineage, and gt release readiness. optimize distributed processing and gpu inference workloads to improve throughput, resource utilization, cost efficiency, and release turnaround time. drive technical decisions and cross-functional execution with perception, autolabeling modeling, data operations, and partner-facing teams to translate requirements into production solutions. establish engineering best practices while leading complex technical initiatives. what we need to see bs, ms, or phd in computer science, software engineering, data engineering, or a related field, or equivalent experience. 8+ years of relevant industry experience building production data infrastructure, mlops platforms, or large-scale machine learning systems. strong programming skills in python and c++, with experience designing maintainable, well-tested software and troubleshooting complex production systems. a solid understanding of computer vision, machine learning, vlms, and ai agent development, including evaluation and production integration. experience building reliable data pipelines with data validation, versioning, lineage, and monitoring. demonstrated ability to independently lead complex projects, make sound architectural decisions, and deliver measurable improvements in scalability, reliability, or performance. strong communication and collaboration skills, with the ability to work effectively across global, multidisciplinary teams. ways to stand out from the crowd experience with physical ai, autonomous driving, or robotics data platforms, particularly multimodal sensor processing and gt generation. hands-on experience developing and evaluating ai agents for auto-labeling, quality assurance, or workflow aut"
   }
  },
- "w_a7f62e51e66a": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Haystack",
-  "location": "Удалённо · New York, NY",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4503608654",
-  "date": "2026-12-20T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4503608654 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 53 дн."
-  },
-  "archived": true
- },
  "1002074546081_815": {
   "chat": "Data Engineer Jobs",
   "chat_id": -1002074546081,
@@ -17099,5 +17057,51 @@
    "why": "висит 62 дн."
   },
   "archived": true
+ },
+ "1002129026036_545314": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545314,
+  "date": "2026-12-21T04:04:45+00:00",
+  "link": "https://t.me/revacancy_global/545314",
+  "text": "🟥 Lead Product Manager, Data Platform | 5 year(s) | Senior | Lead\n▫️ Grab | Technology\n▫️ Indonesia | Jakarta\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #red #research_and_development #it_product_mgmt\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Lead Product Manager, Data Platform 5 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/grab-lead-product-manager-data-platform-756869",
+   "title": "Lead Product Manager, Data Platform",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about grab and our workplace grab is southeast asia's leading superapp. from getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. in grab, purpose gives us joy and habits build excellence, while harnessing the power of technology and ai to deliver the mission of driving southeast asia forward by economically empowering everyone, with heart, hunger, honour, and humility. get to know the role we're looking for an experienced lead product manager to join our technical infrastructure team, specifically focusing on the data platform. in this role, you will own the strategic direction and execution of our data platform, collaborating with engineering, data science, analytics, and product teams to identify areas for improvement and develop impactful solutions. the data platform team empowers the underlying platform and infrastructure that supports all data applications across the organization, including data ingestion, data storage, data discovery, data query, data quality, and data activation. you will work with cross-functional leaders across the company to drive organization-wide changes and report to the head of product, data & ai. the critical tasks you will perform define and execute the product strategy for the data platform, ensuring alignment with organizational goals and driving organization-wide adoption collaborate with cross-functional teams including engineering, data science, analytics, and product to identify opportunities for improvement and develop tailored solutions gather requirements, conduct user research with internal stakeholders, and prioritize the product backlog to ensure the team focuses on high-impact projects establish strong relationships with internal stakeholders and deeply understand their needs, challenges, and use cases across the organization drive the adoption and onboarding of internal tools and the data platform, ensuring user engagement and success across all teams oversee product launches and go-to-market activities for internal tools and data platforms, communicating value and driving organizational alignment communicate product vision, progress, and outcomes with both technical and non-technical stakeholders, ensuring the team's work is well-understood and well-supported develop and maintain detailed product roadmaps that balance short-term deliverables with long-term strategic initiatives establish and track key performance indicators (kpis) and metrics to measure product adoption, user success, and platform impact lead cross-functional teams and mentor junior product managers, fostering a culture of innovation and continuous improvement what essential skills you will need product management: 5+ years of experience, with at least 2 years in managing internal tools or data/ai platforms systems and data management practices: strong understanding of modern data platforms, infrastructure, practices, and tools analytica"
+  }
+ },
+ "1002129026036_545315": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545315,
+  "date": "2026-12-21T04:04:45+00:00",
+  "link": "https://t.me/revacancy_global/545315",
+  "text": "🟥 Lead Product Manager, Data Platform | 5 year(s) | Senior | Lead\n▫️ Grab | Technology\n▫️ Viet Nam | Ho Chi Minh City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #it_product_mgmt\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Lead Product Manager, Data Platform 5 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/grab-lead-product-manager-data-platform-756870",
+   "title": "Lead Product Manager, Data Platform",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about grab and our workplace grab is southeast asia's leading superapp. from getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. in grab, purpose gives us joy and habits build excellence, while harnessing the power of technology and ai to deliver the mission of driving southeast asia forward by economically empowering everyone, with heart, hunger, honour, and humility. get to know the role we're looking for an experienced lead product manager to join our technical infrastructure team, specifically focusing on the data platform. in this role, you will own the strategic direction and execution of our data platform, collaborating with engineering, data science, analytics, and product teams to identify areas for improvement and develop impactful solutions. the data platform team empowers the underlying platform and infrastructure that supports all data applications across the organization, including data ingestion, data storage, data discovery, data query, data quality, and data activation. you will work with cross-functional leaders across the company to drive organization-wide changes and report to the head of product, data & ai. the critical tasks you will perform define and execute the product strategy for the data platform, ensuring alignment with organizational goals and driving organization-wide adoption collaborate with cross-functional teams including engineering, data science, analytics, and product to identify opportunities for improvement and develop tailored solutions gather requirements, conduct user research with internal stakeholders, and prioritize the product backlog to ensure the team focuses on high-impact projects establish strong relationships with internal stakeholders and deeply understand their needs, challenges, and use cases across the organization drive the adoption and onboarding of internal tools and the data platform, ensuring user engagement and success across all teams oversee product launches and go-to-market activities for internal tools and data platforms, communicating value and driving organizational alignment communicate product vision, progress, and outcomes with both technical and non-technical stakeholders, ensuring the team's work is well-understood and well-supported develop and maintain detailed product roadmaps that balance short-term deliverables with long-term strategic initiatives establish and track key performance indicators (kpis) and metrics to measure product adoption, user success, and platform impact lead cross-functional teams and mentor junior product managers, fostering a culture of innovation and continuous improvement what essential skills you will need product management: 5+ years of experience, with at least 2 years in managing internal tools or data/ai platforms systems and data management practices: strong understanding of modern data platforms, infrastructure, practices, and tools analytica"
+  }
  }
 }
