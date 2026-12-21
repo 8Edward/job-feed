@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 101 дн."
+   "why": "висит 102 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 101 дн."
+   "why": "висит 102 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -16539,27 +16539,6 @@
   "status": "new",
   "fav": false
  },
- "w_781bc97cc8c2": {
-  "source": "web",
-  "title": "Инженер данных",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/42128",
-  "date": "2026-12-21T16:50:21.151613+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/42128 | Wildberries (RWB) | Инженер данных | Удалённо · Москва |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 55 дн."
-  },
-  "archived": true
- },
  "w_f8dbc2c85276": {
   "source": "web",
   "title": "Аналитик данных",
@@ -16578,263 +16557,6 @@
   "reality": {
    "kind": "stale",
    "why": "висит 69 дн."
-  },
-  "archived": true
- },
- "w_855bd3423e9f": {
-  "source": "web",
-  "title": "Senior ML Engineer / Data Scientist (Команда прогнозирования, направление Deep Learning)",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (м. Добрынинская), Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36145-senior-ml-engineer-data-scientist",
-  "date": "2026-12-08T09:10:15.728728+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36145-senior-ml-engineer-data-scientist | X5 Tech | Senior ML Engineer / Data Scientist (Команда прогнозирования, направление Deep Learning) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-08",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
- "w_be3d2eb6b265": {
-  "source": "web",
-  "title": "Data Scientist / Data Analyst (Коммерция, Управление выгодой)",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (м. Добрынинская), Москва, Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36761-data-scientist-data-analyst-kommertsiia",
-  "date": "2026-12-03T12:59:51.398934+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36761-data-scientist-data-analyst-kommertsiia | X5 Tech | Data Scientist / Data Analyst (Коммерция, Управление выгодой) | Удалённо · Москва (м. Добрынинская), Москва, Россия |  | posted: 2026-12-03",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
- "w_62604798b9bc": {
-  "source": "web",
-  "title": "Senior ML Engineer / Data Scientist (Пополнение, направление RL)",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (м. Добрынинская), Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37155-senior-ml-engineer-data-scientist",
-  "date": "2026-12-02T09:05:50.603117+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37155-senior-ml-engineer-data-scientist | X5 Tech | Senior ML Engineer / Data Scientist (Пополнение, направление RL) | Удалённо · Москва (м. Добрынинская), Россия |  | posted: 2026-12-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 46 дн."
-  },
-  "archived": true
- },
- "w_2fa1afd9be39": {
-  "source": "web",
-  "title": "Data Engineer в команду SMT",
-  "company": "2ГИС",
-  "location": "Удалённо · Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37397-data-engineer-v-komandu-smt",
-  "date": "2026-11-27T10:25:18.510614+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37397-data-engineer-v-komandu-smt | 2ГИС | Data Engineer в команду SMT | Удалённо · Россия |  | posted: 2026-11-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
- "w_d1ecad65889a": {
-  "source": "web",
-  "title": "Разработчик хранилищ данных",
-  "company": "Сбер",
-  "location": "Москва (м. Ленинский проспект) · 140000–200000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh",
-  "date": "2026-12-21T09:10:24.875246+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh | Сбер | Разработчик хранилищ данных | Москва (м. Ленинский проспект) · 140000–200000 RUB |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
- "w_ad2dd31efc39": {
-  "source": "web",
-  "title": "Senior Data Engineer for VLM Training Data (GigaChat Vision)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training",
-  "date": "2026-12-21T09:10:23.006814+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training | Сбер | Senior Data Engineer for VLM Training Data (GigaChat Vision) | Москва |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
- "w_0362ddb2c87c": {
-  "source": "web",
-  "title": "Data Engineer в команду GigaChat (TTS)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts",
-  "date": "2026-12-21T09:10:22.553851+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts | Сбер | Data Engineer в команду GigaChat (TTS) | Москва |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
- "w_1bfa4ce43c95": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Сбер",
-  "location": "Москва (м. Кутузовская) · 250000–275000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34504-data-analyst",
-  "date": "2026-12-20T09:10:16.864937+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34504-data-analyst | Сбер | Data Analyst | Москва (м. Кутузовская) · 250000–275000 RUB |  | posted: 2026-12-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
- "w_ab13e15e3437": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Usetech",
-  "location": "Маскат (Оман) · 300000–340000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36775-data-engineer",
-  "date": "2026-12-13T09:10:18.239150+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36775-data-engineer | Usetech | Data Engineer | Маскат (Оман) · 300000–340000 RUB |  | posted: 2026-12-13",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
- "w_e848bb97b358": {
-  "source": "web",
-  "title": "Руководитель команды Data Platform (Team Lead)",
-  "company": "MAGNIT TECH",
-  "location": "Москва (Савёловская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37524-rukovoditel-komandy-data-platform-team-lead",
-  "date": "2026-12-09T09:42:16.072270+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37524-rukovoditel-komandy-data-platform-team-lead | MAGNIT TECH | Руководитель команды Data Platform (Team Lead) | Москва (Савёловская) |  | posted: 2026-12-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 54 дн."
-  },
-  "archived": true
- },
- "w_875dd54a4af4": {
-  "source": "web",
-  "title": "Data Analyst (Middle+)",
-  "company": "МегаФон",
-  "location": "Москва (м. Маяковская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37142-data-analyst-middle",
-  "date": "2026-12-03T09:08:50.043374+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37142-data-analyst-middle | МегаФон | Data Analyst (Middle+) | Москва (м. Маяковская) |  | posted: 2026-12-03",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 46 дн."
-  },
-  "archived": true
- },
- "w_d64f723cae00": {
-  "source": "web",
-  "title": "Data Engineer (фулл-тайм офис, со знанием англ. яз.)",
-  "company": "Сбер",
-  "location": "Москва (м. Тульская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34691-data-engineer-full-taim-ofis-so-znaniem",
-  "date": "2026-12-01T09:09:44.426349+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34691-data-engineer-full-taim-ofis-so-znaniem | Сбер | Data Engineer (фулл-тайм офис, со знанием англ. яз.) | Москва (м. Тульская) |  | posted: 2026-12-01",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
- "w_17e6b9cf5ce6": {
-  "source": "web",
-  "title": "BI Developer",
-  "company": "Usetech",
-  "location": "Оман · 200000–340000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36321-bi-developer",
-  "date": "2026-11-28T09:01:58.653298+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36321-bi-developer | Usetech | BI Developer | Оман · 200000–340000 RUB |  | posted: 2026-11-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
   },
   "archived": true
  },
@@ -17084,7 +16806,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37605-senior-data-engineer | X5 Tech | Senior Data Engineer | Удалённо · Россия |  | posted: 2026-12-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 78 дн."
+  },
+  "archived": true
  },
  "w_b7d5b408ff39": {
   "source": "web",
@@ -17099,7 +16826,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2026-12-21",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 70 дн."
+  },
+  "archived": true
  },
  "w_a065689e2d28": {
   "source": "web",
@@ -17116,7 +16848,12 @@
    "Thailand"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 77 дн."
+  },
+  "archived": true
  },
  "w_ecc2266c7d6d": {
   "source": "web",
@@ -17131,7 +16868,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api | RevenueBase Inc | Data Engineer | Worldwide |  | posted: 2026-12-21",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 77 дн."
+  },
+  "archived": true
  },
  "w_7143f33fb422": {
   "source": "web",
@@ -17349,7 +17091,12 @@
    "Åland Islands"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 71 дн."
+  },
+  "archived": true
  },
  "w_2848878ec8ca": {
   "source": "web",
@@ -17421,7 +17168,12 @@
    "Wallis and Futuna"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 50 дн."
+  },
+  "archived": true
  },
  "w_627a43198ffe": {
   "source": "web",
@@ -17437,7 +17189,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7693151003 | OKX (APAC, часть remote) | Data Engineering Director | APAC |  | posted: 2026-08-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 136 дн."
+  },
+  "archived": true
  },
  "w_b782fb18efec": {
   "source": "web",
@@ -17453,7 +17210,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7686177003 | OKX (APAC, часть remote) | Senior Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-08-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 136 дн."
+  },
+  "archived": true
  },
  "w_a5da05773ae8": {
   "source": "web",
@@ -17469,7 +17231,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7673457003 | OKX (APAC, часть remote) | Senior Market & Trading Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-09-30",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 82 дн."
+  },
+  "archived": true
  },
  "w_ea90f5b42d72": {
   "source": "web",
@@ -17483,7 +17250,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5667860 | Canonical (Home based, весь мир) | Engineering Manager - Data Platform | Home based - Worldwide |  | posted: 2026-08-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "evergreen",
+   "why": "висит 137 дн., 17 копий сразу"
+  },
+  "archived": true
  },
  "w_63ca98deec3c": {
   "source": "web",
@@ -17497,7 +17269,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5703396 | Canonical (Home based, весь мир) | Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics | Home based - Worldwide |  | posted: 2026-08-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 137 дн."
+  },
+  "archived": true
  },
  "w_aae21ca084dd": {
   "source": "web",
@@ -17511,7 +17288,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/4536726 | Canonical (Home based, весь мир) | Python Engineer - Data Center Hardware Integration (Taipei) | Office Based - Taipei, Taiwan |  | posted: 2026-08-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 137 дн."
+  },
+  "archived": true
  },
  "w_135bd11b321b": {
   "source": "web",
@@ -17532,6 +17314,45 @@
    "dataengineering"
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117825390406757589 | @Remotely@mastodon.social | ⚡ Remote Data Engineer at Solace. ✅ Apply here: https:// jobicy.com/jobs/170303-data-en gineer-9 | mastodon.world |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_545691": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 545691,
+  "date": "2026-12-21T18:33:31+00:00",
+  "link": "https://t.me/revacancy_global/545691",
+  "text": "🟨 Analytics Engineer | 4 year(s) | Middle | IC\n▫️ Nom Nom | Pet food\n▫️ United States of America | Nashville\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: bigquery, dbt, airflow, python, sql, power_bi, gcp\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics Engineer 4 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/nom-nom-analytics-engineer-757392",
+   "title": "Analytics Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: analytics engineer location: nashville, tn nom nom delivers delight to your dog’s day. we’re driven by a deep love for dogs and a commitment to their well-being, and are guided by a simple yet powerful philosophy: to provide pups with meals that mirror the devotion, attention, and care that they give us. our variety of real good, feel good meals burst with vibrant ingredients and tasty textures. they’re prepared, portioned, and packaged in our very own kitchens, and personalized all the way down to the calorie to meet the unique needs of every dog we serve. board-certified veterinary nutritionists and world-class scientists have made sure of that, by ensuring maximum nutrition from all of our recipes while advancing dog health at large. join us on our journey to push boundaries and innovate relentlessly, in order to create the most exciting dog food ever. you’ll be part of a world where passion meets nutrition, and every tail wag is a testament to our dedication to dogs—and the people that love them. core responsibilities strategic data partnership & product lifecycle active project co-creation: take an equal seat at the table with product managers and software engineers from initial project intake. partner at the inception of new features to design database schemas, define tracking requirements, and establish robust data pathways (real-time streaming vs. batch processing). ad-hoc & strategic balance: provide rapid-response, pragmatic analytical support to unblock high-priority business decisions, while systematically cataloging these requests to identify, design, and implement automated self-service bi solutions. cross-functional enablement & coaching: act as a dedicated data partner to non-technical business units (sales/marketing, finance, operations). don't just deliver data; actively coach and empower business partners to confidently use self-service bi tools. corporate integration bridging: act as the technical liaison between nom nom’s local data infrastructure and wider enterprise data ecosystems. help guide future migrations and integrations to ensure long-term alignment and data viability. data engineering & analytics infrastructure pipeline ownership & modeling: own the design, maintenance, and reliability of robust data pipelines (etl/elt), with heavy emphasis on google cloud platform, bigquery, and messaging queues (such as gcp pub/sub). bi governance & dashboard usability: act as the ultimate custodian of nom nom’s reporting ecosystem. establish and enforce high design standards for visualization, dashboard usability, and kpi consistency (governing single sources of truth for core metrics). developer hygiene: apply software engineering best practices to data workflows. write clean, modular, and version-controlled sql/python code utilizing tools like dbt or dataform. drive peer code reviews (prs), enforce linting/formatting standards, and manage shared schema definitions. ai-assisted efficiency: leverage modern ai-assisted cod"
+  }
+ },
+ "w_e718e8366dab": {
+  "source": "web",
+  "title": "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)",
+  "company": "Agoda (офис в Бангкоке)",
+  "location": "Bangkok",
+  "comp": "",
+  "site": "Agoda (офис в Бангкоке)",
+  "link": "https://job-boards.greenhouse.io/agoda/jobs/8194692",
+  "date": "2026-12-10T04:36:40-05:00",
+  "tags": [
+   "офис_бангкок"
+  ],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/8194692 | Agoda (офис в Бангкоке) | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) | Bangkok |  | posted: 2026-12-10",
   "status": "new",
   "fav": false
  }
