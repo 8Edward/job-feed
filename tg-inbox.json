@@ -17062,7 +17062,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c | @remoteitjobs.bsky.social | Analytics Engineer | Bluesky |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1002129026036_545303": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17086,5 +17091,19 @@
    "countries": [],
    "text": "about duranta & what we're looking for duranta is an applied ai lab changing the way the world sees the world. our flagship foundation computer vision model, aidan, measures and understands the world in 4d, redefining how industries interact with the physical world through artificial spatial intelligence. duranta's founding team have built unicorns, had successful exits and published groundbreaking research within the field of computer vision. who you'll be working with: dr. amir zamir - maker of 4m, taskonomy, flextok, winner of best paper award (cvpr, siggraph) dr. konrad schindler - maker of marigold, motchallenge, winner of the frederick j. doyle award and best paper award candidates (cvprw, isprs) dr. romann bachmann - maker of multimae, collaborator on modus, winner young investigator award a team of engineers and scientists with backgrounds from university of toronto, stanford, epfl, asu, hebrew university and nyu responsibilities & focus areas as part of the ai team, you will work to identify, source, curate, and automate the data pipelines powering our 4d spatial intelligence systems, and evaluate the outputs of that model. model evaluation and benchmarking: execute existing and develop comprehensive model evaluations for our suite of proprietary computer vision models. dataset discovery & strategy: proactively explore, source, and vet high-value datasets for computer vision and geospatial intelligence tasks, aligning data acquisition with both customer use cases and internal research directions. pipeline automation & data management: build, scale, and maintain automated data ingestion, curation, and management pipelines alongside robust evaluation frameworks to systematically measure data quality and model readiness. cross-functional collaboration: work with product team and founders to implement and monitor evaluations for the various products. you will thrive if you have foundational ai/cv fluency: a strong understanding of how computer vision and multimodal ai models learn, allowing you to intuitively know what data, annotations, and formats will actually move the needle on model performance. data engineering & analysis skills: proven experience building data management/analysis pipelines and writing clean code (e.g., python, sql) to automate workflows and run data evaluations at scale. project & vendor leadership: experience managing annotation teams, external partners, or complex data operations projects—balancing quality, speed, and budget. startup velocity & automation mindset: you have worked in startups or fast-moving teams, wear many hats comfortably, and default to using ai and automation to eliminate manual bottlenecks. strategic instinct: ability to collaborate directly with scientists and founders to tie data investments directly to research breakthroughs and commercial value. and for extra credit… deep geospatial data expertise: comprehensive knowledge of the geospatial data ecosystem—including open and commercial data so"
   }
+ },
+ "w_950f394f63e5": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "ТехноНИКОЛЬ",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1442887/data-engineer",
+  "date": "2026-12-21T01:36:49.912586+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
  }
 }
