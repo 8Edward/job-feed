@@ -16703,82 +16703,6 @@
   "status": "new",
   "fav": false
  },
- "w_a8a9a93b4433": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "Preply",
-  "location": "Barcelona",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/8d2613dd-75de-4207-9296-af994e4f10e6",
-  "date": "2026-02-02T10:26:27.109000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/8d2613dd-75de-4207-9296-af994e4f10e6 | Preply | Staff Analytics Engineer | Barcelona |  | posted: 2026-02-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 322 дн."
-  },
-  "archived": true
- },
- "w_9b20ee84c2e2": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "Preply",
-  "location": "Kyiv",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/a8b5d008-40d5-446e-9751-ffea8573a2ce",
-  "date": "2026-02-02T10:26:29.657000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/a8b5d008-40d5-446e-9751-ffea8573a2ce | Preply | Staff Analytics Engineer | Kyiv |  | posted: 2026-02-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 322 дн."
-  },
-  "archived": true
- },
- "w_fd772ef62659": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "Preply",
-  "location": "London",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/0c6adbe0-6eaa-49c4-8e56-eb5135552b63",
-  "date": "2026-02-02T10:26:39.162000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/0c6adbe0-6eaa-49c4-8e56-eb5135552b63 | Preply | Staff Analytics Engineer | London |  | posted: 2026-02-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 322 дн."
-  },
-  "archived": true
- },
- "w_7d8e9ac55eb4": {
-  "source": "web",
-  "title": "Senior Engineering Manager (Data Platform)",
-  "company": "Preply",
-  "location": "Barcelona",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6",
-  "date": "2026-10-09T13:09:21.652000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6 | Preply | Senior Engineering Manager (Data Platform) | Barcelona |  | posted: 2026-10-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 73 дн."
-  },
-  "archived": true
- },
  "w_dbb3f25c9824": {
   "source": "web",
   "title": "Senior Engineering Manager (Data Platform)",
@@ -16852,63 +16776,6 @@
   "reality": {
    "kind": "stale",
    "why": "висит 34 дн."
-  },
-  "archived": true
- },
- "w_d8f993bb18d8": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Sigma Computing",
-  "location": "San Francisco, CA",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003",
-  "date": "2026-08-12T01:02:00-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003 | Sigma Computing | Data Engineer | San Francisco, CA |  | posted: 2026-08-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 131 дн."
-  },
-  "archived": true
- },
- "w_2b04b0ed1f0c": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Sigma Computing",
-  "location": "New York City, NY",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003",
-  "date": "2026-08-12T01:02:00-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003 | Sigma Computing | Data Engineer | New York City, NY |  | posted: 2026-08-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 131 дн."
-  },
-  "archived": true
- },
- "w_39f4f6ff8d69": {
-  "source": "web",
-  "title": "Senior Security Engineer - Data Security",
-  "company": "Sigma Computing",
-  "location": "San Francisco, CA and New York, New York",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003",
-  "date": "2026-08-27T10:27:15-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003 | Sigma Computing | Senior Security Engineer - Data Security | San Francisco, CA and New York, New York |  | posted: 2026-08-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 116 дн."
   },
   "archived": true
  },
@@ -16998,6 +16865,175 @@
    "dataengineering"
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@AikiPal/117827758523355750 | @AikiPal | Now hiring: Data Engineer – Process Mining (Celonis) at Genpact, across India. Full-time role for 8+ years of data engineering/analytics… | mastodon.social |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_546124": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546124,
+  "date": "2026-12-22T04:27:02+00:00",
+  "link": "https://t.me/revacancy_global/546124",
+  "text": "🟥 Business Data Analyst | 10 year(s) | Senior | IC\n▫️ DerexTechnologiesInc\n▫️ United States of America | Newark\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, aws\nTags: #red #it #business_analyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Business Data Analyst 10 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/derextechnologiesinc-business-data-analyst-757914",
+   "title": "Business Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job role: business data analyst location: newark nj – onsite 3 days/ week (please note carefully) no of position: 1 exp. start date: asap year of experience: 10+ years job description : as a business data analyst work with business team in reviewing the data attributes and the details provided. should be strong in sql and understanding of aws services. validate the completeness of the information given, do basic quality checks, validates and questions the sanctity of information and data as dictated by business before passing to it. once the data is made available, validate the data that has been populated, validate before confirming data availability to the business . resource should have experience in hr data preferably in insurance field (very important) liaison between business and it regards, manoj goud derex technologies inc all your information will be kept confidential according to eeo guidelines."
+  }
+ },
+ "1002129026036_546152": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546152,
+  "date": "2026-12-22T04:37:11+00:00",
+  "link": "https://t.me/revacancy_global/546152",
+  "text": "🟥 2198 Mid/Sr Data Analyst - Snowflake & BI | 4 year(s) | Senior | IC\n▫️ Inall Media | Technology and design\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, sql, tableau, looker, power_bi, excel, jira, confluence\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "2198 Mid/Sr Data Analyst - Snowflake & BI 4 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/inall-media-2198-mid-sr-data-analyst-snowflake-bi-757944",
+   "title": "2198 Mid/Sr Data Analyst - Snowflake & BI",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany"
+   ],
+   "countries": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany",
+    "France",
+    "Spain",
+    "Italy",
+    "Netherlands",
+    "Ireland",
+    "Portugal",
+    "Poland",
+    "Sweden",
+    "Finland",
+    "Denmark",
+    "Norway",
+    "Belgium",
+    "Austria",
+    "Switzerland",
+    "Czech Republic",
+    "Estonia",
+    "Latvia",
+    "Lithuania",
+    "Greece",
+    "Romania",
+    "Bulgaria",
+    "Hungary",
+    "Croatia",
+    "Slovenia",
+    "Slovakia",
+    "Cyprus",
+    "Malta",
+    "Iceland",
+    "Luxembourg",
+    "Ukraine",
+    "Georgia",
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Israel",
+    "South Africa",
+    "Egypt",
+    "Kenya",
+    "Nigeria"
+   ],
+   "text": "position: mid/senior data analyst – snowflake & bi location: fully remote contract type: full-time, contract time zone alignment: north american business hours (est / ct / pt) 🧭 about inallmedia.com inallmedia.com is a global technology and design firm focused on building impactful digital solutions through remote, distributed teams. we partner with international clients across industries, providing long-term technical expertise, product innovation, and team augmentation. 🚀 project overview we are seeking a detail-oriented, autonomous data analyst to turn complex datasets into actionable insights for a suite of internal support and help strategy products. you will own recurring analytics and reporting across product usage, outcomes, and user satisfaction—querying and validating data in snowflake, maintaining executive-ready dashboards, and supporting product discovery initiatives. please note: this role is strictly focused on data interpretation, analytical problem-solving, and stakeholder reporting rather than data engineering or pipeline development. pipeline-only profiles or candidates requiring detailed day-to-day task direction will not be a fit. 🔍 key responsibilities recurring analytics & reporting: own end-to-end recurring analytics and reporting for help strategy products, tracking key metrics across usage, outcomes, and satisfaction with clearly documented metric definitions. snowflake & sql validation: independently query and validate large-scale data in snowflake, producing clean, validated sql behind all reported numbers while proactively calling out data gaps and quality issues. dashboard ownership: build, maintain, and iterate on reliable, decision-ready dashboards sourced from warehouse data using modern bi tools. product discovery support: provide targeted, ad-hoc analytical support to product discovery workstreams as needed to uncover trends and inform strategy. stakeholder communication: deliver clear written findings, data caveats, and actionable recommendations to product and leadership stakeholders on a regular cadence. cross-functional partnership: collaborate closely with cross-functional teams to champion data-driven decision-making and translate business questions into structured analytical outputs. 💡 must-have skills experience level: mid-to-senior level with 4+ years of hands-on data analyst experience working independently with minimal direction. sql & data warehousing: advanced proficiency in sql (complex queries, joins, and data transformations) paired with hands-on experience querying and analyzing large-scale datasets in snowflake . data visualization & bi: strong proficiency building and maintaining warehouse-backed dashboards in bi tools such as looker , tableau , or power bi . spreadsheet analysis: strong hands-on experience with pivot tables and advanced data analysis in excel or google sheets . ai-driven data analysis: proven experience utilizing ai or machine learning tools to analyze large datasets and extr"
+  },
+  "archived": true
+ },
+ "1002129026036_546157": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546157,
+  "date": "2026-12-22T04:37:42+00:00",
+  "link": "https://t.me/revacancy_global/546157",
+  "text": "🟥 Senior Data Engineer Consultant | 3 year(s) | Senior | Lead\n▫️ Sia | Consulting\n▫️ Netherlands | Rotterdam\n\nRemote 📡\nRequired languages: 🇬🇧 🇳🇱 🇫🇷\n\nSkills: databricks, snowflake, azure, spark, kafka, aws, gcp\nTags: #red #service #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer Consultant 3 year(s) Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/sia-senior-data-engineer-consultant-757948",
+   "title": "Senior Data Engineer Consultant",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Netherlands"
+   ],
+   "countries": [
+    "Netherlands"
+   ],
+   "text": "to support our growth, we are recruiting senior consultants specializing in data engineering solutions. you will lead client engagements, co-design data engineering solutions through close collaboration with clients, manage stakeholders, and ensure impactful project delivery from strategy through execution. responsibilities: data architecture & pipeline design: building robust, scalable data pipelines and architectures to enable efficient ingestion, processing, and delivery of large volumes of structured and unstructured data. cloud & distributed systems: designing and implementing data solutions leveraging modern cloud platforms (e.g., aws, azure, gcp) and distributed computing frameworks (e.g., spark, kafka). database design & data modeling: developing logical and physical data models and optimizing database solutions for various data types and workloads, including relational, nosql, time-series, and graph databases. data integration & loading patterns: implementing best practices for batch, streaming, and real-time data integration, adapting to structured, semi-structured, and unstructured data sources. ci/cd & dataops practices: enabling continuous integration and deployment of data services and infrastructure, using modern devops tooling to ensure reliability, versioning, and automation in data workflows. within sia itself you will: develop and enhance our data engineering offerings through internal training sessions, working groups, and internal/external publications. represent sia at professional events, contributing actively to thought leadership initiatives (articles, white papers, webinars). drive business development by crafting compelling proposals, identifying new collaboration opportunities, and fostering long-term client relationships. manage client engagements, serving as a trusted advisor and subject matter expert to middle and senior-level management. supervise and mentor junior to medior consultants, guiding their professional growth, reviewing deliverables, and facilitating the development of technical and interpersonal skills. your profile analytical thinker with a structured and proactive approach. experienced communicator capable of clearly articulating complex technical ideas to varied audiences. effective stakeholder manager, comfortable guiding teams through project delivery. demonstrated ability to mentor colleagues and facilitate professional development. completed master's degree in data science, econometrics, applied mathematics, computer science, (energy) engineering, or a related technical field involving substantial programming. the specific stack that you will work with will depend on the client but, as an indication, we commonly work with databricks, snowflake and azure. 3-6 years of relevant professional experience (or equivalent academic research). strong analytical mindset with systematic problem-solving abilities. you have a strong interest in data and ai-related topics, the ability to quickly build expertis"
+  },
+  "archived": true
+ },
+ "w_0dd2d266d205": {
+  "source": "web",
+  "title": "Analytics Engineer",
+  "company": "@remoteitjobs.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c",
+  "date": "2026-11-20T22:35:54.602000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c | @remoteitjobs.bsky.social | Analytics Engineer | Bluesky |  | posted: 2026-11-20",
+  "status": "new",
+  "fav": false
+ },
+ "w_fad64f37c129": {
+  "source": "web",
+  "title": "Data Analyst I or II",
+  "company": "Blue Cross of Idaho",
+  "location": "Удалённо · Meridian, ID",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-i-or-ii-at-blue-cross-of-idaho-4504582457",
+  "date": "2026-12-21T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-i-or-ii-at-blue-cross-of-idaho-4504582457 | Blue Cross of Idaho | Data Analyst I or II | Удалённо · Meridian, ID |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_928615df3a3e": {
+  "source": "web",
+  "title": "Databricks Data Engineer",
+  "company": "Kingo",
+  "location": "Удалённо · Sofia City, Bulgaria",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://bg.linkedin.com/jobs/view/databricks-data-engineer-at-kingo-4504336265",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://bg.linkedin.com/jobs/view/databricks-data-engineer-at-kingo-4504336265 | Kingo | Databricks Data Engineer | Удалённо · Sofia City, Bulgaria |  | posted: 2026-12-19",
   "status": "new",
   "fav": false
  }
