@@ -1389,7 +1389,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_968039711731": {
@@ -16981,27 +16981,6 @@
   },
   "archived": true
  },
- "w_627a43198ffe": {
-  "source": "web",
-  "title": "Data Engineering Director",
-  "company": "OKX (APAC, часть remote)",
-  "location": "APAC",
-  "comp": "",
-  "site": "OKX (APAC, часть remote)",
-  "link": "https://job-boards.greenhouse.io/okx/jobs/7693151003",
-  "date": "2026-08-07T05:33:06-04:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7693151003 | OKX (APAC, часть remote) | Data Engineering Director | APAC |  | posted: 2026-08-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 137 дн."
-  },
-  "archived": true
- },
  "w_b782fb18efec": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -17041,25 +17020,6 @@
   "reality": {
    "kind": "stale",
    "why": "висит 83 дн."
-  },
-  "archived": true
- },
- "w_aae21ca084dd": {
-  "source": "web",
-  "title": "Python Engineer - Data Center Hardware Integration (Taipei)",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Office Based - Taipei, Taiwan",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/4536726",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/4536726 | Canonical (Home based, весь мир) | Python Engineer - Data Center Hardware Integration (Taipei) | Office Based - Taipei, Taiwan |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 138 дн."
   },
   "archived": true
  },
@@ -17250,6 +17210,22 @@
   ],
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31918210 | BairesDev | Senior Data Engineer (Azure Databricks) - Remote Work | Удалённо · весь мир |  | posted: 2026-12-22",
   "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_f7daf013ea3e": {
+  "source": "web",
+  "title": "Senior Data Engineer / Data Analyst",
+  "company": "Сбер",
+  "location": "Москва · 250000–350000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst",
+  "date": "2026-12-17T09:10:19.577405+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst | Сбер | Senior Data Engineer / Data Analyst | Москва · 250000–350000 RUB |  | posted: 2026-12-17",
   "status": "new",
   "fav": false
  }
