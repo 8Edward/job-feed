@@ -211,7 +211,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_09a0b196053c": {
@@ -245,7 +245,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_38ab9cd54244": {
@@ -2012,172 +2012,6 @@
    "kind": "stale",
    "why": "висит 76 дн."
   }
- },
- "1002129026036_468581": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 468581,
-  "date": "2026-11-14T18:21:40+00:00",
-  "link": "https://t.me/revacancy_global/468581",
-  "text": "🟥 Staff Site Reliability Engineer, AWS & Databases | 8 year(s) | Senior | IC\n▫️ OpenLoop | Telehealth\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: aws, terraform, postgresql, mysql, python, bash, prometheus\nTags: #red #it #remote #sre\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Site Reliability Engineer, AWS & Databases 8 year(s) Senior IC"
- },
- "1002129026036_468582": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 468582,
-  "date": "2026-11-14T18:23:10+00:00",
-  "link": "https://t.me/revacancy_global/468582",
-  "text": "🟥 Data Platform Engineer | Senior | IC\n▫️ Clickhouse | Software\n▫️ Netherlands\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, airflow, dbt, python, clickhouse, aws, github, s3\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Platform Engineer Senior IC"
- },
- "1002129026036_468593": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 468593,
-  "date": "2026-11-14T18:24:43+00:00",
-  "link": "https://t.me/revacancy_global/468593",
-  "text": "🟥 Senior Data Engineering | 7 year(s) | Senior | IC\n▫️ Rocket | Mortgage and fintech\n▫️ North America | Detroit\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: aws, s3, snowflake, python, sql\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineering 7 year(s) Senior IC"
- },
- "1002129026036_468715": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 468715,
-  "date": "2026-11-14T18:55:59+00:00",
-  "link": "https://t.me/revacancy_global/468715",
-  "text": "🟪 Freelance Senior Quantexa Data Engineer | Senior | IC\n▫️ Remote | Information Technology\n▫️ 45 - 55 EUR Hourly\n▫️ Denmark\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "part-time",
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Freelance Senior Quantexa Data Engineer Senior IC"
- },
- "1002129026036_468718": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 468718,
-  "date": "2026-11-14T18:56:03+00:00",
-  "link": "https://t.me/revacancy_global/468718",
-  "text": "🟥 Senior Business Analyst - Data Platform | 6 year(s) | Senior | IC\n▫️ Remote | Healthcare technology\n▫️ 92k - 105k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, jira, azure_devops\nTags: #red #it #remote #business_analyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Business Analyst - Data Platform 6 year(s) Senior IC"
- },
- "1002129026036_468726": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 468726,
-  "date": "2026-11-14T18:56:42+00:00",
-  "link": "https://t.me/revacancy_global/468726",
-  "text": "🟥 Sr Data Analyst | 5 year(s) | Senior | IC\n▫️ Remote | E-commerce\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr Data Analyst 5 year(s) Senior IC"
- },
- "1002129026036_468755": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 468755,
-  "date": "2026-11-14T19:02:54+00:00",
-  "link": "https://t.me/revacancy_global/468755",
-  "text": "⬜️ Data Governance Business Analyst\n▫️ Careerwise-UK\n▫️ United Kingdom\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #grey #it #remote #business_analyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Governance Business Analyst"
- },
- "1002129026036_468788": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 468788,
-  "date": "2026-11-14T19:27:36+00:00",
-  "link": "https://t.me/revacancy_global/468788",
-  "text": "🟪 Senior Data & AI Engineer, Population Health Analytics | 5 year(s) | Senior | IC\n▫️ Alera Group | Insurance and financial services\n▫️ 160k - 170k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: mssql, tsql, ssis, python, power_bi, git\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data & AI Engineer, Population Health Analytics 5 year(s) Senior IC"
- },
- "1002129026036_469010": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 469010,
-  "date": "2026-11-14T21:42:57+00:00",
-  "link": "https://t.me/revacancy_global/469010",
-  "text": "⬜️ Data Analyst | IC\n▫️ nove8 | Technology\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, bigquery, tableau\nTags: #grey #marketing #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst IC"
- },
- "1002129026036_469024": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 469024,
-  "date": "2026-11-14T22:01:35+00:00",
-  "link": "https://t.me/revacancy_global/469024",
-  "text": "🟪 Data Engineering Solution Lead - Remote | 5 year(s) | Senior | Lead\n▫️ Mindex | IT services\n▫️ 105k - 155k USD Annually\n▫️ United States of America | Rochester\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: informatica, snowflake, sql, python, mongodb\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineering Solution Lead - Remote 5 year(s) Senior Lead"
- },
- "1002129026036_469026": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 469026,
-  "date": "2026-11-14T22:02:05+00:00",
-  "link": "https://t.me/revacancy_global/469026",
-  "text": "🟪 Data Engineer - Remote | 3 year(s) | Middle | IC\n▫️ Mindex | IT Services and Consulting\n▫️ 90k - 140k USD Annually\n▫️ United States of America | Rochester\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, informatica, sql, python, mongodb\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer - Remote 3 year(s) Middle IC"
  },
  "1002129026036_469082": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -4810,20 +4644,6 @@
    "countries": [],
    "text": "the role & the team as a senior data/product analyst, you will play a crucial role in shaping and delivering data products that meet the needs of various product domains within our organization. you will be responsible for ensuring that these products adhere to agreed standards and leverage cutting-edge technology. your expertise will help coordinate and enforce best practices, enabling stakeholders to perform self-service analytics and reporting efficiently. in this position you will be closely collaborating with product managers, embedded product analysts and data engineers. if you are passionate about building advanced data products and working with leading technology, we would love to hear from you! while being closely connected to your stakeholders, you will benefit from working in a team of data and product analysts who share similar challenges across the company. this will allow you to learn and develop your skills in a collaborative and supportive environment. inclusive by design at zalando, our vision is to be the starting point for fashion - one that is inclusive by design. we only assess candidates based on qualifications, merit, and business needs. we welcome applications from people of all gender identities, sexual orientations, personal expressions, racial identities, ethnicities, religious beliefs, and disability statuses. we only want to know why you’re great for this role, so please avoid including your picture, age, and marital status in your cv as well. we want to provide you with a great candidate experience. please feel free to inform us of any accommodations you may need, so we can best support and assist you throughout the hiring process. do.better - our diversity & inclusion strategy: our employee resource groups: where your expertise is needed produce overarching data products for use across product domains, ensuring alignment with agreed standards and technology coordinate and enforce best practices in the production of data products, tailored to meet stakeholders’ specific needs empower embedded product analysts and their stakeholders to utilize self-service analytics and reporting tools, including the maintenance of these tools maintain trust in our data products by defining and implementing customized data quality tests streamline central reporting initiatives originating from embedded product analytics teams, ensuring consistency and efficiency continuously assess the impact of our data products and make necessary adjustments to enhance their effectiveness what we’re looking for have 4+ years of relevant working experience in a data-intensive analytics role where you learned how to work with raw data, such as in analyticsops, digital analytics, product analytics, or business intelligence, preferably in e-commerce ba/bs or master's degree in a quantitative field such as statistics, computer science, mathematics, data science or similar have experience working with a diverse range of stakeholders and have excellent com"
   }
- },
- "w_f416361c6f14": {
-  "source": "web",
-  "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-  "company": "Makersite GmbH",
-  "location": "Remote job, Remote",
-  "comp": "",
-  "site": "Arbeitnow",
-  "link": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-88725",
-  "date": "2026-11-22T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-88725 | Makersite GmbH | Senior Data Scientist - Research EU/UK (m/f/x) | Remote job, Remote | posted: 2026-11-22",
-  "tags": [],
-  "status": "new",
-  "fav": false
  },
  "1001292405242_8129": {
   "chat": "Python Job | Вакансии | Стажировки",
@@ -16694,28 +16514,6 @@
   "status": "new",
   "fav": false
  },
- "w_5f61a7ea273e": {
-  "source": "web",
-  "title": "Risk Data Analyst [Integrated Risk Management]",
-  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api",
-  "date": "2026-12-21T22:53:31.539802+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api | Banco Plata, S.A., Institución de Banca Múltiple | Risk Data Analyst [Integrated Risk Management] | Worldwide |  | posted: 2026-12-21",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 50 дн."
-  },
-  "archived": true
- },
  "w_11680a255309": {
   "source": "web",
   "title": "Инженер данных ( Data Engineer , 1С и DWH)",
@@ -16727,43 +16525,6 @@
   "date": "2026-12-21T22:53:31.576274+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1556162/inzhener-dannyx-data-engineer-1s-i-dwh | Попов Павел Дмитриевич | Инженер данных ( Data Engineer , 1С и DWH) | Удалённо |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false
- },
- "1002129026036_545869": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 545869,
-  "date": "2026-12-21T22:55:26+00:00",
-  "link": "https://t.me/revacancy_global/545869",
-  "text": "🟪 Communications and Data Analyst | 3 year(s) | Middle | IC\n▫️ ECS Federal | Cybersecurity\n▫️ 82k - 123k USD Annually\n▫️ United States of America | Portland\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: office365, excel, powerpoint\nTags: #purple #operations #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Communications and Data Analyst 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ecs-federal-communications-and-data-analyst-757616",
-   "title": "Communications and Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "everforth ecs is seeking a communications and data analyst to work in our portland, or office. note: this position is contingent upon contract award. salary range: $82,000 - $123,000 the communications and data analyst supports cybersecurity program execution by developing clear communications, collecting and analyzing operational data, and producing reports, dashboards, and briefings that inform program leadership and stakeholders. this role helps translate complex cyber, operational, and performance information into accurate , actionable, and audience-appropriate products. the ideal candidate combines strong written communication skills, data analysis capability, and attention to detail. the role works with program management, soc leadership, technical teams, assessment teams, training personnel, and other stakeholders to support reporting, decision-making, coordination, and continuous improvement across the program. key responsibilities program communications & stakeholder support develop program communications, status updates, briefing materials, newsletters, announcements, meeting summaries, and stakeholder-facing messaging. translate technical cybersecurity, operational, and assessment information into clear business, mission, and executive-level language. support preparation of recurring leadership briefings, governance materials, customer updates, and cross-functional communications. coordinate with program teams to ensure communications are accurate , timely , consistent, and aligned with program priorities. data collection & analysis collect, clean, organize, and validate data from program, operational, security, training, assessment, and reporting sources. analyze performance trends, workload indicators, service metrics, issue patterns, and other program data to support decision-making. identify data quality issues, reporting gaps, inconsistencies, and opportunities to improve data reliability. support ad hoc analysis requests from program leadership, soc leadership, and functional team leads. metrics, reporting & dashboard support develop and maintain recurring reports, dashboards, scorecards, trackers, and data visualizations for program performance and operational visibility. track key performance indicators, milestones, action items, risks, issues, dependencies, and other program measures. prepare data-driven summaries that highlight trends, accomplishments, risks, gaps, and recommended follow-up actions. support reporting packages for internal reviews, customer meetings, audit readiness, compliance support, and executive briefings. documentation & knowledge management maintain program documentation, communications repositories, report templates, data dictionaries, trackers, and knowledge management resources. support development and standardization of templates, presentation formats, reporting calendars, and communication workflows. document meeting outcomes, decisions, action items, and follow-up requirements accurately and clear"
-  }
- },
- "w_ff144ab3d65b": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "SimbirSoft",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168887",
-  "date": "2026-12-20T14:27:23+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-20",
   "status": "new",
   "fav": false
  },
@@ -16810,38 +16571,6 @@
   "status": "new",
   "fav": false
  },
- "w_9890ee7dcdef": {
-  "source": "web",
-  "title": "Software Engineer, Data Infrastructure",
-  "company": "Genesis",
-  "location": "San Carlos, CA",
-  "comp": "",
-  "site": "Genesis",
-  "link": "https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c",
-  "date": "2026-04-30T18:37:18.519000+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c | Genesis | Software Engineer, Data Infrastructure | San Carlos, CA |  | posted: 2026-04-30",
-  "status": "new",
-  "fav": false
- },
- "w_f3cc8ebfb0da": {
-  "source": "web",
-  "title": "Software Engineer, Data Infrastructure",
-  "company": "Genesis",
-  "location": "Paris",
-  "comp": "",
-  "site": "Genesis",
-  "link": "https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553",
-  "date": "2026-04-30T18:37:05.871000+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553 | Genesis | Software Engineer, Data Infrastructure | Paris |  | posted: 2026-04-30",
-  "status": "new",
-  "fav": false
- },
  "1002129026036_545907": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16864,29 +16593,274 @@
    "text": "relocation assistance: relocation assistance may be available clearance required for start: no clearance type: secret travel: yes, 10% of the time description at northrop grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the atlantic ocean, to stealth bombers, to landing on the moon. we look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work — and we have an insatiable drive to do what others think is impossible. our employees are not only part of history, they're making history. at northrop grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history. we look for employees who have bold new ideas, courage, and a pioneering spirit to join forces to invent the future. northrop grumman defense systems (ngds) is seeking an engineer data / principal engineer data (t02/t03) to support the sentinel program in roy, ut . this is a dual level role builds, operates, and sustains production data pipelines that ingest, transform, publish, and operate trusted, governed program data for the common data platform and its downstream data science, engineering, analytics, and mission consumers. relocation assistance may be available. responsibilities: build, test, deploy, and sustain batch data pipelines that ingest, transform, validate, store, and publish data from program systems of record to the common data platform. develop and maintain reusable ingestion frameworks, connectors, configuration-driven patterns, transformation utilities, and documentation that enable reliable onboarding and integration of systems of record. build and operate data pipelines using databricks, apache spark, delta lake, and parquet, including transformations, table management, incremental processing, schema validation, and reliable publication of curated data products. develop and operate apache airflow or comparable orchestration workflows as dags, including scheduling, dependencies, retries, backfills, monitoring, recovery, and operational support. integrate data from multiple enterprise systems of record into shared data-platform capabilities, defining source-to-target mappings, transformation logic, interface expectations, data-quality rules, and integration dependencies. write, troubleshoot, and debug python and sql used for data ingestion, transformation, validation, automation, orchestra"
   }
  },
- "1002129026036_545911": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 545911,
-  "date": "2026-12-22T00:04:41+00:00",
-  "link": "https://t.me/revacancy_global/545911",
-  "text": "⬜️ Analytics Engineer, Agentic Operations & Data (Contract)\n▫️ Beyondmenu | Hospitality technology\n▫️ United States of America | Atlanta\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
+ "w_d228e0298dab": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "inDrive",
+  "location": "Cairo, Egypt · Hybrid",
+  "comp": "",
+  "site": "inDrive",
+  "link": "https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110",
+  "date": "2026-12-22T00:54:12.355875+00:00",
   "tags": [
-   "contract"
+   "ru-company"
   ],
+  "pipeline_line": "- [ ] https://indrive.pinpointhq.com/en/postings/9df9f2e4-8e45-41b1-980e-75def01d1110 | inDrive | Senior Data Engineer | Cairo, Egypt · Hybrid |  | posted: 2026-12-22",
   "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer, Agentic Operations & Data (Contract)",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/beyondmenu-analytics-engineer-agentic-operations-data-contract-757663",
-   "title": "Analytics Engineer, Agentic Operations & Data (Contract)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about beyond menu beyond menu helps 15,000 independent restaurants win with digital hospitality: seo, online ordering, guest engagement, retention and revenue-driving tools built specifically for owner-operators. we're a leading revenue partner for independent restaurants."
-  }
+  "fav": false
+ },
+ "w_55a30f8a28ff": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
+  "date": "2026-12-22T00:54:12.362332+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_87d7dded3da3": {
+  "source": "web",
+  "title": "Data Analyst / Data Engineer (LLM/AI, Data)",
+  "company": "Top Selection",
+  "location": "Удалённо · от 240 000 до 250 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169259",
+  "date": "2026-12-21T23:30:22+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_05f2dc4776ff": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 200 000 до 250 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000170935",
+  "date": "2026-12-21T13:30:39+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_5eee22a900d5": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Top Selection",
+  "location": "Удалённо · от 190 000 до 200 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171101",
+  "date": "2026-12-21T01:52:43+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171101 | Top Selection | Data Engineer | Удалённо · от 190 000 до 200 000 ₽ |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_abf551a026fc": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 190 000 до 210 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171029",
+  "date": "2026-12-21T01:12:53+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_7f17bfd7a7ff": {
+  "source": "web",
+  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
+  "company": "Extyl",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169643",
+  "date": "2026-12-19T14:27:09+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_04cdd0953b0e": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169850",
+  "date": "2026-12-19T11:37:20+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169850 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_0f69b04780e8": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169561",
+  "date": "2026-12-18T13:51:07+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169561 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_5a5729af4668": {
+  "source": "web",
+  "title": "Senior Аналитик DWH / Аналитик данных",
+  "company": "Top Selection",
+  "location": "Удалённо · от 210 000 до 225 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169560",
+  "date": "2026-12-18T13:27:14+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_a18d0b56bb98": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Top Selection",
+  "location": "Удалённо · от 265 000 до 280 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000170238",
+  "date": "2026-12-17T14:27:06+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170238 | Top Selection | Data Analyst | Удалённо · от 265 000 до 280 000 ₽ |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_28c5e19813a3": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169529",
+  "date": "2026-12-16T16:27:17+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_872c05a3ba9b": {
+  "source": "web",
+  "title": "Тимлид разработки в команду DWH",
+  "company": "Авито",
+  "location": "Удалённо · от 500 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168291",
+  "date": "2026-12-16T12:27:11+03:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_ddc14a35520b": {
+  "source": "web",
+  "title": "Backend-разработчик BItrix/PHP (cтажер)",
+  "company": "ИТ-компания «Лоция»",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168358",
+  "date": "2026-12-13T10:27:58+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168358 | ИТ-компания «Лоция» | Backend-разработчик BItrix/PHP (cтажер) | Удалённо |  | posted: 2026-12-13",
+  "status": "new",
+  "fav": false
+ },
+ "w_ae054ed781e4": {
+  "source": "web",
+  "title": "Аналитик данных (группа возвратного потока)",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/140616544",
+  "date": "2026-12-22T00:54:12.383581+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/140616544 | Ozon | Аналитик данных (группа возвратного потока) | Москва |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_cbb9f835110b": {
+  "source": "web",
+  "title": "BI-аналитик",
+  "company": "Иви",
+  "location": "Москва (Дмитровская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37221-bi-analitik",
+  "date": "2026-12-10T09:10:18.748385+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37221-bi-analitik | Иви | BI-аналитик | Москва (Дмитровская) |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_fdf5ffda668c": {
+  "source": "web",
+  "title": "Marketing Data Analyst (Bangkok Based, Relocation provided)",
+  "company": "Agoda (офис в Бангкоке)",
+  "location": "Bangkok",
+  "comp": "",
+  "site": "Agoda (офис в Бангкоке)",
+  "link": "https://job-boards.greenhouse.io/agoda/jobs/6219574",
+  "date": "2026-12-10T04:36:40-05:00",
+  "tags": [
+   "офис_бангкок"
+  ],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/6219574 | Agoda (офис в Бангкоке) | Marketing Data Analyst (Bangkok Based, Relocation provided) | Bangkok |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_55d5352c14e6": {
+  "source": "web",
+  "title": "⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117795651736019559",
+  "date": "2026-12-16T11:03:22+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117795651736019559 | @Remotely@mastodon.social | ⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines… | mastodon.world |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
  }
 }
