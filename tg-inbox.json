@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_82d342147843": {
@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -16701,219 +16701,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_546431": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546431,
-  "date": "2026-12-22T07:36:09+00:00",
-  "link": "https://t.me/revacancy_global/546431",
-  "text": "🟨 BI Engineer | 3 year(s) | Middle | IC\n▫️ Remote People | HR technology (global payroll and workforce management)\n▫️ EMEA\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: power_bi, dax, sql, python, pandas\nTags: #yellow #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "BI Engineer 3 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/remote-people-bi-engineer-758270",
-   "title": "BI Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Andorra",
-    "United Arab Emirates",
-    "Albania",
-    "Angola",
-    "Austria"
-   ],
-   "countries": [
-    "Andorra",
-    "United Arab Emirates",
-    "Albania",
-    "Angola",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium",
-    "Burkina Faso",
-    "Bulgaria",
-    "Bahrain",
-    "Burundi",
-    "Benin",
-    "Botswana",
-    "Congo (Democratic Republic of the)",
-    "Central African Republic",
-    "Congo",
-    "Switzerland",
-    "Côte d Ivoire",
-    "Cameroon",
-    "Cabo Verde",
-    "Cyprus",
-    "Czech Republic",
-    "Germany",
-    "Djibouti",
-    "Denmark",
-    "Algeria",
-    "Estonia",
-    "Egypt",
-    "Western Sahara",
-    "Eritrea",
-    "Spain",
-    "Ethiopia",
-    "Finland",
-    "Faroe Islands",
-    "France",
-    "Gabon",
-    "United Kingdom",
-    "Georgia",
-    "Guernsey",
-    "Ghana",
-    "Gibraltar",
-    "Gambia",
-    "Guinea",
-    "Equatorial Guinea",
-    "Greece",
-    "Guinea-Bissau",
-    "Croatia",
-    "Hungary",
-    "Ireland",
-    "Israel",
-    "Isle of Man",
-    "British Indian Ocean Territory",
-    "Iraq",
-    "Iran",
-    "Iceland",
-    "Italy",
-    "Jersey",
-    "Jordan",
-    "Kenya",
-    "Comoros"
-   ],
-   "text": "title: bi engineer location: emea about remote people at remote people, we're building the infrastructure to power borderless teams . by handling global payroll, benefits, taxes, and compliance, our technology enables businesses to hire anyone anywhere compliantly at the push of a button. if you're interested in adding to our vision of enabling people to work in dream jobs, for every company, and from anywhere in the world , apply now! we're committed to building a global, diverse team representing different and varied backgrounds, perspectives, and experiences. we welcome applications from everyone, regardless of gender, ethnicity, sexual orientation, religion, civil or family status, age, or disability. being part of remote people means being part of a growing, international family. overview we're seeking a bi engineer who sits at the intersection of data, business intelligence, and ai — someone who turns raw data into clear, actionable dashboards and insights that drive real decisions across the organisation. what you'll be doing you'll be part of our data & ai team, working closely with data engineers, ai engineers, and business stakeholders across a remote-first organisation spread across asia and europe. your core focus is making data legible and useful: building dashboards and reports that give teams genuine visibility into what's happening, surfacing insights that inform product and operational decisions, and levelling up how the organisation reasons with data. you won't just pull queries — you'll engineer data models, build robust reporting pipelines, and use ai to accelerate and elevate the quality of your output. you'll collaborate asynchronously and across time zones as a matter of course. responsibilities design, build, and maintain interactive dashboards and reports using power bi, translating complex data into clear, actionable visualisations model and transform data using python (pandas, and analytics libs such as plotly or streamlit) to support reporting and exploratory analysis collaborate with data engineers to understand data structures and ensure reporting layers are built on clean, reliable foundations engage with business stakeholders to understand their data needs and translate requirements into technical specifications leverage ai tools to accelerate data analysis, generate draft visualisations, and surface insights from raw datasets — with judgment to validate and refine outputs automate report generation and distribution to reduce manual effort and improve data accessibility across the organisation maintain and document data models and a data dictionary to empower business stakeholders to build their own reports continuously improve data quality monitoring and contribute to data governance practices requirements minimum of 3 years in a bi, data analytics, or data engineering role strong proficiency in power bi for building production-grade dashboards and reports, including dax solid sql skills for querying and transform"
-  },
-  "archived": true
- },
- "1002129026036_546432": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546432,
-  "date": "2026-12-22T07:42:40+00:00",
-  "link": "https://t.me/revacancy_global/546432",
-  "text": "🟨 Middle Data Engineer - Career Sigma Software | 3 year(s) | Middle | IC\n▫️ Sigma Software | Software development\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, spark, snowflake, python, sql, aws\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Middle Data Engineer - Career Sigma Software 3 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/sigma-software-middle-data-engineer-career-sigma-software-758271",
-   "title": "Middle Data Engineer - Career Sigma Software",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Canada",
-    "Montenegro",
-    "United States",
-    "United Kingdom",
-    "Germany"
-   ],
-   "countries": [
-    "Canada",
-    "Montenegro",
-    "United States",
-    "United Kingdom",
-    "Germany",
-    "France",
-    "Spain",
-    "Italy",
-    "Netherlands",
-    "Ireland",
-    "Portugal",
-    "Poland",
-    "Sweden",
-    "Finland",
-    "Denmark",
-    "Norway",
-    "Belgium",
-    "Austria",
-    "Switzerland",
-    "Czech Republic",
-    "Estonia",
-    "Latvia",
-    "Lithuania",
-    "Greece",
-    "Romania",
-    "Bulgaria",
-    "Hungary",
-    "Croatia",
-    "Slovenia",
-    "Slovakia",
-    "Cyprus",
-    "Malta",
-    "Iceland",
-    "Luxembourg",
-    "Ukraine",
-    "Georgia",
-    "United Arab Emirates",
-    "Saudi Arabia",
-    "Israel",
-    "South Africa",
-    "Egypt",
-    "Kenya",
-    "Nigeria"
-   ],
-   "text": "overview required skills python / strong sql / expert databricks / strong apache spark / strong snowflake / strong do you enjoy building scalable cloud-native data solutions that power analytics and business-critical decision-making? we are looking for a middle data engineer to join a remote team focused on modernizing enterprise data platforms and improving distributed data processing systems. in this role, you will work with technologies such as databricks, snowflake, apache spark, python, and aws to develop reliable etl/elt pipelines, optimize data workflows, and contribute to large-scale platform modernization initiatives. this opportunity is ideal for engineers who want to combine hands-on development with modern cloud data engineering practices. we at sigma software value technical excellence, collaboration, and continuous professional growth. joining our team means working on impactful data solutions, contributing to innovative engineering initiatives, and collaborating with experienced international professionals in a supportive environment. customer our customer operates within a data-driven environment focused on analytics, reporting, and business-critical operations. the organization is actively investing in scalable cloud-native data platforms, modernization initiatives, and distributed processing solutions aimed at improving operational efficiency and platform reliability. project the project focuses on developing, maintaining, and modernizing scalable cloud-based data solutions. the team works on improving processing efficiency, building reliable etl/elt pipelines, modernizing legacy systems, and enhancing data platforms using modern engineering practices and distributed processing technologies. key technologies: databricks, apache spark, snowflake, python, sql, aws, etl/elt, ci/cd requirements requirements 3+ years of experience in data engineering with hands-on experience developing data solutions upper-intermediate english level strong sql skills including complex query development and performance optimization proficiency in python for data processing, transformation, and automation hands-on experience with databricks and apache spark for distributed data processing experience working with snowflake or similar cloud data warehouse platforms solid understanding of etl/elt processes, data integration, and workflow orchestration good knowledge of data modeling, data warehousing, and lakehouse architecture concepts experience working with aws or other cloud environments familiarity with github, ci/cd practices, automated testing, and software engineering best practices strong analytical and problem-solving skills good communication abilities and proactive ownership mindset will be a plus experience with apache airflow or other workflow orchestration tools experience with aws services such as s3, glue, and lambda understanding of data governance, data lineage, and observability practices exposure to ai/ml-related data pipelines and wo"
-  },
-  "archived": true
- },
- "1002129026036_546453": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546453,
-  "date": "2026-12-22T07:47:25+00:00",
-  "link": "https://t.me/revacancy_global/546453",
-  "text": "🟪 Data Engineer | 5 year(s) | Senior | IC\n▫️ GRVTY | Defense and national security\n▫️ 100.1k - 130.6k USD Annually\n▫️ United States of America | Sterling\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, java, git, nexus, maven, linux\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/grvty-data-engineer-758293",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: data engineer location: sterling, virginia, united states what impact you'll have grvty is seeking a data engineer to join an agile development team building and maintaining extract, transform, and load (etl) pipelines. you will support the full data lifecycle, from ingestion through query and end use, helping deliver reliable data capabilities that meet current and evolving mission needs. you will work independently and collaboratively with modern tools and technologies in a hybrid environment. what you'll be owning develop, maintain, and test etl pipelines supporting data ingestion, transformation, and delivery. work with large, complex structured and unstructured datasets throughout the data lifecycle, from acquisition to end display and use. perform data extraction, develop custom translations, and prepare, label, and load data to enable analytics. investigate and resolve system, data-flow, and data-quality issues at scale. apply testing and quality assurance practices to deliver reliable, high-quality data solutions. participate in agile development activities, collaborate with the team, and adapt to changing technical and mission requirements. manage competing deadlines in a fast-paced environment and perform other duties as assigned. what you must have at least 5 years of relevant experience. a bachelor’s degree in engineering, computer science, or another technical field, or equivalent industry experience. a current, active top secret clearance and eligibility for sci access. strong working knowledge of etl pipeline development, including data extraction, custom translation, preparation, labeling, and loading. experience programming in python and java. familiarity with log formats such as json and xml, including network and cybersecurity information such as windows and firewall logs. experience working with data from acquisition through end use, including troubleshooting errors and data problems at scale. ability to break down technical problems and troubleshoot system and data-flow issues. experience with the agile software lifecycle, linux, and configuration management tools such as git, nexus, and maven. strong attention to detail, testing and quality assurance skills, responsiveness, and the ability to learn quickly and work independently or as part of a team. a dod 8140/8570 compliance certification, such as security+, or willingness to obtain one within 90 days of hire. ability to work in our sterling, va office an average of 1–2 days per week and accommodate schedule changes. what would be nice to have 7 years of relevant experience. experience with big data systems and government data acquisition, analysis, or sharing efforts. experience with architectures supporting legacy unified platform data platforms, including unified platform govcloud, the dod big data platform, jcwa systems, or similar commercial systems, including kubernetes-based environments. experience with cloud-based systems or artificial intelligence/machine "
-  }
- },
- "1002129026036_546483": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546483,
-  "date": "2026-12-22T07:58:44+00:00",
-  "link": "https://t.me/revacancy_global/546483",
-  "text": "🟪 Analytics Engineer, Finance & Strategy | 3 year(s) | Middle | IC\n▫️ Robinhood | Financial services\n▫️ 154k - 181k USD Annually\n▫️ United States of America | Menlo Park\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, spark, airflow, tableau, looker, apache_superset, github\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer, Finance & Strategy 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/robinhood-analytics-engineer-finance-strategy-758332",
-   "title": "Analytics Engineer, Finance & Strategy",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: analytics engineer, finance & strategy location: menlo park, ca join us in building the future of finance. our mission is to democratize finance for all. an estimated $124 trillion of assets will be inherited by younger generations in the next two decades. the largest transfer of wealth in human history. if you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading. about the team + role we are building an elite team, applying frontier technologies to the world’s biggest financial problems. we’re looking for bold thinkers. sharp problem-solvers. builders who are wired to make an impact. robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. we’re a high-performing, fast-moving team with ethics at the center of everything we do. expectations are high, and so are the rewards. the finance and strategy data science team's mission is to help robinhood make better business decisions, faster. we are a specialized data science group within robinhood's finance and strategy organization, focused on three areas. net promoter score (nps) programs measure how customers experience our products. competitive benchmarking shows how robinhood performs against the market. ai and data foundations turn these signals into trusted, self-serve insight for leadership and partner teams. we work where data science, data engineering, and business strategy meet, and we partner closely with finance, strategy, product, engineering, marketing, and research. teams across robinhood use the datasets, pipelines, and ai tools we build, and we put ethics at the center of everything we do. as an analytics engineer, you will develop frameworks and tools to assess and improve how we track the customer experience, and how it stacks up against industry peers. you will design and develop reliable etl (extract, transform, load) pipelines, data models, and analytics tools that bring together customer feedback, competitive intelligence, and market data. you will also help build the ai-powered workflows that give leaders trusted answers faster. this is more than a build role: you will work directly with executives and general managers (gms) across robinhood, and partner with product teams to turn what the data shows into decisions. you will help define metrics, shape datasets, and set the standards for how we measure company and product performance, and the systems you create will change how quickly and confidently robinhood makes decisions! at robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. our office experience is intentional, energizing, and designed to fully support high-performing teams. this role is based in our menlo park office(s), with in-person attendance expected at least 3 days per week. what you’ll do partner with product, engineering, and data science teams to define and deliver analytics projects, from metric develo"
-  }
- },
  "1001601022378_1959": {
   "chat": "Data Science Jobs",
   "chat_id": -1001601022378,
@@ -16929,29 +16716,6 @@
   "fav": false,
   "source": "tg",
   "title": "Привет Меня зовут Екатерина. Я представляю группу компаний Top Selection."
- },
- "1002129026036_546581": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546581,
-  "date": "2026-12-22T08:36:48+00:00",
-  "link": "https://t.me/revacancy_global/546581",
-  "text": "🟥 Staff Data Engineer | 8 year(s) | Senior | IC\n▫️ Growth Acceleration Partners | Consulting and technology services\n▫️ United States of America | Austin, Medellín\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, pyspark, python, sql, terraform, github\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Data Engineer 8 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/growth-acceleration-partners-staff-data-engineer-758445",
-   "title": "Staff Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "what we do founded in 2007, growth acceleration partners (gap) is a consulting and technology services company. we consult, design, build and modernize revenue-generating software and data engineering solutions for clients. with modernization services and ai tools, we help businesses achieve a competitive advantage through technology. gap’s remote, integrated engineering teams use end-to-end solutions to innovate and align with your business goals. we have 600+ english-speaking engineers based in latin america and approximately 20 u.s.-based engineers. with some of the highest customer satisfaction scores in the industry, gap’s focus is customer and employee success. gap is a woman-owned company headquartered in austin texas. we are a values-based company focused on growing our people by investing in education, onsite english classes and training in the latest technologies, including ai, data analytics and machine learning. our goal is to provide solutions for our customers that help them achieve critical business outcomes, while enabling our gapsters and our communities to attain long-term success. summary we are looking for a staff data engineer to lead the architecture and evolution of a databricks lakehouse platform that powers reporting, analytics, and operational applications. you will set the technical direction for how data is ingested, modeled across bronze, silver, and gold layers, governed in unity catalog, and served to the business. this is a high-autonomy role where you will own data domains end to end, define platform standards, and guide other engineers through key technical decisions. you will partner closely with data owners, business stakeholders, and technology teams to turn complex requirements into reliable, scalable data products. education bachelor's degree in computer science, data engineering, or a related technical field. professional experience 8+ years of experience in data engineering, with strong expertise in databricks, sql, and python/pyspark proven experience designing and running production lakehouse platforms on databricks or another spark-based platform experience owning data domains end to end, from source onboarding and business mapping to automated deployment and production support track record of leading proofs of concept, defining engineering standards, and mentoring data engineers experience modernizing legacy pipelines and migrating them to cloud lakehouse architectures key responsibilities define and evolve the lakehouse architecture, platform standards, and medallion modeling practices across data domains design and deliver data domains as databricks bundles, including ingestion jobs, lakeflow declarative pipelines, unity catalog views, and orchestration lead governance design in unity catalog, including permissions, row-level security, column masking, and classification of confidential and personal data drive ci/cd and infrastructure as code practices with github actions and terraform or bicep, inclu"
-  }
  },
  "w_39317c448a82": {
   "source": "web",
@@ -17005,46 +16769,104 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_546652": {
+ "1002129026036_546784": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 546652,
-  "date": "2026-12-22T10:02:13+00:00",
-  "link": "https://t.me/revacancy_global/546652",
-  "text": "🟪 Senior Data Engineer | Senior | IC\n▫️ Strata Decision Technology | Healthcare data analytics\n▫️ 115k - 135k USD Annually\n▫️ United States of America | Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, snowflake, dbt, dagster, aws\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "msg_id": 546784,
+  "date": "2026-12-22T10:53:05+00:00",
+  "link": "https://t.me/revacancy_global/546784",
+  "text": "🟥 Data Engineer-Data Platforms-Databricks | 7 year(s) | Senior | IC\n▫️ IBM | IT Consulting\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Senior Data Engineer Senior IC",
+  "title": "Data Engineer-Data Platforms-Databricks 7 year(s) Senior IC",
   "archived": true,
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/strata-decision-technology-senior-data-engineer-758543",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: senior data engineer location: chicago, il how you’ll make an impact: we are looking for a highly motivated senior data engineer to help build and maintain stratasphere, our healthcare data-sharing and benchmarking platform. stratasphere brings together clinical and financial data from hundreds of health systems and thousands of hospitals, enabling healthcare providers to better understand their performance relative to their peers. you will work with large, complex datasets to build reliable, scalable data pipelines that power benchmarking, analytics, and data-driven insights. you'll collaborate closely with engineers, analysts, data scientists, and product managers to solve challenging technical problems and continuously improve the quality and capabilities of our data platform. in this role, you will: independently design, develop, and maintain complex data pipelines and data transformations work with multi-terabyte clinical and financial datasets spanning thousands of hospitals, designing and optimizing complex data pipelines to ensure accuracy, quality, and performance at scale break down complex technical requirements into manageable tasks and deliver solutions with minimal oversight write clean, testable, maintainable, and scalable code while following established engineering standards and patterns use ai coding agents to accelerate development, strengthen testing and code quality, and improve engineering workflows identify opportunities to improve pipeline performance, reliability, and maintainability troubleshoot complex technical issues and proactively address technical debt collaborate with other engineers to improve development processes and engineering practices mentor junior data engineers and help them adopt established standards and best practices partner with product management and other stakeholders to understand business requirements and deliver effective data solutions what we’re looking for: experience designing, building, and maintaining complex data systems and pipelines strong understanding of data engineering principles, software development practices, and data modeling strong proficiency in advanced sql and python, with prior hands-on experience using snowflake, dbt, and dagster experience working with large data sets and optimizing data pipelines for performance and scalability experience working with aws services and infrastructure supporting data pipelines, including cloud storage, access management, and integrations with data platforms experience writing clean, testable, maintainable code and following established engineering standards strong problem-solving skills and the ability to independently investigate and resolve complex technical issues excellent communication and collaboration skills, with the ability to work cross-functionally with data science, product, and engineering teams hands-on experience using ai coding agents (e.g., claude code) in software development workflows estimated salary range: $ $11"
+   "none": true
   }
  },
- "1002129026036_546655": {
+ "w_cc615e04dd7a": {
+  "source": "web",
+  "title": "⚡ Remote Binance Accelerator Program – Research Data Analyst at Binance. ✅ Apply here: https:// jobicy.com/jobs/170387-binance…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117829370521913277",
+  "date": "2026-12-22T09:58:30+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117829370521913277 | @Remotely@mastodon.social | ⚡ Remote Binance Accelerator Program – Research Data Analyst at Binance. ✅ Apply here: https:// jobicy.com/jobs/170387-binance… | mastodon.world |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_065e84ebd8ad": {
+  "source": "web",
+  "title": "Middle Data Engineer/ Data Analyst - Good Eng",
+  "company": "SmartOSC",
+  "location": "Удалённо · Hanoi Capital Region",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://vn.linkedin.com/jobs/view/middle-data-engineer-data-analyst-good-eng-at-smartosc-4504449352",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://vn.linkedin.com/jobs/view/middle-data-engineer-data-analyst-good-eng-at-smartosc-4504449352 | SmartOSC | Middle Data Engineer/ Data Analyst - Good Eng | Удалённо · Hanoi Capital Region |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_432ea978f748": {
+  "source": "web",
+  "title": "Senior Analytics Engineer",
+  "company": "Thomson Reuters",
+  "location": "Удалённо · Greater Hyderabad Area",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://in.linkedin.com/jobs/view/senior-analytics-engineer-at-thomson-reuters-4504444561",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://in.linkedin.com/jobs/view/senior-analytics-engineer-at-thomson-reuters-4504444561 | Thomson Reuters | Senior Analytics Engineer | Удалённо · Greater Hyderabad Area |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "1001490004436_15854": {
+  "chat": "careerspace",
+  "chat_id": -1001490004436,
+  "msg_id": 15854,
+  "date": "2026-12-22T11:02:01+00:00",
+  "link": "https://t.me/careerspace/15854",
+  "text": "Уходить с работы до годовой премии? 💸\n\nПредставьте, что вам прислали офер и просят выйти сразу после праздников. Вы бы с радостью, но в феврале ждёте годовую премию на нынешней работе. Если уйдёте в январе, потеряете серьёзные деньги.\n\nЕсли новому работодателю важно, чтобы вы вышли именно в январе, можно договориться о приветственном бонусе — разовой выплате при выходе на работу.\n\nСпасибо за предложение! Я готова присоединиться к команде сразу после праздников, но тогда потеряю годовую премию в 200 тысяч рублей. Можем ли мы обсудить компенсацию этой суммы?\n\nДаже если вам предложат немного меньше, посчитайте, сколько вы выиграете за счёт прибавки к зарплате. Вполне возможно, что это будет выгодной сделкой.\n\nА вот какие оферы получили наши клиенты на прошлой неделе:\n\n✍ Ведущий менеджер проектов в системного интегратора // ЗП 270 000 ₽ (получил работу за 74 дня)\n\n✍ Аналитик данных в крупную IT-компанию // ЗП 260 000 ₽ (получила работу за 55 дней)\n\n✍ Руководитель учебного центра в образовательную компанию // ЗП 225 000 ₽ (получила работу за 89 дней)\n\n✍ Head of Growth в международный финтех // ЗП 360 000 ₽ (получил работу за 69 дней)\n\n✍ Директор по продажам в международную консалтинговую компанию // ЗП 395 000 ₽  (получила работу за 83 дня)\n\n✍ UX/UI-дизайнер в стартап — 135 000 ₽ (получил работу за 58 дней)\n\n✍ HR-менеджер в торговую сеть // ЗП 160 000 ₽ (получила работу за 58 дней)\n\nХотите в новом году зарабатывать больше? Подберём вакансии под ваши зарплатные ожидания, сами откликнемся и подготовим вас к переговорам об условиях. С нами уже нашли работу 5740+ человек.\n\n🌟 Осталось 2 места на карьерную поддержку с новогодней скидкой до 50%. Оплатить поддержку можно в декабре, а поиск начать в январе или феврале.\n\nНапишите нам — обсудим, на какую зарплату вы рассчитываете и когда вам удобно начать поиск.\n\nЕсли бот не работает, перезагрузите его или напишите нам в Max\n\n#офферы_careerspace",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Уходить с работы до годовой премии"
+ },
+ "1002129026036_546897": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 546655,
-  "date": "2026-12-22T10:02:44+00:00",
-  "link": "https://t.me/revacancy_global/546655",
-  "text": "🟪 Data Analyst (5918) | 1 year(s) | Junior | IC\n▫️ SMX | Information Technology and Services\n▫️ 122k - 160k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: excel, power_bi, tableau, sql, python\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "msg_id": 546897,
+  "date": "2026-12-22T11:14:09+00:00",
+  "link": "https://t.me/revacancy_global/546897",
+  "text": "🟥 Data Engineer (Remote MD, VA, NC, FL, DE, WV, TX, IN, PA, KY) | 5 year(s) | Senior | IC\n▫️ Educational Systems FCU | Financial services\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, spark, databricks, hadoop, aws, azure, gcp\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
   "tags": [
    "remote"
   ],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Data Analyst (5918) 1 year(s) Junior IC",
+  "title": "Data Engineer (Remote MD, VA, NC, FL, DE, WV, TX, IN, PA, KY) 5 year(s) Senior IC",
+  "archived": true,
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/smx-data-analyst-5918-758545",
-   "title": "Data Analyst (5918)",
+   "url": "https://app.rvc.global/vacancy/view/educational-systems-fcu-data-engineer-remote-md-va-nc-fl-de-wv-tx-in-pa-ky-758835",
+   "title": "Data Engineer (Remote MD, VA, NC, FL, DE, WV, TX, IN, PA, KY)",
    "mode": "",
    "remote": true,
    "only": [
@@ -17053,8 +16875,30 @@
    "countries": [
     "United States of America"
    ],
-   "text": "title: data analyst (5918) location: united states we are seeking a data analyst who will turn raw data into insights that drive mission decisions, operational improvements, and ai-enabled capabilities. this role blends analytical rigor with creativity, identifying trends, communicating findings, and helping shape data-driven recommendations for leadership across complex programs. essential duties & responsibilities: analyze mission and program data to identify trends, issues, and opportunities. generate dashboards, reports, and data visualizations to support leadership decision-making. work with data engineers to define data requirements and improve data quality. support ai readiness activities by assessing dataset completeness, usability, and patterns. translate complex findings into clear, mission-relevant insights. conduct baseline and post-implementation analysis to measure improvement. required skills & experience: 1 + years of data analytics or quantitative analysis experience. strong proficiency with excel, power bi, tableau, or similar tools. ability to analyze large datasets using sql or scripting languages (python preferred). strong communication and storytelling skills. secret clearance. desired skills & experience experience with ai solution rollouts or cloud modernization efforts. familiarity with federal or regulated environments. knowledge of data governance or metadata management. application deadline: jan. 11, 2027 the smx salary determination process takes into account a number of factors, including but not limited to, geographic location, federal government contract labor categories, relevant prior work experience, specific skills, education and certifications. at smx, one of our core values is to invest in our people so we offer a competitive mix of compensation, learning & development opportunities, and benefits. some key components of our robust benefits include health insurance, paid leave, and retirement. the proposed salary for this position is: $122,000 — $160,000 usd at smx®, we are a team of technical and domain experts dedicated to enabling your mission. from priority national security initiatives for the dod to highly assured and compliant solutions for healthcare, we understand that digital transformation is key to your future success. we share your vision for the future and strive to accelerate your impact on the world. we bring both cutting edge technology and an expansive view of what’s possible to every engagement. our delivery model and unique approaches harness our deep technical and domain knowledge, providing forward-looking insights and practical solutions to power secure mission acceleration. smx is an equal opportunity employer including disabilities and veterans. selected applicant may be subject to a background investigation and/or education verification. smx does not sponsor a new applicant for employment authorization or immigration related support for this position (i.e. h1b, f-1 opt, f-1 stem opt, "
-  },
-  "archived": true
+   "text": "join our dynamic team educational systems fcu has proudly served the education community for over 70 years. with over $1.4 billion in assets and 95,000 members, we're a fast-growing credit union who knows who we are, who we serve, and where we are going. our core purpose is serving the education community, and we are proud of our values: trustworthy, excellence, collaborative, empowerment and caring. our vision is to make financial wellness and stability accessible for all the communities we serve. our success is a result of our ambassador's commitment to making a difference each day and helping the members of the education community achieve their financial goals and dreams. about our career opportunity we are currently seeking an experienced, innovative, and critical thinker for our data engineer position. the data engineer is primarily responsible for playing a pivotal role in advancing our data infrastructure, serving as the foundation of our ai and data analytics strategies. the incumbent will be responsible for developing, deploying, and managing data engineering projects. their primary focus is to assist the emerging technologies leadership in architecting the data platform (on premise, cloud and hybrid), data pipeline development, data governance and performance monitoring. the data engineer will be responsible for data platform leadership, architectural design, data pipeline development, data governance , technical architecture and a dhere to all compliance standards set forth by federal and state laws and regulations including, but not limited to: bsa, regulation cc, facta id theft red flags, and privacy of member information. required qualifications bachelor's degree in data engineering, information systems or related technical field. 5+ years' experience in data engineering (building data pipes, data lakes, data warehouse) proficient in constructing and managing modern data warehouse and data lake house architectures, ensuring scalable and efficient data storage. skilled in building and maintaining robust data pipelines and orchestrations, with a focus on scalability and reliability. deep knowledge of etl (extract, transform, load) and elt (extract, load, transform) processes for data transformation and integration. experience with cloud platforms (aws, azure, or gcp), and orchestration tools. data governance - data quality controls, general ledger reconciliations, transmission and interface controls proficiency in sql and python, with experience in data storage frameworks (apache spark, databricks, or hadoop). must have an innovative mindset and be forward thinking along with advanced written and verbal communications skills. must also have excellent attention to detail, organizational skills and initiative. banking & financial services data domain knowledge is a plus."
+  }
+ },
+ "1002129026036_546898": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546898,
+  "date": "2026-12-22T11:15:09+00:00",
+  "link": "https://t.me/revacancy_global/546898",
+  "text": "🟥 Research Data Engineer - Information Technology Senior Professional | 2 year(s) | Middle | IC\n▫️ Cu | Higher education\n▫️ 74.2k - 87k USD Annually\n▫️ United States of America | Aurora\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, r, git, github, gitlab\nTags: #red #research_and_development #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Research Data Engineer - Information Technology Senior Professional 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cu-research-data-engineer-information-technology-senior-professional-758836",
+   "title": "Research Data Engineer - Information Technology Senior Professional",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "university of colorado anschutz department: colorado school of public health | center for innovative design & analysis job title: research data engineer - information technology senior professional position #: 00855543 – requisition #: 42069 job summary: join the center for innovative design & analysis (cida) at the colorado school of public health as a research data engineer. this position is a key member of the cida team, responsible for architecting, developing, documenting, monitoring, and maintaining scalable, modular, and configurable research data pipelines and reusable data products that transform complex real-world data into well-characterized, analysis-ready datasets. this position will provide the informatics and software engineering foundation for cida’s real-world evidence program by translating scientific questions into data requirements; understanding source data models, provenance, and limitations; harmonizing and integrating data across sources; applying reproducible cohort, phenotype, and variable definitions; and delivering validated analytic datasets and documentation to cida’s biostatistics and data science teams. key responsibilities: 35% design, build, test, deploy, monitor, and maintain scalable, modular, configurable, and reproducible data ingestion, transformation, harmonization, and refresh pipelines for epic cosmos and n3c, and subsequently for other real-world data sources. implement workflow orchestration, automated testing, error handling, monitoring and alerts, and reusable pipeline components and data products to support reliable, maintainable operations. 25% translate research questions and study protocols into computable cohort definitions, phenotypes, exposures, outcomes, covariates, and longitudinal data structures; integrate data across sources and common data models to create analysis-ready datasets for biostatisticians and data scientists. 15% develop and apply data quality, validation, provenance, and reconciliation procedures; investigate source-system anomalies; quantify missingness and data fitness for use; and clearly communicate limitations that affect study design, analysis, and interpretation. 10% partner with investigators, biostatisticians, clinicians, informaticians, and institutional data teams to gather requirements, refine specifications, establish data access and refresh workflows, and resolve complex data questions. 10% develop and maintain searchable data catalogs, data dictionaries, metadata, lineage and provenance records, reusable code, version-controlled repositories, standard operating procedures, and technical documentation so researchers can discover, understand, evaluate, and responsibly reuse datasets. explore ai-assisted coding tools and agentic workflows for pipeline development, documentation, metadata and lineage generation, synthetic test data, code review, and automated testing, subject to human review, validation, institutional security and privacy requirements, and restrict"
+  }
  }
 }
