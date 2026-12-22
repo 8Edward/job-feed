@@ -16769,23 +16769,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_546784": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546784,
-  "date": "2026-12-22T10:53:05+00:00",
-  "link": "https://t.me/revacancy_global/546784",
-  "text": "🟥 Data Engineer-Data Platforms-Databricks | 7 year(s) | Senior | IC\n▫️ IBM | IT Consulting\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer-Data Platforms-Databricks 7 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "none": true
-  }
- },
  "w_cc615e04dd7a": {
   "source": "web",
   "title": "⚡ Remote Binance Accelerator Program – Research Data Analyst at Binance. ✅ Apply here: https:// jobicy.com/jobs/170387-binance…",
@@ -16849,56 +16832,55 @@
   "source": "tg",
   "title": "Уходить с работы до годовой премии"
  },
- "1002129026036_546897": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546897,
-  "date": "2026-12-22T11:14:09+00:00",
-  "link": "https://t.me/revacancy_global/546897",
-  "text": "🟥 Data Engineer (Remote MD, VA, NC, FL, DE, WV, TX, IN, PA, KY) | 5 year(s) | Senior | IC\n▫️ Educational Systems FCU | Financial services\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, spark, databricks, hadoop, aws, azure, gcp\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
+ "w_f42cd290493e": {
+  "source": "web",
+  "title": "Senior Analytics Engineer",
+  "company": "BetterHelp",
+  "location": "Удалённо · Mountain View, CA",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/senior-analytics-engineer-at-betterhelp-4488309030",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-analytics-engineer-at-betterhelp-4488309030 | BetterHelp | Senior Analytics Engineer | Удалённо · Mountain View, CA |  | posted: 2026-12-22",
   "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer (Remote MD, VA, NC, FL, DE, WV, TX, IN, PA, KY) 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/educational-systems-fcu-data-engineer-remote-md-va-nc-fl-de-wv-tx-in-pa-ky-758835",
-   "title": "Data Engineer (Remote MD, VA, NC, FL, DE, WV, TX, IN, PA, KY)",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "join our dynamic team educational systems fcu has proudly served the education community for over 70 years. with over $1.4 billion in assets and 95,000 members, we're a fast-growing credit union who knows who we are, who we serve, and where we are going. our core purpose is serving the education community, and we are proud of our values: trustworthy, excellence, collaborative, empowerment and caring. our vision is to make financial wellness and stability accessible for all the communities we serve. our success is a result of our ambassador's commitment to making a difference each day and helping the members of the education community achieve their financial goals and dreams. about our career opportunity we are currently seeking an experienced, innovative, and critical thinker for our data engineer position. the data engineer is primarily responsible for playing a pivotal role in advancing our data infrastructure, serving as the foundation of our ai and data analytics strategies. the incumbent will be responsible for developing, deploying, and managing data engineering projects. their primary focus is to assist the emerging technologies leadership in architecting the data platform (on premise, cloud and hybrid), data pipeline development, data governance and performance monitoring. the data engineer will be responsible for data platform leadership, architectural design, data pipeline development, data governance , technical architecture and a dhere to all compliance standards set forth by federal and state laws and regulations including, but not limited to: bsa, regulation cc, facta id theft red flags, and privacy of member information. required qualifications bachelor's degree in data engineering, information systems or related technical field. 5+ years' experience in data engineering (building data pipes, data lakes, data warehouse) proficient in constructing and managing modern data warehouse and data lake house architectures, ensuring scalable and efficient data storage. skilled in building and maintaining robust data pipelines and orchestrations, with a focus on scalability and reliability. deep knowledge of etl (extract, transform, load) and elt (extract, load, transform) processes for data transformation and integration. experience with cloud platforms (aws, azure, or gcp), and orchestration tools. data governance - data quality controls, general ledger reconciliations, transmission and interface controls proficiency in sql and python, with experience in data storage frameworks (apache spark, databricks, or hadoop). must have an innovative mindset and be forward thinking along with advanced written and verbal communications skills. must also have excellent attention to detail, organizational skills and initiative. banking & financial services data domain knowledge is a plus."
-  }
+  "fav": false
  },
- "1002129026036_546898": {
+ "w_2e071fad1cfc": {
+  "source": "web",
+  "title": "Lead Data Analyst (Analytics Engineering), Data Platform",
+  "company": "CUJO AI®",
+  "location": "Удалённо · Vilnius, Vilniaus, Lithuania",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://lt.linkedin.com/jobs/view/lead-data-analyst-analytics-engineering-data-platform-at-cujo-ai%C2%AE-4475455432",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://lt.linkedin.com/jobs/view/lead-data-analyst-analytics-engineering-data-platform-at-cujo-ai%C2%AE-4475455432 | CUJO AI® | Lead Data Analyst (Analytics Engineering), Data Platform | Удалённо · Vilnius, Vilniaus, Lithuania |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_547015": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 546898,
-  "date": "2026-12-22T11:15:09+00:00",
-  "link": "https://t.me/revacancy_global/546898",
-  "text": "🟥 Research Data Engineer - Information Technology Senior Professional | 2 year(s) | Middle | IC\n▫️ Cu | Higher education\n▫️ 74.2k - 87k USD Annually\n▫️ United States of America | Aurora\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, r, git, github, gitlab\nTags: #red #research_and_development #data_engineering\n\n👉 Contacts and Full Description",
+  "msg_id": 547015,
+  "date": "2026-12-22T11:56:30+00:00",
+  "link": "https://t.me/revacancy_global/547015",
+  "text": "🟥 Product Owner, Data Platform & Analytics | 5 year(s) | Senior | IC\n▫️ Benevity | Technology\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, snowflake, databricks, aws, looker, tableau, power_bi\nTags: #red #it #it_product_mgmt\n\n👉 Contacts and Full Description",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Research Data Engineer - Information Technology Senior Professional 2 year(s) Middle IC",
+  "title": "Product Owner, Data Platform & Analytics 5 year(s) Senior IC",
   "archived": true,
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cu-research-data-engineer-information-technology-senior-professional-758836",
-   "title": "Research Data Engineer - Information Technology Senior Professional",
+   "url": "https://app.rvc.global/vacancy/view/benevity-product-owner-data-platform-analytics-758967",
+   "title": "Product Owner, Data Platform & Analytics",
    "mode": "",
    "remote": null,
    "only": [],
    "countries": [],
-   "text": "university of colorado anschutz department: colorado school of public health | center for innovative design & analysis job title: research data engineer - information technology senior professional position #: 00855543 – requisition #: 42069 job summary: join the center for innovative design & analysis (cida) at the colorado school of public health as a research data engineer. this position is a key member of the cida team, responsible for architecting, developing, documenting, monitoring, and maintaining scalable, modular, and configurable research data pipelines and reusable data products that transform complex real-world data into well-characterized, analysis-ready datasets. this position will provide the informatics and software engineering foundation for cida’s real-world evidence program by translating scientific questions into data requirements; understanding source data models, provenance, and limitations; harmonizing and integrating data across sources; applying reproducible cohort, phenotype, and variable definitions; and delivering validated analytic datasets and documentation to cida’s biostatistics and data science teams. key responsibilities: 35% design, build, test, deploy, monitor, and maintain scalable, modular, configurable, and reproducible data ingestion, transformation, harmonization, and refresh pipelines for epic cosmos and n3c, and subsequently for other real-world data sources. implement workflow orchestration, automated testing, error handling, monitoring and alerts, and reusable pipeline components and data products to support reliable, maintainable operations. 25% translate research questions and study protocols into computable cohort definitions, phenotypes, exposures, outcomes, covariates, and longitudinal data structures; integrate data across sources and common data models to create analysis-ready datasets for biostatisticians and data scientists. 15% develop and apply data quality, validation, provenance, and reconciliation procedures; investigate source-system anomalies; quantify missingness and data fitness for use; and clearly communicate limitations that affect study design, analysis, and interpretation. 10% partner with investigators, biostatisticians, clinicians, informaticians, and institutional data teams to gather requirements, refine specifications, establish data access and refresh workflows, and resolve complex data questions. 10% develop and maintain searchable data catalogs, data dictionaries, metadata, lineage and provenance records, reusable code, version-controlled repositories, standard operating procedures, and technical documentation so researchers can discover, understand, evaluate, and responsibly reuse datasets. explore ai-assisted coding tools and agentic workflows for pipeline development, documentation, metadata and lineage generation, synthetic test data, code review, and automated testing, subject to human review, validation, institutional security and privacy requirements, and restrict"
+   "text": "meet benevity benevity is the way the world does good, providing companies (and their employees) with technology to take social action on the issues they care about. through giving, volunteering, grantmaking, employee resource groups and micro-actions, we help most of the fortune 100 brands build better cultures and use their power for good. we’re also one of the first b corporations in canada, meaning we’re as committed to purpose as we are to profits. we have people working all over the world, including canada, spain, switzerland, the united kingdom, the united states and more! benevity is seeking a highly experienced product owner to lead the strategic development and management of our data ecosystem. in this critical role, you will oversee the full data lifecycle, ensuring the delivery of robust data products that serve our internal stakeholders requiring operational and financial intelligence. you will act as the technical liaison between business units and data engineering, ensuring that our data architecture is scalable, governed, and capable of supporting high-performance reporting and analytics. what you’ll do: ensure all data products and systems adhere to strict regulatory standards (gdpr, ccpa) and internal security protocols, particularly regarding personally identifiable information (pii) and financial transaction data. define and maintain a centralized data dictionary to ensure metric consistency (e.g., defining \"active user\" or \"donation volume\") across both internal financial reporting and external client dashboards. direct the roadmap for internal data warehousing and pipeline architecture. collaborate with architects to prioritize technical improvements that enhance data latency, reliability, and scalability. partner with finance, strategy, and customer success teams to define requirements for internal dashboards and operational reporting. ensure internal teams have access to a \"single source of truth\" for decision-making. oversee the requirements for integrating data across disparate internal business systems (e.g., crm, erp, and the core benevity platform) to ensure seamless data flow and availability. translate complex business requirements into clear, technical user stories and acceptance criteria for data engineers and bi developers. facilitate regular communication between technical teams and business stakeholders to manage expectations regarding delivery timelines and roadmap trade-offs. what you’ll bring: bachelor’s degree in computer science, business analytics, information systems, or a related field. 5+ years of experience in product management or product ownership, with a specific focus on data platforms or business intelligence. demonstrated experience managing products that serve both internal operational needs and external customer reporting. strong proficiency in sql for data validation and analysis. ability to understand complex data models (star schema, snowflake) and api specifications. familiarity with moder"
   }
  }
 }
