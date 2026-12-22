@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -1209,7 +1209,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_213481c5409b": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1481,7 +1481,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "1002129026036_358704": {
@@ -16701,131 +16701,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_546311": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546311,
-  "date": "2026-12-22T05:40:23+00:00",
-  "link": "https://t.me/revacancy_global/546311",
-  "text": "🟥 Senior Software Engineer, Backend (Analytics Engineering EU) | 4 year(s) | Senior | Lead\n▫️ Affirm | Financial services\n▫️ 308k - 428k PLN Annually\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, kotlin, aws, mysql, kubernetes, snowflake, databricks, spark\nTags: #red #it #remote #python\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Software Engineer, Backend (Analytics Engineering EU) 4 year(s) Senior Lead",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/affirm-senior-software-engineer-backend-analytics-engineering-eu-758124",
-   "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Poland",
-    "United States of America"
-   ],
-   "countries": [
-    "Poland",
-    "United States of America"
-   ],
-   "text": "about the engineering team the engineering team builds systems that power affirm's mission. we take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. whether we're enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering. about the team the data and storage services team is responsible for affirm's data infrastructure across oltp and olap systems, spanning critical online checkout databases, batch orchestration, streaming infrastructure, event-driven frameworks, bi, analytics tooling, large-scale data platforms, and agentic data tools such as semantic layers and internal platform data applications. our mission is to provide trustworthy, intuitive, and cost-efficient solutions for affirmers to secure, store, analyze, and transform data at exceptional scale. the vision for our team is a data platform that takes care of governance, privacy, scaling and operations, so every team at affirm can ship trustworthy data. we build and operate the platforms behind analytics and data engineering at affirm, including snowflake, databricks, dbt, atlan and monte carlo, and we own affirm's data privacy framework and the controls that data protection, security and internal audit rely on. as affirm grows internationally and in data volume, we are investing in data lineage, slos for data pipelines and more efficient platforms. if solving data platform challenges at scale excites you, come join us! what you'll do you will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery. you will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. you will proactively identify project, process, technology or business issues, advocate for them, and lead in solving them. you will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” & on-call efforts. you will foster a culture of quality and ownership on your team by setting or improving code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks. you will help develop talent on your team by providing feedback and guidance, and leading by example. what we look for you have 4+ years of experience designing, developing and launching backend systems at scale using languages like python or kotlin. you have a track record of developing highly available distributed system"
-  },
-  "archived": true
- },
- "1002129026036_546332": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546332,
-  "date": "2026-12-22T05:45:57+00:00",
-  "link": "https://t.me/revacancy_global/546332",
-  "text": "🟨 Analytics Engineer - Product (m/f/d) | 4 year(s) | Middle | IC\n▫️ Voize | Healthcare technology\n▫️ Germany | Berlin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, sql, amplitude, mixpanel\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer - Product (m/f/d) 4 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/voize-analytics-engineer-product-m-f-d-758145",
-   "title": "Analytics Engineer - Product (m/f/d)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "why voize? because we're more than just a job! voize is the voice-based agentic operating system for care. nurses speak, and voize documents, plans and takes work off their plate, so they get time back for the people they care for . more than 200,000 nurses already use voize across germany, the us, the uk and france, and we are backed by a $50m series a led by balderton capital, with support from hv capital, y combinator and other leading vcs. care is facing one of the biggest structural shifts of our time. every year more people need care, whilst the workforce is shrinking drastically. in germany alone, over 280,000 nurses could be missing by 2049 . the way care work gets done has to change; voize already saves nurses a third of their documentation time per shift, and that is only the start! we are building a category-defining company and growing fast, from 30 to 230 people in under 2 years, all aimed at solving a massive problem, with huge social impact. this path has not been walked before. things are ambiguous, priorities shift and the work asks a lot of you. we work hard for the mission and the nurses who feel the difference, and we care about outcomes and impact, not hours . if you bring ambition and agency, you will thrive here. your mission as analytics engineer (product) , you will make voize's product data trustworthy and reusable: define the core product metrics, connect them to business outcomes, and give teams the instrumentation and experimentation infrastructure to know whether what we ship actually improves care documentation. you will be one of our first data hires and own this space end to end. what you will do define the core product data model and metrics together with product and business owners. build trusted, reusable core marts in dbt, so each metric is changed in one place and reused everywhere build the pipelines that connect product data to business data. establish our experimentation infrastructure. evangelise strong data practices in engineering and product. enable secure, reliable access to production data. what you bring 4+ years in product analytics engineering or analytics engineering in production. deep sql and strong dbt (modelling, testing, ci, semantic / metric layers). product data experience: event modelling and product analytics tools (posthog, amplitude, mixpanel or similar), joined with production and business data experimentation know-how: feature flags, staged rollouts, a/b testing and the statistics behind them a track record of defining product metrics with pms and business owners and getting them adopted, and of influencing engineering teams on instrumentation a self-directed mindset: you are comfortable as a solo owner in a fast-moving startup and ship value over polish nice to have: experience with health, care or regulated data (gdpr / hipaa-style), including privacy-safe production data access voize is not for you if… you expect work to stay neatly in its lane: voize is high-intensity and we lean"
-  }
- },
- "w_950f394f63e5": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "ТехноНИКОЛЬ",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1442887/data-engineer",
-  "date": "2026-12-22T05:57:42.776198+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-12-22",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 32 дн."
-  },
-  "archived": true
- },
- "1002129026036_546409": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546409,
-  "date": "2026-12-22T06:55:33+00:00",
-  "link": "https://t.me/revacancy_global/546409",
-  "text": "🟨 Data Engineer | 2 year(s) | Middle | IC\n▫️ Spectrum Life | Digital health and mental health technology\n▫️ United Kingdom\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, aws, s3, redshift\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 2 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/spectrum-life-data-engineer-758237",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United Kingdom"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "text": "spectrum.life is a whole-of-health digital partner that guides organisations and their people to thrive, with connected mental health at the centre of what we do. we deliver clinically backed digital health, mental health and wellbeing to insurers, employers and education providers across the uk and ireland, australia and the gulf. formal tenders are a significant route to market, particularly with insurers, universities and public sector buyers, and through our reseller partners. our healthtech delivers digital transformation for insurers, educators and employers through co-creation or seamlessly integrated out-of-the-box solutions, that decrease digital fragmentation and engage, empower, and transform their people’s lives. established in 2018 by stuart mcgoldrick and stephen costello, spectrum.life provides services internationally to over 7.2m insurance members, 3,000 corporate clients, 60 universities and 650,000 university students. spectrum.life currently employs over 450 people. our vision is to change and save as many lives as possible. every clinical decision, outcome measure and client report at spectrum.life depends on data that people can trust. as a data engineer, you'll design, build and maintain the aws data infrastructure behind it. your work helps our clinicians, analysts and data scientists see what's working, so more people get the right care at the right time. you'll work closely with data scientists, analysts and the wider tech team to keep data flowing reliably and securely across the organisation. you'll also use ai tools to work faster and smarter, with the care that health data demands. build pipelines. design, build and maintain scalable data pipelines and etl/elt processes on aws, optimised for performance and cost-efficiency. collaborate. work with data, analytics and the wider tech team to understand data requirements and deliver solutions. protect data quality. ensure data quality and integrity through validation, monitoring and cleansing. safeguard sensitive information. implement data governance and security measures that protect confidential health information. keep pipelines on time. monitor and troubleshoot scheduled pipelines and extracts, so they're delivered on time and meet slas. support insight. support bi and reporting solutions built on the aws analytics stack, and handle data requests, including validation and ad-hoc queries. document clearly. develop and maintain documentation of data processes, workflows and data dictionaries. use ai well. use ai and llm tools to accelerate development, testing, data quality checks and documentation. take on other duties in line with the role and your capability. 2–3 years or more of experience as a data engineer or in a similar role. strong sql, including data modelling, performance tuning and database management concepts. strong python for data processing and automation. hands-on experience with the aws data and bi stack (for example s3, glue, redshift and athena). e"
-  },
-  "archived": true
- },
- "1002129026036_546417": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546417,
-  "date": "2026-12-22T07:12:36+00:00",
-  "link": "https://t.me/revacancy_global/546417",
-  "text": "🟨 Analytics Engineer | 2 year(s) | Middle | IC\n▫️ Eichholtz | Luxury interior furnishings\n▫️ Netherlands | Noordwijkerhout\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, git, power_bi\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer 2 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/eichholtz-analytics-engineer-758254",
-   "title": "Analytics Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "eichholtz is an international luxury interior brand with a growing ambition in data, automation and artificial intelligence. we are looking for a pragmatic and ambitious analytics engineer who wants to help take our data and ai capabilities to the next level. you will join a four-person data and it team and report directly to the head of data analytics and business applications. your work will sit at the intersection of analytics engineering, business intelligence and ai development. you will build reliable data products, develop advanced analytics solutions and help turn emerging ai opportunities into practical applications across the business. what you will do? design, build and maintain reliable data models, datasets and pipelines for reporting and analytics. translate business questions into scalable analytical solutions. develop advanced analytics and ai applications using python and modern ai development tools. contribute to the development of intelligent assistants, agentic workflows and ai-powered business applications. work with structured and unstructured data from systems such as erp, crm, pim and e-commerce platforms. improve data quality, documentation, governance and reusability across the data environment. collaborate with colleagues from departments such as sales, purchase, logistics, finance and marketing. independently lead projects from initial idea and exploration through development and implementation. help establish good engineering practices around version control, testing, deployment and monitoring. stay up to date with developments in ai, analytics engineering and agentic systems, and assess how they can create real value for eichholtz. what we are looking for? we are looking for a medior professional who combines technical ability with ownership and business understanding. you do not need to know everything, but you should be comfortable taking responsibility for projects and finding your way through unfamiliar problems. you have: a completed university degree in data science, computer science, artificial intelligence or a related field. two to four year years of professional experience in analytics engineering, data engineering, data science or a similar role, with hands-on experience building data pipelines, analytical datasets or data products. strong python skills and good knowledge of sql and data modelling. experience working with git and modern software development practices, such as version control, testing and deployment. an interest in ai development, large language models and agentic applications. a pragmatic approach, with a focus on building solutions that work and create measurable business value. the ability to work independently, take ownership of projects and collaborate effectively with colleagues and stakeholders. strong communication skills and the confidence to explain technical topics in clear business language. a curious, ambitious and entrepreneurial mindset. excellent command of english. knowledg"
-  }
- },
  "1002129026036_546431": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17107,5 +16982,79 @@
   "fav": false,
   "source": "tg",
   "title": "Вакансии в аналитике"
+ },
+ "w_d613d318e027": {
+  "source": "web",
+  "title": "⚡ Remote Principal Machine Learning Engineer, Data Mining at Motional. ✅ Apply here: https:// jobicy.com/jobs/170379-princip…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117829251178536295",
+  "date": "2026-12-22T09:28:09+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117829251178536295 | @Remotely@mastodon.social | ⚡ Remote Principal Machine Learning Engineer, Data Mining at Motional. ✅ Apply here: https:// jobicy.com/jobs/170379-princip… | mastodon.world |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_546652": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546652,
+  "date": "2026-12-22T10:02:13+00:00",
+  "link": "https://t.me/revacancy_global/546652",
+  "text": "🟪 Senior Data Engineer | Senior | IC\n▫️ Strata Decision Technology | Healthcare data analytics\n▫️ 115k - 135k USD Annually\n▫️ United States of America | Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, snowflake, dbt, dagster, aws\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/strata-decision-technology-senior-data-engineer-758543",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: senior data engineer location: chicago, il how you’ll make an impact: we are looking for a highly motivated senior data engineer to help build and maintain stratasphere, our healthcare data-sharing and benchmarking platform. stratasphere brings together clinical and financial data from hundreds of health systems and thousands of hospitals, enabling healthcare providers to better understand their performance relative to their peers. you will work with large, complex datasets to build reliable, scalable data pipelines that power benchmarking, analytics, and data-driven insights. you'll collaborate closely with engineers, analysts, data scientists, and product managers to solve challenging technical problems and continuously improve the quality and capabilities of our data platform. in this role, you will: independently design, develop, and maintain complex data pipelines and data transformations work with multi-terabyte clinical and financial datasets spanning thousands of hospitals, designing and optimizing complex data pipelines to ensure accuracy, quality, and performance at scale break down complex technical requirements into manageable tasks and deliver solutions with minimal oversight write clean, testable, maintainable, and scalable code while following established engineering standards and patterns use ai coding agents to accelerate development, strengthen testing and code quality, and improve engineering workflows identify opportunities to improve pipeline performance, reliability, and maintainability troubleshoot complex technical issues and proactively address technical debt collaborate with other engineers to improve development processes and engineering practices mentor junior data engineers and help them adopt established standards and best practices partner with product management and other stakeholders to understand business requirements and deliver effective data solutions what we’re looking for: experience designing, building, and maintaining complex data systems and pipelines strong understanding of data engineering principles, software development practices, and data modeling strong proficiency in advanced sql and python, with prior hands-on experience using snowflake, dbt, and dagster experience working with large data sets and optimizing data pipelines for performance and scalability experience working with aws services and infrastructure supporting data pipelines, including cloud storage, access management, and integrations with data platforms experience writing clean, testable, maintainable code and following established engineering standards strong problem-solving skills and the ability to independently investigate and resolve complex technical issues excellent communication and collaboration skills, with the ability to work cross-functionally with data science, product, and engineering teams hands-on experience using ai coding agents (e.g., claude code) in software development workflows estimated salary range: $ $11"
+  }
+ },
+ "1002129026036_546655": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546655,
+  "date": "2026-12-22T10:02:44+00:00",
+  "link": "https://t.me/revacancy_global/546655",
+  "text": "🟪 Data Analyst (5918) | 1 year(s) | Junior | IC\n▫️ SMX | Information Technology and Services\n▫️ 122k - 160k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: excel, power_bi, tableau, sql, python\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst (5918) 1 year(s) Junior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/smx-data-analyst-5918-758545",
+   "title": "Data Analyst (5918)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: data analyst (5918) location: united states we are seeking a data analyst who will turn raw data into insights that drive mission decisions, operational improvements, and ai-enabled capabilities. this role blends analytical rigor with creativity, identifying trends, communicating findings, and helping shape data-driven recommendations for leadership across complex programs. essential duties & responsibilities: analyze mission and program data to identify trends, issues, and opportunities. generate dashboards, reports, and data visualizations to support leadership decision-making. work with data engineers to define data requirements and improve data quality. support ai readiness activities by assessing dataset completeness, usability, and patterns. translate complex findings into clear, mission-relevant insights. conduct baseline and post-implementation analysis to measure improvement. required skills & experience: 1 + years of data analytics or quantitative analysis experience. strong proficiency with excel, power bi, tableau, or similar tools. ability to analyze large datasets using sql or scripting languages (python preferred). strong communication and storytelling skills. secret clearance. desired skills & experience experience with ai solution rollouts or cloud modernization efforts. familiarity with federal or regulated environments. knowledge of data governance or metadata management. application deadline: jan. 11, 2027 the smx salary determination process takes into account a number of factors, including but not limited to, geographic location, federal government contract labor categories, relevant prior work experience, specific skills, education and certifications. at smx, one of our core values is to invest in our people so we offer a competitive mix of compensation, learning & development opportunities, and benefits. some key components of our robust benefits include health insurance, paid leave, and retirement. the proposed salary for this position is: $122,000 — $160,000 usd at smx®, we are a team of technical and domain experts dedicated to enabling your mission. from priority national security initiatives for the dod to highly assured and compliant solutions for healthcare, we understand that digital transformation is key to your future success. we share your vision for the future and strive to accelerate your impact on the world. we bring both cutting edge technology and an expansive view of what’s possible to every engagement. our delivery model and unique approaches harness our deep technical and domain knowledge, providing forward-looking insights and practical solutions to power secure mission acceleration. smx is an equal opportunity employer including disabilities and veterans. selected applicant may be subject to a background investigation and/or education verification. smx does not sponsor a new applicant for employment authorization or immigration related support for this position (i.e. h1b, f-1 opt, f-1 stem opt, "
+  },
+  "archived": true
  }
 }
