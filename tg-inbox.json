@@ -975,7 +975,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_2488a2ab963c": {
@@ -1011,7 +1011,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_8456184ecd98": {
@@ -1047,7 +1047,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_b8e24b4bc5c6": {
@@ -1083,7 +1083,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_926accbe52d2": {
@@ -1130,7 +1130,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_fe72a8fe6731": {
@@ -16632,7 +16632,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2026-12-22",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 71 дн."
+  },
+  "archived": true
  },
  "w_a065689e2d28": {
   "source": "web",
@@ -16649,7 +16654,12 @@
    "Thailand"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 78 дн."
+  },
+  "archived": true
  },
  "w_ecc2266c7d6d": {
   "source": "web",
@@ -16664,7 +16674,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api | RevenueBase Inc | Data Engineer | Worldwide |  | posted: 2026-12-22",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 78 дн."
+  },
+  "archived": true
  },
  "w_7143f33fb422": {
   "source": "web",
@@ -16882,7 +16897,12 @@
    "Åland Islands"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_2848878ec8ca": {
   "source": "web",
@@ -16954,7 +16974,12 @@
    "Wallis and Futuna"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 51 дн."
+  },
+  "archived": true
  },
  "w_627a43198ffe": {
   "source": "web",
@@ -16970,7 +16995,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7693151003 | OKX (APAC, часть remote) | Data Engineering Director | APAC |  | posted: 2026-08-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 137 дн."
+  },
+  "archived": true
  },
  "w_b782fb18efec": {
   "source": "web",
@@ -16986,7 +17016,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7686177003 | OKX (APAC, часть remote) | Senior Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-08-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 137 дн."
+  },
+  "archived": true
  },
  "w_a5da05773ae8": {
   "source": "web",
@@ -17002,21 +17037,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7673457003 | OKX (APAC, часть remote) | Senior Market & Trading Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-09-30",
   "status": "new",
-  "fav": false
- },
- "w_ea90f5b42d72": {
-  "source": "web",
-  "title": "Engineering Manager - Data Platform",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Home based - Worldwide",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/5667860",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5667860 | Canonical (Home based, весь мир) | Engineering Manager - Data Platform | Home based - Worldwide |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 83 дн."
+  },
+  "archived": true
  },
  "w_63ca98deec3c": {
   "source": "web",
@@ -17030,7 +17056,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5703396 | Canonical (Home based, весь мир) | Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics | Home based - Worldwide |  | posted: 2026-08-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 138 дн."
+  },
+  "archived": true
  },
  "w_aae21ca084dd": {
   "source": "web",
@@ -17044,7 +17075,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/4536726 | Canonical (Home based, весь мир) | Python Engineer - Data Center Hardware Integration (Taipei) | Office Based - Taipei, Taiwan |  | posted: 2026-08-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 138 дн."
+  },
+  "archived": true
  },
  "w_e718e8366dab": {
   "source": "web",
@@ -17060,7 +17096,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/8194692 | Agoda (офис в Бангкоке) | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) | Bangkok |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 78 дн."
+  },
+  "archived": true
  },
  "w_1c89ac2e4616": {
   "source": "web",
@@ -17076,7 +17117,12 @@
   ],
   "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4504473481 | BairesDev | Data Analyst (Python) - Remote Work | Удалённо · Chile |  | posted: 2026-12-22",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 53 дн."
+  },
+  "archived": true
  },
  "w_dea4b2d5253e": {
   "source": "web",
@@ -17152,5 +17198,28 @@
   "fav": false,
   "source": "tg",
   "title": "Data Engineer - Generalist"
+ },
+ "1002129026036_547465": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 547465,
+  "date": "2026-12-22T18:29:57+00:00",
+  "link": "https://t.me/revacancy_global/547465",
+  "text": "🟥 Staff Data Platform Engineer | Senior | IC\n▫️ Embat | FinTech\n▫️ Spain | Madrid\n\nOffice 🏢\nRequired languages: 🇬🇧 🇪🇸\n\nSkills: terraform, mongodb, bigquery, clickhouse, dbt, python, sql\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Data Platform Engineer Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/embat-staff-data-platform-engineer-759527",
+   "title": "Staff Data Platform Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "jobs > staff data platform engineer staff data platform engineer indefinite full time hybrid (madrid, madrid, spain) data 💥 what is embat? embat is one of the fastest-growing fintech scale-ups in europe. founded in 2021, we are on a mission to redefine how mid-market and enterprise companies interact with their money. we don’t just offer visibility; we provide the financial operating system for the modern era. the evolution: from saas to infrastructure — we’ve moved beyond being a platform to becoming a powerhouse of financial services. we are building embatone, our own banking infrastructure designed to bridge the gap between traditional banking and seamless digital operations. and with tellme, our proprietary ai financial assistant, we are empowering cfos and treasury teams to query complex data and get real-time insights through natural language, turning manual reporting into an archaic memory. scale & impact: the team: 150+ exceptional individuals working from our hubs in spain, uk and dach, united by a culture of high performance and radical ownership. the volume: our transaction engines handle massive, high-volume payment flows for multinationals, ensuring security and resilience in every cent moved. the backing: backed by tier-1 investors like cathay innovation, creandum, samaipata, 4founders capital and venturefriends. our recent €30m series b, led by cathay innovation, is fuelling our expansion across the uk and europe. 💥 what are we looking for? we are looking for a staff data platform engineer to own embat’s data platform and run it the way an sre runs production: with slos, alerts, infrastructure as code and tested recovery. you will be the first engineer dedicated to data in the platform team, reporting to the senior manager, platform, reliability & data. our data moves from mongodb to bigquery and tinybird through change streams, pub/sub and scheduled loads, with dbt on top. your job is to make it correct, fresh and affordable. this is not a pure data engineering role. platform is a small team that looks after infrastructure, reliability, security and data together. data is where you lead. you will also write terraform, join incidents, review security changes and help colleagues who are blocked. why you’ll love this role: you will set the direction for data at embat. product analytics, customer-facing reports and internal decisions all depend on it. you will see the whole system, from the database to the dashboard, and the infrastructure, security and reliability around it. data is a company need, not a side project. we are applying for a payment institution licence, so doing data properly really matters. 💥 what will you do? own the data architecture. decide what belongs in mongodb, bigquery and tinybird/clickhouse, write that direction down, and bring the teams with you through rfcs. make pipelines reliable. give them slos for freshness and correctness, and handle ordering, duplicates, replays and dead letters by design. keep mongo"
+  }
  }
 }
