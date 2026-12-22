@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -2012,107 +2012,6 @@
    "kind": "stale",
    "why": "висит 77 дн."
   }
- },
- "1002129026036_469082": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 469082,
-  "date": "2026-11-14T22:25:04+00:00",
-  "link": "https://t.me/revacancy_global/469082",
-  "text": "🟥 Principal Data Engineer, Personalization - Central Product Insights | 8 year(s) | Senior | IC\n▫️ Riot Games | Video games\n▫️ United States of America | Los Angeles\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, spark, scala, sql, airflow, dbt, databricks, golang\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Principal Data Engineer, Personalization - Central Product Insights 8 year(s) Senior IC"
- },
- "1002129026036_469086": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 469086,
-  "date": "2026-11-14T22:25:12+00:00",
-  "link": "https://t.me/revacancy_global/469086",
-  "text": "🟥 Principal Data Engineer -Teamfight Tactics | 8 year(s) | Senior | IC\n▫️ Riot Games | Video games\n▫️ United States of America | Los Angeles\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: spark, databricks, airflow, dbt, python, sql, scala, golang\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Principal Data Engineer -Teamfight Tactics 8 year(s) Senior IC"
- },
- "1002129026036_469111": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 469111,
-  "date": "2026-11-14T22:26:57+00:00",
-  "link": "https://t.me/revacancy_global/469111",
-  "text": "🟥 Staff AI & Data Engineer, HR Systems | 7 year(s) | Senior | IC\n▫️ Riot Games | Video games\n▫️ United States of America | Los Angeles\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, workday, workato, microsoft_copilot, aws\nTags: #red #it #remote #aiengineer\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff AI & Data Engineer, HR Systems 7 year(s) Senior IC"
- },
- "1002129026036_469123": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 469123,
-  "date": "2026-11-14T22:27:36+00:00",
-  "link": "https://t.me/revacancy_global/469123",
-  "text": "🟥 Staff Software Engineer - Central Technology, Data Foundations | 7 year(s) | Senior | IC\n▫️ Riot Games | Video games\n▫️ United States of America | Los Angeles\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Software Engineer - Central Technology, Data Foundations 7 year(s) Senior IC"
- },
- "1002129026036_469125": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 469125,
-  "date": "2026-11-14T22:27:43+00:00",
-  "link": "https://t.me/revacancy_global/469125",
-  "text": "🟥 Staff Software Engineer - Enterprise Data & AI (Intelligence Platform) | 8 year(s) | Senior | IC\n▫️ Riot Games | Video games\n▫️ United States of America | Los Angeles\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, python\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Software Engineer - Enterprise Data & AI (Intelligence Platform) 8 year(s) Senior IC"
- },
- "1002129026036_469161": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 469161,
-  "date": "2026-11-14T22:48:30+00:00",
-  "link": "https://t.me/revacancy_global/469161",
-  "text": "🟪 Customer Platform Engineer III - Project Sunrise – Orbital Data Centers | 3 year(s) | Middle | IC\n▫️ Blue Origin | Aerospace\n▫️ 150.9k - 230.5k USD Annually\n▫️ United States of America | Denver, Hutto, Huntsville, Reston, Seattle\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: python, java, golang, typescript, react, fastapi, docker, kubernetes\nTags: #purple #it #relocation #fullstack\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Customer Platform Engineer III - Project Sunrise – Orbital Data Centers 3 year(s) Middle I"
- },
- "1002129026036_469164": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 469164,
-  "date": "2026-11-14T22:48:31+00:00",
-  "link": "https://t.me/revacancy_global/469164",
-  "text": "🟪 Senior Flight Software Engineer — TT&C - Project Sunrise – Orbital Data Centers | 5 year(s) | Senior | IC\n▫️ Blue Origin | Aerospace\n▫️ 181.6k - 276.5k USD Annually\n▫️ United States of America | Denver, Hutto, Huntsville, Reston\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: c++, c, rtos\nTags: #purple #research_and_development #relocation #embedded\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Flight Software Engineer — TT&C - Project Sunrise – Orbital Data Centers 5 year(s) "
  },
  "1002129026036_469166": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -16860,45 +16759,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_547015": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 547015,
-  "date": "2026-12-22T11:56:30+00:00",
-  "link": "https://t.me/revacancy_global/547015",
-  "text": "🟥 Product Owner, Data Platform & Analytics | 5 year(s) | Senior | IC\n▫️ Benevity | Technology\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, snowflake, databricks, aws, looker, tableau, power_bi\nTags: #red #it #it_product_mgmt\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Product Owner, Data Platform & Analytics 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/benevity-product-owner-data-platform-analytics-758967",
-   "title": "Product Owner, Data Platform & Analytics",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "meet benevity benevity is the way the world does good, providing companies (and their employees) with technology to take social action on the issues they care about. through giving, volunteering, grantmaking, employee resource groups and micro-actions, we help most of the fortune 100 brands build better cultures and use their power for good. we’re also one of the first b corporations in canada, meaning we’re as committed to purpose as we are to profits. we have people working all over the world, including canada, spain, switzerland, the united kingdom, the united states and more! benevity is seeking a highly experienced product owner to lead the strategic development and management of our data ecosystem. in this critical role, you will oversee the full data lifecycle, ensuring the delivery of robust data products that serve our internal stakeholders requiring operational and financial intelligence. you will act as the technical liaison between business units and data engineering, ensuring that our data architecture is scalable, governed, and capable of supporting high-performance reporting and analytics. what you’ll do: ensure all data products and systems adhere to strict regulatory standards (gdpr, ccpa) and internal security protocols, particularly regarding personally identifiable information (pii) and financial transaction data. define and maintain a centralized data dictionary to ensure metric consistency (e.g., defining \"active user\" or \"donation volume\") across both internal financial reporting and external client dashboards. direct the roadmap for internal data warehousing and pipeline architecture. collaborate with architects to prioritize technical improvements that enhance data latency, reliability, and scalability. partner with finance, strategy, and customer success teams to define requirements for internal dashboards and operational reporting. ensure internal teams have access to a \"single source of truth\" for decision-making. oversee the requirements for integrating data across disparate internal business systems (e.g., crm, erp, and the core benevity platform) to ensure seamless data flow and availability. translate complex business requirements into clear, technical user stories and acceptance criteria for data engineers and bi developers. facilitate regular communication between technical teams and business stakeholders to manage expectations regarding delivery timelines and roadmap trade-offs. what you’ll bring: bachelor’s degree in computer science, business analytics, information systems, or a related field. 5+ years of experience in product management or product ownership, with a specific focus on data platforms or business intelligence. demonstrated experience managing products that serve both internal operational needs and external customer reporting. strong proficiency in sql for data validation and analysis. ability to understand complex data models (star schema, snowflake) and api specifications. familiarity with moder"
-  }
- },
- "w_e62702eeaba0": {
-  "source": "web",
-  "title": "Data Engineer в команду SMT",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "2ГИС",
-  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
-  "date": "2026-12-22T13:02:26.913393+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-22",
-  "status": "new",
-  "fav": false
- },
  "w_69998107cba6": {
   "source": "web",
   "title": "Аналитик данных (продуктовая и маркетинговая аналитика) — iGaming",
@@ -16911,22 +16771,6 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31896898 | Automated Communication Solutions Ltd. | Аналитик данных (продуктовая и маркетинговая аналитика) — iGaming | Удалённо · весь мир · $2–3k / мес |  | posted: 2026-12-22",
   "countries": [],
-  "status": "new",
-  "fav": false
- },
- "w_93be7eb584c8": {
-  "source": "web",
-  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
-  "company": "@remoteornothing.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h",
-  "date": "2026-11-19T03:12:35.144000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-19",
   "status": "new",
   "fav": false
  },
@@ -16944,5 +16788,95 @@
   "fav": false,
   "source": "tg",
   "title": "Data Analyst"
+ },
+ "w_3db66a597bfc": {
+  "source": "web",
+  "title": "Аналитик данных, Ozon Select",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/139281759",
+  "date": "2026-12-22T14:01:43.809853+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_16876032e5c9": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "ПАО МТС-Банк",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/724201952522534984",
+  "date": "2026-12-22T14:01:43.811880+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_ab89afd0a157": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Haystack",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4504412248",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4504412248 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_930cdc43356b": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Decskill",
+  "location": "Удалённо · Lisbon Metropolitan Area",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://pt.linkedin.com/jobs/view/data-analyst-at-decskill-4502884295",
+  "date": "2026-12-21T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://pt.linkedin.com/jobs/view/data-analyst-at-decskill-4502884295 | Decskill | Data Analyst | Удалённо · Lisbon Metropolitan Area |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_a70431f171a0": {
+  "source": "web",
+  "title": "Business Data Analyst",
+  "company": "Evlo AI",
+  "location": "Удалённо · Raleigh, NC",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/business-data-analyst-at-evlo-ai-4504464100",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/business-data-analyst-at-evlo-ai-4504464100 | Evlo AI | Business Data Analyst | Удалённо · Raleigh, NC |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_384b72f74a29": {
+  "source": "web",
+  "title": "Senior Data Engineer - Modern Data Platform & AI (all genders) / Berlin, hybrid or remote",
+  "company": "Aroundhome",
+  "location": "Berlin, Remote",
+  "comp": "",
+  "site": "Arbeitnow",
+  "link": "https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
+  "date": "2026-12-22T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197 | Aroundhome | Senior Data Engineer - Modern Data Platform & AI (all genders) / Berlin, hybrid or remote | Berlin, Remote | posted: 2026-12-22",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false
  }
 }
