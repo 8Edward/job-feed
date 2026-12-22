@@ -1742,7 +1742,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_74e769697eac": {
@@ -1788,7 +1788,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_7b0d8976a3d8": {
@@ -16657,7 +16657,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   },
   "archived": true
  },
@@ -16677,7 +16677,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   },
   "archived": true
  },
@@ -17044,25 +17044,6 @@
   },
   "archived": true
  },
- "w_63ca98deec3c": {
-  "source": "web",
-  "title": "Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Home based - Worldwide",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/5703396",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5703396 | Canonical (Home based, весь мир) | Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics | Home based - Worldwide |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 138 дн."
-  },
-  "archived": true
- },
  "w_aae21ca084dd": {
   "source": "web",
   "title": "Python Engineer - Data Center Hardware Integration (Taipei)",
@@ -17099,7 +17080,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   },
   "archived": true
  },
@@ -17235,6 +17216,40 @@
    "remote"
   ],
   "pipeline_line": "- [ ] https://br.linkedin.com/jobs/view/senior-data-engineer-azure-databricks-remote-work-at-bairesdev-4504485371 | BairesDev | Senior Data Engineer (Azure Databricks) - Remote Work | Удалённо · Greater Rio de Janeiro |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_7909f4f9262c": {
+  "source": "web",
+  "title": "Senior AWS Data Engineer - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31918346",
+  "date": "2026-12-22T18:47:03.715000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31918346 | BairesDev | Senior AWS Data Engineer - Remote Work | Удалённо · весь мир |  | posted: 2026-12-22",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_d6786892a828": {
+  "source": "web",
+  "title": "Senior Data Engineer (Azure Databricks) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31918210",
+  "date": "2026-12-22T18:46:45.836000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31918210 | BairesDev | Senior Data Engineer (Azure Databricks) - Remote Work | Удалённо · весь мир |  | posted: 2026-12-22",
+  "countries": [],
   "status": "new",
   "fav": false
  }
