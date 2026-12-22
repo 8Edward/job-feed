@@ -52,7 +52,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   },
   "archived": true
  },
@@ -16631,45 +16631,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 31 дн."
-  },
-  "archived": true
- },
- "w_00fe6ed80716": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Top Selection",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000167921",
-  "date": "2026-12-21T11:27:30+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
- "w_4ed60acf5391": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "Джетлин",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169350",
-  "date": "2026-12-19T10:27:22+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-19",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 62 дн."
+   "why": "висит 32 дн."
   },
   "archived": true
  },
@@ -16702,82 +16664,6 @@
   "countries": [],
   "status": "new",
   "fav": false
- },
- "w_dbb3f25c9824": {
-  "source": "web",
-  "title": "Senior Engineering Manager (Data Platform)",
-  "company": "Preply",
-  "location": "London",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/a3c62943-71ef-452e-9796-da02a99b21ec",
-  "date": "2026-10-09T13:11:16.656000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/a3c62943-71ef-452e-9796-da02a99b21ec | Preply | Senior Engineering Manager (Data Platform) | London |  | posted: 2026-10-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 73 дн."
-  },
-  "archived": true
- },
- "w_6fe507d33e8c": {
-  "source": "web",
-  "title": "Senior Engineering Manager (Data Platform)",
-  "company": "Preply",
-  "location": "Kyiv",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/2e759dd2-b123-48ed-bf05-150af3cd16bb",
-  "date": "2026-10-09T13:15:59.455000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/2e759dd2-b123-48ed-bf05-150af3cd16bb | Preply | Senior Engineering Manager (Data Platform) | Kyiv |  | posted: 2026-10-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 73 дн."
-  },
-  "archived": true
- },
- "w_4a5d71f03a2d": {
-  "source": "web",
-  "title": "Mid/Senior Marketing Data Analyst",
-  "company": "Surfshark",
-  "location": "Vilnius",
-  "comp": "",
-  "site": "Surfshark",
-  "link": "https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4",
-  "date": "2026-10-20T13:49:30.176000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4 | Surfshark | Mid/Senior Marketing Data Analyst | Vilnius |  | posted: 2026-10-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 62 дн."
-  },
-  "archived": true
- },
- "w_686c87ab66ba": {
-  "source": "web",
-  "title": "Mid/Senior User Data Analyst",
-  "company": "Surfshark",
-  "location": "Vilnius",
-  "comp": "",
-  "site": "Surfshark",
-  "link": "https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6",
-  "date": "2026-11-17T10:05:37.105000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6 | Surfshark | Mid/Senior User Data Analyst | Vilnius |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 34 дн."
-  },
-  "archived": true
  },
  "1002129026036_545980": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17007,7 +16893,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c | @remoteitjobs.bsky.social | Analytics Engineer | Bluesky |  | posted: 2026-11-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 31 дн."
+  },
+  "archived": true
  },
  "w_fad64f37c129": {
   "source": "web",
@@ -17034,6 +16925,119 @@
   "date": "2026-12-19T00:00:00+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://bg.linkedin.com/jobs/view/databricks-data-engineer-at-kingo-4504336265 | Kingo | Databricks Data Engineer | Удалённо · Sofia City, Bulgaria |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_546282": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546282,
+  "date": "2026-12-22T05:36:04+00:00",
+  "link": "https://t.me/revacancy_global/546282",
+  "text": "🟨 Data Engineer | 3 year(s) | Middle | IC\n▫️ Tillster | Restaurant technology\n▫️ Portugal | Porto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: airflow, dbt, snowflake, redshift, bigquery, aws, python, sql\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/tillster-data-engineer-758091",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer level: mid-level ic. scope: 50% data pipelines & warehousing / 25% data quality, monitoring & dataops / 15% dbt & data modeling / 10% collaboration & data product support the data science and analytics team at tillster is looking for a data engineer with solid hands-on experience building and running data pipelines. you will build and maintain the pipelines that feed our warehouses, analytics, martech platforms, and data products such as our recommender and ai solutions. you will own pipelines and components end to end, work with senior engineers on design, and use ai tools to build, test, debug, and document faster while holding the output to production standards. data pipelines & warehousing (~50%) • build and maintain batch, real-time, and streaming pipelines that load data from internal platforms, partner systems, and third-party tools into snowflake, redshift, and bigquery. • develop and modify sql and python elt processes, following team standards for code structure, testing, and review. • build and maintain airflow dags; troubleshoot failed runs and keep schedules and dependencies healthy. • support the data needs of the martech stack (braze, moengage, acoustic, segment), including audience, event, and campaign data feeds. • ai-assisted: use ai coding assistants (e.g., github copilot, claude) to scaffold airflow dags, elt scripts, and sql from source schemas and specs, then review, test, and harden the output before it reaches production. • ai-assisted: use ai to speed up debugging: summarize failed-run logs and stack traces, narrow down likely root causes, and propose fixes for review. data quality, monitoring & dataops (~25%) • monitor pipeline health, data freshness, and warehouse cost (e.g., snowflake credit usage); respond to alerts and resolve issues within agreed timelines. • detect and handle upstream schema changes, such as new or changed columns in shared multi-tenant source tables, before they break downstream pipelines. • implement automated data quality checks (dbt tests, validation rules) for owned pipelines. • contribute to ci/cd for data pipelines: version control, automated tests, and deployment workflows. • work with devops and cloud engineering on the aws infrastructure that pipelines run on. • ai-assisted: generate dbt tests and validation rules from table schemas and sample data with ai, and use it to review test coverage for gaps. • ai-assisted: help build ai-enriched alerting, such as llm summaries of anomalies and probable causes attached to monitoring alerts, so issues are triaged faster. dbt & data modeling (~15%) • develop, test, and maintain dbt models that turn raw data into clean, analytics-ready datasets. • contribute to unifying ga4, crm, and other data sources into a consistent warehouse structure. • document data models, pipelines, and business logic so others can find and trust the data. • ai-assisted: use ai to draft dbt staging models, yaml documentation, and column descriptions from sourc"
+  }
+ },
+ "1002129026036_546311": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546311,
+  "date": "2026-12-22T05:40:23+00:00",
+  "link": "https://t.me/revacancy_global/546311",
+  "text": "🟥 Senior Software Engineer, Backend (Analytics Engineering EU) | 4 year(s) | Senior | Lead\n▫️ Affirm | Financial services\n▫️ 308k - 428k PLN Annually\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, kotlin, aws, mysql, kubernetes, snowflake, databricks, spark\nTags: #red #it #remote #python\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Software Engineer, Backend (Analytics Engineering EU) 4 year(s) Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/affirm-senior-software-engineer-backend-analytics-engineering-eu-758124",
+   "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Poland",
+    "United States of America"
+   ],
+   "countries": [
+    "Poland",
+    "United States of America"
+   ],
+   "text": "about the engineering team the engineering team builds systems that power affirm's mission. we take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. whether we're enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering. about the team the data and storage services team is responsible for affirm's data infrastructure across oltp and olap systems, spanning critical online checkout databases, batch orchestration, streaming infrastructure, event-driven frameworks, bi, analytics tooling, large-scale data platforms, and agentic data tools such as semantic layers and internal platform data applications. our mission is to provide trustworthy, intuitive, and cost-efficient solutions for affirmers to secure, store, analyze, and transform data at exceptional scale. the vision for our team is a data platform that takes care of governance, privacy, scaling and operations, so every team at affirm can ship trustworthy data. we build and operate the platforms behind analytics and data engineering at affirm, including snowflake, databricks, dbt, atlan and monte carlo, and we own affirm's data privacy framework and the controls that data protection, security and internal audit rely on. as affirm grows internationally and in data volume, we are investing in data lineage, slos for data pipelines and more efficient platforms. if solving data platform challenges at scale excites you, come join us! what you'll do you will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery. you will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. you will proactively identify project, process, technology or business issues, advocate for them, and lead in solving them. you will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” & on-call efforts. you will foster a culture of quality and ownership on your team by setting or improving code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks. you will help develop talent on your team by providing feedback and guidance, and leading by example. what we look for you have 4+ years of experience designing, developing and launching backend systems at scale using languages like python or kotlin. you have a track record of developing highly available distributed system"
+  },
+  "archived": true
+ },
+ "1002129026036_546332": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546332,
+  "date": "2026-12-22T05:45:57+00:00",
+  "link": "https://t.me/revacancy_global/546332",
+  "text": "🟨 Analytics Engineer - Product (m/f/d) | 4 year(s) | Middle | IC\n▫️ Voize | Healthcare technology\n▫️ Germany | Berlin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, sql, amplitude, mixpanel\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics Engineer - Product (m/f/d) 4 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/voize-analytics-engineer-product-m-f-d-758145",
+   "title": "Analytics Engineer - Product (m/f/d)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "why voize? because we're more than just a job! voize is the voice-based agentic operating system for care. nurses speak, and voize documents, plans and takes work off their plate, so they get time back for the people they care for . more than 200,000 nurses already use voize across germany, the us, the uk and france, and we are backed by a $50m series a led by balderton capital, with support from hv capital, y combinator and other leading vcs. care is facing one of the biggest structural shifts of our time. every year more people need care, whilst the workforce is shrinking drastically. in germany alone, over 280,000 nurses could be missing by 2049 . the way care work gets done has to change; voize already saves nurses a third of their documentation time per shift, and that is only the start! we are building a category-defining company and growing fast, from 30 to 230 people in under 2 years, all aimed at solving a massive problem, with huge social impact. this path has not been walked before. things are ambiguous, priorities shift and the work asks a lot of you. we work hard for the mission and the nurses who feel the difference, and we care about outcomes and impact, not hours . if you bring ambition and agency, you will thrive here. your mission as analytics engineer (product) , you will make voize's product data trustworthy and reusable: define the core product metrics, connect them to business outcomes, and give teams the instrumentation and experimentation infrastructure to know whether what we ship actually improves care documentation. you will be one of our first data hires and own this space end to end. what you will do define the core product data model and metrics together with product and business owners. build trusted, reusable core marts in dbt, so each metric is changed in one place and reused everywhere build the pipelines that connect product data to business data. establish our experimentation infrastructure. evangelise strong data practices in engineering and product. enable secure, reliable access to production data. what you bring 4+ years in product analytics engineering or analytics engineering in production. deep sql and strong dbt (modelling, testing, ci, semantic / metric layers). product data experience: event modelling and product analytics tools (posthog, amplitude, mixpanel or similar), joined with production and business data experimentation know-how: feature flags, staged rollouts, a/b testing and the statistics behind them a track record of defining product metrics with pms and business owners and getting them adopted, and of influencing engineering teams on instrumentation a self-directed mindset: you are comfortable as a solo owner in a fast-moving startup and ship value over polish nice to have: experience with health, care or regulated data (gdpr / hipaa-style), including privacy-safe production data access voize is not for you if… you expect work to stay neatly in its lane: voize is high-intensity and we lean"
+  }
+ },
+ "w_7a897465a531": {
+  "source": "web",
+  "title": "⚡ Remote Sr. Data Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/153597-sr-data -engineer-3",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117821810346049345",
+  "date": "2026-12-21T01:55:51+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117821810346049345 | @Remotely@mastodon.social | ⚡ Remote Sr. Data Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/153597-sr-data -engineer-3 | mastodon.world |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_950f394f63e5": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "ТехноНИКОЛЬ",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1442887/data-engineer",
+  "date": "2026-12-22T05:57:42.776198+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-12-22",
   "status": "new",
   "fav": false
  }
