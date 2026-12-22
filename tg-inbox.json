@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_39d461b606b1": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 110 дн."
+   "why": "висит 111 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 76 дн."
+   "why": "висит 77 дн."
   }
  },
  "1002129026036_469082": {
@@ -16882,5 +16882,67 @@
    "countries": [],
    "text": "meet benevity benevity is the way the world does good, providing companies (and their employees) with technology to take social action on the issues they care about. through giving, volunteering, grantmaking, employee resource groups and micro-actions, we help most of the fortune 100 brands build better cultures and use their power for good. we’re also one of the first b corporations in canada, meaning we’re as committed to purpose as we are to profits. we have people working all over the world, including canada, spain, switzerland, the united kingdom, the united states and more! benevity is seeking a highly experienced product owner to lead the strategic development and management of our data ecosystem. in this critical role, you will oversee the full data lifecycle, ensuring the delivery of robust data products that serve our internal stakeholders requiring operational and financial intelligence. you will act as the technical liaison between business units and data engineering, ensuring that our data architecture is scalable, governed, and capable of supporting high-performance reporting and analytics. what you’ll do: ensure all data products and systems adhere to strict regulatory standards (gdpr, ccpa) and internal security protocols, particularly regarding personally identifiable information (pii) and financial transaction data. define and maintain a centralized data dictionary to ensure metric consistency (e.g., defining \"active user\" or \"donation volume\") across both internal financial reporting and external client dashboards. direct the roadmap for internal data warehousing and pipeline architecture. collaborate with architects to prioritize technical improvements that enhance data latency, reliability, and scalability. partner with finance, strategy, and customer success teams to define requirements for internal dashboards and operational reporting. ensure internal teams have access to a \"single source of truth\" for decision-making. oversee the requirements for integrating data across disparate internal business systems (e.g., crm, erp, and the core benevity platform) to ensure seamless data flow and availability. translate complex business requirements into clear, technical user stories and acceptance criteria for data engineers and bi developers. facilitate regular communication between technical teams and business stakeholders to manage expectations regarding delivery timelines and roadmap trade-offs. what you’ll bring: bachelor’s degree in computer science, business analytics, information systems, or a related field. 5+ years of experience in product management or product ownership, with a specific focus on data platforms or business intelligence. demonstrated experience managing products that serve both internal operational needs and external customer reporting. strong proficiency in sql for data validation and analysis. ability to understand complex data models (star schema, snowflake) and api specifications. familiarity with moder"
   }
+ },
+ "w_e62702eeaba0": {
+  "source": "web",
+  "title": "Data Engineer в команду SMT",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
+  "date": "2026-12-22T13:02:26.913393+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_69998107cba6": {
+  "source": "web",
+  "title": "Аналитик данных (продуктовая и маркетинговая аналитика) — iGaming",
+  "company": "Automated Communication Solutions Ltd.",
+  "location": "Удалённо · весь мир · $2–3k / мес",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31896898",
+  "date": "2026-12-22T12:30:49.186000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31896898 | Automated Communication Solutions Ltd. | Аналитик данных (продуктовая и маркетинговая аналитика) — iGaming | Удалённо · весь мир · $2–3k / мес |  | posted: 2026-12-22",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_93be7eb584c8": {
+  "source": "web",
+  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
+  "company": "@remoteornothing.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h",
+  "date": "2026-11-19T03:12:35.144000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n2n3zwoy6u2h | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-19",
+  "status": "new",
+  "fav": false
+ },
+ "1001164864072_1406": {
+  "chat": "Big Data Science job",
+  "chat_id": -1001164864072,
+  "msg_id": 1406,
+  "date": "2026-12-22T13:09:04+00:00",
+  "link": "https://t.me/bds_job/1406",
+  "text": "🔥Data Analyst\n\nTopSelection\nУдалённо \n\nТребования: \n✅Уверенное знание Python и его библиотек для анализа данных\n✅️Продвинутое знание SQL, опыт написания сложных запросов и оптимизации их производительности\n✅️Умение декомпозировать сложную бизнес-проблему на измеримые задачи\n✅️Аналитический склад ума, самостоятельность, проактивность, гибкость\n✅️Умение выявлять бизнес-потребности, собирать и уточнять требования у бизнес-заказчиков\n\nБудет плюсом:\n✅Опыт работы с корпоративными DWH (Greenplum, ClickHouse и др.)\n✅Опыт работы с инструментами автоматизации (например, Airflow)\n✅Опыт работы с BI-системами (Tableau, Power BI)\n✅Опыт работы в отделе маркетинга и понимание метрик performance-маркетинга (CPA, CPO, ROMI/ROAS, LTV, CAC)\n                                                                                                                                                                                                                                                    \nПодробнее о вакансии🔎",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst"
  }
 }
