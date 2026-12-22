@@ -16948,5 +16948,57 @@
   "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n57zeuqygh2u | @remoteitjobs.bsky.social | Power BI Developer / BI Analyst | Bluesky |  | posted: 2026-12-22",
   "status": "new",
   "fav": false
+ },
+ "1001454051708_1043": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1043,
+  "date": "2026-12-22T03:31:12+00:00",
+  "link": "https://t.me/dataeng_jobs/1043",
+  "text": "Senior Data Engineer\nProminence Advisors\n📍 Remote (United States) · United States\n🧰 Databricks · Delta Lake · Spark · Airflow\nProminence Advisors seeks a Senior Data Engineer to lead the design and delivery of complex data pipelines for healthcare and life sciences clients. The role emphasizes Databricks-based platforms, cloud migrations, metadata-driven ingestion, orchestration, transformation, monitoring, and technical leadership. It is a full-time remote position requiring authorization to work in the United States…\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer",
+  "archived": true
+ },
+ "1001454051708_1044": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1044,
+  "date": "2026-12-22T03:31:24+00:00",
+  "link": "https://t.me/dataeng_jobs/1044",
+  "text": "Principal Data Engineer\nAB InBev\n📍 São Paulo, São Paulo, Brazil\n🧰 Spark · SQL · Cursor · Claude Code\nPrincipal Data Engineer for AB InBev's BEES B2B platform in São Paulo, responsible for building and operating the data layer behind a web analytics and AI portal. The role centers on Spark and SQL pipelines, analytical modeling, data contracts, serving layers, data quality, and production operations.\n🔗 View the job",
+  "tags": [
+   "contract"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Principal Data Engineer"
+ },
+ "w_e107f22c05a1": {
+  "source": "web",
+  "title": "Now hiring: Data Engineer – Process Mining (Celonis) at Genpact, across India. Full-time role for 8+ years of data engineering/analytics…",
+  "company": "@AikiPal",
+  "location": "mastodon.social",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@AikiPal/117827758523355750",
+  "date": "2026-12-22T03:08:33.022000+00:00",
+  "tags": [
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@AikiPal/117827758523355750 | @AikiPal | Now hiring: Data Engineer – Process Mining (Celonis) at Genpact, across India. Full-time role for 8+ years of data engineering/analytics… | mastodon.social |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
  }
 }
