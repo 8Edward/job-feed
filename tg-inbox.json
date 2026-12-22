@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 102 дн."
+   "why": "висит 103 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 102 дн."
+   "why": "висит 103 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 102 дн."
+   "why": "висит 103 дн."
   }
  },
  "1002129026036_358300": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -17221,5 +17221,21 @@
    "countries": [],
    "text": "jobs > staff data platform engineer staff data platform engineer indefinite full time hybrid (madrid, madrid, spain) data 💥 what is embat? embat is one of the fastest-growing fintech scale-ups in europe. founded in 2021, we are on a mission to redefine how mid-market and enterprise companies interact with their money. we don’t just offer visibility; we provide the financial operating system for the modern era. the evolution: from saas to infrastructure — we’ve moved beyond being a platform to becoming a powerhouse of financial services. we are building embatone, our own banking infrastructure designed to bridge the gap between traditional banking and seamless digital operations. and with tellme, our proprietary ai financial assistant, we are empowering cfos and treasury teams to query complex data and get real-time insights through natural language, turning manual reporting into an archaic memory. scale & impact: the team: 150+ exceptional individuals working from our hubs in spain, uk and dach, united by a culture of high performance and radical ownership. the volume: our transaction engines handle massive, high-volume payment flows for multinationals, ensuring security and resilience in every cent moved. the backing: backed by tier-1 investors like cathay innovation, creandum, samaipata, 4founders capital and venturefriends. our recent €30m series b, led by cathay innovation, is fuelling our expansion across the uk and europe. 💥 what are we looking for? we are looking for a staff data platform engineer to own embat’s data platform and run it the way an sre runs production: with slos, alerts, infrastructure as code and tested recovery. you will be the first engineer dedicated to data in the platform team, reporting to the senior manager, platform, reliability & data. our data moves from mongodb to bigquery and tinybird through change streams, pub/sub and scheduled loads, with dbt on top. your job is to make it correct, fresh and affordable. this is not a pure data engineering role. platform is a small team that looks after infrastructure, reliability, security and data together. data is where you lead. you will also write terraform, join incidents, review security changes and help colleagues who are blocked. why you’ll love this role: you will set the direction for data at embat. product analytics, customer-facing reports and internal decisions all depend on it. you will see the whole system, from the database to the dashboard, and the infrastructure, security and reliability around it. data is a company need, not a side project. we are applying for a payment institution licence, so doing data properly really matters. 💥 what will you do? own the data architecture. decide what belongs in mongodb, bigquery and tinybird/clickhouse, write that direction down, and bring the teams with you through rfcs. make pipelines reliable. give them slos for freshness and correctness, and handle ordering, duplicates, replays and dead letters by design. keep mongo"
   }
+ },
+ "w_10bea3f48fb0": {
+  "source": "web",
+  "title": "Senior Data Engineer (Azure Databricks) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · Greater Rio de Janeiro",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://br.linkedin.com/jobs/view/senior-data-engineer-azure-databricks-remote-work-at-bairesdev-4504485371",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://br.linkedin.com/jobs/view/senior-data-engineer-azure-databricks-remote-work-at-bairesdev-4504485371 | BairesDev | Senior Data Engineer (Azure Databricks) - Remote Work | Удалённо · Greater Rio de Janeiro |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
  }
 }
