@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_e64702cb7744": {
@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_21438d9126b0": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 91 дн."
+   "why": "висит 92 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -16701,29 +16701,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_546282": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 546282,
-  "date": "2026-12-22T05:36:04+00:00",
-  "link": "https://t.me/revacancy_global/546282",
-  "text": "🟨 Data Engineer | 3 year(s) | Middle | IC\n▫️ Tillster | Restaurant technology\n▫️ Portugal | Porto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: airflow, dbt, snowflake, redshift, bigquery, aws, python, sql\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/tillster-data-engineer-758091",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data engineer level: mid-level ic. scope: 50% data pipelines & warehousing / 25% data quality, monitoring & dataops / 15% dbt & data modeling / 10% collaboration & data product support the data science and analytics team at tillster is looking for a data engineer with solid hands-on experience building and running data pipelines. you will build and maintain the pipelines that feed our warehouses, analytics, martech platforms, and data products such as our recommender and ai solutions. you will own pipelines and components end to end, work with senior engineers on design, and use ai tools to build, test, debug, and document faster while holding the output to production standards. data pipelines & warehousing (~50%) • build and maintain batch, real-time, and streaming pipelines that load data from internal platforms, partner systems, and third-party tools into snowflake, redshift, and bigquery. • develop and modify sql and python elt processes, following team standards for code structure, testing, and review. • build and maintain airflow dags; troubleshoot failed runs and keep schedules and dependencies healthy. • support the data needs of the martech stack (braze, moengage, acoustic, segment), including audience, event, and campaign data feeds. • ai-assisted: use ai coding assistants (e.g., github copilot, claude) to scaffold airflow dags, elt scripts, and sql from source schemas and specs, then review, test, and harden the output before it reaches production. • ai-assisted: use ai to speed up debugging: summarize failed-run logs and stack traces, narrow down likely root causes, and propose fixes for review. data quality, monitoring & dataops (~25%) • monitor pipeline health, data freshness, and warehouse cost (e.g., snowflake credit usage); respond to alerts and resolve issues within agreed timelines. • detect and handle upstream schema changes, such as new or changed columns in shared multi-tenant source tables, before they break downstream pipelines. • implement automated data quality checks (dbt tests, validation rules) for owned pipelines. • contribute to ci/cd for data pipelines: version control, automated tests, and deployment workflows. • work with devops and cloud engineering on the aws infrastructure that pipelines run on. • ai-assisted: generate dbt tests and validation rules from table schemas and sample data with ai, and use it to review test coverage for gaps. • ai-assisted: help build ai-enriched alerting, such as llm summaries of anomalies and probable causes attached to monitoring alerts, so issues are triaged faster. dbt & data modeling (~15%) • develop, test, and maintain dbt models that turn raw data into clean, analytics-ready datasets. • contribute to unifying ga4, crm, and other data sources into a consistent warehouse structure. • document data models, pipelines, and business logic so others can find and trust the data. • ai-assisted: use ai to draft dbt staging models, yaml documentation, and column descriptions from sourc"
-  }
- },
  "1002129026036_546311": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17077,5 +17054,58 @@
   "fav": false,
   "source": "tg",
   "title": "Привет Меня зовут Екатерина. Я представляю группу компаний Top Selection."
+ },
+ "1002129026036_546581": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546581,
+  "date": "2026-12-22T08:36:48+00:00",
+  "link": "https://t.me/revacancy_global/546581",
+  "text": "🟥 Staff Data Engineer | 8 year(s) | Senior | IC\n▫️ Growth Acceleration Partners | Consulting and technology services\n▫️ United States of America | Austin, Medellín\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, pyspark, python, sql, terraform, github\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Data Engineer 8 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/growth-acceleration-partners-staff-data-engineer-758445",
+   "title": "Staff Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "what we do founded in 2007, growth acceleration partners (gap) is a consulting and technology services company. we consult, design, build and modernize revenue-generating software and data engineering solutions for clients. with modernization services and ai tools, we help businesses achieve a competitive advantage through technology. gap’s remote, integrated engineering teams use end-to-end solutions to innovate and align with your business goals. we have 600+ english-speaking engineers based in latin america and approximately 20 u.s.-based engineers. with some of the highest customer satisfaction scores in the industry, gap’s focus is customer and employee success. gap is a woman-owned company headquartered in austin texas. we are a values-based company focused on growing our people by investing in education, onsite english classes and training in the latest technologies, including ai, data analytics and machine learning. our goal is to provide solutions for our customers that help them achieve critical business outcomes, while enabling our gapsters and our communities to attain long-term success. summary we are looking for a staff data engineer to lead the architecture and evolution of a databricks lakehouse platform that powers reporting, analytics, and operational applications. you will set the technical direction for how data is ingested, modeled across bronze, silver, and gold layers, governed in unity catalog, and served to the business. this is a high-autonomy role where you will own data domains end to end, define platform standards, and guide other engineers through key technical decisions. you will partner closely with data owners, business stakeholders, and technology teams to turn complex requirements into reliable, scalable data products. education bachelor's degree in computer science, data engineering, or a related technical field. professional experience 8+ years of experience in data engineering, with strong expertise in databricks, sql, and python/pyspark proven experience designing and running production lakehouse platforms on databricks or another spark-based platform experience owning data domains end to end, from source onboarding and business mapping to automated deployment and production support track record of leading proofs of concept, defining engineering standards, and mentoring data engineers experience modernizing legacy pipelines and migrating them to cloud lakehouse architectures key responsibilities define and evolve the lakehouse architecture, platform standards, and medallion modeling practices across data domains design and deliver data domains as databricks bundles, including ingestion jobs, lakeflow declarative pipelines, unity catalog views, and orchestration lead governance design in unity catalog, including permissions, row-level security, column masking, and classification of confidential and personal data drive ci/cd and infrastructure as code practices with github actions and terraform or bicep, inclu"
+  }
+ },
+ "w_39317c448a82": {
+  "source": "web",
+  "title": "Power BI Developer / BI Analyst",
+  "company": "@remoteinaustralia.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteinaustralia.bsky.social/post/3n5am4uocrl2t",
+  "date": "2026-12-22T08:11:32.127000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteinaustralia.bsky.social/post/3n5am4uocrl2t | @remoteinaustralia.bsky.social | Power BI Developer / BI Analyst | Bluesky |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "1001490004436_15853": {
+  "chat": "careerspace",
+  "chat_id": -1001490004436,
+  "msg_id": 15853,
+  "date": "2026-12-22T09:03:01+00:00",
+  "link": "https://t.me/careerspace/15853",
+  "text": "💼💼💼Вакансии в аналитике\n\nВедущий системный аналитик / Ашан\nЗарплата: до 487 000 ₽\nПодробнее\n\nСистемный аналитик / Черкизово\nЗарплата: до 359 000 ₽\nПодробнее\n\nАналитик данных в HR / ВкусВилл (удалёнка)\nЗарплата: до 300 000 ₽\nПодробнее\n\nБизнес-аналитик розничных процессов / Детский мир\nЗарплата: до 289 000 ₽\nПодробнее\n\nАналитик данных / Rambler&Co\nЗарплата: до 225 000 ₽\nПодробнее\n\nСистемный аналитик в группу автоматизации налоговых процессов / Kept\nЗарплата: от 261 000 ₽\nПодробнее\n\nАналитик продаж / Neoterica Rus\nЗарплата: от 187 000 ₽\nПодробнее\n\nПродуктовый аналитик в ОК / VK\nЗарплата: от 167 000 ₽\nПодробнее\n\n🌟🌟🌟🌟🌟🌟🌟🌟\nЗа два с половиной месяца до обращения к нам, наша клиентка, старший системный аналитик, ни разу не прошла дальше первого разговора с рекрутером.\n\nМы расширили поиск на смежные позиции и подготовили несколько версий резюме. Вместе разобрали, как рассказать на собеседовании о том, что в каждом проекте сделала именно она.\n\nКлиентка получила офер в крупной продуктовой компании с зарплатой примерно на 30% выше прежней.\n\nНа карьерную поддержку careerspace с новогодней скидкой до 50% осталось 3 места.\n\n💬 Напишите нам — обсудим, на какие ещё позиции стоит откликаться с вашим опытом и как мы подготовим вас к интервью.\n\n#вакансии_careerspace",
+  "tags": [
+   "remote",
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Вакансии в аналитике"
  }
 }
