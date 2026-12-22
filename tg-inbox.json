@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 91 дн."
+   "why": "висит 92 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -16593,48 +16593,6 @@
    "text": "relocation assistance: relocation assistance may be available clearance required for start: no clearance type: secret travel: yes, 10% of the time description at northrop grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the atlantic ocean, to stealth bombers, to landing on the moon. we look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work — and we have an insatiable drive to do what others think is impossible. our employees are not only part of history, they're making history. at northrop grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history. we look for employees who have bold new ideas, courage, and a pioneering spirit to join forces to invent the future. northrop grumman defense systems (ngds) is seeking an engineer data / principal engineer data (t02/t03) to support the sentinel program in roy, ut . this is a dual level role builds, operates, and sustains production data pipelines that ingest, transform, publish, and operate trusted, governed program data for the common data platform and its downstream data science, engineering, analytics, and mission consumers. relocation assistance may be available. responsibilities: build, test, deploy, and sustain batch data pipelines that ingest, transform, validate, store, and publish data from program systems of record to the common data platform. develop and maintain reusable ingestion frameworks, connectors, configuration-driven patterns, transformation utilities, and documentation that enable reliable onboarding and integration of systems of record. build and operate data pipelines using databricks, apache spark, delta lake, and parquet, including transformations, table management, incremental processing, schema validation, and reliable publication of curated data products. develop and operate apache airflow or comparable orchestration workflows as dags, including scheduling, dependencies, retries, backfills, monitoring, recovery, and operational support. integrate data from multiple enterprise systems of record into shared data-platform capabilities, defining source-to-target mappings, transformation logic, interface expectations, data-quality rules, and integration dependencies. write, troubleshoot, and debug python and sql used for data ingestion, transformation, validation, automation, orchestra"
   }
  },
- "w_55a30f8a28ff": {
-  "source": "web",
-  "title": "Data Quality Engineer в платформу данных",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "2ГИС",
-  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
-  "date": "2026-12-22T00:54:12.362332+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-22",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 66 дн."
-  },
-  "archived": true
- },
- "w_ae054ed781e4": {
-  "source": "web",
-  "title": "Аналитик данных (группа возвратного потока)",
-  "company": "Ozon",
-  "location": "Москва",
-  "comp": "",
-  "site": "Ozon",
-  "link": "https://hh.ru/vacancy/140616544",
-  "date": "2026-12-22T00:54:12.383581+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/140616544 | Ozon | Аналитик данных (группа возвратного потока) | Москва |  | posted: 2026-12-22",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 32 дн."
-  },
-  "archived": true
- },
  "w_3fffd0811ebb": {
   "source": "web",
   "title": "Analytics Engineer (Finance & Marketing Operations)",
@@ -16881,25 +16839,6 @@
   },
   "archived": true
  },
- "w_0dd2d266d205": {
-  "source": "web",
-  "title": "Analytics Engineer",
-  "company": "@remoteitjobs.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c",
-  "date": "2026-11-20T22:35:54.602000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c | @remoteitjobs.bsky.social | Analytics Engineer | Bluesky |  | posted: 2026-11-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 31 дн."
-  },
-  "archived": true
- },
  "w_fad64f37c129": {
   "source": "web",
   "title": "Data Analyst I or II",
@@ -17005,28 +16944,6 @@
    "text": "why voize? because we're more than just a job! voize is the voice-based agentic operating system for care. nurses speak, and voize documents, plans and takes work off their plate, so they get time back for the people they care for . more than 200,000 nurses already use voize across germany, the us, the uk and france, and we are backed by a $50m series a led by balderton capital, with support from hv capital, y combinator and other leading vcs. care is facing one of the biggest structural shifts of our time. every year more people need care, whilst the workforce is shrinking drastically. in germany alone, over 280,000 nurses could be missing by 2049 . the way care work gets done has to change; voize already saves nurses a third of their documentation time per shift, and that is only the start! we are building a category-defining company and growing fast, from 30 to 230 people in under 2 years, all aimed at solving a massive problem, with huge social impact. this path has not been walked before. things are ambiguous, priorities shift and the work asks a lot of you. we work hard for the mission and the nurses who feel the difference, and we care about outcomes and impact, not hours . if you bring ambition and agency, you will thrive here. your mission as analytics engineer (product) , you will make voize's product data trustworthy and reusable: define the core product metrics, connect them to business outcomes, and give teams the instrumentation and experimentation infrastructure to know whether what we ship actually improves care documentation. you will be one of our first data hires and own this space end to end. what you will do define the core product data model and metrics together with product and business owners. build trusted, reusable core marts in dbt, so each metric is changed in one place and reused everywhere build the pipelines that connect product data to business data. establish our experimentation infrastructure. evangelise strong data practices in engineering and product. enable secure, reliable access to production data. what you bring 4+ years in product analytics engineering or analytics engineering in production. deep sql and strong dbt (modelling, testing, ci, semantic / metric layers). product data experience: event modelling and product analytics tools (posthog, amplitude, mixpanel or similar), joined with production and business data experimentation know-how: feature flags, staged rollouts, a/b testing and the statistics behind them a track record of defining product metrics with pms and business owners and getting them adopted, and of influencing engineering teams on instrumentation a self-directed mindset: you are comfortable as a solo owner in a fast-moving startup and ship value over polish nice to have: experience with health, care or regulated data (gdpr / hipaa-style), including privacy-safe production data access voize is not for you if… you expect work to stay neatly in its lane: voize is high-intensity and we lean"
   }
  },
- "w_7a897465a531": {
-  "source": "web",
-  "title": "⚡ Remote Sr. Data Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/153597-sr-data -engineer-3",
-  "company": "@Remotely@mastodon.social",
-  "location": "mastodon.world",
-  "comp": "",
-  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
-  "link": "https://mastodon.social/@Remotely/117821810346049345",
-  "date": "2026-12-21T01:55:51+00:00",
-  "tags": [
-   "remote",
-   "hiring",
-   "dataanalyst",
-   "datajobs",
-   "remotejobs",
-   "remotework",
-   "dataengineering"
-  ],
-  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117821810346049345 | @Remotely@mastodon.social | ⚡ Remote Sr. Data Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/153597-sr-data -engineer-3 | mastodon.world |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false
- },
  "w_950f394f63e5": {
   "source": "web",
   "title": "Data Engineer",
@@ -17039,6 +16956,63 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-12-22",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 32 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_546409": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546409,
+  "date": "2026-12-22T06:55:33+00:00",
+  "link": "https://t.me/revacancy_global/546409",
+  "text": "🟨 Data Engineer | 2 year(s) | Middle | IC\n▫️ Spectrum Life | Digital health and mental health technology\n▫️ United Kingdom\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, aws, s3, redshift\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 2 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/spectrum-life-data-engineer-758237",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United Kingdom"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "text": "spectrum.life is a whole-of-health digital partner that guides organisations and their people to thrive, with connected mental health at the centre of what we do. we deliver clinically backed digital health, mental health and wellbeing to insurers, employers and education providers across the uk and ireland, australia and the gulf. formal tenders are a significant route to market, particularly with insurers, universities and public sector buyers, and through our reseller partners. our healthtech delivers digital transformation for insurers, educators and employers through co-creation or seamlessly integrated out-of-the-box solutions, that decrease digital fragmentation and engage, empower, and transform their people’s lives. established in 2018 by stuart mcgoldrick and stephen costello, spectrum.life provides services internationally to over 7.2m insurance members, 3,000 corporate clients, 60 universities and 650,000 university students. spectrum.life currently employs over 450 people. our vision is to change and save as many lives as possible. every clinical decision, outcome measure and client report at spectrum.life depends on data that people can trust. as a data engineer, you'll design, build and maintain the aws data infrastructure behind it. your work helps our clinicians, analysts and data scientists see what's working, so more people get the right care at the right time. you'll work closely with data scientists, analysts and the wider tech team to keep data flowing reliably and securely across the organisation. you'll also use ai tools to work faster and smarter, with the care that health data demands. build pipelines. design, build and maintain scalable data pipelines and etl/elt processes on aws, optimised for performance and cost-efficiency. collaborate. work with data, analytics and the wider tech team to understand data requirements and deliver solutions. protect data quality. ensure data quality and integrity through validation, monitoring and cleansing. safeguard sensitive information. implement data governance and security measures that protect confidential health information. keep pipelines on time. monitor and troubleshoot scheduled pipelines and extracts, so they're delivered on time and meet slas. support insight. support bi and reporting solutions built on the aws analytics stack, and handle data requests, including validation and ad-hoc queries. document clearly. develop and maintain documentation of data processes, workflows and data dictionaries. use ai well. use ai and llm tools to accelerate development, testing, data quality checks and documentation. take on other duties in line with the role and your capability. 2–3 years or more of experience as a data engineer or in a similar role. strong sql, including data modelling, performance tuning and database management concepts. strong python for data processing and automation. hands-on experience with the aws data and bi stack (for example s3, glue, redshift and athena). e"
+  },
+  "archived": true
+ },
+ "1002129026036_546417": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 546417,
+  "date": "2026-12-22T07:12:36+00:00",
+  "link": "https://t.me/revacancy_global/546417",
+  "text": "🟨 Analytics Engineer | 2 year(s) | Middle | IC\n▫️ Eichholtz | Luxury interior furnishings\n▫️ Netherlands | Noordwijkerhout\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, git, power_bi\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics Engineer 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/eichholtz-analytics-engineer-758254",
+   "title": "Analytics Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "eichholtz is an international luxury interior brand with a growing ambition in data, automation and artificial intelligence. we are looking for a pragmatic and ambitious analytics engineer who wants to help take our data and ai capabilities to the next level. you will join a four-person data and it team and report directly to the head of data analytics and business applications. your work will sit at the intersection of analytics engineering, business intelligence and ai development. you will build reliable data products, develop advanced analytics solutions and help turn emerging ai opportunities into practical applications across the business. what you will do? design, build and maintain reliable data models, datasets and pipelines for reporting and analytics. translate business questions into scalable analytical solutions. develop advanced analytics and ai applications using python and modern ai development tools. contribute to the development of intelligent assistants, agentic workflows and ai-powered business applications. work with structured and unstructured data from systems such as erp, crm, pim and e-commerce platforms. improve data quality, documentation, governance and reusability across the data environment. collaborate with colleagues from departments such as sales, purchase, logistics, finance and marketing. independently lead projects from initial idea and exploration through development and implementation. help establish good engineering practices around version control, testing, deployment and monitoring. stay up to date with developments in ai, analytics engineering and agentic systems, and assess how they can create real value for eichholtz. what we are looking for? we are looking for a medior professional who combines technical ability with ownership and business understanding. you do not need to know everything, but you should be comfortable taking responsibility for projects and finding your way through unfamiliar problems. you have: a completed university degree in data science, computer science, artificial intelligence or a related field. two to four year years of professional experience in analytics engineering, data engineering, data science or a similar role, with hands-on experience building data pipelines, analytical datasets or data products. strong python skills and good knowledge of sql and data modelling. experience working with git and modern software development practices, such as version control, testing and deployment. an interest in ai development, large language models and agentic applications. a pragmatic approach, with a focus on building solutions that work and create measurable business value. the ability to work independently, take ownership of projects and collaborate effectively with colleagues and stakeholders. strong communication skills and the confidence to explain technical topics in clear business language. a curious, ambitious and entrepreneurial mindset. excellent command of english. knowledg"
+  }
  }
 }
