@@ -496,7 +496,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_f0cc4b56b0ab": {
@@ -4532,27 +4532,6 @@
   "source": "tg",
   "title": "Позиция: Аналитик данных (Middle+/Senior)"
  },
- "w_38eca9daef04": {
-  "source": "web",
-  "title": "Аналитик данных (Senior)",
-  "company": "RWB (Wildberries & Russ)",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139766712",
-  "date": "2026-11-23T18:38:03.456000+03:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139766712 | RWB (Wildberries & Russ) | Аналитик данных (Senior) | Москва |  | posted: 2026-11-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "1001011903786_76411": {
   "chat": "Хабр Карьера",
   "chat_id": -1001011903786,
@@ -4638,7 +4617,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139767707 | ArtWorkout | Lead Product Analyst / Инженер по аналитике данных (AI и эксперименты) | Сербия |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_bdeccca81ef3": {
   "source": "web",
@@ -16492,52 +16476,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_548581": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 548581,
-  "date": "2026-12-23T09:47:34+00:00",
-  "link": "https://t.me/revacancy_global/548581",
-  "text": "🟩 Internship - 6 months - Data Engineer - MS PNL - Generic calculation engine M/F | Junior | IC\n▫️ 000098_Americas Platform | Financial services / risk management\n▫️ France | Paris\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: spark, scala, java, python\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Internship - 6 months - Data Engineer - MS PNL - Generic calculation engine M/F Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/000098-americas-platform-internship-6-months-data-engineer-ms-pnl-generic-calculation-engine-m-f-760834",
-   "title": "Internship - 6 months - Data Engineer - MS PNL - Generic calculation engine M/F",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: internship - 6 months - data engineer - ms pnl - generic calculation engine m/f location: paris, france master's student at a business school, engineering school, or in a master's program in computer science / data engineering. you have a strong command of spark and one of these skills: scala, java, python, with an appetite for distributed systems and the big data field. you are autonomous, rigorous, and have a genuine intellectual curiosity to understand the business challenges of risk management. you demonstrate responsiveness and initiative, capable of proposing solutions and defending them. you are motivated by the impact of building a generic engine. and last but not least, you are perfectly fluent in english. you will be contacted by one of our recruiters before meeting our business experts. an ideal opportunity for exchange to highlight your personality as well as your project. automatic translation"
-  }
- },
- "1002129026036_548583": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 548583,
-  "date": "2026-12-23T09:48:04+00:00",
-  "link": "https://t.me/revacancy_global/548583",
-  "text": "⬜️ Data Analyst - Core Data Research, Discovery, and Structure Specialist | IC\n▫️ NIC Industries\n▫️ United States of America | White City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, excel\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst - Core Data Research, Discovery, and Structure Specialist IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/nic-industries-data-analyst-core-data-research-discovery-and-structure-specialist-760836",
-   "title": "Data Analyst - Core Data Research, Discovery, and Structure Specialist",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "nic industries is hiring a data analyst to be the starting point for reporting and data discovery across our business systems. you'll lead the first phase of projects that matter to the whole company: digging into the data, finding the gaps, and laying the groundwork for the reports our teams rely on. if you're good with sql, quick to notice when a number doesn't look right, and willing to say so, we'd like to hear from you. what you'll do write sql queries and use a database client to explore and understand company data lead phase one of production forecasting tools, sales insights reporting, and standard business kpis catch incomplete, inconsistent, or missing information before it reaches a report adapt reports to different users and interfaces present the facts accurately and objectively, even when the news is unwelcome take ownership of problems, find solutions, and deliver reliable results on time keep improving data accuracy and reporting quality what you'll need proficiency in sql working knowledge of standard microsoft business applications, including advanced excel (pivottables, xlookup, and other advanced functions) a methodical approach to troubleshooting and good judgment about when to escalate clear communication and strong documentation habits ability to work on-site and move between office and production areas ability to pass a background check and drug screen (thc included) nice to have power bi, power query, and dax experience supporting manufacturing or production environments understanding of gaap what we offer monthly profit-sharing bonus health, dental, and vision insurance paid time off and holidays retirement plan with company contributions career growth and development opportunities"
-  }
- },
  "1002129026036_548624": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17156,6 +17094,57 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37330-bi-analitik | МКБ | BI-аналитик | Москва (м. Деловой центр / м. Москва Сити / м. Тестовская) |  | posted: 2026-12-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_549275": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 549275,
+  "date": "2026-12-23T16:38:08+00:00",
+  "link": "https://t.me/revacancy_global/549275",
+  "text": "🟥 Global Data Platform Delivery Lead | 10 year(s) | Senior | Lead\n▫️ Boston Scientific | Medical devices\n▫️ Poland | Warsaw\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: jira, sap, confluence\nTags: #red #it #it_project_mgmt\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Global Data Platform Delivery Lead 10 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/boston-scientific-global-data-platform-delivery-lead-761674",
+   "title": "Global Data Platform Delivery Lead",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "additional locations: n/a diversity - innovation - caring - global collaboration - winning spirit - high performance at boston scientific, we’ll give you the opportunity to harness all that’s within you by working in teams of diverse and high-performing employees, tackling some of the most important health industry challenges. with access to the latest tools, information and training, we’ll help you in advancing your skills and career. here, you’ll be supported in progressing – whatever your ambitions. global data platform delivery lead about the role at boston scientific, we are committed to transforming lives through innovative medical solutions. we are looking for an experienced platform delivery lead to drive the end-to-end delivery of a strategic global supply chain enterprise data and application platform. in this role, you will oversee a complex technology delivery portfolio, including platform development, data integrations and application releases. you will act as the central point of coordination across business, technology, integration, governance and quality teams, ensuring alignment with enterprise priorities and predictable delivery. this is a high-impact global role offering the opportunity to influence technology transformation across manufacturing and distribution operations while working closely with senior business and technology leaders. your responsibilities will include lead end-to-end platform delivery, including data ingestion, integrations, write-back to source systems and application release coordination. lead scrum of scrums across platform, integration, application development and partner teams, ensuring alignment, accountability and timely delivery. coordinate application releases across development, test and production environments, ensuring compliance with governance, quality, gxp and validation requirements. partner with business teams and product owners to align delivery activities with strategic enterprise priorities. manage demand intake, delivery priorities, dependencies and resource allocation across multiple workstreams. establish clear roles, responsibilities, ownership and handover processes across internal teams and external partners. monitor delivery performance, risks, dependencies and resource availability using jira and program dashboards. proactively identify delivery challenges, remove blockers and recommend solutions. provide clear status updates, risk assessments and recommendations to senior business and technology leaders. coordinate multiple technology partners and external vendors to ensure effective collaboration and delivery. support platform adoption and rollout across global manufacturing and distribution sites. required qualifications bachelor's degree in computer science, information systems, engineering, supply chain or a related field. minimum of 10 years of experience in technology program management or platform delivery, including at least 5 years leading large, cross-functional enter"
+  }
+ },
+ "1002129026036_549299": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 549299,
+  "date": "2026-12-23T17:01:15+00:00",
+  "link": "https://t.me/revacancy_global/549299",
+  "text": "🟥 Senior Data & Analytics Engineer (m/f/d) | 5 year(s) | Senior | IC\n▫️ Agile Robots SE | Robotics and AI\n▫️ Germany | Munich\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sap_s4hana, sap, microsoft_fabric, power_bi, python, pyspark, git, databricks\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data & Analytics Engineer (m/f/d) 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/agile-robots-se-senior-data-analytics-engineer-m-f-d-761714",
+   "title": "Senior Data & Analytics Engineer (m/f/d)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: senior data & analytics engineer (m/f/d) location: munich, bavaria, germany at agile robots, we are bridging the gap between ai and robotics. as a senior data & analytics engineer in our group bi function, you will build and own the automated data foundation that powers leadership reporting, financial controlling, and enterprise ai use cases. joining ahead of our sap s/4hana go-live, you will play a pivotal role in ensuring our new erp data flows seamlessly into modern analytics from day one. you will partner closely with senior business analysts, controlling, it, and our process excellence & ai team to turn complex operational data into trusted, decision-grade data products. technology direction: our stack is not yet final. current candidates are sap datasphere (ingestion), microsoft fabric lakehouse / onelake (storage and transformation), and power bi (semantic models and dashboards), with git and ci/cd. we are open to other state-of-the-art data solutions, and you will co-design the target architecture with us. key responsibilities architect & build the data platform: design and run automated elt/etl pipelines ingesting data from sap, crm, and external sources into a modern cloud lakehouse following a medallion architecture (raw, business entities, and reporting metrics). evaluate state-of-the-art data technologies and co-design the group’s target architecture and technology stack. deliver trusted semantic & reporting layers: provide a documented, daily-refreshed metrics layer for our senior business analysts. maintain power bi semantic models and step in to build or troubleshoot management dashboards during peak loads or absences. ensure data quality, governance & observability: implement automated reconciliation checks against sap, enforce row-level security (rls) aligned with it authorizations, and manage closed-period snapshots to guarantee reproducible financial numbers. drive engineering excellence & ai enablement: apply software engineering best practices (git, automated testing, ci/cd, cost/performance tuning). leverage llm tools to accelerate coding and documentation, explore ai-assisted anomaly detection, and supply clean, governed datasets for company-wide ai initiatives. sap project support (interim, until august 2027): as an interim responsibility with a target end date of august 2027, participate in the sap s/4hana project and provide project support from a data perspective, representing the bi data architecture and partnering with it and business data owners on source-to-target lineage. what you bring (requirements) experience: 5+ years in data engineering or analytics engineering, backed by a degree in computer science, information systems, engineering, or a related field. modern data stack: advanced sql and dimensional data modeling skills, with hands-on experience building elt pipelines using python/pyspark and lakehouse platforms (microsoft fabric, databricks, or snowflake). sap ecosystem: proven experience extracting"
+  }
  }
 }
