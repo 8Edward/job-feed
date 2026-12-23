@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 103 дн."
+   "why": "висит 104 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 103 дн."
+   "why": "висит 104 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 103 дн."
+   "why": "висит 104 дн."
   }
  },
  "1002129026036_358300": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -16441,58 +16441,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_548624": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 548624,
-  "date": "2026-12-23T10:00:19+00:00",
-  "link": "https://t.me/revacancy_global/548624",
-  "text": "⬜️ Cloud Data Engineer | IC\n▫️ Scotiabank | Banking\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, airflow, databricks, gcp, bigquery, terraform, power_bi\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Cloud Data Engineer IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/scotiabank-cloud-data-engineer-760880",
-   "title": "Cloud Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "requisition id: 282642 join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. we’re looking for a cloud data engineer to join our team in global wealth engineering, where we are leading the development of an asset management data hub. you will play a critical role in building enterprise-grade data pipelines that enable a golden source of truth, while powering downstream applications. this role blends software engineering, data engineering, and elements of data science to bring clean, reliable, and accessible data into our ecosystem is this role right for you? in this role you will: design, develop, and maintain scalable data ingestion and transformation pipelines to integrate various asset management data domains leveraging databricks or google cloud platform (gcp). establish a trusted single source of truth, ensuring data quality, consistency, governance, and accessibility across business functions. implement bronze, silver, and gold data architecture, supporting raw data ingestion, standardization, transformation, and curated datasets for business consumption. develop power bi dashboards and reporting solutions to support business insights, operational reporting, and analytics.. do you have the skills that will enable you to succeed in this role? we’d love to work with you if you have: bachelor’s degree, with a technology, computer science, or software engineering background. experience designing and building enterprise-grade data ingestion pipelines, including handling data from various sources such as rest apis, ftp, and file-based inputs strong proficiency in python for data processing, scripting, and orchestration tasks familiarity with workflow orchestration tools like apache airflow (or equivalents) for scheduling and managing data pipelines solid understanding of data transformation techniques, including cleaning, validation, and standardization across heterogeneous formats experience creating and managing datasets and tables optimized for query performance and storage efficiency, ideally in cloud-native warehouses like bigquery proficiency in sql for querying, analysis, and validation of data pipelines hands-on experience with cloud storage and compute platforms, preferably databricks or google cloud platform (gcp) working knowledge of infrastructure as code (iac) tools such as terraform for provisioning and maintaining cloud resources ability to proactively identify and resolve data quality issues, schema inconsistencies, and pipeline failures through analysis and debugging solid understanding of asset management data domains including investor accounts, client onboarding, subscriptions, redemptions, transfers, holdings, transactions, and distributions. solid understanding of asset management and transfer agency data domains, including investor accounts, client onboarding, subscriptions, redemptions, transfers, holdings, transactions, and distributions. strong power bi development skills,"
-  }
- },
- "1002129026036_548673": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 548673,
-  "date": "2026-12-23T10:06:51+00:00",
-  "link": "https://t.me/revacancy_global/548673",
-  "text": "🟩 Data Engineer | 1 year(s) | Junior | IC\n▫️ Clera | Cybersecurity\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python\nTags: #green #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 1 year(s) Junior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/clera-data-engineer-760935",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "about the role join the data engineering team at a cybersecurity company building intelligence from global threat patterns and street-level data. you will develop and maintain production data infrastructure that supports analytics, reporting, and machine learning. what you'll do build, test, and maintain etl pipelines for structured and unstructured data, with a focus on stability and performance. develop data transformations, validation, and quality monitoring to keep data reliable and useful. design data warehouse solutions and dimensional models for analytics and reporting. establish data quality monitoring, alerting, and remediation processes. contribute to data architecture decisions and implement data platform improvements. work with data scientists, analysts, and engineering teams to clarify requirements and resolve incidents. what we're looking for 1 to 2 years of professional experience building production data pipelines. strong sql skills and experience with data modeling best practices. proficiency in python for data engineering. hands-on experience with data warehouses, dimensional data models, workflow orchestration, and automation tools. experience with modern data stack tools and data quality and governance practices. experience working with large-scale datasets; geospatial data experience is a plus. familiarity with web scraping and an understanding of ml and ai infrastructure. collaborative approach to working across technical teams. u.s. citizenship is required. compensation & benefits salary: $150,000 annually. visa sponsorship is not available. location fully remote."
-  },
-  "archived": true
- },
  "w_9634705ae959": {
   "source": "web",
   "title": "Data Engineer (AWS) - Remote Work | REF#303436",
@@ -16531,35 +16479,6 @@
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117834967026899329 | @Remotely@mastodon.social | ⚡ Remote Senior Data Engineer, Ads Data (AI Native) at Life360. ✅ Apply here: https:// jobicy.com/jobs/170711-senior-… | mastodon.world |  | posted: 2026-12-23",
   "status": "new",
   "fav": false
- },
- "1002129026036_548722": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 548722,
-  "date": "2026-12-23T10:15:59+00:00",
-  "link": "https://t.me/revacancy_global/548722",
-  "text": "🟩 Associate Data Analyst | Junior | IC\n▫️ Sphera | Enterprise software for environmental, health, safety and sustainability\n▫️ Poland\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi, excel, powerpoint, powerquery\nTags: #green #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Associate Data Analyst Junior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/sphera-associate-data-analyst-760998",
-   "title": "Associate Data Analyst",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Poland"
-   ],
-   "countries": [
-    "Poland"
-   ],
-   "text": "sphera is a leading global provider of enterprise software and services that enables companies to manage and optimize their environmental, health, safety and sustainability. our mission is to create a safer, more sustainable and productive world. sphera is a portfolio company of blackstone, a u.s.-based alternative asset investment company that focuses on private equity, technology and innovation, and more. blackstone businesses succeed through strong partnerships, a personalized approach and a commitment to exceptional performance with uncompromising integrity. sphera and blackstone are leaders in the environmental, social and governance (esg) space. we are guided by our core values of customer centricity, accountability, bias to action, innovation, and collaboration. these values help us recruit the right talent to join our rapidly expanding team of around the globe. it is important to us that each and every spherion is not only eager to challenge themselves and knows how to get work done but is an awesome addition to our company culture. we are looking for a detail-oriented and analytical associate data analyst to join our risk research team. in this role, you will play a key part in transforming data into meaningful insights that support business decisions, improve processes, and drive operational efficiency. you will work closely with cross-functional teams to maintain data quality, develop reports and dashboards, and identify opportunities for automation and continuous improvement. what you will do: extract, manipulate and model data related to business development, system performance and process efficiency take ownership of new database initiative, working together with other teams; be in charge of ensuring that the business partner data is accurate and high-quality generate reports from sql databases produce dashboards, including graphs, tables, and other visualizations, creating presentation decks using powerpoint reporting on required data improvements to maintain high quality of reporting what we are looking for: bachelor degree (or equivalent) in a technical field preferably mathematics, statistics, economics very good knowledge of spoken and written english excellent analytical, problem solving, skills and attention to detail very good excel skills (e.g. functions like sumifs, countifs, and vlookup, charts, pivot tables, power query) basic knowledge of writing sql queries knowledge of microsoft office applications ability to use ai tools to aggregate and analyse data, create dashboards and reports, and identify opportunities for process automation comfortable translating operational needs into clear requirements and collaborating with technical teams on automation improvements some experience using power bi, any other data visualization tools what we offer: work from home policy contract of employment from day one in the company private medical care, multisport card a friendly, open-minded and international team as a great work envir"
-  },
-  "archived": true
  },
  "1002129026036_548726": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17163,6 +17082,37 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://careers.nebius.com/?gh_jid=4833631101 | Nebius | Chief Power Engineer (Data Centers) | Lappeenranta, Finland |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_549404": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 549404,
+  "date": "2026-12-23T19:07:17+00:00",
+  "link": "https://t.me/revacancy_global/549404",
+  "text": "⬜️ Analytics Engineer\n▫️ Moonpig | Online gifting and greetings cards\n▫️ London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics Engineer",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "w_9619feccce05": {
+  "source": "web",
+  "title": "Analytics Engineer",
+  "company": "Nom Nom",
+  "location": "Удалённо · Nashville, TN",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/analytics-engineer-at-nom-nom-4504166037",
+  "date": "2026-12-18T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/analytics-engineer-at-nom-nom-4504166037 | Nom Nom | Analytics Engineer | Удалённо · Nashville, TN |  | posted: 2026-12-18",
   "status": "new",
   "fav": false
  }
