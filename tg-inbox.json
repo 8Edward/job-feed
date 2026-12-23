@@ -975,7 +975,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_2488a2ab963c": {
@@ -1011,7 +1011,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_8456184ecd98": {
@@ -1047,7 +1047,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_b8e24b4bc5c6": {
@@ -1083,7 +1083,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_926accbe52d2": {
@@ -1130,7 +1130,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_fe72a8fe6731": {
@@ -4604,25 +4604,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139779129 | ИЦ АЙ-ТЕКО | Middle Data Engineer (СберAds) | Москва |  | posted: 2026-11-24",
   "status": "new",
   "fav": false
- },
- "w_8ebd13e77dc0": {
-  "source": "web",
-  "title": "Lead Product Analyst / Инженер по аналитике данных (AI и эксперименты)",
-  "company": "ArtWorkout",
-  "location": "Сербия",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139767707",
-  "date": "2026-11-23T20:00:39.140000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139767707 | ArtWorkout | Lead Product Analyst / Инженер по аналитике данных (AI и эксперименты) | Сербия |  | posted: 2026-11-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_bdeccca81ef3": {
   "source": "web",
@@ -13180,22 +13161,6 @@
   "status": "new",
   "fav": false
  },
- "w_30511921ef03": {
-  "source": "web",
-  "title": "Chief Power Engineer (Data Centers)",
-  "company": "Nebius",
-  "location": "Lappeenranta, Finland",
-  "comp": "",
-  "site": "Nebius",
-  "link": "https://careers.nebius.com/?gh_jid=4833631101",
-  "date": "2026-11-23T12:25:57-05:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://careers.nebius.com/?gh_jid=4833631101 | Nebius | Chief Power Engineer (Data Centers) | Lappeenranta, Finland |  | posted: 2026-11-23",
-  "status": "new",
-  "fav": false
- },
  "1002129026036_537921": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17082,25 +17047,6 @@
   "source": "tg",
   "title": "Senior MLOps Engineer"
  },
- "w_efccce6dfbbb": {
-  "source": "web",
-  "title": "BI-аналитик",
-  "company": "МКБ",
-  "location": "Москва (м. Деловой центр / м. Москва Сити / м. Тестовская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37330-bi-analitik",
-  "date": "2026-12-23T09:10:18.613109+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37330-bi-analitik | МКБ | BI-аналитик | Москва (м. Деловой центр / м. Москва Сити / м. Тестовская) |  | posted: 2026-12-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "1002129026036_549275": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17146,5 +17092,78 @@
    "countries": [],
    "text": "title: senior data & analytics engineer (m/f/d) location: munich, bavaria, germany at agile robots, we are bridging the gap between ai and robotics. as a senior data & analytics engineer in our group bi function, you will build and own the automated data foundation that powers leadership reporting, financial controlling, and enterprise ai use cases. joining ahead of our sap s/4hana go-live, you will play a pivotal role in ensuring our new erp data flows seamlessly into modern analytics from day one. you will partner closely with senior business analysts, controlling, it, and our process excellence & ai team to turn complex operational data into trusted, decision-grade data products. technology direction: our stack is not yet final. current candidates are sap datasphere (ingestion), microsoft fabric lakehouse / onelake (storage and transformation), and power bi (semantic models and dashboards), with git and ci/cd. we are open to other state-of-the-art data solutions, and you will co-design the target architecture with us. key responsibilities architect & build the data platform: design and run automated elt/etl pipelines ingesting data from sap, crm, and external sources into a modern cloud lakehouse following a medallion architecture (raw, business entities, and reporting metrics). evaluate state-of-the-art data technologies and co-design the group’s target architecture and technology stack. deliver trusted semantic & reporting layers: provide a documented, daily-refreshed metrics layer for our senior business analysts. maintain power bi semantic models and step in to build or troubleshoot management dashboards during peak loads or absences. ensure data quality, governance & observability: implement automated reconciliation checks against sap, enforce row-level security (rls) aligned with it authorizations, and manage closed-period snapshots to guarantee reproducible financial numbers. drive engineering excellence & ai enablement: apply software engineering best practices (git, automated testing, ci/cd, cost/performance tuning). leverage llm tools to accelerate coding and documentation, explore ai-assisted anomaly detection, and supply clean, governed datasets for company-wide ai initiatives. sap project support (interim, until august 2027): as an interim responsibility with a target end date of august 2027, participate in the sap s/4hana project and provide project support from a data perspective, representing the bi data architecture and partnering with it and business data owners on source-to-target lineage. what you bring (requirements) experience: 5+ years in data engineering or analytics engineering, backed by a degree in computer science, information systems, engineering, or a related field. modern data stack: advanced sql and dimensional data modeling skills, with hands-on experience building elt pipelines using python/pyspark and lakehouse platforms (microsoft fabric, databricks, or snowflake). sap ecosystem: proven experience extracting"
   }
+ },
+ "1001454051708_1056": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1056,
+  "date": "2026-12-23T17:25:13+00:00",
+  "link": "https://t.me/dataeng_jobs/1056",
+  "text": "Experienced Data Engineer - Regional Development - Clermont-Ferrand\nSopra Steria\n📍 Hybrid · Aubière, Auvergne-Rhône-Alpes, France · Clermont-Ferrand, Auvergne-Rhône-Alpes, France\n🧰 Snowflake · Databricks · BigQuery · Azure Data Factory\nExperienced data engineer role supporting regional industrial clients with data platform modernization and cloud migration. Responsibilities include designing data architectures, building and orchestrating batch and streaming pipelines, developing PySpark and SQL transformations, and ensuring data quality and performance. The role works with tools such as Snowflake, Azure Data Factory…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Experienced Data Engineer - Regional Development - Clermont-Ferrand"
+ },
+ "1001454051708_1057": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1057,
+  "date": "2026-12-23T17:25:22+00:00",
+  "link": "https://t.me/dataeng_jobs/1057",
+  "text": "Staff Data Engineer\nImprint\n📍 New York City\n🧰 dbt · Airflow · S3\nImprint is hiring a Staff Data Engineer in New York City to design and build its data platform, including Snowflake, dbt, and real-time CDC pipelines. The role is a hands-on individual contributor position that creates production code, sets data modeling and quality standards, and delivers secure partner data products. It requires 10+ years of data engineering experience and deep expertise with…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Data Engineer"
+ },
+ "1001454051708_1058": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1058,
+  "date": "2026-12-23T17:25:45+00:00",
+  "link": "https://t.me/dataeng_jobs/1058",
+  "text": "Senior Data Engineer\nLiveKit\n📍 Remote (Canada, United States) · United States\n🧰 BigQuery · Kubernetes · Kafka · Terraform\nLiveKit seeks a Senior Data Engineer to own data ingestion, streaming, and pipeline services on GCP using Kafka, Prefect, BigQuery, and Kubernetes. The role includes building AI-powered data platform workflows, observability, and secure data availability for analytics teams. It is remote for candidates located in the United States or Canada.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer"
+ },
+ "w_aa4de8502265": {
+  "source": "web",
+  "title": "Public Health Data Analyst I",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n5e5kmk6ri2a",
+  "date": "2026-12-23T18:01:26.185000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5e5kmk6ri2a | @remote-work-app.bsky.social | Public Health Data Analyst I | Bluesky |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "w_30511921ef03": {
+  "source": "web",
+  "title": "Chief Power Engineer (Data Centers)",
+  "company": "Nebius",
+  "location": "Lappeenranta, Finland",
+  "comp": "",
+  "site": "Nebius",
+  "link": "https://careers.nebius.com/?gh_jid=4833631101",
+  "date": "2026-12-18T07:40:28-05:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://careers.nebius.com/?gh_jid=4833631101 | Nebius | Chief Power Engineer (Data Centers) | Lappeenranta, Finland |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
  }
 }
