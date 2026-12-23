@@ -4829,25 +4829,6 @@
   "status": "new",
   "fav": false
  },
- "w_5964992a70ea": {
-  "source": "web",
-  "title": "Senior Business Intelligence Analyst – Product Analytics",
-  "company": "ZoomInfo Technologies LLC",
-  "location": "Anywhere in the World",
-  "comp": "",
-  "site": "We Work Remotely",
-  "link": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-business-intelligence-analyst-product-analytics",
-  "date": "2026-11-23T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-business-intelligence-analyst-product-analytics | ZoomInfo Technologies LLC | Senior Business Intelligence Analyst – Product Analytics | Anywhere in the World | posted: 2026-11-23",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_e9cc52732543": {
   "source": "web",
   "title": "Data Engineer",
@@ -16764,284 +16745,6 @@
   "status": "new",
   "fav": false
  },
- "w_ef81b337a867": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i",
-  "date": "2026-12-16T14:01:13.841000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
- "w_973f8fc86c31": {
-  "source": "web",
-  "title": "Старший дата-инженер / DWH-инженер",
-  "company": "VK · VK Музыка",
-  "location": "Удалённо · Санкт-Петербург",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/52801/",
-  "date": "2026-12-22T22:13:00.013552+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/52801/ | VK · VK Музыка | Старший дата-инженер / DWH-инженер | Удалённо · Санкт-Петербург |  | posted: 2026-12-22",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 79 дн."
-  },
-  "archived": true
- },
- "w_1e403c0c21cf": {
-  "source": "web",
-  "title": "Старший инженер доступности баз данных",
-  "company": "VK · Дата-сервисы VK Tech",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/55034/",
-  "date": "2026-12-22T23:13:35.749066+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-22",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 64 дн."
-  },
-  "archived": true
- },
- "w_9efa9030a215": {
-  "source": "web",
-  "title": "Data Quality Engineer в платформу данных",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx",
-  "date": "2026-12-22T23:13:35.749647+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-22",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 67 дн."
-  },
-  "archived": true
- },
- "w_03b91f84857e": {
-  "source": "web",
-  "title": "ML Engineer / Data Scientist (Data Quality)",
-  "company": "USETECH",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality",
-  "date": "2026-12-22T23:13:35.749908+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality | USETECH | ML Engineer / Data Scientist (Data Quality) | Удалённо |  | posted: 2026-12-22",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 47 дн."
-  },
-  "archived": true
- },
- "w_cff1403e6e62": {
-  "source": "web",
-  "title": "Аналитик данных, Группа аналитики контактного центра",
-  "company": "Ozon",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra",
-  "date": "2026-12-22T23:13:35.750564+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-22",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 79 дн."
-  },
-  "archived": true
- },
- "1002129026036_547654": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 547654,
-  "date": "2026-12-22T23:09:31+00:00",
-  "link": "https://t.me/revacancy_global/547654",
-  "text": "🟥 Data Engineer| Career at Mantu | 4 year(s) | Middle | IC\n▫️ Amaris Consulting | IT consulting\n▫️ 115k CAD Annually\n▫️ Toronto\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, azure, salesforce, github, azure_devops, terraform\nTags: #red #it #remote #python\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer Career at Mantu 4 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/amaris-consulting-data-engineer-career-at-mantu-759765",
-   "title": "Data Engineer| Career at Mantu",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Canada",
-    "Montenegro",
-    "United States",
-    "United Kingdom",
-    "Germany"
-   ],
-   "countries": [
-    "Canada",
-    "Montenegro",
-    "United States",
-    "United Kingdom",
-    "Germany",
-    "France",
-    "Spain",
-    "Italy",
-    "Netherlands",
-    "Ireland",
-    "Portugal",
-    "Poland",
-    "Sweden",
-    "Finland",
-    "Denmark",
-    "Norway",
-    "Belgium",
-    "Austria",
-    "Switzerland",
-    "Czech Republic",
-    "Estonia",
-    "Latvia",
-    "Lithuania",
-    "Greece",
-    "Romania",
-    "Bulgaria",
-    "Hungary",
-    "Croatia",
-    "Slovenia",
-    "Slovakia",
-    "Cyprus",
-    "Malta",
-    "Iceland",
-    "Luxembourg",
-    "Ukraine",
-    "Georgia",
-    "United Arab Emirates",
-    "Saudi Arabia",
-    "Israel",
-    "South Africa",
-    "Egypt",
-    "Kenya",
-    "Nigeria"
-   ],
-   "text": "job description data engineer | azure & salesforce | remote is this you? you are a data engineer who combines strong python development skills with cloud integration expertise and careful data-handling practices. you enjoy building reliable services, automating delivery, connecting enterprise platforms, and applying ai capabilities in a structured and responsible way. requirements must have 4–6 years of relevant experience in data engineering, software development, or cloud integration. strong python development and testing skills, with experience building maintainable production services. experience with azure serverless or container services, key vault, managed identity, application monitoring, and secure cloud configurations. experience integrating enterprise platforms through rest apis, including jira cloud and salesforce with oauth jwt authentication. experience with ci/cd and infrastructure as code using tools such as github actions or azure devops, together with bicep or terraform. nice-to-have experience with enterprise ai services, structured output, prompt versioning, and evaluation sets. familiarity with salesforce knowledge, salesforce data cloud, or boomi. healthcare or hipaa experience, including phi redaction and safe logging, and hands-on use of generative ai tools for software development. if this role resonates with you and you meet most of the criteria, we encourage you to apply. at amaris consulting, we hire for drive, mindset, and potential as much as for credentials. what you’ll build why this role you will build secure, reliable data and integration services connecting enterprise platforms, cloud environments, and ai-enabled capabilities. you will work at the intersection of python engineering, azure services, salesforce integration, devops, and responsible data handling. you will contribute to solutions where testing, observability, security, and operational reliability are treated as core engineering responsibilities. what you’ll do develop and test python services supporting data integration, workflow automation, and enterprise system connectivity. build and operate cloud services using azure functions or container-based platforms, key vault, managed identity, and application monitoring. integrate jira cloud and salesforce through secure rest apis and oauth jwt authentication. implement ai-enabled services using structured outputs, versioned prompts, evaluation sets, and controlled deployment practices. create and maintain ci/cd pipelines and infrastructure as code using github actions or azure devops, bicep, or terraform. apply phi redaction, safe logging, secure data handling, and production-quality engineering practices throughout the delivery lifecycle. what we offer international mobility across 60+ countries. ai training from day one: from fundamentals to agentic ai. 75% of our leaders started at entry level, your starting point does not define your ceiling. a culture of intrapreneurship: your ideas can become real"
-  },
-  "archived": true
- },
- "1002129026036_547659": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 547659,
-  "date": "2026-12-22T23:15:02+00:00",
-  "link": "https://t.me/revacancy_global/547659",
-  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Fairphone | Consumer electronics\n▫️ Europe | Amsterdam\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, bigquery, terraform, gcp\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/fairphone-senior-data-engineer-759770",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium"
-   ],
-   "countries": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium",
-    "Bulgaria",
-    "Switzerland",
-    "Cyprus",
-    "Czech Republic",
-    "Germany",
-    "Denmark",
-    "Estonia",
-    "Spain",
-    "Finland",
-    "Faroe Islands",
-    "France",
-    "United Kingdom",
-    "Georgia",
-    "Guernsey",
-    "Gibraltar",
-    "Greece",
-    "Croatia",
-    "Hungary",
-    "Ireland",
-    "Isle of Man",
-    "Iceland",
-    "Italy",
-    "Jersey",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Latvia",
-    "Monaco",
-    "Montenegro",
-    "North Macedonia",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Sweden",
-    "Slovenia",
-    "Svalbard and Jan Mayen",
-    "Slovakia",
-    "San Marino",
-    "Ukraine",
-    "Holy See"
-   ],
-   "text": "fairphone is more than just a company - we are a global leader in sustainable, modular electronics, on a mission to change the electronics industry from the inside out. built on strong social and environmental values, we are a diverse and inclusive team from all walks of life creating market consumer electronics that make a real impact. at fairphone, you will find a supportive and safe space where everyone can be themselves, collaborate openly, and have the freedom to learn and grow - because that’s how we innovate and drive change together! so… are you a proactive, self-motivated team player who loves taking initiative and bringing positive energy? do you thrive in a fast-moving start-up or scale-up environment? are you a great communicator who values collaboration and embraces different perspectives? and most importantly, do you feel a strong connection to fairphone’s mission and values? if you're nodding along and thinking, “yes, that’s me!”, then check out our vacancy below! please know that we acknowledge that we are living in a time where the use of ai can bring many efficiencies and support. however, we want to know the real you. please try to limit the use of ai tools to generate answers to the application; we value authenticity and encourage you to use your creativity! location: amsterdam or remote from europe/uk hours: 40 hours per week start: 15.02.2027 contract duration: the 1st 12-month employment contract with the possibility of extension to permanent deadline to apply: we review applications on a rolling basis. please apply as soon as possible. as fairphone expands its product range, commercial channels, and measurable environmental and social impact, we are building our central data team. joining as a founding senior member alongside our data engineering principal gives you direct ownership over our cloud data platform, core data models, and engineering standards from early foundations. your work connects manufacturing, supply chain, multi-channel commerce, modular repairs, customer support, finance, and sustainability into one shared data foundation as the business scales. what you will do: co-design and evolve our end-to-end data platform architecture and european serverless cloud infrastructure across system boundaries, storage and compute trade-offs, access security, privacy controls, and cost management. architect and run production data integrations and pipelines connecting core operational systems and external supply, retail, and service partners. build shared core data models covering orders, inventory, financial flows, and multi-year hardware lifecycles across spare-part and module repairs. establish automated data-quality, lineage, and source-reconciliation standards across the warehouse. develop reliable ai-assisted ingestion and transformation workflows backed by structured validation checks, and support upcoming european product-longevity and sustainability reporting. your short- and long-term goals: first 90 days: ta"
-  },
-  "archived": true
- },
  "1002129026036_547672": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17162,6 +16865,140 @@
   "date": "2026-12-23T00:14:06.841146+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1556514/analitik-dannyx-obrabotka-obrashhenij-klientov | РЕАЛИСТ БАНК | Аналитик данных (обработка обращений клиентов) | Удалённо · от 120 000 до 120 000 руб. |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_547678": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 547678,
+  "date": "2026-12-23T00:14:36+00:00",
+  "link": "https://t.me/revacancy_global/547678",
+  "text": "🟪 Senior Data Engineer | 4 year(s) | Senior | IC\n▫️ Prendio - BioProcure | eProcurement services for life sciences\n▫️ 125k - 150k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, dbt, snowflake, git\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 4 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/prendio-bioprocure-senior-data-engineer-759792",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: senior data engineer location: remote title: senior data engineer location: remote - headquarters located in burlington, ma job type: remote flsa classification: exempt reports to: vp of data analytics department: data compensation: base salary range: $125,000 - $150,000 (this role is compensated as base salary plus a company discretionary bonus. the bonus is determined by company performance and is not guaranteed.) the opportunity at prendio, we’re more than a procurement service, we’re a trusted eprocurement partner focused on finding savings and extending the cash runway for early-stage and growing life sciences companies bringing life-changing therapies to market. our mission is to make procurement faster, easier, and more cost-effective, so scientists can stay focused on their groundbreaking research. job overview at prendio bioprocure, we’re more than a procurement service, we’re a trusted eprocurement partner focused on finding savings and extending the cash runway for early-stage and growing life sciences companies bringing life-changing therapies to market. our mission is to make procurement faster, easier, and more cost-effective, so scientists can stay focused on their groundbreaking research. the senior data engineer builds the data foundation that makes self serve analytics reliable for team at prendio-bioprocure. you will create a shared semantic layer with consistent metric definitions, develop ai agents that answer plain-english, and build secure connections that let ai assistants use governed data safely. your primary focus is the core data platform and the ai use cases of operations teams. key responsibilities semantic layer and data modeling build and maintain the semantic layer and common metric definitions used by dashboards, data apps, and ai agents. develop dbt models and pipelines in snowflake for new data sources, such as crm, support, finance, and external data sources. ai agents and mcp build, extend, and maintain ai agents that answer plain-english. build and maintain mcp servers and tool integrations. build retrieval and document-processing pipelines that make unstructured content searchable and usable by agents. evaluation and quality build evaluation sets and automated accuracy tests for every agent; monitor answer quality, drift, latency, and cost after release. build data quality checks and observability into the pipelines that agents and dashboards rely on. team enablement partner with analysts to turn business workflows into reliable pipelines, integrations, and agent tools. build reusable components that can be adopted for additional use cases rather than one-off solutions. engineering practices follow and improve team standards for code review, testing, ci/cd, documentation, and access control. use ai coding tools in daily development and share practices that make the team faster. qualifications & skills 4+ years in data engineering, analytics engineering, or software engineering with a data focus. stro"
+  },
+  "archived": true
+ },
+ "1002129026036_547679": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 547679,
+  "date": "2026-12-23T00:17:36+00:00",
+  "link": "https://t.me/revacancy_global/547679",
+  "text": "🟪 Senior Data Engineer - Services Special Project - Jobs - Careers at Apple | 8 year(s) | Senior | IC\n▫️ Apple | Technology\n▫️ 184.7k - 324.8k USD Annually\n▫️ United States of America | Cupertino\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: kafka, spark, airflow, iceberg, flink, python, scala, java\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer - Services Special Project - Jobs - Careers at Apple 8 year(s) Senior",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/apple-senior-data-engineer-services-special-project-jobs-careers-at-apple-759793",
+   "title": "Senior Data Engineer - Services Special Project - Jobs - Careers at Apple",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "at apple, great ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. our team is building a massive, real-time platform that transforms continuous streams of multimodal data (including structured, image, and log data) into an intelligent, searchable foundation. we are seeking a senior data engineer help drive not only our team's data processing systems, but also to partner at a larger scale, coordinating and synching strategically with other business groups and organizations within apple. we are seeking a data engineer with deep expertise in etl/elt, data architecture, and applied ml pipelines to help build, and operations of this infrastructure. as a key developer on our team, you will help build systems which support our projects. build and implement batch and streaming etl/elt pipelines that ingest, process, and model data from diverse sources, including unstructured media and real-time event streams, ensuring high reliability, performance, and scalability. develop and maintain kafka-based ingestion and processing pipelines, ensuring reliable data delivery across services and into the data lake. build robust logical and physical data models with a focus on dimensional modeling, versioning, and storage patterns (e.g., parquet, orc) optimized for ingest, reporting, and operational use cases. define and enforce data quality checks, slas, and observability standards to ensure data is accurate, timely, versioned, and trusted by stakeholders. integrate and enrich raw signals with metadata and attribution to power downstream use cases such as analytics, billing, planning, and optimization. implement standard methodologies for data lineage, metadata management, schema governance, versioning, and security in alignment with apple's standards for data protection and privacy. deliver solutions that include logging, anomaly detection, data validation, cleaning, and transformation, with strong emphasis on monitoring, debuggability, and continuous improvement. work closely with ml engineers, data scientists, platform teams, and leadership to translate requirements into scalable, reliable data solutions. help advance the team's data stack, including tooling, frameworks, and standards for development, testing, deployment, and operations. masters degree 8+ years of experience in data engineering, including building and maintaining large-scale etl/elt data pipelines proficiency in data modeling, especially dimensional modeling, and designing schemas optimized for analytics and reporting experience with leveraging databases including sql/nosql databases (including postgres / cassandra / redis) strong experience with distributed data processing frameworks including apache spark strong experience with parallel processing frameworks: bigtable/hadoop strong software engineering fundamentals and proven experience with scala, java hands-on experience with apache kafka, iceberg, and flink. experience with workflow orchestrat"
+  }
+ },
+ "w_ff144ab3d65b": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "SimbirSoft",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168887",
+  "date": "2026-12-20T14:27:23+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-20",
+  "status": "new",
+  "fav": false
+ },
+ "w_60d7a7d0fd7a": {
+  "source": "web",
+  "title": "Data Engineer (Databricks & Microsoft Fabric) - Remote Work | REF#312952",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31937439",
+  "date": "2026-12-23T00:33:44.276000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31937439 | BairesDev | Data Engineer (Databricks & Microsoft Fabric) - Remote Work / REF#312952 | Удалённо · весь мир |  | posted: 2026-12-23",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_94530cd23692": {
+  "source": "web",
+  "title": "Analytics Engineer (Azure Analysis Services & DAX) - Remote Work | REF#312999",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31937434",
+  "date": "2026-12-23T00:33:41.458000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31937434 | BairesDev | Analytics Engineer (Azure Analysis Services & DAX) - Remote Work / REF#312999 | Удалённо · весь мир |  | posted: 2026-12-23",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_349ac0e124dc": {
+  "source": "web",
+  "title": "Analytics Engineer (dbt & Redshift) - Remote Work | REF#310752",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31937425",
+  "date": "2026-12-23T00:33:39.440000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31937425 | BairesDev | Analytics Engineer (dbt & Redshift) - Remote Work / REF#310752 | Удалённо · весь мир |  | posted: 2026-12-23",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_5f61a7ea273e": {
+  "source": "web",
+  "title": "Risk Data Analyst [Integrated Risk Management]",
+  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+  "location": "Worldwide",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api",
+  "date": "2026-12-23T01:14:34.618533+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api | Banco Plata, S.A., Institución de Banca Múltiple | Risk Data Analyst [Integrated Risk Management] | Worldwide |  | posted: 2026-12-23",
+  "countries": [],
   "status": "new",
   "fav": false
  }
