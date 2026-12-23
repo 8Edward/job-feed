@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 92 дн."
+   "why": "висит 93 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -4464,25 +4464,6 @@
   },
   "archived": true
  },
- "w_877fc685ff59": {
-  "source": "web",
-  "title": "Инженер по продукту СХД (Системы хранения данных)",
-  "company": "QTECH",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139730572",
-  "date": "2026-11-23T09:45:52.552000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139730572 | QTECH | Инженер по продукту СХД (Системы хранения данных) | Москва |  | posted: 2026-11-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_e9cc52732543": {
   "source": "web",
   "title": "Data Engineer",
@@ -4514,7 +4495,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139738056 | Smartis | Senior Data Engineer / DWH | Москва | 300 000–350 000 ₽ | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1002996402378_701": {
   "chat": "No Data No Jobs | Вакансии для аналитиков",
@@ -4559,26 +4545,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139742261 | X5 Tech | Data Scientist/ML Engineer, направление CV | Москва |  | posted: 2026-11-23",
   "status": "new",
   "fav": false
- },
- "w_8ef1e640070d": {
-  "source": "web",
-  "title": "Marketing Data Analyst (B2C)",
-  "company": "AirAdvisor",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/30069857",
-  "date": "2026-11-23T08:02:55.166000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30069857 | AirAdvisor | Marketing Data Analyst (B2C) | Удалённо · весь мир |  | posted: 2026-11-23",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_a45a413f8d67": {
   "source": "web",
@@ -16860,101 +16826,6 @@
    "text": "as a data engineer in the engineering and data solutions department you will work with us on creating software products with a strong focus on security, quality and automation for continuous data flow in the scope of vehicle-to cloud ecosystem, working together with an internationally distributed team, in a hybrid working model. become part of our team and join us in creating state of the art data products. in your role you will: develop data integration solutions for large scale automotive r&d applications design, test and document, reliable and excellent quality data integration solutions design proof-of-concepts and pitch for implementation. contribute to the architecture and implementation of software products for (near)-real time processing. develop solutions for scalable and automatic data processing, involving extract, load, transform (etl/elt) in big data frameworks create and maintain data visualizations in close collaboration with domain experts work in an agile environment with an internationally distributed team and collaborate closely with key stakeholders (project leaders, product owners, solution architects) present and communicate solutions to an international audience guide and mentor new team members technology stack: python (with focus on data libraries: pandas, numpy, scipy etc.) optional: golang, scala, java apache spark / pyspark big data platforms: on premises (hadoop) and cloud (azure databricks/synapse/data factory) automation: azure devops/pipelines / apache airflow / jenkins streaming and messaging: apache kafka, rabbitmq, mqtt virtualization: docker/kubernetes relational dbs (oracle, mysql) and nosql dbs (mongodb) data visualization (e.g. tableau, powerbi) version source control (e.g. git, bitbucket) bsc and/or msc in computer science, automation, electronics and telecommunications, informatics, mathematics or comparable fields minimum 2 years' experience as data engineer working on data integration platforms proficient python programming skills developing quick prototypes for data transformations operations with tables in relational (or non) dbs reporting and monitoring organized, accurate, thorough, and able to monitor work for quality excellent communication skills in english, both spoken and written preferential: practical experience in project coordination roles (e.g. product owner, agile master etc.) likeabosch benefits: your work-life balance is valuable to us, so we offer you: 25 days of annual leave , because work-life balance is essential to us; flexible working hours. your health and well-being is important to us, so we have you covered: medical subscription; accident insurance; sport activities and well-being initiatives. we believe in a life-long learning approach, so you can take advantage of: technical and soft skills trainings; access to e-learning platforms; local and global career development programs; opportunity to attend conferences; bookster subscription. you will be part of a product company . yo"
   }
  },
- "w_7d8e9ac55eb4": {
-  "source": "web",
-  "title": "Senior Engineering Manager (Data Platform)",
-  "company": "Preply",
-  "location": "Barcelona",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6",
-  "date": "2026-10-09T13:09:21.652000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6 | Preply | Senior Engineering Manager (Data Platform) | Barcelona |  | posted: 2026-10-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_dbb3f25c9824": {
-  "source": "web",
-  "title": "Senior Engineering Manager (Data Platform)",
-  "company": "Preply",
-  "location": "London",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/a3c62943-71ef-452e-9796-da02a99b21ec",
-  "date": "2026-10-09T13:11:16.656000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/a3c62943-71ef-452e-9796-da02a99b21ec | Preply | Senior Engineering Manager (Data Platform) | London |  | posted: 2026-10-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_6fe507d33e8c": {
-  "source": "web",
-  "title": "Senior Engineering Manager (Data Platform)",
-  "company": "Preply",
-  "location": "Kyiv",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/2e759dd2-b123-48ed-bf05-150af3cd16bb",
-  "date": "2026-10-09T13:15:59.455000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/2e759dd2-b123-48ed-bf05-150af3cd16bb | Preply | Senior Engineering Manager (Data Platform) | Kyiv |  | posted: 2026-10-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_4a5d71f03a2d": {
-  "source": "web",
-  "title": "Mid/Senior Marketing Data Analyst",
-  "company": "Surfshark",
-  "location": "Vilnius",
-  "comp": "",
-  "site": "Surfshark",
-  "link": "https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4",
-  "date": "2026-10-20T13:49:30.176000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4 | Surfshark | Mid/Senior Marketing Data Analyst | Vilnius |  | posted: 2026-10-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 63 дн."
-  },
-  "archived": true
- },
- "w_686c87ab66ba": {
-  "source": "web",
-  "title": "Mid/Senior User Data Analyst",
-  "company": "Surfshark",
-  "location": "Vilnius",
-  "comp": "",
-  "site": "Surfshark",
-  "link": "https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6",
-  "date": "2026-11-17T10:05:37.105000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6 | Surfshark | Mid/Senior User Data Analyst | Vilnius |  | posted: 2026-11-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 35 дн."
-  },
-  "archived": true
- },
  "w_62a955a327d2": {
   "source": "web",
   "title": "Senior Data Engineer (m/f/d)",
@@ -17170,6 +17041,246 @@
    "dataengineering"
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117834519560774231 | @Remotely@mastodon.social | ⚡ Remote Customer Insights Data Analyst (Permanent work from home) at Lightspeed Commerce. ✅ Apply here: https://… | mastodon.world |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "1001011903786_76617": {
+  "chat": "Хабр Карьера",
+  "chat_id": -1001011903786,
+  "msg_id": 76617,
+  "date": "2026-12-23T08:33:01+00:00",
+  "link": "https://t.me/habr_career/76617",
+  "text": "Вакансии в разработке на Хабр Карьере.\n\nDevOps-инженер в ИТ Контакт. Санкт-Петербург.\n\nJava-разработчик Big Data в Онлайн-кинотеатр Иви. Москва.\n\nРазработчик Битрикс24 — автоматизация и ИИ в Финансовый Эксперт. Пермь. 100 000 — 150 000 ₽.\n\nAI-first, fullstack разработчик в MobileUp. Можно удаленно. Москва, Санкт-Петербург, Казань.\n\nOracle developer (+Vue+C#) в SM Lab. Можно удаленно. Москва.\n\nБольше вакансий\n\n#development",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Вакансии в разработке на Хабр Карьере."
+ },
+ "1002129026036_548440": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 548440,
+  "date": "2026-12-23T08:48:12+00:00",
+  "link": "https://t.me/revacancy_global/548440",
+  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ IDplans | Commercial real estate technology\n▫️ United States of America | Tampa\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, dbt, bigquery, snowflake, airflow, dagster\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 5 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/idplans-senior-data-engineer-760662",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "about the role id plans helps commercial real estate owners, reits, brokers, and tenants collect, organize, and use property data to lease, sell, and maintain their properties. our field teams capture more than 500 data points per building, along with photography, aerial imagery, site plans, and 3d tours, which power id cloud, id rpm, id 360, id vision, id tenant, and id inspect. as our client base, product suite, and data volume grow, we need a dedicated senior engineer to build a modern, well-governed data platform, starting with selecting and standing up our cloud data warehouse. reporting to the cto, the senior data engineer will design and own the pipelines, warehouse layers, data models, and integrations that turn field-collected data and media into trusted information for our clients, our platform, and our internal teams. where you’ll focus data platform and pipelines. building and owning elt pipelines and a medallion (bronze/silver/gold) architecture that move field-collected property data, images, video, and metadata into a cloud data warehouse you will help select and build. data quality and observability. building quality checks, lineage, and monitoring into every pipeline from the start, so clients and internal teams can trust the data we deliver. warehouse performance. keeping the warehouse fast and cost-efficient as data volume grows. integrations and analytics. making clean, well-modeled data available to client systems, partner platforms, dashboards, and product features. what you’ll do pipeline development: design, build, and maintain scalable elt/etl pipelines in python and sql for property, asset, survey, image, and video data collected in the field, primarily batch today with room to grow into real-time streaming. medallion architecture: design and own the bronze, silver, and gold layers of the new cloud data warehouse, from raw ingestion through cleaned and conformed data to business-ready models. transformation with dbt: build and maintain production dbt models using proven patterns, including incremental loads, slowly changing dimensions (scds), and change data capture (cdc). data modeling: design and maintain data models and schemas for properties, sites, assets, and related records that support current products and future features. images and video: build pipelines that process and catalog photography, aerial imagery, video, and 3d tour assets alongside structured property records, linking each asset to the properties it depicts. data quality, lineage, and observability: build validation, automated tests, lineage tracking, monitoring, and alerting into pipelines from the start; define data standards and documentation so data is complete, accurate, and consistent across properties. warehouse performance and cost: optimize the warehouse through clustering, partitioning, and query tuning, and keep storage and compute costs in check as data volume grows. ai-assisted engineering: use ai-assisted development and agentic enginee"
+  },
+  "archived": true
+ },
+ "1002129026036_548463": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 548463,
+  "date": "2026-12-23T08:59:47+00:00",
+  "link": "https://t.me/revacancy_global/548463",
+  "text": "🟥 Staff Data Engineer | 6 year(s) | Senior | IC\n▫️ Alpaca | Financial services\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql\nTags: #red #it #remote #datascientist\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Data Engineer 6 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/alpaca-staff-data-engineer-760691",
+   "title": "Staff Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: staff data engineer location: remote - americas who we are: alpaca is a us-headquartered, global leader in agent-first brokerage infrastructure for stocks, etfs, options, crypto, fixed income, 24/5 trading, and more. amongst our subsidiaries, alpaca is a licensed financial services company, serving hundreds of financial institutions across 40 countries with our institutional-grade apis. this includes broker-dealers, investment advisors, wealth managers, hedge funds, and crypto exchanges, totalling over 10 million brokerage accounts. our global team is a diverse group of experienced engineers, traders, and brokerage professionals who are working to achieve our mission of opening financial services to everyone on the planet. we're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly api and the robust infrastructure behind it. alpaca is proudly backed by $400 million in funding from top-tier global investors including portage ventures, spark capital, tribe capital, social leverage, horizons ventures, opera tech ventures, sbi group, derayah financial, unbound, peak xv, elefund, and y combinator. our team members: we're a dynamic team of 400+ globally distributed members who thrive working from our favorite places around the world, with teammates spanning the usa, canada, japan, hungary, nigeria, brazil, the uk, and beyond! we're searching for passionate individuals eager to contribute to alpaca's rapid growth. if you align with our core values—stay curious, have empathy, and be accountable—and are ready to make a significant impact, we encourage you to apply. your role: we're looking for a senior data scientist, product to help shape alpaca's products through rigorous product analytics, experimentation, and data-informed strategy. you'll be a senior individual contributor embedded with product, engineering, and design—turning ambiguous product questions into clear insight, defining the metrics that matter, and building the experimentation tooling that lets teams decide what we build next. your work will directly influence the roadmap, improve the developer and end-user experience across our partners, and uncover new growth and monetization opportunities across our 10m+ brokerage accounts. this role is ideal for someone with a strong product analytics background who thrives cross-functionally, loves experimentation and causal inference, and wants meaningful ownership over how data drives product decisions at a fast-growing, global brokerage-infrastructure company. as we build a more agentic alpaca, you'll also help make analytics self-serve for the whole company. what you'll do drive product strategy with analytics. perform deep-dive analyses across the product funnel (onboarding, kyc, funding, trading) to identify growth opportunities and drive improvements in core product and business metrics. build the experimentation engine. design and build the toolin"
+  },
+  "archived": true
+ },
+ "1002129026036_548465": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 548465,
+  "date": "2026-12-23T09:00:17+00:00",
+  "link": "https://t.me/revacancy_global/548465",
+  "text": "🟥 Senior Data Engineer | 6 year(s) | Senior | IC\n▫️ Nearform | IT services and consulting\n▫️ Poland\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, spark, databricks, iceberg, dbt, kafka, kubernetes\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 6 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/nearform-senior-data-engineer-760693",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Poland"
+   ],
+   "countries": [
+    "Poland"
+   ],
+   "text": "title: senior data engineer location: poland this is a remote contract opportunity for those based in poland. about nearform nearform is an independent team of data & ai experts, engineers, and designers who build intelligent digital solutions and capability at pace. we create ai-enabled solutions that enhance digital experiences, empower developers, and deliver measurable results. in these ways, we partner with ambitious enterprises to deliver enduring impact. our deep expertise in solving the world’s most complex digital problems, along with our collaborative, people-first approach, enables enterprises to build breakthrough products and modernise legacy systems by unleashing the power of ai. today, our team of 500 experts in 20+ countries is trusted by leading enterprises including lululemon, puma, sun life, starbucks, travelex, virgin media 02, and walmart. as part of our engineering function, you will work closely with clients to translate complex business requirements into innovative digital products. whether you are a senior engineer, tech lead, or devops engineer, you will collaborate with distributed teams, leveraging cutting-edge technologies to build secure, high-performance applications. our nearform engineers are known for building high quality, scalable solutions that solve real world problems. about the senior data engineer role as a senior data engineer at nearform your main task will be designing, building, and maintaining scalable data platforms, pipelines, and warehouses using sql, python, spark, databricks and other relevant technologies. you will play a key role in building efficient data solutions, optimizing performance, and ensuring seamless data integration. however as you’ll likely work on a variety of projects your responsibilities may also include: designing, building, and optimizing data pipelines and etl processes for large-scale data ingestion and transformation. developing and maintaining data platforms and warehousing solutions to support analytics and business intelligence needs. implementing scalable data storage solutions and ensuring high availability and performance. enhancing performance in data processing workflows for maximum speed and scalability. collaborating with data scientists, analysts, and stakeholders to understand business needs and translate them into data engineering solutions. ensuring data quality, governance, and compliance across all systems. supporting ci/cd processes for data pipeline deployments and implementing best practices in devops for data workflows. conducting code reviews and enforcing best practices in version control, automation, and testing. assisting with defining structured source code management and deployment processes. working with and supporting technical leaders in project execution and timely delivery. collaborating with client teams. what we are looking for in this person significant experience delivering at a senior engineer level, specialising in data engineering. ou"
+  },
+  "archived": true
+ },
+ "1001654483967_20683": {
+  "chat": "CY IT HR Vacancy",
+  "chat_id": -1001654483967,
+  "msg_id": 20683,
+  "date": "2026-12-23T09:07:23+00:00",
+  "link": "https://t.me/cyithr/20683",
+  "text": "#vacancy #DataEngineer #Python #Kafka #ClickHouse #DataEngineering\n❣️ Data Engineer\nИщем сильного Data Engineer с глубокой технической экспертизой в разработке— особенно в Python, Kafka и ClickHouse 🚀\n\n💻 Чем предстоит заниматься:\n• Развивать внутреннее data enrichment решение на базе event sourcing\n• Строить production-ready data marts и pipelines\n• Работать с Kafka, ClickHouse, Airflow и dbt\n• Оптимизировать производительность и внедрять data quality checks\n• Автоматизировать процессы и развивать DE best practices\n\n🔥 Что важно:\n• 3+ года в Data Engineering\n• Сильный production-grade Python — OOP, архитектура, тестирование, CI/CD\n• Глубокий опыт с Kafka: producers/consumers, partitioning, delivery guarantees\n• Уверенный ClickHouse: table engines, Materialized Views, performance tuning\n• Сильный SQL + практический опыт с Airflow и dbt\n✨ Здесь особенно важен сильный инженерный бэкграунд — ищем не просто специалиста по данным, а разработчика, который умеет проектировать и поддерживать production-системы.\n\n📩 Заинтересовала вакансия? Пишите в Telegram:\n@nonna_valeika",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer"
+ },
+ "1002129026036_548481": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 548481,
+  "date": "2026-12-23T09:09:22+00:00",
+  "link": "https://t.me/revacancy_global/548481",
+  "text": "🟥 Data Platform Enablement Lead | 8 year(s) | Senior | Lead\n▫️ Rush Street Interactive | Online gambling and iGaming\n▫️ 110k - 150k CAD Annually\n▫️ Canada\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, looker\nTags: #red #it #remote #it_systems_admin\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Platform Enablement Lead 8 year(s) Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/rush-street-interactive-data-platform-enablement-lead-760713",
+   "title": "Data Platform Enablement Lead",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Canada"
+   ],
+   "countries": [
+    "Canada"
+   ],
+   "text": "title: data platform enablement lead location: canada - remote at rush street interactive (nyse: rsi), we’re reimagining play, together. through betrivers.com, playsugarhouse.com and rushbet.co, we create digital entertainment experiences that are rewarding, responsible and built with players in mind. while fun and games are our product, you’ll join a group of industry leaders dedicated to driving a differentiated, sophisticated igaming experience. interested? game on. rsi's data platform runs on snowflake, dbt, sigma, looker, cowork, statsig, fullstory, and optimove tools used every day across engineering, analytics, data science, and the business. what we don't yet have is a single person responsible for how that platform is used — ensuring access is provisioned correctly, costs are tracked and attributed, standards are enforced, and the teams depending on it can actually get value from it. the data platform enablement lead fills that gap. this is a hands-on, senior individual contributor role focused on keeping the analytics platform healthy, well-governed, and easy to use so the teams building on it can move faster. you'll keep a close eye on how the platform is performing and how well people are using it, resolve known issues before they become escalations, and make platform health and adoption visible to leadership. the role starts as an individual contributor and is expected to grow as the platform and team scale. what you'll do: platform adoption, enablement & governance build and maintain onboarding and documentation so teams can find answers without filing a ticket triage user requests towards the appropriate engineering team when required track and report enablement metrics, tool adoption, platform health, and access request volume to keep the platform's value visible to leadership surface platform friction and gaps to the infrastructure product manager and partner with internal infrastructure teams on the handoff between it-owned infrastructure and data platform operations support the governance and rollout of ai-assisted workflows — including snowflake cortex agents and cowork — ensuring access controls, documentation, and usage standards are in place so teams can adopt them reliably platform administration manage day-to-day administration across the stack — snowflake (rbac, provisioning, license management) and sigma/looker (user management, content governance, permissions) maintain a documented access matrix and support a clear approval process for who gets access to what dataops & platform reliability monitor platform-level observability and cost governance for snowflake — usage tracking, compute attribution, and monthly cost reviews with team leads provide runbook-driven dataops coverage during us hours (working-hours support) - triaging incidents, restarting failed jobs, and resolving known issues while the core engineering team is offline maintain and expand the dataops runbook library so coverage is systematic and repeatable v"
+  },
+  "archived": true
+ },
+ "w_2c02387d40ea": {
+  "source": "web",
+  "title": "Senior Data Engineer (Databricks) - Remote Work | REF#302094",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31958507",
+  "date": "2026-12-23T08:41:10.879000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31958507 | BairesDev | Senior Data Engineer (Databricks) - Remote Work / REF#302094 | Удалённо · весь мир |  | posted: 2026-12-23",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_09161723cc52": {
+  "source": "web",
+  "title": "Senior Data Quality Engineer - Remote Work | REF#305337",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31958506",
+  "date": "2026-12-23T08:41:10.531000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31958506 | BairesDev | Senior Data Quality Engineer - Remote Work / REF#305337 | Удалённо · весь мир |  | posted: 2026-12-23",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_c4777814cf09": {
+  "source": "web",
+  "title": "Software Engineer (Data) - Remote Work | REF#312883",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31958505",
+  "date": "2026-12-23T08:41:09.857000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31958505 | BairesDev | Software Engineer (Data) - Remote Work / REF#312883 | Удалённо · весь мир |  | posted: 2026-12-23",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_be35a8ab9258": {
+  "source": "web",
+  "title": "Data Analyst (Python) - Remote Work | REF#310168",
+  "company": "BairesDev",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31958438",
+  "date": "2026-12-23T08:40:18.931000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31958438 | BairesDev | Data Analyst (Python) - Remote Work / REF#310168 | Удалённо · весь мир |  | posted: 2026-12-23",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_35ee2628998a": {
+  "source": "web",
+  "title": "Разработчик Vertica / Инженер данных (Node.js)",
+  "company": "Смарт Геймс Девелопмент",
+  "location": "",
+  "comp": "",
+  "site": "GeekJob (IT)",
+  "link": "https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf",
+  "date": "2026-12-23T09:19:05.299877+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf | Смарт Геймс Девелопмент | Разработчик Vertica / Инженер данных (Node.js) |  |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "w_6099de21927a": {
+  "source": "web",
+  "title": "AI Research/ML Engineer/Data Scientist",
+  "company": "AMFG",
+  "location": "UA",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/863497-ai-research-ml-engineer-data-scientist/",
+  "date": "2026-12-23T10:38:34.187733+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/863497-ai-research-ml-engineer-data-scientist/ | AMFG | AI Research/ML Engineer/Data Scientist | UA |  | posted: 2026-12-23",
   "status": "new",
   "fav": false
  }
