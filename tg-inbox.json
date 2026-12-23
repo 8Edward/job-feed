@@ -1742,7 +1742,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_74e769697eac": {
@@ -1788,7 +1788,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_7b0d8976a3d8": {
@@ -16480,29 +16480,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_548726": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 548726,
-  "date": "2026-12-23T10:18:30+00:00",
-  "link": "https://t.me/revacancy_global/548726",
-  "text": "⬜️ Data Engineer (Managed Data Service)\n▫️ Devoteam | IT services\n▫️ Poland | Kraków\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, python, gcp, azure, aws, looker, power_bi\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer (Managed Data Service)",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/devoteam-data-engineer-managed-data-service-761005",
-   "title": "Data Engineer (Managed Data Service)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are looking for a motivated data engineer to join our managed data service team. leveraging your experience in the public cloud, you will help our customers maintain, optimize, and evolve their data platforms across gcp, azure, and aws, turning complex business and technical requirements into reliable, analytics-ready data solutions. in this position you will: work as part of the managed data service team, supporting customers across both run (operational stability, incident troubleshooting, job replays, data quality enforcement) and evolve (new features, refactoring, and data projects). design, build, maintain, and troubleshoot data pipelines (batch and real-time), data warehouse models, and sql/dbt transformations. build, maintain, and troubleshoot data observability and monitoring solutions to ensure pipeline health and high data quality. collaborate with customers to turn raw data into governed, valuable business insights, preparing tailored solutions optimized for their environments. we are looking candidates with the below qualifications: ba/bs in computer science, mathematics, or a related technical field (or equivalent practical experience). experience in one or more programming languages, with a strong preference for python. proficiency in sql and hands-on experience with dbt. good knowledge of bi and visualization tools, such as looker/looker studio and/or power bi. relevant experience with gcp, azure, and/or aws data products and services. solid understanding of database and data analysis technologies, including relational and nosql databases, data warehouse modeling (e.g., kimball, data vault, medallion), and etl/elt pipelines. strong client-facing communication skills, with the ability to translate complex technical issues into clear business updates for stakeholders. fluency in english. nice to have: experience with workflow orchestration tools (e.g., apache airflow / cloud composer, dagster, azure data factory). experience with data ingestion and cdc tools (e.g., fivetran, airbyte). experience with distributed data processing (e.g., apache beam / dataflow, apache spark). familiarity with snowflake, databricks, or microsoft fabric. basic knowledge of terraform (iac) familiarity with the itil framework (e.g., incident, problem, and change management) and hands-on experience with itsm tools such as servicenow or jira. what will you get apart from the salary? employment contract hybrid working model multisport card (70 % of costs covered by devoteam) cafeteria (200 points/month) contribution for glasses career management, training and certifications in the best breed of technologies - focused on technical skills, project management methodology etc., including udemy for business accounts. private medical healthcare including dental package referral program moreover, we offer: foreign business trips above standard working equipment (possibility of purchasing equipment) coffee, tea, snacks in the office company events and team building"
-  }
- },
  "1002129026036_548732": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17113,6 +17090,22 @@
   "date": "2026-12-18T00:00:00+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/analytics-engineer-at-nom-nom-4504166037 | Nom Nom | Analytics Engineer | Удалённо · Nashville, TN |  | posted: 2026-12-18",
+  "status": "new",
+  "fav": false
+ },
+ "w_caba2b1ee755": {
+  "source": "web",
+  "title": "Data Analyst- REMOTE",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n5eeayevwv25",
+  "date": "2026-12-23T20:01:18.975000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5eeayevwv25 | @remote-work-app.bsky.social | Data Analyst- REMOTE | Bluesky |  | posted: 2026-12-23",
   "status": "new",
   "fav": false
  }
