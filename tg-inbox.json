@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_21438d9126b0": {
@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 95 дн."
+   "why": "висит 96 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 77 дн."
+   "why": "висит 78 дн."
   }
  },
  "w_076b08a90289": {
@@ -4457,7 +4457,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139731848 | Devhunt | Senior Product Data Analyst FinTech | Алматы |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_877fc685ff59": {
   "source": "web",
@@ -4490,7 +4495,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139735396 | 3Logic Group | Data Engineer | Москва |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_6e10460fe085": {
   "source": "web",
@@ -4563,7 +4573,12 @@
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30069857 | AirAdvisor | Marketing Data Analyst (B2C) | Удалённо · весь мир |  | posted: 2026-11-23",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_a45a413f8d67": {
   "source": "web",
@@ -8297,7 +8312,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139736383 | Агропромышленный холдинг Дороничи | ETL-разработчик / Data Integration Engineer / Разработчик интеграций/Datareon | Киров (Кировская область) | до 120 000 ₽ | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_2039ada150db": {
   "source": "web",
@@ -16840,63 +16860,6 @@
    "text": "as a data engineer in the engineering and data solutions department you will work with us on creating software products with a strong focus on security, quality and automation for continuous data flow in the scope of vehicle-to cloud ecosystem, working together with an internationally distributed team, in a hybrid working model. become part of our team and join us in creating state of the art data products. in your role you will: develop data integration solutions for large scale automotive r&d applications design, test and document, reliable and excellent quality data integration solutions design proof-of-concepts and pitch for implementation. contribute to the architecture and implementation of software products for (near)-real time processing. develop solutions for scalable and automatic data processing, involving extract, load, transform (etl/elt) in big data frameworks create and maintain data visualizations in close collaboration with domain experts work in an agile environment with an internationally distributed team and collaborate closely with key stakeholders (project leaders, product owners, solution architects) present and communicate solutions to an international audience guide and mentor new team members technology stack: python (with focus on data libraries: pandas, numpy, scipy etc.) optional: golang, scala, java apache spark / pyspark big data platforms: on premises (hadoop) and cloud (azure databricks/synapse/data factory) automation: azure devops/pipelines / apache airflow / jenkins streaming and messaging: apache kafka, rabbitmq, mqtt virtualization: docker/kubernetes relational dbs (oracle, mysql) and nosql dbs (mongodb) data visualization (e.g. tableau, powerbi) version source control (e.g. git, bitbucket) bsc and/or msc in computer science, automation, electronics and telecommunications, informatics, mathematics or comparable fields minimum 2 years' experience as data engineer working on data integration platforms proficient python programming skills developing quick prototypes for data transformations operations with tables in relational (or non) dbs reporting and monitoring organized, accurate, thorough, and able to monitor work for quality excellent communication skills in english, both spoken and written preferential: practical experience in project coordination roles (e.g. product owner, agile master etc.) likeabosch benefits: your work-life balance is valuable to us, so we offer you: 25 days of annual leave , because work-life balance is essential to us; flexible working hours. your health and well-being is important to us, so we have you covered: medical subscription; accident insurance; sport activities and well-being initiatives. we believe in a life-long learning approach, so you can take advantage of: technical and soft skills trainings; access to e-learning platforms; local and global career development programs; opportunity to attend conferences; bookster subscription. you will be part of a product company . yo"
   }
  },
- "w_a8a9a93b4433": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "Preply",
-  "location": "Barcelona",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/8d2613dd-75de-4207-9296-af994e4f10e6",
-  "date": "2026-02-02T10:26:27.109000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/8d2613dd-75de-4207-9296-af994e4f10e6 | Preply | Staff Analytics Engineer | Barcelona |  | posted: 2026-02-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 323 дн."
-  },
-  "archived": true
- },
- "w_9b20ee84c2e2": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "Preply",
-  "location": "Kyiv",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/a8b5d008-40d5-446e-9751-ffea8573a2ce",
-  "date": "2026-02-02T10:26:29.657000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/a8b5d008-40d5-446e-9751-ffea8573a2ce | Preply | Staff Analytics Engineer | Kyiv |  | posted: 2026-02-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 323 дн."
-  },
-  "archived": true
- },
- "w_fd772ef62659": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "Preply",
-  "location": "London",
-  "comp": "",
-  "site": "Preply",
-  "link": "https://jobs.ashbyhq.com/preply/0c6adbe0-6eaa-49c4-8e56-eb5135552b63",
-  "date": "2026-02-02T10:26:39.162000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/0c6adbe0-6eaa-49c4-8e56-eb5135552b63 | Preply | Staff Analytics Engineer | London |  | posted: 2026-02-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 323 дн."
-  },
-  "archived": true
- },
  "w_7d8e9ac55eb4": {
   "source": "web",
   "title": "Senior Engineering Manager (Data Platform)",
@@ -16992,63 +16955,6 @@
   },
   "archived": true
  },
- "w_d8f993bb18d8": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Sigma Computing",
-  "location": "San Francisco, CA",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003",
-  "date": "2026-08-12T01:02:00-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003 | Sigma Computing | Data Engineer | San Francisco, CA |  | posted: 2026-08-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 133 дн."
-  },
-  "archived": true
- },
- "w_2b04b0ed1f0c": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Sigma Computing",
-  "location": "New York City, NY",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003",
-  "date": "2026-08-12T01:02:00-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003 | Sigma Computing | Data Engineer | New York City, NY |  | posted: 2026-08-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 133 дн."
-  },
-  "archived": true
- },
- "w_39f4f6ff8d69": {
-  "source": "web",
-  "title": "Senior Security Engineer - Data Security",
-  "company": "Sigma Computing",
-  "location": "San Francisco, CA and New York, New York",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003",
-  "date": "2026-08-27T10:27:15-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003 | Sigma Computing | Senior Security Engineer - Data Security | San Francisco, CA and New York, New York |  | posted: 2026-08-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 117 дн."
-  },
-  "archived": true
- },
  "w_62a955a327d2": {
   "source": "web",
   "title": "Senior Data Engineer (m/f/d)",
@@ -17118,5 +17024,153 @@
    "text": "title: forward deployed data engineer location: united states about us abacus insights is transforming how data and ai work for health plans. our mission is simple: make healthcare data usable, so the people responsible for care and cost decisions can act faster, with confidence. as the ai and data platform for payer intelligence, we help health plans break down data silos to create a single, trusted data foundation. that foundation powers better decisions—so plans can improve outcomes, reduce waste, and deliver better experiences for members and providers alike. backed by $100m from top investors, we're tackling big challenges in an industry that's ready for change. our platform enables genai use cases by delivering clean, connected, and reliable healthcare data to support automation, prioritization, and decision workflows—and it's why we are leading the way. our innovation begins with people. we are bold, curious, and collaborative—because the best ideas come from working together. we embrace the thoughtful use of ai and automation to drive innovation and efficiency, and we look for individuals who are curious and adaptable—those excited to leverage emerging technologies to enhance how we work—while keeping human insight, connection, and our clients at the center of every decision. ready to make an impact? join us and let's build the future together. about the role abacus insights is expanding what we do for health plans, and we’re looking for a forward deployed data engineer to help us do it. as we launch new and expanded service offerings, we’re putting multidisciplinary teams directly alongside our clients—pairing healthcare subject matter experts, ai and product engineers, and forward-deployed data engineers, each bringing a distinct and essential skill set—to solve their hardest data challenges and deliver value faster than ever. this is a chance to be part of that build from the start. in this role, you will be the hands-on data engineering expert on client-facing work. you will go on-site with clients, dig into their environments and source systems, and design and build the data models, pipelines, and integrations that turn fragmented payer data into a governed, analytics-ready foundation—frequently on snowflake, where many of our clients are building. you will often step into ambiguous situations—unfamiliar systems, incomplete documentation, competing priorities—and bring the structure, technical judgment, and healthcare fluency to move forward. you will work hand in hand with our core delivery teams, preserve abacus data-modeling practices, and capture the patterns and lessons that help us scale these new offerings and reuse what we learn across engagements. this role sits at the intersection of senior data engineering, client consulting, and payer data expertise. your day to day design and implement data models, etl/elt pipelines, and integrations that bring client payer data into governed, analytics-ready foundations, with a particul"
   },
   "archived": true
+ },
+ "1002129026036_548357": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 548357,
+  "date": "2026-12-23T07:28:10+00:00",
+  "link": "https://t.me/revacancy_global/548357",
+  "text": "🟪 Data Engineer, Private Markets | 1 year(s) | Junior | IC\n▫️ Connor, Clark & Lunn Financial Group Ltd. | Asset management\n▫️ 120k - 140k USD Annually\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, power_bi, microsoft_fabric, spark\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer, Private Markets 1 year(s) Junior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/connor-clark-lunn-financial-group-ltd-data-engineer-private-markets-760563",
+   "title": "Data Engineer, Private Markets",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: data engineer, private markets location: toronto, ontario, canada interested in joining one of canada’s top performing asset managers ? we are looking for a data engineer for an existing vacancy on our private markets team . join cc&l financial group's private markets information systems team, which delivers technology solutions supporting private markets affiliates and related financial and investment-accounting functions. as an analytics engineer, you will contribute to the design, development and ongoing improvement of data and analytical solutions that enable business teams to make better use of their data. working at the intersection of business and technology, you'll help translate business needs into reusable data products, analytical models, reports and dashboards. you'll apply sql, python and modern data management practices to develop reliable, scalable solutions while working closely with business users and experienced technology colleagues. our offices operate on a hybrid model with three days per week in-office to support team collaboration. our offices currently operate on a hybrid model with a combination of in-office and remote working days throughout the week. what you will do analytics solutioning and business enablement partner with business users and data owners to understand their information, reporting and analytical needs. contribute to the design and development of data and analytical solutions that enable business teams to perform effective analysis and make informed decisions. develop reusable datasets, analytical and semantic models, reports and dashboards, including power bi solutions. work with business stakeholders to understand and implement business-defined metrics, calculations and analytical requirements. data product development and modelling develop and maintain sql- and python-based transformations that implement business rules, calculations, aggregations and data mappings. leverage governed enterprise data products and contribute to the design, development and ongoing maintenance of new domain data products and pipelines. work within the firm's modern data environment, including microsoft fabric and lakehouse/medallion architecture, in collaboration with enterprise data solutions team. quality and continuous improvement document data definitions, transformations, business rules and assumptions. identify opportunities to improve the functionality, reliability, reusability and maintainability of existing data and analytical solutions reconcile outputs to source data, investigate discrepancies and implement appropriate data quality checks and controls. what you bring approximately 1–3 years of relevant experience, including co-op placements, internships or substantial hands-on projects; strong entry-level candidates are welcome. practical experience with sql, python or other programming languages and an interest in developing robust, maintainable data solutions. practical proficiency with general-purpose "
+  }
+ },
+ "1002129026036_548399": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 548399,
+  "date": "2026-12-23T07:44:59+00:00",
+  "link": "https://t.me/revacancy_global/548399",
+  "text": "🟪 Staff Data Engineer | 3 year(s) | Senior | IC\n▫️ Conga | Software\n▫️ 159.1k - 229.9k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, pyspark\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Data Engineer 3 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/conga-staff-data-engineer-760606",
+   "title": "Staff Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: staff data engineer location: remote united states a career that’s the whole package! at conga, we’ve built a community where our colleagues can thrive. here you’ll find opportunities to innovate and support growth through individual and team development, all within an environment where every voice is heard. conga lines up commercial operations so companies run as connected, smarter businesses. by unifying the people and processes that drive commerce, conga aligns pricing, quoting, contracting, rebates, and communications so teams stay in sync and buyers keep moving forward. the result is trusted decisions, consistent buyer experiences, and profitable growth. more than 10,000 customers worldwide, including over 50% of the fortune 100®, trust conga when commercial complexity is high and global impact is on the line. reports to: sr director, it operations location: remote - united states (100% remote, telecommute/work from home from anywhere in the u.s. & report to hq - houston) a quick snapshot… as staff data engineer, you’ll be responsible for participating in database design and dimensional modeling. here's the person we're looking for... related experience. you have a minimum of a master’s degree in computer science or related field or equivalent, and three (3) years of experience designing and developing etl processes using talend cloud real-time big data platform to ingest data from sources to targets within snowflake enterprise data warehouses; building dimensional models and data vault architecture on snowflake; designing and developing operational data stores (ods) to extract and load data from different business applications into databases; curating and normalizing data from ods to use for analytics, business reports, and data science requirements; designing data models, etl processes and scheduling mechanisms to load data into data warehouse (dw) environments; designing analytics layers, etl/elt solutions for olap systems, and data transformation and integration; developing data pipelines using pyspark framework; and performing data modeling using dimensional data modeling, star schema modeling, snowflake schema modeling, facts and dimensions tables, and physical and logical data modeling. **100% remote, telecommute/work from home from anywhere in the u.s. & report to hq** education. must hold a minimum of master’s degree in computer science or related field or equivalent. compensation: in the spirit of the conga edge, we strive to design easy-to-understand compensation programs that are fair and free from any type of discrimination. in keeping with this approach, we are committed to delivering competitive compensation and benefits packages to our employees worldwide and communicating transparently about the structure of our compensation programs. listed below is the u.s. base salary range for this full-time position. in addition to base salary, employees receive a variable incentive pay component, perks such as flexible work opti"
+  },
+  "archived": true
+ },
+ "1002129026036_548409": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 548409,
+  "date": "2026-12-23T07:53:02+00:00",
+  "link": "https://t.me/revacancy_global/548409",
+  "text": "🟨 Analytics Engineer - Shop Analytics (all genders) | 3 year(s) | Middle | IC\n▫️ ABOUTYOUGmbH | Fashion e-commerce\n▫️ Germany | Hamburg, Berlin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, airflow, dagster, bigquery, redshift\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics Engineer - Shop Analytics (all genders) 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/aboutyougmbh-analytics-engineer-shop-analytics-all-genders-760617",
+   "title": "Analytics Engineer - Shop Analytics (all genders)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "design, build, and maintain robust and scalable data pipelines enabling comprehensive shop performance and retail media partner reporting design and build automated reporting solutions based on business stakeholder requirements enhance revenue attribution models and expand reporting capabilities for our advertising platform maintain ownership of data quality across our data assets work cross-functionally with product, tech, and retail media teams you have at least 3 years of relevant experience advanced sql skills, including query optimization for big data environments experience with data transformation tools (e.g., dbt) in big data contexts data modeling expertise, with focus on creating robust, flexible models for high-volume event and tracking data solid understanding of frontend tracking and web analytics implementation (e.g., ga4) proficiency with data orchestration tools (such as, dagster, airflow) and cloud-based big data platforms (e.g., google bigquery, aws redshift) experience with optimization techniques (partitioning, clustering) strong ability to work independently and drive projects forward excellent communication skills for collaborating with diverse stakeholders problem-solving approach with attention to detail ability to translate business requirements into technical solutions collaborative mindset, with experience working in cross-functional teams nice to have in-depth knowledge of bigquery, including cost optimization techniques and complex functionalities experience with ci/cd pipelines and infrastructure-as-code tools (e.g., gitlab ci/cd, terraform) practical experience with containerization technologies (e.g., docker) your perks at a glance: visit our benefits page . simply apply online via our career page - we will get back to you as soon as possible! a place where you can be you we take it as our responsibility to create an environment where everyone feels welcome, exactly as they are. different backgrounds and perspectives make us stronger and shape our culture in ways that matter. what we stand for internally, we stand for as a brand: acceptance, inclusion, and a fairer approach to fashion."
+  }
+ },
+ "1001454051708_1051": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1051,
+  "date": "2026-12-23T07:59:57+00:00",
+  "link": "https://t.me/dataeng_jobs/1051",
+  "text": "Data Migration Lead\nAccenture Federal Services\n📍 Washington, District of Columbia, United States\n💰 US$109.5k–213.5k / year\n🧰 Informatica · Talend\nAccenture Federal Services is seeking a Data Migration Lead to oversee CRM data migration from Siebel to Salesforce for a contact center modernization. The role includes leading a data migration team, defining migration strategy, managing ETL processes, and ensuring data quality, governance, and validation. It is a leadership position reporting to the CRM Program Manager.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Migration Lead"
+ },
+ "1001454051708_1052": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1052,
+  "date": "2026-12-23T08:00:11+00:00",
+  "link": "https://t.me/dataeng_jobs/1052",
+  "text": "Fivetran Developer / Data Integration Engineer\nTMS LLC\n📍 Hybrid · Raritan, NJ, United States\n🧰 Fivetran · Databricks · Oracle · SQL Server\nThe role is a 12+ month hybrid contract in Raritan, NJ for a Fivetran Developer / Data Integration Engineer. It focuses on designing, configuring, deploying, and supporting enterprise data ingestion pipelines using Fivetran and cloud data platforms such as Databricks and Snowflake. Responsibilities include connector administration, secure connectivity, RBAC, Terraform and CI/CD automation…\n🔗 View the job",
+  "tags": [
+   "contract"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Fivetran Developer / Data Integration Engineer"
+ },
+ "1002129026036_548422": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 548422,
+  "date": "2026-12-23T08:07:35+00:00",
+  "link": "https://t.me/revacancy_global/548422",
+  "text": "🟨 Snowflake Data Engineer | 3 year(s) | Middle | IC\n▫️ Bold Orange Company, LLC | Consulting\n▫️ Canada | Minneapolis\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, sql, python, dbt, streamlit, react\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Snowflake Data Engineer 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/bold-orange-company-llc-snowflake-data-engineer-760634",
+   "title": "Snowflake Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "minneapolis, mn hires local to the twin cities metro-area can anticipate an in-office component of 1-2 days a week, employed with bold orange. if this position lists, “open to remote”, hires outside of the metro area can anticipate travel to our minneapolis, mn office on an as-requested basis. we value human connection and some travel is anticipated. position summary: the snowflake data engineer designs, builds, and delivers snowflake data and ai solutions for bold orange clients. the ideal candidate has demonstrated experience turning business requirements into production-ready pipelines, data models, and genai applications, often connecting snowflake with the martech platforms our clients runand serves as the day-to-day technical contact for client stakeholders on their workstream. duties and responsibilities: build snowflake data solutions · design and build scalable snowflake solutions: data modeling, elt pipelines (dbt, snowpipe, streams and tasks), rbac and security, and performance and cost optimization · integrate snowflake with martech and customer data sources such as salesforce, adobe, and hubspot, as well as apis, files, and streaming sources · take solutions end to end into production, ensuring performance, security, scalability, and reliable data integration ai and data applications · design and implement rag and genai solutions on snowflake, including chunking strategy, embeddings, cortex search, cortex ai functions, and retrieval quality evaluation · build and deploy interactive data and ai applications with streamlit in snowflake, and develop react front ends that integrate with snowflake apis quality delivery · translate business requirements into technical designs, user stories, effort estimates for your workstream, and clear task breakdowns · produce clear solution documentation, including architecture diagrams, data flows, poc write-ups, and roadmaps · ensure quality through test strategy, data validation, and uat support · work in agile or kanban teams, following devops and ci/cd practices partnership · act as the day-to-day technical contact for client stakeholders on your workstream, communicating status, risks, and recommendations · create and deliver technical presentations and demos to client and internal audiences · review code and designs from junior engineers, and mentor and onboard new team members · support pre-sales on request with poc builds, demos, and technical inputs for estimates · contribute reusable accelerators and best practices to bold orange's snowflake practice required qualifications: · bachelor's degree in computer science or a related field, or equivalent practical experience · 3+ years in data engineering, software engineering, bi, or analytics solution delivery · 1+ years of hands-on snowflake experience, including data modeling and production pipeline work · strong sql, with the ability to write, debug, and optimize complex queries · strong python; java or scala is a plus · experience with dbt an"
+  }
+ },
+ "w_16ef815d0fa9": {
+  "source": "web",
+  "title": "⚡ Remote Customer Insights Data Analyst (Permanent work from home) at Lightspeed Commerce. ✅ Apply here: https://…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117834519560774231",
+  "date": "2026-12-23T07:47:58+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117834519560774231 | @Remotely@mastodon.social | ⚡ Remote Customer Insights Data Analyst (Permanent work from home) at Lightspeed Commerce. ✅ Apply here: https://… | mastodon.world |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
  }
 }
