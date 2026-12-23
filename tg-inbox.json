@@ -1948,7 +1948,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "w_4bba52a08409": {
@@ -4532,25 +4532,6 @@
   "source": "tg",
   "title": "Позиция: Аналитик данных (Middle+/Senior)"
  },
- "w_beae1c52947b": {
-  "source": "web",
-  "title": "QA-инженер / аналитик качества данных (AI-видеоаналитика)",
-  "company": "Опен Сервис",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139766257",
-  "date": "2026-11-23T18:10:04.350000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139766257 | Опен Сервис | QA-инженер / аналитик качества данных (AI-видеоаналитика) | Москва |  | posted: 2026-11-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_38eca9daef04": {
   "source": "web",
   "title": "Аналитик данных (Senior)",
@@ -4565,7 +4546,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139766712 | RWB (Wildberries & Russ) | Аналитик данных (Senior) | Москва |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1001011903786_76411": {
   "chat": "Хабр Карьера",
@@ -11153,25 +11139,6 @@
   "status": "new",
   "fav": false
  },
- "w_efccce6dfbbb": {
-  "source": "web",
-  "title": "BI-аналитик",
-  "company": "МКБ",
-  "location": "Москва (м. Деловой центр / м. Москва Сити / м. Тестовская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37330-bi-analitik",
-  "date": "2026-11-23T14:55:15.788204+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37330-bi-analitik | МКБ | BI-аналитик | Москва (м. Деловой центр / м. Москва Сити / м. Тестовская) |  | posted: 2026-11-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_c36cccc4f37d": {
   "source": "web",
   "title": "Продуктовый аналитик/Data Analyst",
@@ -17140,5 +17107,55 @@
    "countries": [],
    "text": "team: merchandise planning reports to: head of planning about dolls kill dolls kill is a global fashion brand known for breaking boundaries and bringing bold self-expression to life. we're rebellious, unapologetic, and always pushing the edge of what's next in ecommerce and culture. we sell across our own site, retail stores, wholesale, amazon, tiktok shop and live commerce, launching new product every day. we're looking for a merchandise & marketing data analyst to turn raw data into decisions. you'll sit in merchandise planning and connect what we buy and sell with how we market it, using ai tools to work faster and see more than a traditional analyst could."
   }
+ },
+ "1002129026036_549200": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 549200,
+  "date": "2026-12-23T15:17:58+00:00",
+  "link": "https://t.me/revacancy_global/549200",
+  "text": "🟪 Associate / Staff Mission Data Analyst (Clearance Required) | Junior | IC\n▫️ SciTec | Defense/Aerospace\n▫️ 88k - 127k USD Annually\n▫️ United States of America | Aurora\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, matlab, linux, c++\nTags: #purple #research_and_development #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Associate / Staff Mission Data Analyst (Clearance Required) Junior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/scitec-associate-staff-mission-data-analyst-clearance-required-761576",
+   "title": "Associate / Staff Mission Data Analyst (Clearance Required)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "scitec, a wholly owned subsidiary of firefly aerospace, is a dynamic non-traditional defense contractor that delivers advanced technologies in support of u.s. national security and defense. for the past forty-five plus years, we have supported department of defense customers by developing innovative remote sensing algorithms, tools, and techniques to deliver world-class data exploitation capabilities supporting missile defense; intelligence, surveillance, & reconnaissance; space domain awareness; and aircraft survivability missions. important notice: scitec exclusively works on u.s. government contracts that require u.s. citizenship for all employees. scitec cannot sponsor or assume sponsorship of employee work visas of any type. further, u.s. citizenship is a requirement to obtain and keep a security clearance. applicants that do not meet these requirements will not be considered. scitec has an immediate opportunity for a talented systems analyst/engineer to support our programs delivering next-generation missile warning software. this is a unique opportunity to join a business delivering core capabilities for national defense. you will work within a fast-paced team delivering end-to-end software processing of overhead persistent infrared (opir) sensor data for missile warning, missile defense, battlespace awareness, and technical intelligence. you will perform analysis and studies on complex, mission critical software in various phases of maturity, from prototype to operational systems. you will work with and develop analysis tools in python, matlab, and other languages to support analysis. our ideal candidate will be able to analyze and interpret the results of data processing algorithms to find patterns, identify deficiencies, and recommend improvements to influence algorithmic development and system deployment. this is an early career role. industry or research-level academic experience with remote sensing data analysis is preferred. responsibilities interpreting raw and graphical algorithm performance data into actionable recommendations for software development teams presenting analysis findings to team leads creating formal analysis reports and participating in peer review testing prototype, development, and sustainment software builds to support performance analysis for mission critical capabilities developing analysis tools in python ranging from data readers to interactive multivariate visualizations designing new metrics to improve algorithm and system performance assessments other duties as assigned requirements requirements a bachelor’s degree in the physical sciences, mathematics, engineering, or computer science experience with large dataset analysis experience with remote sensing data analysis demonstrated ability to work on linux operating systems experience using python and/or matlab for data analysis capability to follow logic in other languages (c++, shell scripts) an active secret dod security clearance or higher detail orie"
+  }
+ },
+ "1001454051708_1055": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1055,
+  "date": "2026-12-23T15:52:55+00:00",
+  "link": "https://t.me/dataeng_jobs/1055",
+  "text": "Senior MLOps Engineer\ninDrive\n📍 Bogotá, Colombia\n🧰 Terraform · Kubernetes · Helm · Docker\ninDrive is hiring a Senior MLOps Engineer in Bogotá to build and operate the infrastructure supporting machine learning workloads. The role covers infrastructure as code, model CI/CD, serving, observability, security, and cost management across AWS, Google Cloud, and Databricks environments. It involves close collaboration with data scientists, ML engineers, and software and data engineering…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior MLOps Engineer"
+ },
+ "w_efccce6dfbbb": {
+  "source": "web",
+  "title": "BI-аналитик",
+  "company": "МКБ",
+  "location": "Москва (м. Деловой центр / м. Москва Сити / м. Тестовская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37330-bi-analitik",
+  "date": "2026-12-23T09:10:18.613109+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37330-bi-analitik | МКБ | BI-аналитик | Москва (м. Деловой центр / м. Москва Сити / м. Тестовская) |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
  }
 }
