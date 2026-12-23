@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 99 дн."
+   "why": "висит 100 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -4532,25 +4532,6 @@
   "source": "tg",
   "title": "Позиция: Аналитик данных (Middle+/Senior)"
  },
- "w_22c8cff16d41": {
-  "source": "web",
-  "title": "Data Security Engineer",
-  "company": "DatsTeam",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139764442",
-  "date": "2026-11-23T17:08:06.499000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139764442 | DatsTeam | Data Security Engineer | Москва |  | posted: 2026-11-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_beae1c52947b": {
   "source": "web",
   "title": "QA-инженер / аналитик качества данных (AI-видеоаналитика)",
@@ -4563,7 +4544,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139766257 | Опен Сервис | QA-инженер / аналитик качества данных (AI-видеоаналитика) | Москва |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_38eca9daef04": {
   "source": "web",
@@ -11179,7 +11165,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37330-bi-analitik | МКБ | BI-аналитик | Москва (м. Деловой центр / м. Москва Сити / м. Тестовская) |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_c36cccc4f37d": {
   "source": "web",
@@ -16520,25 +16511,6 @@
   "status": "new",
   "fav": false
  },
- "w_35ee2628998a": {
-  "source": "web",
-  "title": "Разработчик Vertica / Инженер данных (Node.js)",
-  "company": "Смарт Геймс Девелопмент",
-  "location": "",
-  "comp": "",
-  "site": "GeekJob (IT)",
-  "link": "https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf",
-  "date": "2026-12-23T09:19:05.299877+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf | Смарт Геймс Девелопмент | Разработчик Vertica / Инженер данных (Node.js) |  |  | posted: 2026-12-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 63 дн."
-  },
-  "archived": true
- },
  "w_6099de21927a": {
   "source": "web",
   "title": "AI Research/ML Engineer/Data Scientist",
@@ -16552,83 +16524,6 @@
   "pipeline_line": "- [ ] https://djinni.co/jobs/863497-ai-research-ml-engineer-data-scientist/ | AMFG | AI Research/ML Engineer/Data Scientist | UA |  | posted: 2026-12-23",
   "status": "new",
   "fav": false
- },
- "1002129026036_548557": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 548557,
-  "date": "2026-12-23T09:38:28+00:00",
-  "link": "https://t.me/revacancy_global/548557",
-  "text": "🟥 Senior Analytics Engineer | 6 year(s) | Senior | IC\n▫️ Michels Corporation | Construction\n▫️ United States of America | Brownsville, Fond du Lac, Green Bay, Madison, Milwaukee, Neenah\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, databricks, power_bi, mssql\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Analytics Engineer 6 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/michels-corporation-senior-analytics-engineer-760806",
-   "title": "Senior Analytics Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: senior analytics engineer location: brownsville, wi corporate office ; fond du lac, wi ; green bay, wi ; madison, wi ; milwaukee, wi ; neenah, wi improving america's infrastructure isn't for the weak. it takes grit, determination, and hard work to execute high impact projects. michels corporation engages 10,000 people and 18,000 pieces of heavy equipment in our insatiable drive to be the best. our work improves lives. find out how a career as a senior analytics engineer can change yours. the senior analytics engineer owns the gold layer , including the dimensional models, certified metrics, and semantic models that make raw data usable without anyone having to reverse- engineer it. this is a hands-on building role that also includes mentoring, and you'll set the modeling standards the team works t oward . why michels? we are consistently ranked among the top 10% of engineering news-record’s top 400 contractors our steady, strategic growth revolves around a commitment to quality we are family owned and operated we invest an average of $5,000 per employee on training each year we reward hard work and dedication with limitless opportunities we believe it is everyone’s responsibility to promote safety, regardless of job titles. we offer a comprehensive benefits program including: health, dental, and life insurance flexible spending accounts (fsa) and health savings account (hsa) short- and long-term disability insurance 401(k) retirement plan legal assistance and identity theft protection plans (benefits may vary based on position and location) why you? you thrive in fast-paced environments under tight deadlines you enjoy collaborating and communicating with your teammates you like to know your efforts are noticed and appreciated you have strong time management, verbal, and written communication skills what it takes design and build the gold layer: conformed dimensions, fact tables, and the shared grain the enterprise reports on. implement certified metric logic so the number behind every executive report is calculated once and reused. build and maintain the certified semantic models that operating-company developers build their own power bi reports against. define the silver-layer contract with data engineering, covering structure, quality, freshness, and naming expectations at the handoff. implement row-level and column-level security in unity catalog so access rules are enforced once upstream rather than rebuilt in every report. build data quality testing on gold assets: freshness, row counts, referential integrity, and business-rule assertions. monitor gold-layer transformation jobs and route failures to a named owner. document models and lineage so consumers know what a table means, who owns it, and what feeds it. lead the migration of existing sql server views and semantic models to databricks: inventory, usage analysis, rebuild-or-retire decisions, and the rebuild itself. prepare certified datasets and metric definitions for conversatio"
-  }
- },
- "1002129026036_548569": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 548569,
-  "date": "2026-12-23T09:41:31+00:00",
-  "link": "https://t.me/revacancy_global/548569",
-  "text": "🟥 Senior Data Engineer, AI | 5 year(s) | Senior | IC\n▫️ Lazer | Digital product studio (software development)\n▫️ North America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, microsoft_fabric, databricks, bigquery, sql, python, pyspark, dbt\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer, AI 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/lazer-senior-data-engineer-ai-760819",
-   "title": "Senior Data Engineer, AI",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Canada",
-    "United States of America"
-   ],
-   "countries": [
-    "Canada",
-    "United States of America"
-   ],
-   "text": "lazer is a world-class digital product studio composed of 180+ senior engineers and designers with backgrounds from companies like apple, google, coinbase, and more. with our product experience, we have designed, engineered, and grown products from $0 to $200m in revenue. clients seek out our help because we have the talent to deeply understand their needs and provide industry, technical, or product insights that are uniquely valuable to their efforts. our clients range from early-stage startups and venture studios to recognizable retail brands and exciting enterprises. some of our notable clients include google, shopify, coinbase, alchemy, hinge, ovo, polymarket, and more. we are a remote-first organization headquartered in toronto, ontario, with employees worldwide. we believe in providing the best experience possible for all lazerites by fostering a strong community through regular events, company vacations, competitive compensation, unlimited pto, and more! join lazer and help us solve problems and build the next generation of products! who you are seniority: 5+ years building production data pipelines and warehouses, owning ingestion through to the tables people actually query. modern warehouse depth: deep, hands-on expertise in at least one of snowflake, microsoft fabric (onelake, lakehouse, data factory), databricks, or bigquery, with the ability to get productive on another quickly. our current client work runs on both snowflake and fabric. sql and python: expert sql and strong python (pyspark, pandas). you write transformation code that is tested, versioned, and readable by the next engineer. data modeling: you design layered models (bronze/silver/gold, dimensional, dbt-style) that turn data from five different systems into clean tables and views that answer real questions, like \"what happened to this batch across its whole lifecycle?\" messy source integration: you've ingested from apis, saas connectors, operational postgres or mysql databases, file drops, device or iot exports, and semi-structured json. you know how to handle incremental loads, corrected records, deletes, mismatched ids, and a staging environment that doesn't match prod. your pipelines are safe to rerun and backfill without duplicating rows, and you catch schema drift before it breaks anything downstream. sensitive data: you've handled pii or phi in production: de-identification, least-privilege access (scoped service principals, read-only roles), environment separation, retention and audit history, data residency, and guardrails enforced in ci rather than written down as conventions. you're familiar with hipaa, pipeda, or gdpr. you know when a data request needs a lawyer before it needs a pipeline. ai-native engineer: ai coding agents (claude code, cursor, copilot or similar) are a core part of how you work, not an experiment. you can point to pipelines or models you shipped faster because of them, and you know where they need a human in the loop (schema changes, prod "
-  },
-  "archived": true
- },
- "1002129026036_548578": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 548578,
-  "date": "2026-12-23T09:45:33+00:00",
-  "link": "https://t.me/revacancy_global/548578",
-  "text": "🟩 Data Engineer I | 1 year(s) | Junior | IC\n▫️ Boomi | Software\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, snowflake, dbt, airflow, aws, terraform, git\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer I 1 year(s) Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/boomi-data-engineer-i-760831",
-   "title": "Data Engineer I",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: data engineer i location: united states of america about boomi and what makes us special are you ready to work at a fast-growing company where you can make a difference? boomi, the data activation company for ai, powers the agentic enterprise by bringing data to life across the business. the award-winning boomi enterprise platform is the active data foundation that delivers essential agentic infrastructure enabling organizations to drive agentic transformation and harness the power of ai with secure, scalable connectivity. trusted by over 30,000 customers and supported by a network of 800+ partners, boomi helps organisations of all sizes achieve agility, efficiency, and innovation at scale. at boomi, you’ll work with world-class people and industry-leading technology. we hire trailblazers with an entrepreneurial spirit who can solve challenging problems, make a real impact, and want to be part of building something big. if this sounds like a good fit for you, check out boomi.com or visit our boomi careers page to learn more. data engineer i our data engineering team ensures that our internal business users have the data they need to drive change in the company. working with a modern data stack, we design and deliver data pipelines and transformations for all departments in boomi. we oversee the elt development at all stages: planning, designing, developing and testing. join us to do the best work of your career and make a profound social impact as a data engineer i on our data warehouse team. what you’ll achieve as a data engineer i, you will be responsible for building and maintaining the data pipelines and models that power analytics across boomi. you will work with analysts, engineers, and business stakeholders on a modern data platform built on airflow, snowflake, dbt, aws, rivery, boomi, python, and terraform. you will: build, test, and monitor data pipelines using airflow, python, rivery, and boomi develop and optimize dbt models in snowflake, tuning for performance and cost resolve data quality and pipeline issues at the root cause contribute to aws and terraform-managed infrastructure and ci/cd for data code use ai tools to speed up development, documentation, and analysis manage and triage requests into the team take the first step towards your dream career every boomi team member brings something unique to the table. here’s what we are looking for with this role: essential requirements [1–2] years of relevant experience, or equivalent training, in data engineering very strong sql and working proficiency in python hands-on experience with a cloud data warehouse (ideally snowflake) and dbt or similar transformation tooling working knowledge of git, ci/cd, and an orchestrator such as airflow clear written and verbal communication with technical and non-technical partners desirable requirements bachelor’s degree in computer science, engineering, information systems, or a related field, or equivalent practical experience exposure to a"
-  }
  },
  "1002129026036_548581": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17139,5 +17034,111 @@
    "text": "title: lead data engineer location: remote - united states who we are zeta global (nyse: zeta) is the ai-powered marketing cloud that leverages advanced artificial intelligence (ai) and trillions of consumer signals to make it easier for marketers to acquire, grow, and retain customers more efficiently. through the zeta marketing platform (zmp), our vision is to make sophisticated marketing simple by unifying identity, intelligence, and omnichannel activation into a single platform – powered by one of the industry’s largest proprietary databases and ai. our enterprise customers across multiple verticals are empowered to personalize experiences with consumers at an individual level across every channel, delivering better results for marketing programs. zeta was founded in 2007 by david a. steinberg and john sculley and is headquartered in new york city with offices around the world. to learn more, go to www.zetaglobal.com . role overview zeta global is seeking a lead data engineer to build and scale healthcare-focused applications and data systems that power audience intelligence, activation, measurement, and reporting across both hcp and dtc workflows. this is a hands-on technical leadership role operating at the intersection of distributed systems, data engineering, and healthcare domain constraints. you will design and deliver systems that integrate identity, audience data, and campaign performance while meeting strict requirements for privacy, compliance, and reliability. the ideal candidate brings strong system design depth, experience building data-intensive platforms, and the ability to lead through architecture and execution in regulated environments. what you’ll build applications supporting hcp and patient / direct-to-consumer (dtc) audience discovery, segmentation, and activation scalable data pipelines for ingestion, normalization, and enrichment of healthcare datasets identity resolution and data linkage services across fragmented data sources reporting, attribution, and measurement systems connecting campaigns to outcomes apis and services enabling downstream activation, analytics, and partner integrations healthcare cloud and data-mapping architecture across claims/rx, npi/hcp, patient, media-exposure, brand, and connector datasets. healthcare-specific semantic cubes, governed views, data contracts, and domain apis consumed by vertical apps; front-end applications should consume stable domain apis rather than query raw stores or cube directly. identity resolution, match-rate measurement, medical-code mapping, and approved joins under cert/hipaa rules. foundational data products for npi onboarding, pld reporting, script reporting, hcp/patient intelligence, journeys, and next best action. key responsibilities define and maintain the healthcare data architecture, interface contracts, adrs, schemas, and staged delivery plan. lead ingestion and transformation patterns across snowflake, athena/s3, mysql, and approved healthcare stores wit"
   },
   "archived": true
+ },
+ "1002129026036_549104": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 549104,
+  "date": "2026-12-23T14:29:36+00:00",
+  "link": "https://t.me/revacancy_global/549104",
+  "text": "🟥 Senior Data Engineer - Platform | Senior | IC\n▫️ Ebury | Financial technology\n▫️ Spain | Madrid\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, bigquery, airflow, dbt, docker, gcp\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer - Platform Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ebury-senior-data-engineer-platform-761464",
+   "title": "Senior Data Engineer - Platform",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: senior data engineer - platform location: madrid ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. we encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. if you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how ebury can accelerate your career so you can shape the future. senior data engineer - platform location: madrid, spain (hybrid: 4 days in office / 1 day remote) at ebury , our ambitious strategic growth plan is powered by data. we are seeking a senior data engineer to join our data platform team in madrid. our mission is to build, maintain, and continuously evolve ebury's data platform—focusing on scalable, robust, and innovative core frameworks that empower data teams and business units across the entire company. what you will do architect & scale: oversee the end-to-end design, development, and maintenance of a central, high-performance data platform used across ebury. drive innovation: explore and integrate emerging technologies and open-source frameworks to expand our data capabilities. collaborate & empower: partner with internal stakeholders (data scientists, analytics engineers, bi leads) to deeply understand platform requirements and deliver actionable solutions. govern & secure: establish and enforce data governance, quality standards, and access policies to ensure platform security and reliability. our tech stack cloud infrastructure: google cloud platform (gcp) — bigquery, cloud run, cloud functions, gke orchestration & modeling: apache airflow, dbt, dimensional & graph data modeling engineering tools: python, sql, docker, ci/cd, git, open source tooling what we are looking for proven experience designing, building, and operating production data platforms, data lakes, and cloud data warehouses at scale. advanced proficiency in python (for data transformation, validation, and tooling) and sql (for large-scale query optimization). deep expertise in traditional modeling for both structured and unstructured data. (graph database modeling is a strong plus!) hands-on experience with gcp or equivalent cloud ecosystems (bigquery, serverless compute, containerization). self-motivated, highly curious, and proactive about staying on the bleeding edge of data architecture and open-source practices. professional fluency in english. (spanish is a plus!) don't check every box? apply anyway! if you’re excited about this role but your experience doesn't align 100% with every bullet point, we still strongly encourage you to submit your application. you may be the exact candidate we need for this or future positions. what we offer competitive compensation: attractive base salary plus performance-based discretionary bonus. growth & certifications: dedicated budget and time for continuous training,"
+  }
+ },
+ "1002129026036_549135": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 549135,
+  "date": "2026-12-23T14:43:43+00:00",
+  "link": "https://t.me/revacancy_global/549135",
+  "text": "🟥 Senior Social Data Analyst | 6 year(s) | Senior | IC\n▫️ Monks | Marketing services / digital advertising\n▫️ Italy | Milan\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: meta, tiktok, analytics\nTags: #red #marketing #growthanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Social Data Analyst 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/monks-senior-social-data-analyst-761498",
+   "title": "Senior Social Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: senior social data analyst location: milan please note that we will never request payment or bank account information at any stage of the recruitment process. as we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information. please protect your personal information during any recruitment process. while monks may contact potential candidates via linkedin, all applications must be submitted through our official website ( monks.com/careers ). about the role we are looking for a senior paid social & data specialist. you play a key role in supporting the associate director, data and insights emea, by driving the success of paid social campaigns and delivering actionable insights from social data. you act as a bridge between strategic guidance and execution, assisting in defining kpis, reporting frameworks, and measurement systems. with your expertise, you ensure high-quality execution and in-depth analysis while mentoring junior team members and collaborating closely with clients and internal teams. this is a hybrid role: 3 days working from the office, 2 days working from home. responsibilities: support for associate director, data and insights emea collaborate closely with the associate director to define measurement frameworks, reporting deliverables, and kpis for campaigns and projects. assist in developing and implementing advanced reporting structures and tools for comprehensive performance analysis. ensure smooth execution of initiatives aligned with the broader social transformation strategy, focusing on paid social and data insights. act as a point of contact between executional teams and the associate director, ensuring clarity and alignment across deliverables. paid social campaign management lead the execution and optimisation of paid social campaigns across platforms like meta and tiktok, ensuring alignment with kpis and campaign objectives. manage utm tracking and performance measurement to ensure accurate and actionable insights. deliver comprehensive reporting that includes full-funnel analysis, integrating data from web analytics and paid social platforms. social insights and data analysis analyze campaign performance data, providing actionable insights into audience engagement, sentiment, and channel optimization. support the development of new metrics, advanced sentiment analysis, and reporting methodologies. deliver insights into owned, earned, and paid channel performance across all funnel phases. team mentorship and collaboration mentor junior team members, fostering their growth in paid social and social data analysis. act as a liaison between the executional team and leadership, ensuring high-quality deliverables and consistent processes. collaborate with internal and external stakeholders to ensure the seamless integration of insights into campaign strategies. client collaboration and reporting present campaign results and insi"
+  }
+ },
+ "1002129026036_549178": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 549178,
+  "date": "2026-12-23T14:59:23+00:00",
+  "link": "https://t.me/revacancy_global/549178",
+  "text": "🟥 Senior Manager, Data Engineering | Senior | Lead\n▫️ TTEC Digital | Customer Experience Services\n▫️ United States of America | Austin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, microsoft_fabric, power_bi, snowflake\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Manager, Data Engineering Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ttec-digital-senior-manager-data-engineering-761550",
+   "title": "Senior Manager, Data Engineering",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "at ttec digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. our vision is the same, a place where employees know they can thrive. we are seeking a hands-on, client-facing senior manager of data engineering to lead architecture and delivery of enterprise data platforms and analytics solutions, with responsibilities centered on microsoft azure and the microsoft data and ai ecosystem. this leader combines strong data architecture and modeling expertise with cloud engineering, analytics enablement and practical ai engineering skills. candidates may bring deep experience in azure, aws, google cloud or other enterprise cloud environments; microsoft experience is preferred but not mandatory. the successful candidate will guide teams delivering solutions with azure services, microsoft fabric, azure databricks, power bi and complementary platforms such as snowflake, while advising clients, supporting presales and ensuring secure, scalable and cost-effective outcomes."
+  }
+ },
+ "1003810034743_1919": {
+  "chat": "Аналитика Вакансии | Analytics Job",
+  "chat_id": -1003810034743,
+  "msg_id": 1919,
+  "date": "2026-12-23T15:05:18+00:00",
+  "link": "https://t.me/analytics_vacancies/1919",
+  "text": "#senior #data #office\n\nSenior Data Analyst в Wisebits, Лимасол\n\n➡️ Необходимые скиллы:\n\n— Опыт в аналитике от 5 лет\n— SQL, Python, ClickHouse и работа с большими объёмами данных\n— Статистика и проектирование A/B-тестов\n— Опыт работы с Airflow и инструментами продуктовой аналитики\n\n➡️ Будет плюсом:\n\n— Опыт с dbt, методами машинного обучения или Data Governance\n\n➡️ Условия:\n\n— Формат работы: офис, Лимасол (релокация на Кипр с визовой поддержкой)\n— Вилка: от 4 000 € на руки в месяц\n\n➡️ Отклик:\n\nСсылка на LinkedIn",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Analyst в Wisebits, Лимасол",
+  "archived": true
+ },
+ "1002129026036_549190": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 549190,
+  "date": "2026-12-23T15:14:56+00:00",
+  "link": "https://t.me/revacancy_global/549190",
+  "text": "⬜️ Merchandise & Marketing Data Analyst\n▫️ Dolls Kill | Fashion\n▫️ United States of America | Oakland\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #marketing #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Merchandise & Marketing Data Analyst",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/dolls-kill-merchandise-marketing-data-analyst-761565",
+   "title": "Merchandise & Marketing Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "team: merchandise planning reports to: head of planning about dolls kill dolls kill is a global fashion brand known for breaking boundaries and bringing bold self-expression to life. we're rebellious, unapologetic, and always pushing the edge of what's next in ecommerce and culture. we sell across our own site, retail stores, wholesale, amazon, tiktok shop and live commerce, launching new product every day. we're looking for a merchandise & marketing data analyst to turn raw data into decisions. you'll sit in merchandise planning and connect what we buy and sell with how we market it, using ai tools to work faster and see more than a traditional analyst could."
+  }
  }
 }
