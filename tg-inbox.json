@@ -52,7 +52,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   },
   "archived": true
  },
@@ -16558,7 +16558,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 67 дн."
+   "why": "висит 68 дн."
   },
   "archived": true
  },
@@ -16712,7 +16712,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 32 дн."
+   "why": "висит 33 дн."
   },
   "archived": true
  },
@@ -16767,46 +16767,6 @@
   },
   "archived": true
  },
- "w_cbb9f835110b": {
-  "source": "web",
-  "title": "BI-аналитик",
-  "company": "Иви",
-  "location": "Москва (Дмитровская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37221-bi-analitik",
-  "date": "2026-12-10T09:10:18.748385+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37221-bi-analitik | Иви | BI-аналитик | Москва (Дмитровская) |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 32 дн."
-  },
-  "archived": true
- },
- "w_fdf5ffda668c": {
-  "source": "web",
-  "title": "Marketing Data Analyst (Bangkok Based, Relocation provided)",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/6219574",
-  "date": "2026-12-10T04:36:40-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/6219574 | Agoda (офис в Бангкоке) | Marketing Data Analyst (Bangkok Based, Relocation provided) | Bangkok |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 79 дн."
-  },
-  "archived": true
- },
  "w_55d5352c14e6": {
   "source": "web",
   "title": "⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines…",
@@ -16830,47 +16790,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 32 дн."
-  },
-  "archived": true
- },
- "w_b30b104db4fc": {
-  "source": "web",
-  "title": "Software Engineer, Data Infrastructure",
-  "company": "Genesis",
-  "location": "London",
-  "comp": "",
-  "site": "Genesis",
-  "link": "https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf",
-  "date": "2026-09-07T13:50:02.877000+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf | Genesis | Software Engineer, Data Infrastructure | London |  | posted: 2026-09-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "evergreen",
-   "why": "висит 106 дн., 12 копий сразу"
-  },
-  "archived": true
- },
- "w_9e2964ac2cf1": {
-  "source": "web",
-  "title": "Senior Manager, Data Engineering",
-  "company": "Headway",
-  "location": "New York City",
-  "comp": "",
-  "site": "Headway",
-  "link": "https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671",
-  "date": "2026-06-12T17:18:34.801000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671 | Headway | Senior Manager, Data Engineering | New York City |  | posted: 2026-06-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 193 дн."
+   "why": "висит 33 дн."
   },
   "archived": true
  },
@@ -17119,7 +17039,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000151387 | Монетка | Разработчик баз данных BI/DWH | Удалённо |  | posted: 2026-12-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 33 дн."
+  },
+  "archived": true
  },
  "w_64cd4eea4d3e": {
   "source": "web",
@@ -17135,7 +17060,12 @@
   ],
   "pipeline_line": "- [ ] https://team.vk.company/vacancy/55570/ | VK · Экосистемные сервисы | Инженер данных | Москва |  | posted: 2026-12-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_77637ef794f6": {
   "source": "web",
@@ -17148,6 +17078,202 @@
   "date": "2026-11-23T20:21:30.381000+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/clickhouse/9b55104c-6579-4bd2-9589-afdfe2c2450c | ClickHouse | Senior Software Engineer - Data Warehousing & Transformation Ecosystem | New York |  | posted: 2026-11-23",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_548177": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 548177,
+  "date": "2026-12-23T05:39:30+00:00",
+  "link": "https://t.me/revacancy_global/548177",
+  "text": "🟥 Senior Data Engineer for Connected Services | 2 year(s) | Senior | IC\n▫️ BoschGroup | Automotive\n▫️ Romania | Cluj-Napoca\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, azure, airflow, kafka, docker, kubernetes, tableau\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer for Connected Services 2 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/boschgroup-senior-data-engineer-for-connected-services-760361",
+   "title": "Senior Data Engineer for Connected Services",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "as a data engineer in the engineering and data solutions department you will work with us on creating software products with a strong focus on security, quality and automation for continuous data flow in the scope of vehicle-to cloud ecosystem, working together with an internationally distributed team, in a hybrid working model. become part of our team and join us in creating state of the art data products. in your role you will: develop data integration solutions for large scale automotive r&d applications design, test and document, reliable and excellent quality data integration solutions design proof-of-concepts and pitch for implementation. contribute to the architecture and implementation of software products for (near)-real time processing. develop solutions for scalable and automatic data processing, involving extract, load, transform (etl/elt) in big data frameworks create and maintain data visualizations in close collaboration with domain experts work in an agile environment with an internationally distributed team and collaborate closely with key stakeholders (project leaders, product owners, solution architects) present and communicate solutions to an international audience guide and mentor new team members technology stack: python (with focus on data libraries: pandas, numpy, scipy etc.) optional: golang, scala, java apache spark / pyspark big data platforms: on premises (hadoop) and cloud (azure databricks/synapse/data factory) automation: azure devops/pipelines / apache airflow / jenkins streaming and messaging: apache kafka, rabbitmq, mqtt virtualization: docker/kubernetes relational dbs (oracle, mysql) and nosql dbs (mongodb) data visualization (e.g. tableau, powerbi) version source control (e.g. git, bitbucket) bsc and/or msc in computer science, automation, electronics and telecommunications, informatics, mathematics or comparable fields minimum 2 years' experience as data engineer working on data integration platforms proficient python programming skills developing quick prototypes for data transformations operations with tables in relational (or non) dbs reporting and monitoring organized, accurate, thorough, and able to monitor work for quality excellent communication skills in english, both spoken and written preferential: practical experience in project coordination roles (e.g. product owner, agile master etc.) likeabosch benefits: your work-life balance is valuable to us, so we offer you: 25 days of annual leave , because work-life balance is essential to us; flexible working hours. your health and well-being is important to us, so we have you covered: medical subscription; accident insurance; sport activities and well-being initiatives. we believe in a life-long learning approach, so you can take advantage of: technical and soft skills trainings; access to e-learning platforms; local and global career development programs; opportunity to attend conferences; bookster subscription. you will be part of a product company . yo"
+  }
+ },
+ "w_a8a9a93b4433": {
+  "source": "web",
+  "title": "Staff Analytics Engineer",
+  "company": "Preply",
+  "location": "Barcelona",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/8d2613dd-75de-4207-9296-af994e4f10e6",
+  "date": "2026-02-02T10:26:27.109000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/8d2613dd-75de-4207-9296-af994e4f10e6 | Preply | Staff Analytics Engineer | Barcelona |  | posted: 2026-02-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_9b20ee84c2e2": {
+  "source": "web",
+  "title": "Staff Analytics Engineer",
+  "company": "Preply",
+  "location": "Kyiv",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/a8b5d008-40d5-446e-9751-ffea8573a2ce",
+  "date": "2026-02-02T10:26:29.657000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/a8b5d008-40d5-446e-9751-ffea8573a2ce | Preply | Staff Analytics Engineer | Kyiv |  | posted: 2026-02-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_fd772ef62659": {
+  "source": "web",
+  "title": "Staff Analytics Engineer",
+  "company": "Preply",
+  "location": "London",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/0c6adbe0-6eaa-49c4-8e56-eb5135552b63",
+  "date": "2026-02-02T10:26:39.162000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/0c6adbe0-6eaa-49c4-8e56-eb5135552b63 | Preply | Staff Analytics Engineer | London |  | posted: 2026-02-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_7d8e9ac55eb4": {
+  "source": "web",
+  "title": "Senior Engineering Manager (Data Platform)",
+  "company": "Preply",
+  "location": "Barcelona",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6",
+  "date": "2026-10-09T13:09:21.652000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6 | Preply | Senior Engineering Manager (Data Platform) | Barcelona |  | posted: 2026-10-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_dbb3f25c9824": {
+  "source": "web",
+  "title": "Senior Engineering Manager (Data Platform)",
+  "company": "Preply",
+  "location": "London",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/a3c62943-71ef-452e-9796-da02a99b21ec",
+  "date": "2026-10-09T13:11:16.656000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/a3c62943-71ef-452e-9796-da02a99b21ec | Preply | Senior Engineering Manager (Data Platform) | London |  | posted: 2026-10-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_6fe507d33e8c": {
+  "source": "web",
+  "title": "Senior Engineering Manager (Data Platform)",
+  "company": "Preply",
+  "location": "Kyiv",
+  "comp": "",
+  "site": "Preply",
+  "link": "https://jobs.ashbyhq.com/preply/2e759dd2-b123-48ed-bf05-150af3cd16bb",
+  "date": "2026-10-09T13:15:59.455000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/preply/2e759dd2-b123-48ed-bf05-150af3cd16bb | Preply | Senior Engineering Manager (Data Platform) | Kyiv |  | posted: 2026-10-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_4a5d71f03a2d": {
+  "source": "web",
+  "title": "Mid/Senior Marketing Data Analyst",
+  "company": "Surfshark",
+  "location": "Vilnius",
+  "comp": "",
+  "site": "Surfshark",
+  "link": "https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4",
+  "date": "2026-10-20T13:49:30.176000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4 | Surfshark | Mid/Senior Marketing Data Analyst | Vilnius |  | posted: 2026-10-20",
+  "status": "new",
+  "fav": false
+ },
+ "w_686c87ab66ba": {
+  "source": "web",
+  "title": "Mid/Senior User Data Analyst",
+  "company": "Surfshark",
+  "location": "Vilnius",
+  "comp": "",
+  "site": "Surfshark",
+  "link": "https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6",
+  "date": "2026-11-17T10:05:37.105000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/4a549329-dc0a-4492-bb42-7309d5a148f6 | Surfshark | Mid/Senior User Data Analyst | Vilnius |  | posted: 2026-11-17",
+  "status": "new",
+  "fav": false
+ },
+ "w_d8f993bb18d8": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Sigma Computing",
+  "location": "San Francisco, CA",
+  "comp": "",
+  "site": "Sigma Computing",
+  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003",
+  "date": "2026-08-12T01:02:00-04:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003 | Sigma Computing | Data Engineer | San Francisco, CA |  | posted: 2026-08-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_2b04b0ed1f0c": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Sigma Computing",
+  "location": "New York City, NY",
+  "comp": "",
+  "site": "Sigma Computing",
+  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003",
+  "date": "2026-08-12T01:02:00-04:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003 | Sigma Computing | Data Engineer | New York City, NY |  | posted: 2026-08-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_39f4f6ff8d69": {
+  "source": "web",
+  "title": "Senior Security Engineer - Data Security",
+  "company": "Sigma Computing",
+  "location": "San Francisco, CA and New York, New York",
+  "comp": "",
+  "site": "Sigma Computing",
+  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003",
+  "date": "2026-08-27T10:27:15-04:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003 | Sigma Computing | Senior Security Engineer - Data Security | San Francisco, CA and New York, New York |  | posted: 2026-08-27",
+  "status": "new",
+  "fav": false
+ },
+ "w_62a955a327d2": {
+  "source": "web",
+  "title": "Senior Data Engineer (m/f/d)",
+  "company": "Recare Deutschland GmbH",
+  "location": "Remote job, Remote",
+  "comp": "",
+  "site": "Arbeitnow",
+  "link": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925",
+  "date": "2026-12-23T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925 | Recare Deutschland GmbH | Senior Data Engineer (m/f/d) | Remote job, Remote | posted: 2026-12-23",
+  "tags": [],
   "status": "new",
   "fav": false
  }
