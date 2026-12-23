@@ -16745,29 +16745,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_547672": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 547672,
-  "date": "2026-12-22T23:43:34+00:00",
-  "link": "https://t.me/revacancy_global/547672",
-  "text": "🟪 Data Engineering lead | Senior | Lead\n▫️ ARIA | R&D funding\n▫️ 95k GBP Annually\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineering lead Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/aria-data-engineering-lead-759784",
-   "title": "Data Engineering lead",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "salary: £95,000 bonus: discretionary location: aria hq, kings cross, london (tuesday to thursday aria hq, mon + fri anywhere) employment type: permanent, full-time closing date: sunday 24th january 2027 a note on timing: we’re keeping applications open until early january to give everyone plenty of time to apply over the festive break. things may move a little more slowly over christmas and the new year, so thank you in advance for your patience - we’ll be in touch with candidates as soon as we can in january about aria aria is an r&d funding agency created to unlock technological breakthroughs that benefit everyone. we fund scientists and engineers to pursue research at the edge of the possible. from climate change to ai, society faces enormous challenges and opportunities that can be uniquely addressed by science and technology. aria was created to activate the uk’s world-class r&d in new ways, so we can meet these head on. our success is shaped by one question: how will aria transform the lives of the uk’s future generations? whether that’s a life-changing new technology or a burgeoning new industry, it should be obvious that aria played a catalytic role. learn more about how we work here . role summary at aria, we believe that breakthroughs are driven by people. as our data engineering lead, you will make data at aria something that is solved once and used everywhere. while others see data engineering as moving data around, you see it as trust: governed, well-described data that anyone can use safely. you will inherit an existing data pipeline and warehouse, and lead them into a governed platform that serves reporting, operations and ai use cases, and that domain experts can use without needing an engineer. you will report to the head of technology & engineering."
-  }
- },
  "w_10cbecfcf5b1": {
   "source": "web",
   "title": "Azure Data Engineer - Remote Work | REF#303442",
@@ -16868,72 +16845,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_547678": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 547678,
-  "date": "2026-12-23T00:14:36+00:00",
-  "link": "https://t.me/revacancy_global/547678",
-  "text": "🟪 Senior Data Engineer | 4 year(s) | Senior | IC\n▫️ Prendio - BioProcure | eProcurement services for life sciences\n▫️ 125k - 150k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, dbt, snowflake, git\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 4 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/prendio-bioprocure-senior-data-engineer-759792",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: senior data engineer location: remote title: senior data engineer location: remote - headquarters located in burlington, ma job type: remote flsa classification: exempt reports to: vp of data analytics department: data compensation: base salary range: $125,000 - $150,000 (this role is compensated as base salary plus a company discretionary bonus. the bonus is determined by company performance and is not guaranteed.) the opportunity at prendio, we’re more than a procurement service, we’re a trusted eprocurement partner focused on finding savings and extending the cash runway for early-stage and growing life sciences companies bringing life-changing therapies to market. our mission is to make procurement faster, easier, and more cost-effective, so scientists can stay focused on their groundbreaking research. job overview at prendio bioprocure, we’re more than a procurement service, we’re a trusted eprocurement partner focused on finding savings and extending the cash runway for early-stage and growing life sciences companies bringing life-changing therapies to market. our mission is to make procurement faster, easier, and more cost-effective, so scientists can stay focused on their groundbreaking research. the senior data engineer builds the data foundation that makes self serve analytics reliable for team at prendio-bioprocure. you will create a shared semantic layer with consistent metric definitions, develop ai agents that answer plain-english, and build secure connections that let ai assistants use governed data safely. your primary focus is the core data platform and the ai use cases of operations teams. key responsibilities semantic layer and data modeling build and maintain the semantic layer and common metric definitions used by dashboards, data apps, and ai agents. develop dbt models and pipelines in snowflake for new data sources, such as crm, support, finance, and external data sources. ai agents and mcp build, extend, and maintain ai agents that answer plain-english. build and maintain mcp servers and tool integrations. build retrieval and document-processing pipelines that make unstructured content searchable and usable by agents. evaluation and quality build evaluation sets and automated accuracy tests for every agent; monitor answer quality, drift, latency, and cost after release. build data quality checks and observability into the pipelines that agents and dashboards rely on. team enablement partner with analysts to turn business workflows into reliable pipelines, integrations, and agent tools. build reusable components that can be adopted for additional use cases rather than one-off solutions. engineering practices follow and improve team standards for code review, testing, ci/cd, documentation, and access control. use ai coding tools in daily development and share practices that make the team faster. qualifications & skills 4+ years in data engineering, analytics engineering, or software engineering with a data focus. stro"
-  },
-  "archived": true
- },
- "1002129026036_547679": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 547679,
-  "date": "2026-12-23T00:17:36+00:00",
-  "link": "https://t.me/revacancy_global/547679",
-  "text": "🟪 Senior Data Engineer - Services Special Project - Jobs - Careers at Apple | 8 year(s) | Senior | IC\n▫️ Apple | Technology\n▫️ 184.7k - 324.8k USD Annually\n▫️ United States of America | Cupertino\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: kafka, spark, airflow, iceberg, flink, python, scala, java\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer - Services Special Project - Jobs - Careers at Apple 8 year(s) Senior",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/apple-senior-data-engineer-services-special-project-jobs-careers-at-apple-759793",
-   "title": "Senior Data Engineer - Services Special Project - Jobs - Careers at Apple",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "at apple, great ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. our team is building a massive, real-time platform that transforms continuous streams of multimodal data (including structured, image, and log data) into an intelligent, searchable foundation. we are seeking a senior data engineer help drive not only our team's data processing systems, but also to partner at a larger scale, coordinating and synching strategically with other business groups and organizations within apple. we are seeking a data engineer with deep expertise in etl/elt, data architecture, and applied ml pipelines to help build, and operations of this infrastructure. as a key developer on our team, you will help build systems which support our projects. build and implement batch and streaming etl/elt pipelines that ingest, process, and model data from diverse sources, including unstructured media and real-time event streams, ensuring high reliability, performance, and scalability. develop and maintain kafka-based ingestion and processing pipelines, ensuring reliable data delivery across services and into the data lake. build robust logical and physical data models with a focus on dimensional modeling, versioning, and storage patterns (e.g., parquet, orc) optimized for ingest, reporting, and operational use cases. define and enforce data quality checks, slas, and observability standards to ensure data is accurate, timely, versioned, and trusted by stakeholders. integrate and enrich raw signals with metadata and attribution to power downstream use cases such as analytics, billing, planning, and optimization. implement standard methodologies for data lineage, metadata management, schema governance, versioning, and security in alignment with apple's standards for data protection and privacy. deliver solutions that include logging, anomaly detection, data validation, cleaning, and transformation, with strong emphasis on monitoring, debuggability, and continuous improvement. work closely with ml engineers, data scientists, platform teams, and leadership to translate requirements into scalable, reliable data solutions. help advance the team's data stack, including tooling, frameworks, and standards for development, testing, deployment, and operations. masters degree 8+ years of experience in data engineering, including building and maintaining large-scale etl/elt data pipelines proficiency in data modeling, especially dimensional modeling, and designing schemas optimized for analytics and reporting experience with leveraging databases including sql/nosql databases (including postgres / cassandra / redis) strong experience with distributed data processing frameworks including apache spark strong experience with parallel processing frameworks: bigtable/hadoop strong software engineering fundamentals and proven experience with scala, java hands-on experience with apache kafka, iceberg, and flink. experience with workflow orchestrat"
-  }
- },
- "w_ff144ab3d65b": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "SimbirSoft",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168887",
-  "date": "2026-12-20T14:27:23+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-20",
-  "status": "new",
-  "fav": false
- },
  "w_60d7a7d0fd7a": {
   "source": "web",
   "title": "Data Engineer (Databricks & Microsoft Fabric) - Remote Work | REF#312952",
@@ -16985,20 +16896,50 @@
   "status": "new",
   "fav": false
  },
- "w_5f61a7ea273e": {
+ "w_711ee9b283e4": {
   "source": "web",
-  "title": "Risk Data Analyst [Integrated Risk Management]",
-  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
-  "location": "Worldwide",
+  "title": "Senior Data Engineer with Snowflake and DBT, Financial Data Platform",
+  "company": "DataArt",
+  "location": "Удалённо · весь мир",
   "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api",
-  "date": "2026-12-23T01:14:34.618533+00:00",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/31942574",
+  "date": "2026-12-23T02:03:31.802000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31942574 | DataArt | Senior Data Engineer with Snowflake and DBT, Financial Data Platform | Удалённо · весь мир |  | posted: 2026-12-23",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_9890ee7dcdef": {
+  "source": "web",
+  "title": "Software Engineer, Data Infrastructure",
+  "company": "Genesis",
+  "location": "San Carlos, CA",
+  "comp": "",
+  "site": "Genesis",
+  "link": "https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c",
+  "date": "2026-04-30T18:37:18.519000+00:00",
   "tags": [
    "ru-company"
   ],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api | Banco Plata, S.A., Institución de Banca Múltiple | Risk Data Analyst [Integrated Risk Management] | Worldwide |  | posted: 2026-12-23",
-  "countries": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c | Genesis | Software Engineer, Data Infrastructure | San Carlos, CA |  | posted: 2026-04-30",
+  "status": "new",
+  "fav": false
+ },
+ "w_f3cc8ebfb0da": {
+  "source": "web",
+  "title": "Software Engineer, Data Infrastructure",
+  "company": "Genesis",
+  "location": "Paris",
+  "comp": "",
+  "site": "Genesis",
+  "link": "https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553",
+  "date": "2026-04-30T18:37:05.871000+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553 | Genesis | Software Engineer, Data Infrastructure | Paris |  | posted: 2026-04-30",
   "status": "new",
   "fav": false
  }
