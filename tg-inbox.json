@@ -1389,7 +1389,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_968039711731": {
@@ -16480,29 +16480,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_548732": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 548732,
-  "date": "2026-12-23T10:19:35+00:00",
-  "link": "https://t.me/revacancy_global/548732",
-  "text": "🟪 ETL Developer III | 6 year(s) | Senior | IC\n▫️ AveryDennison | Packaging and labeling materials\n▫️ 96k - 143.4k USD Annually\n▫️ United States of America | Little Rock\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: etl, sql, python, databricks\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "ETL Developer III 6 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/averydennison-etl-developer-iii-761011",
-   "title": "ETL Developer III",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "the etl developer iii is a senior-level technical expert responsible for designing, developing, testing, and optimizing complex extract, transform, and load (etl) data pipelines to support company data-integrated shelf-edge technology solutions. operating with minimal supervision in a complex environment, this role serves as a subject matter expert in data architecture, integration, and database development. the etl developer iii collaborates closely with cross-functional teams across platform, cloud, data engineering, and quality assurance to ensure data integrity, high performance, and continuous integration/delivery across large-scale retail systems. this role requires understanding of cloud computing models and optimization methods for maximizing process efficiency and cost while integrating seamlessly with existing systems within the enterprise. key responsibilities: operating in a hybrid remote work environment, lead the design, specification, development, and maintenance of robust etl processes, data integration workflows, and data pipelines for high-volume retail and cpg data streams. monitor system performance, troubleshoot malfunctions, execute root cause analysis, and perform code, query, and database optimizations to ensure optimal, cost-effective data flows. partner with platform, cloud, data engineering, and qa teams to translate complex business requirements into scalable, production-ready data pipelines and integration modules. conduct data modeling studies, design physical schemas, and maintain data dictionaries and entity-relationship diagrams to protect data integrity, security, and enterprise standards. establish software engineering best practices, automated data quality controls, ci/cd patterns, reusable workflow standards, and maintain data recovery procedures in strict compliance with internal policies and sox section 404 requirements. bachelor’s degree in computer science, engineering, information technology, or a related field. 6+ years of relevant it experience in etl development, data integration, and database administration. recognized expertise and thorough knowledge of database architectures, complex sql development, query performance tuning, and schema design. deep hands-on experience with enterprise etl tools, automated workflow orchestrators, batch and streaming data processing, and expertise in python, sql notebooks, and automated databricks pipelines. demonstrated ability to solve unique and complex technical problems independently, communicate technical concepts clearly to diverse stakeholders, and deliver project initiatives on schedule. the salary range for this position is $96,075 - $143,472 / year.the hiring base salary range above represents what avery dennison reasonably expects to pay for this position as of the date of this posting. actual salaries will vary within the range, and in some circumstances may be above or below the range, based on various factors including but not limited to a candidate’s r"
-  }
- },
  "1002129026036_548752": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17106,6 +17083,39 @@
    "remote"
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5eeayevwv25 | @remote-work-app.bsky.social | Data Analyst- REMOTE | Bluesky |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 79 дн."
+  },
+  "archived": true
+ },
+ "w_f6a11dcf503f": {
+  "source": "web",
+  "title": "Professional, BI Analyst (TCF)",
+  "company": "Concentrix",
+  "location": "Удалённо · Greater Kuala Lumpur",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://my.linkedin.com/jobs/view/professional-bi-analyst-tcf-at-concentrix-4449527648",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://my.linkedin.com/jobs/view/professional-bi-analyst-tcf-at-concentrix-4449527648 | Concentrix | Professional, BI Analyst (TCF) | Удалённо · Greater Kuala Lumpur |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_2f812e3a9adf": {
+  "source": "web",
+  "title": "Senior Analytics Engineer - Retailer Growth",
+  "company": "Faire",
+  "location": "Удалённо · San Francisco, CA",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/senior-analytics-engineer-retailer-growth-at-faire-4469056782",
+  "date": "2026-12-19T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-analytics-engineer-retailer-growth-at-faire-4469056782 | Faire | Senior Analytics Engineer - Retailer Growth | Удалённо · San Francisco, CA |  | posted: 2026-12-19",
   "status": "new",
   "fav": false
  }
