@@ -211,7 +211,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_09a0b196053c": {
@@ -245,7 +245,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_38ab9cd54244": {
@@ -4841,7 +4841,12 @@
   "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-business-intelligence-analyst-product-analytics | ZoomInfo Technologies LLC | Senior Business Intelligence Analyst – Product Analytics | Anywhere in the World | posted: 2026-11-23",
   "tags": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_e9cc52732543": {
   "source": "web",
@@ -16759,133 +16764,6 @@
   "status": "new",
   "fav": false
  },
- "w_61c1d3c4ab6a": {
-  "source": "web",
-  "title": "Senior / Staff Data Engineer (BI) – CEG Team",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/7529815",
-  "date": "2026-12-14T22:32:19-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/7529815 | Agoda (офис в Бангкоке) | Senior / Staff Data Engineer (BI) – CEG Team | Bangkok |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 76 дн."
-  },
-  "archived": true
- },
- "w_20e6c937716d": {
-  "source": "web",
-  "title": "Staff / Lead Data Engineer - Bidding (Bangkok based, relocation provided)",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/7282375",
-  "date": "2026-12-10T04:36:40-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/7282375 | Agoda (офис в Бангкоке) | Staff / Lead Data Engineer - Bidding (Bangkok based, relocation provided) | Bangkok |  | posted: 2026-12-10",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 79 дн."
-  },
-  "archived": true
- },
- "w_a6c065be9791": {
-  "source": "web",
-  "title": "Senior Data Platform Engineer",
-  "company": "Fingerprint",
-  "location": "Remote",
-  "comp": "",
-  "site": "Тир B: удалённые компании (remoteintech, весь мир)",
-  "link": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6188236004",
-  "date": "2026-12-07T15:11:21-05:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://fingerprint.com/careers/jobs/apply/?gh_jid=6188236004 | Fingerprint | Senior Data Platform Engineer | Remote |  | posted: 2026-12-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 79 дн."
-  },
-  "archived": true
- },
- "w_f7402d6b0e1e": {
-  "source": "web",
-  "title": "FinOps Data Engineer",
-  "company": "Supabase",
-  "location": "Remote, Global",
-  "comp": "",
-  "site": "Тир B: удалённые компании (remoteintech, весь мир)",
-  "link": "https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
-  "date": "2026-10-14T16:54:28.658000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f | Supabase | FinOps Data Engineer | Remote, Global |  | posted: 2026-10-14",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 69 дн."
-  },
-  "archived": true
- },
- "w_7600994d0184": {
-  "source": "web",
-  "title": "BI Analyst",
-  "company": "Fountain Forward",
-  "location": "Full Remote · Asia, Latin America · Full time",
-  "comp": "12000 USD/год",
-  "site": "Jobgether (удалёнка, официальный API)",
-  "link": "https://jobgether.com/offer/6ae2a1edd6c8b081a78d602b-bi-analyst",
-  "date": "2026-10-29T01:31:25.553000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobgether.com/offer/6ae2a1edd6c8b081a78d602b-bi-analyst | Fountain Forward | BI Analyst | Full Remote · Asia, Latin America · Full time | 12000 USD/год | posted: 2026-10-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 54 дн."
-  },
-  "archived": true
- },
- "w_172bf7c51950": {
-  "source": "web",
-  "title": "Dayforce is hiring a Data Analyst for its WorkWell research Contract, fully remote, pay discussed at screening ✅ Building Power BI…",
-  "company": "@nearskill",
-  "location": "mastodon.social",
-  "comp": "",
-  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
-  "link": "https://mastodon.social/@nearskill/117575790542958881",
-  "date": "2026-11-07T15:09:46.766000+00:00",
-  "tags": [
-   "contract",
-   "remote",
-   "hiring",
-   "dataanalyst",
-   "datajobs",
-   "remotejobs",
-   "remotework",
-   "dataengineering"
-  ],
-  "pipeline_line": "- [ ] https://mastodon.social/@nearskill/117575790542958881 | @nearskill | Dayforce is hiring a Data Analyst for its WorkWell research Contract, fully remote, pay discussed at screening ✅ Building Power BI… | mastodon.social |  | posted: 2026-11-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 45 дн."
-  },
-  "archived": true
- },
  "w_ef81b337a867": {
   "source": "web",
   "title": "Data Analyst",
@@ -16899,27 +16777,6 @@
    "remote"
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4unnlvd2i | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
- "w_30f56584734b": {
-  "source": "web",
-  "title": "Data Analyst II",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n4cteddb352c",
-  "date": "2026-12-10T12:01:06.449000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n4cteddb352c | @remote-work-app.bsky.social | Data Analyst II | Bluesky |  | posted: 2026-12-10",
   "status": "new",
   "fav": false,
   "reality": {
@@ -16963,7 +16820,12 @@
   ],
   "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-22",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 64 дн."
+  },
+  "archived": true
  },
  "w_9efa9030a215": {
   "source": "web",
@@ -16977,7 +16839,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-22",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_03b91f84857e": {
   "source": "web",
@@ -16991,7 +16858,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality | USETECH | ML Engineer / Data Scientist (Data Quality) | Удалённо |  | posted: 2026-12-22",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 47 дн."
+  },
+  "archived": true
  },
  "w_cff1403e6e62": {
   "source": "web",
@@ -17006,6 +16878,290 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 79 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_547654": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 547654,
+  "date": "2026-12-22T23:09:31+00:00",
+  "link": "https://t.me/revacancy_global/547654",
+  "text": "🟥 Data Engineer| Career at Mantu | 4 year(s) | Middle | IC\n▫️ Amaris Consulting | IT consulting\n▫️ 115k CAD Annually\n▫️ Toronto\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, azure, salesforce, github, azure_devops, terraform\nTags: #red #it #remote #python\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer Career at Mantu 4 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/amaris-consulting-data-engineer-career-at-mantu-759765",
+   "title": "Data Engineer| Career at Mantu",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany"
+   ],
+   "countries": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany",
+    "France",
+    "Spain",
+    "Italy",
+    "Netherlands",
+    "Ireland",
+    "Portugal",
+    "Poland",
+    "Sweden",
+    "Finland",
+    "Denmark",
+    "Norway",
+    "Belgium",
+    "Austria",
+    "Switzerland",
+    "Czech Republic",
+    "Estonia",
+    "Latvia",
+    "Lithuania",
+    "Greece",
+    "Romania",
+    "Bulgaria",
+    "Hungary",
+    "Croatia",
+    "Slovenia",
+    "Slovakia",
+    "Cyprus",
+    "Malta",
+    "Iceland",
+    "Luxembourg",
+    "Ukraine",
+    "Georgia",
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Israel",
+    "South Africa",
+    "Egypt",
+    "Kenya",
+    "Nigeria"
+   ],
+   "text": "job description data engineer | azure & salesforce | remote is this you? you are a data engineer who combines strong python development skills with cloud integration expertise and careful data-handling practices. you enjoy building reliable services, automating delivery, connecting enterprise platforms, and applying ai capabilities in a structured and responsible way. requirements must have 4–6 years of relevant experience in data engineering, software development, or cloud integration. strong python development and testing skills, with experience building maintainable production services. experience with azure serverless or container services, key vault, managed identity, application monitoring, and secure cloud configurations. experience integrating enterprise platforms through rest apis, including jira cloud and salesforce with oauth jwt authentication. experience with ci/cd and infrastructure as code using tools such as github actions or azure devops, together with bicep or terraform. nice-to-have experience with enterprise ai services, structured output, prompt versioning, and evaluation sets. familiarity with salesforce knowledge, salesforce data cloud, or boomi. healthcare or hipaa experience, including phi redaction and safe logging, and hands-on use of generative ai tools for software development. if this role resonates with you and you meet most of the criteria, we encourage you to apply. at amaris consulting, we hire for drive, mindset, and potential as much as for credentials. what you’ll build why this role you will build secure, reliable data and integration services connecting enterprise platforms, cloud environments, and ai-enabled capabilities. you will work at the intersection of python engineering, azure services, salesforce integration, devops, and responsible data handling. you will contribute to solutions where testing, observability, security, and operational reliability are treated as core engineering responsibilities. what you’ll do develop and test python services supporting data integration, workflow automation, and enterprise system connectivity. build and operate cloud services using azure functions or container-based platforms, key vault, managed identity, and application monitoring. integrate jira cloud and salesforce through secure rest apis and oauth jwt authentication. implement ai-enabled services using structured outputs, versioned prompts, evaluation sets, and controlled deployment practices. create and maintain ci/cd pipelines and infrastructure as code using github actions or azure devops, bicep, or terraform. apply phi redaction, safe logging, secure data handling, and production-quality engineering practices throughout the delivery lifecycle. what we offer international mobility across 60+ countries. ai training from day one: from fundamentals to agentic ai. 75% of our leaders started at entry level, your starting point does not define your ceiling. a culture of intrapreneurship: your ideas can become real"
+  },
+  "archived": true
+ },
+ "1002129026036_547659": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 547659,
+  "date": "2026-12-22T23:15:02+00:00",
+  "link": "https://t.me/revacancy_global/547659",
+  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Fairphone | Consumer electronics\n▫️ Europe | Amsterdam\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, bigquery, terraform, gcp\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 5 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/fairphone-senior-data-engineer-759770",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Andorra",
+    "Albania",
+    "Austria",
+    "Bosnia and Herzegovina",
+    "Belgium"
+   ],
+   "countries": [
+    "Andorra",
+    "Albania",
+    "Austria",
+    "Bosnia and Herzegovina",
+    "Belgium",
+    "Bulgaria",
+    "Switzerland",
+    "Cyprus",
+    "Czech Republic",
+    "Germany",
+    "Denmark",
+    "Estonia",
+    "Spain",
+    "Finland",
+    "Faroe Islands",
+    "France",
+    "United Kingdom",
+    "Georgia",
+    "Guernsey",
+    "Gibraltar",
+    "Greece",
+    "Croatia",
+    "Hungary",
+    "Ireland",
+    "Isle of Man",
+    "Iceland",
+    "Italy",
+    "Jersey",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Latvia",
+    "Monaco",
+    "Montenegro",
+    "North Macedonia",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Sweden",
+    "Slovenia",
+    "Svalbard and Jan Mayen",
+    "Slovakia",
+    "San Marino",
+    "Ukraine",
+    "Holy See"
+   ],
+   "text": "fairphone is more than just a company - we are a global leader in sustainable, modular electronics, on a mission to change the electronics industry from the inside out. built on strong social and environmental values, we are a diverse and inclusive team from all walks of life creating market consumer electronics that make a real impact. at fairphone, you will find a supportive and safe space where everyone can be themselves, collaborate openly, and have the freedom to learn and grow - because that’s how we innovate and drive change together! so… are you a proactive, self-motivated team player who loves taking initiative and bringing positive energy? do you thrive in a fast-moving start-up or scale-up environment? are you a great communicator who values collaboration and embraces different perspectives? and most importantly, do you feel a strong connection to fairphone’s mission and values? if you're nodding along and thinking, “yes, that’s me!”, then check out our vacancy below! please know that we acknowledge that we are living in a time where the use of ai can bring many efficiencies and support. however, we want to know the real you. please try to limit the use of ai tools to generate answers to the application; we value authenticity and encourage you to use your creativity! location: amsterdam or remote from europe/uk hours: 40 hours per week start: 15.02.2027 contract duration: the 1st 12-month employment contract with the possibility of extension to permanent deadline to apply: we review applications on a rolling basis. please apply as soon as possible. as fairphone expands its product range, commercial channels, and measurable environmental and social impact, we are building our central data team. joining as a founding senior member alongside our data engineering principal gives you direct ownership over our cloud data platform, core data models, and engineering standards from early foundations. your work connects manufacturing, supply chain, multi-channel commerce, modular repairs, customer support, finance, and sustainability into one shared data foundation as the business scales. what you will do: co-design and evolve our end-to-end data platform architecture and european serverless cloud infrastructure across system boundaries, storage and compute trade-offs, access security, privacy controls, and cost management. architect and run production data integrations and pipelines connecting core operational systems and external supply, retail, and service partners. build shared core data models covering orders, inventory, financial flows, and multi-year hardware lifecycles across spare-part and module repairs. establish automated data-quality, lineage, and source-reconciliation standards across the warehouse. develop reliable ai-assisted ingestion and transformation workflows backed by structured validation checks, and support upcoming european product-longevity and sustainability reporting. your short- and long-term goals: first 90 days: ta"
+  },
+  "archived": true
+ },
+ "1002129026036_547672": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 547672,
+  "date": "2026-12-22T23:43:34+00:00",
+  "link": "https://t.me/revacancy_global/547672",
+  "text": "🟪 Data Engineering lead | Senior | Lead\n▫️ ARIA | R&D funding\n▫️ 95k GBP Annually\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineering lead Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/aria-data-engineering-lead-759784",
+   "title": "Data Engineering lead",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "salary: £95,000 bonus: discretionary location: aria hq, kings cross, london (tuesday to thursday aria hq, mon + fri anywhere) employment type: permanent, full-time closing date: sunday 24th january 2027 a note on timing: we’re keeping applications open until early january to give everyone plenty of time to apply over the festive break. things may move a little more slowly over christmas and the new year, so thank you in advance for your patience - we’ll be in touch with candidates as soon as we can in january about aria aria is an r&d funding agency created to unlock technological breakthroughs that benefit everyone. we fund scientists and engineers to pursue research at the edge of the possible. from climate change to ai, society faces enormous challenges and opportunities that can be uniquely addressed by science and technology. aria was created to activate the uk’s world-class r&d in new ways, so we can meet these head on. our success is shaped by one question: how will aria transform the lives of the uk’s future generations? whether that’s a life-changing new technology or a burgeoning new industry, it should be obvious that aria played a catalytic role. learn more about how we work here . role summary at aria, we believe that breakthroughs are driven by people. as our data engineering lead, you will make data at aria something that is solved once and used everywhere. while others see data engineering as moving data around, you see it as trust: governed, well-described data that anyone can use safely. you will inherit an existing data pipeline and warehouse, and lead them into a governed platform that serves reporting, operations and ai use cases, and that domain experts can use without needing an engineer. you will report to the head of technology & engineering."
+  }
+ },
+ "w_10cbecfcf5b1": {
+  "source": "web",
+  "title": "Azure Data Engineer - Remote Work | REF#303442",
+  "company": "BairesDev",
+  "location": "Удалённо · Cajamarca, Peru",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://pe.linkedin.com/jobs/view/azure-data-engineer-remote-work-ref%23303442-at-bairesdev-4505489649",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://pe.linkedin.com/jobs/view/azure-data-engineer-remote-work-ref%23303442-at-bairesdev-4505489649 | BairesDev | Azure Data Engineer - Remote Work / REF#303442 | Удалённо · Cajamarca, Peru |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_1a0b909eea8c": {
+  "source": "web",
+  "title": "Data Engineer / Principal Data Engineer *",
+  "company": "Northrop Grumman",
+  "location": "Удалённо · Roy, UT",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-engineer-principal-data-engineer-at-northrop-grumman-4505484734",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-engineer-principal-data-engineer-at-northrop-grumman-4505484734 | Northrop Grumman | Data Engineer / Principal Data Engineer * | Удалённо · Roy, UT |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_2f4a6b8db7f2": {
+  "source": "web",
+  "title": "Главный разработчик ( Data Engineer )",
+  "company": "Альфа-Банк",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1556754/glavnyj-razrabotchik-data-engineer",
+  "date": "2026-12-23T00:14:06.839224+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1556754/glavnyj-razrabotchik-data-engineer | Альфа-Банк | Главный разработчик ( Data Engineer ) | Удалённо |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "w_f93c62ab4996": {
+  "source": "web",
+  "title": "Data Engineer (Apache Iceberg / Spark / Airflow)",
+  "company": "USETECH",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1556718/data-engineer-apache-iceberg-spark-airflow",
+  "date": "2026-12-23T00:14:06.839441+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1556718/data-engineer-apache-iceberg-spark-airflow | USETECH | Data Engineer (Apache Iceberg / Spark / Airflow) | Удалённо |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "w_e687d313220f": {
+  "source": "web",
+  "title": "ML Engineer/Data Scientist",
+  "company": "Бэнкс Софт Системс",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1556470/ml-engineer-data-scientist",
+  "date": "2026-12-23T00:14:06.839675+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1556470/ml-engineer-data-scientist | Бэнкс Софт Системс | ML Engineer/Data Scientist | Удалённо |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "w_2fd0c21c5dd6": {
+  "source": "web",
+  "title": "BI Analyst",
+  "company": "Ventra",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1556667/bi-analyst",
+  "date": "2026-12-23T00:14:06.840616+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1556667/bi-analyst | Ventra | BI Analyst | Удалённо |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "w_7b3f23b6bd5d": {
+  "source": "web",
+  "title": "Аналитик данных (обработка обращений клиентов)",
+  "company": "РЕАЛИСТ БАНК",
+  "location": "Удалённо · от 120 000 до 120 000 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1556514/analitik-dannyx-obrabotka-obrashhenij-klientov",
+  "date": "2026-12-23T00:14:06.841146+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1556514/analitik-dannyx-obrabotka-obrashhenij-klientov | РЕАЛИСТ БАНК | Аналитик данных (обработка обращений клиентов) | Удалённо · от 120 000 до 120 000 руб. |  | posted: 2026-12-23",
   "status": "new",
   "fav": false
  }
