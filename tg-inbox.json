@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_39d461b606b1": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -4474,25 +4474,6 @@
   "fav": false,
   "source": "tg",
   "title": "Инженер данных (Data Engineer)"
- },
- "w_a45a413f8d67": {
-  "source": "web",
-  "title": "Data Scientist / ML Engineer (CV)",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (м. Добрынинская), Москва, Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37327-data-scientist-ml-engineer-cv",
-  "date": "2026-11-23T10:25:15.857166+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37327-data-scientist-ml-engineer-cv | X5 Tech | Data Scientist / ML Engineer (CV) | Удалённо · Москва (м. Добрынинская), Москва, Россия |  | posted: 2026-11-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_ae87620eb6a0": {
   "source": "web",
@@ -16688,7 +16669,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 62 дн."
+   "why": "висит 63 дн."
   },
   "archived": true
  },
@@ -17133,17 +17114,80 @@
    "text": "job title: wm data engineering - cloud architect - software engineer - vice president who we look for: goldman sachs engineers are innovators and problem-solvers, building solutions for various divisions. we look for creative collaborators who evolve, adapt to change and thrive in a fast-paced global environment. we are seeking a high-caliber, hands-on cloud architect . the cloud architect will serve as the strategic lead for the wm data engineering ecosystem. this role bridges the gap between high-level business strategy and hands-on engineering execution, transforming legacy on-premises constraints into scalable cloud-native technical blueprints. you will ensure that the migration of data assets is not only seamless and secure but also architected for long-term accessibility and cost-efficiency in a cloud-first environment. key responsibilities: strategic architecture & design: cloud-native blueprints: lead the end-to-end architectural design of scalable data platforms using aws services such as amazon s3 (data lake), aws glue, amazon redshift, and amazon athena. pipeline orchestration: architect automated, resilient etl/elt pipelines for both batch and real-time data processing, leveraging aws step functions, managed workflows for apache airflow (mwaa), or aws lambda. modern data patterns: implement advanced architectural patterns such as lakehouse to support decentralized data ownership and high-performance analytics across wm business units. data governance & security: regulatory compliance: ensure all architectures adhere to strict financial regulations (e.g., gdpr, ccpa, soc2) and internal security standards . security-by-design: implement robust identity and access management (iam) policies, data encryption at rest and in transit (using aws kms), and fine-grained access controls via aws lake formation. data quality & lineage: design frameworks for automated data quality checks, metadata management, and end-to-end data lineage to ensure \"trusted\" reporting for wealth advisors and clients. cloud optimization: cost management: drive initiatives by designing cost-effective solutions (e.g., utilizing s3 intelligent-tiering, spot instances for emr, and serverless scaling) to maximize roi on cloud spend. performance tuning: monitor and optimize the throughput of data pipelines and query performance to meet demanding service level agreements (slas) technical governance: set and enforce high standards for code quality, documentation, and testing. provide mentorship and establish \"golden paths\" or reusable architectural patterns infrastructure as code (iac): promote a devops culture by enforcing the use of terraform, aws cdk, or cloudformation for all infrastructure deployments to ensure consistency and auditability. innovation & modernization: legacy migration: lead the strategy for migrating on-premises data workloads and legacy databases to aws with minimal business disruption. ai/ml integration: architect data foundations that enable seamless i"
   }
  },
- "w_0dd2d266d205": {
+ "w_ce8c0332fb1b": {
   "source": "web",
-  "title": "Analytics Engineer",
-  "company": "@remoteitjobs.bsky.social",
-  "location": "Bluesky",
+  "title": "Senior Analytics Engineer - Finance",
+  "company": "mewssystems",
+  "location": "",
   "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c",
-  "date": "2026-11-20T22:35:54.602000+00:00",
+  "site": "Arbeitnow",
+  "link": "https://www.arbeitnow.com/jobs/companies/mewssystems/senior-analytics-engineer-finance-126195",
+  "date": "2026-12-23T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/mewssystems/senior-analytics-engineer-finance-126195 | mewssystems | Senior Analytics Engineer - Finance | posted: 2026-12-23",
   "tags": [],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n2rniztdhx2c | @remoteitjobs.bsky.social | Analytics Engineer | Bluesky |  | posted: 2026-11-20",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 44 дн."
+  },
+  "archived": true
+ },
+ "w_7a897465a531": {
+  "source": "web",
+  "title": "⚡ Remote Sr. Data Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/153597-sr-data -engineer-3",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117821810346049345",
+  "date": "2026-12-21T01:55:51+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117821810346049345 | @Remotely@mastodon.social | ⚡ Remote Sr. Data Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/153597-sr-data -engineer-3 | mastodon.world |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_2de3663f3a96": {
+  "source": "web",
+  "title": "⚡ Remote Senior Data Engineer at SmithRx. ✅ Apply here: https:// jobicy.com/jobs/170747-senior- data-engineer-15",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117835571751255765",
+  "date": "2026-12-23T12:15:33+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117835571751255765 | @Remotely@mastodon.social | ⚡ Remote Senior Data Engineer at SmithRx. ✅ Apply here: https:// jobicy.com/jobs/170747-senior- data-engineer-15 | mastodon.world |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "w_950f394f63e5": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "ТехноНИКОЛЬ",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1442887/data-engineer",
+  "date": "2026-12-23T12:21:35.705793+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-12-23",
   "status": "new",
   "fav": false
  }
