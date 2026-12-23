@@ -2013,229 +2013,6 @@
    "why": "висит 77 дн."
   }
  },
- "1001483488834_2847": {
-  "chat": "Data jobs — вакансии по data science, анализу данных, аналитике, искусственному интеллекту",
-  "chat_id": -1001483488834,
-  "msg_id": 2847,
-  "date": "2026-11-15T08:55:13+00:00",
-  "link": "https://t.me/datajob/2847",
-  "text": "💡 Продуктовый аналитик — «Опыт покупателя и продавца»\nЗарплата не указана\nМосква, полная занятость\n\nOzon ищет аналитика в группу «Опыт покупателя и продавца» дирекции СНГ. В задачах — клиентские метрики, гипотезы и качественные исследования, дизайн и анализ A/B-тестов, витрины данных, BI-отчётность, ETL и ad-hoc аналитика.\n\nТребования:\n— от 2 лет на аналогичной должности\n— высшее образование (математика, физмат, экономика или статистика), знание математической статистики\n— уверенный SQL: DDL, DML, оконные функции и оптимизация запросов\n— Python: pandas, matplotlib/seaborn/plotly, sklearn\n— опыт автоматизации ETL, знание Airflow или подобных сервисов\n— опыт разработки BI-отчётности (команда использует SuperSet)\n— внимательность к деталям, структурное мышление, самоорганизация, коммуникабельность и умение быстро погружаться в новые процессы\n\nОпыт с колоночными СУБД желателен. Практический опыт ML-методов — классификации, кластеризации, регрессионного анализа — будет плюсом.\n\n➡️ Подробнее о вакансии на career.ozon.ru\n\n📍 Навигация: База знаний • Задачи • Собеседования",
-  "tags": [
-   "ru-company"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Продуктовый аналитик — «Опыт покупателя и продавца»"
- },
- "1002129026036_470151": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470151,
-  "date": "2026-11-15T10:51:57+00:00",
-  "link": "https://t.me/revacancy_global/470151",
-  "text": "🟩 Data Engineer Middle | 1 year(s) | Middle | IC\n▫️ Itransition | IT Services\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, snowflake, sql, airflow, dbt, git\nTags: #green #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer Middle 1 year(s) Middle IC"
- },
- "1002129026036_470290": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470290,
-  "date": "2026-11-15T14:30:50+00:00",
-  "link": "https://t.me/revacancy_global/470290",
-  "text": "🟥 Senior Analytics Engineer - Finance | 5 year(s) | Senior | IC\n▫️ Mews | Hospitality software\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: dbt, sql, python, databricks\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Analytics Engineer - Finance 5 year(s) Senior IC"
- },
- "1002129026036_470395": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470395,
-  "date": "2026-11-15T18:22:01+00:00",
-  "link": "https://t.me/revacancy_global/470395",
-  "text": "🟪 Mainly Remote to Denver Data Engineer - Staff Consultant | 3 year(s) | Middle | IC\n▫️ Datalere | IT Consulting\n▫️ 90k - 140k USD Annually\n▫️ North America | Denver\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Mainly Remote to Denver Data Engineer - Staff Consultant 3 year(s) Middle IC"
- },
- "1002129026036_470746": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470746,
-  "date": "2026-11-16T04:55:59+00:00",
-  "link": "https://t.me/revacancy_global/470746",
-  "text": "🟪 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Clera\n▫️ 100k - 140k USD Annually\n▫️ Europe\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: airflow, dbt, postgresql, python, gcp, dagster\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC"
- },
- "1002129026036_470748": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470748,
-  "date": "2026-11-16T04:56:30+00:00",
-  "link": "https://t.me/revacancy_global/470748",
-  "text": "🟥 Data Platform Engineer | Senior | IC\n▫️ ClickHouse | Database software\n▫️ Netherlands\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, clickhouse, dbt, airflow, python, github, aws, apache_superset\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Platform Engineer Senior IC"
- },
- "1001011903786_76358": {
-  "chat": "Хабр Карьера",
-  "chat_id": -1001011903786,
-  "msg_id": 76358,
-  "date": "2026-11-16T10:18:34+00:00",
-  "link": "https://t.me/habr_career/76358",
-  "text": "Вакансии для аналитиков.\n\nData analyst / data engineer (LLM/AI, Data) в Top Selection. Можно удаленно. 240 000 — 250 000 ₽.\n\nBI-аналитик (Power BI) в ТехноГрупп. Москва. 195 000 — 220 000 ₽.\n\nOSINT-аналитик в Реверслаб. Москва. От 170 000 ₽.\n\nАналитик 1С в BGStaff. Можно удаленно. 150 000 — 200 000 ₽.\n\nВедущий системный аналитик в Альфа-Банк. Можно удаленно.\n\nБольше вакансий\n\n#analytics",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Вакансии для аналитиков."
- },
- "1002129026036_470855": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470855,
-  "date": "2026-11-16T11:10:35+00:00",
-  "link": "https://t.me/revacancy_global/470855",
-  "text": "⬜️ Data Analyst / Consultant (Fire / EMS) | IC\n▫️ Darkhorse Emergency | Data analytics and consulting\n▫️ North America | Edmonton\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, excel\nTags: #grey #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst / Consultant (Fire / EMS) IC"
- },
- "1002129026036_470870": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470870,
-  "date": "2026-11-16T12:29:40+00:00",
-  "link": "https://t.me/revacancy_global/470870",
-  "text": "⬜️ VodafoneThree - Specialist Engineer - Data | IC\n▫️ Vodafone | Telecommunications\n▫️ United Kingdom\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #grey #it #remote #it_infrastructure\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "VodafoneThree - Specialist Engineer - Data IC"
- },
- "1002129026036_470885": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470885,
-  "date": "2026-11-16T13:16:15+00:00",
-  "link": "https://t.me/revacancy_global/470885",
-  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Aerovect | Aviation\n▫️ United States of America | Boston\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, aws, lambda, redshift, s3\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC"
- },
- "1002129026036_470892": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470892,
-  "date": "2026-11-16T13:28:17+00:00",
-  "link": "https://t.me/revacancy_global/470892",
-  "text": "🟨 Talent Pool: Data Engineer (m/f/d) | 4 year(s) | Middle | IC\n▫️ RoomPriceGenie | Hospitality technology (hotel revenue management software)\n▫️ Europe\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, snowflake, databricks, dbt, dagster, airflow, django, aws\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Talent Pool: Data Engineer (m/f/d) 4 year(s) Middle IC"
- },
- "1002129026036_470900": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470900,
-  "date": "2026-11-16T14:14:50+00:00",
-  "link": "https://t.me/revacancy_global/470900",
-  "text": "🟪 Database Analyst / Administrator | 7 year(s) | Senior | IC\n▫️ KMRG, LLC | Federal services\n▫️ 140k - 175k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: aws, databricks, splunk, atlassian\nTags: #purple #it #remote #db_admin\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Database Analyst / Administrator 7 year(s) Senior IC"
- },
- "1002129026036_470901": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470901,
-  "date": "2026-11-16T14:14:51+00:00",
-  "link": "https://t.me/revacancy_global/470901",
-  "text": "🟪 AWS Databricks Database Engineer | 7 year(s) | Senior | IC\n▫️ KMRG, LLC | Federal services\n▫️ 140k - 175k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: aws, databricks, splunk, atlassian\nTags: #purple #it #remote #db_admin\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "AWS Databricks Database Engineer 7 year(s) Senior IC"
- },
- "1002129026036_470937": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 470937,
-  "date": "2026-11-16T14:50:30+00:00",
-  "link": "https://t.me/revacancy_global/470937",
-  "text": "🟪 HRIS Data Conversion Analyst (UKG to Workday) | IC\n▫️ Connect Centric | Consulting\n▫️ 115k - 125k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: workday, excel\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "HRIS Data Conversion Analyst (UKG to Workday) IC"
- },
- "1001137236002_11158": {
-  "chat": "Job for Analysts & Data Scientists",
-  "chat_id": -1001137236002,
-  "msg_id": 11158,
-  "date": "2026-11-16T14:53:01+00:00",
-  "link": "https://t.me/foranalysts/11158",
-  "text": "Senior Marketing Data Analyst\nSocialpoint is a Spanish studio-developer and publisher of free-to-play mobile and social video games.\nHybrid (Barcelona, Spain). \nJob description.\nCompany's post on LinkedIn.",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Marketing Data Analyst"
- },
  "1001804835860_4410": {
   "chat": "Connectable Jobs",
   "chat_id": -1001804835860,
@@ -4683,7 +4460,12 @@
   ],
   "pipeline_line": "- [ ] https://finder.work/vacancies/38048410 | Finder.work (удалёнка) | Специалист по тестированию (ETL) | Удалённо |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_2e7b22083fcf": {
   "source": "web",
@@ -4700,7 +4482,12 @@
   ],
   "pipeline_line": "- [ ] https://finder.work/vacancies/38046318 | Finder.work (удалёнка) | Frontend Developer (mobile) | Удалённо |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_14e3f43be973": {
   "source": "web",
@@ -4717,7 +4504,12 @@
   ],
   "pipeline_line": "- [ ] https://finder.work/vacancies/38043505 | Finder.work (удалёнка) | ETL Developer | Удалённо |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_df22aaeff2b6": {
   "source": "web",
@@ -4734,7 +4526,12 @@
   ],
   "pipeline_line": "- [ ] https://finder.work/vacancies/38042382 | Finder.work (удалёнка) | Data Engineer (Qlik Replicate/Talend) | Удалённо |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_11945cb7960a": {
   "source": "web",
@@ -4751,7 +4548,12 @@
   ],
   "pipeline_line": "- [ ] https://finder.work/vacancies/38042083 | Finder.work (удалёнка) | Data Engineer (разработчик DWH) | Удалённо |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_15522b635b84": {
   "source": "web",
@@ -4768,7 +4570,12 @@
   ],
   "pipeline_line": "- [ ] https://finder.work/vacancies/38041285 | Finder.work (удалёнка) | Дата-аналитик | Удалённо |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_64cd4eea4d3e": {
   "source": "web",
@@ -4784,7 +4591,12 @@
   ],
   "pipeline_line": "- [ ] https://team.vk.company/vacancy/55570/ | VK · Экосистемные сервисы | Инженер данных | Москва |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_ff5566e0fd0b": {
   "source": "web",
@@ -6402,7 +6214,12 @@
   "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/6sense-sr-data-scientist-forward-deployed | 6sense | Sr. Data Scientist, Forward-Deployed | Anywhere in the World | posted: 2026-11-27",
   "tags": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_310e56051b0f": {
   "source": "web",
@@ -11112,7 +10929,12 @@
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31434755 | Voldex | Sr Data Analyst - Driving Empire | Удалённо · весь мир |  | posted: 2026-12-14",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_ce5950c112e0": {
   "source": "web",
@@ -11997,7 +11819,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://fingerprint.com/careers/jobs/apply/?gh_jid=6266169004 | Fingerprint | Data Analyst, Identification Accuracy | Remote |  | posted: 2026-12-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_b8710e32731a": {
   "source": "web",
@@ -13794,7 +13621,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobs.ashbyhq.com/clickhouse/9b55104c-6579-4bd2-9589-afdfe2c2450c | ClickHouse | Senior Software Engineer - Data Warehousing & Transformation Ecosystem | New York |  | posted: 2026-11-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_2c8b1ee1f296": {
   "source": "web",
@@ -16572,7 +16404,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://pt.linkedin.com/jobs/view/data-analyst-at-decskill-4502884295 | Decskill | Data Analyst | Удалённо · Lisbon Metropolitan Area |  | posted: 2026-12-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_384b72f74a29": {
   "source": "web",
@@ -16910,7 +16747,12 @@
   ],
   "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_ddc14a35520b": {
   "source": "web",
@@ -16924,7 +16766,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168358 | ИТ-компания «Лоция» | Backend-разработчик BItrix/PHP (cтажер) | Удалённо |  | posted: 2026-12-22",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 79 дн."
+  },
+  "archived": true
  },
  "w_87d7dded3da3": {
   "source": "web",
@@ -16938,7 +16785,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 67 дн."
+  },
+  "archived": true
  },
  "w_05f2dc4776ff": {
   "source": "web",
@@ -16952,7 +16804,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 79 дн."
+  },
+  "archived": true
  },
  "w_5eee22a900d5": {
   "source": "web",
@@ -16966,7 +16823,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171101 | Top Selection | Data Engineer | Удалённо · от 190 000 до 200 000 ₽ |  | posted: 2026-12-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 79 дн."
+  },
+  "archived": true
  },
  "w_abf551a026fc": {
   "source": "web",
@@ -16980,7 +16842,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 79 дн."
+  },
+  "archived": true
  },
  "w_7f17bfd7a7ff": {
   "source": "web",
@@ -16994,7 +16861,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 79 дн."
+  },
+  "archived": true
  },
  "w_04cdd0953b0e": {
   "source": "web",
@@ -17008,7 +16880,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169850 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-19",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 55 дн."
+  },
+  "archived": true
  },
  "w_0f69b04780e8": {
   "source": "web",
@@ -17022,7 +16899,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169561 | Лига Цифровой Экономики | Аналитик данных | Удалённо |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 55 дн."
+  },
+  "archived": true
  },
  "w_5a5729af4668": {
   "source": "web",
@@ -17036,7 +16918,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-18",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 55 дн."
+  },
+  "archived": true
  },
  "w_a18d0b56bb98": {
   "source": "web",
@@ -17050,7 +16937,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170238 | Top Selection | Data Analyst | Удалённо · от 265 000 до 280 000 ₽ |  | posted: 2026-12-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 32 дн."
+  },
+  "archived": true
  },
  "w_28c5e19813a3": {
   "source": "web",
@@ -17064,7 +16956,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 57 дн."
+  },
+  "archived": true
  },
  "w_872c05a3ba9b": {
   "source": "web",
@@ -17080,7 +16977,12 @@
   ],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 79 дн."
+  },
+  "archived": true
  },
  "w_ae054ed781e4": {
   "source": "web",
@@ -17095,6 +16997,134 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/140616544 | Ozon | Аналитик данных (группа возвратного потока) | Москва |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 32 дн."
+  },
+  "archived": true
+ },
+ "1001454051708_1050": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1050,
+  "date": "2026-12-23T03:35:36+00:00",
+  "link": "https://t.me/dataeng_jobs/1050",
+  "text": "Member of Technical Staff, Analytics Engineer, Marketing\nProfound\n📍 New York, New York\n💰 US$180k–260k / year\n🧰 dbt\nProfound is hiring an Analytics Engineer to build and maintain production SQL models, dbt transformations, and reporting for marketing pipeline and revenue. The role connects campaign, website, and CRM data, defines funnel and attribution metrics, and supports experimentation and data quality. It is an on-site position based in New York City.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Member of Technical Staff, Analytics Engineer, Marketing"
+ },
+ "w_00fe6ed80716": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Top Selection",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000167921",
+  "date": "2026-12-21T11:27:30+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
+ },
+ "w_4ed60acf5391": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Джетлин",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169350",
+  "date": "2026-12-19T10:27:22+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-19",
+  "status": "new",
+  "fav": false
+ },
+ "w_cbb9f835110b": {
+  "source": "web",
+  "title": "BI-аналитик",
+  "company": "Иви",
+  "location": "Москва (Дмитровская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37221-bi-analitik",
+  "date": "2026-12-10T09:10:18.748385+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37221-bi-analitik | Иви | BI-аналитик | Москва (Дмитровская) |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_fdf5ffda668c": {
+  "source": "web",
+  "title": "Marketing Data Analyst (Bangkok Based, Relocation provided)",
+  "company": "Agoda (офис в Бангкоке)",
+  "location": "Bangkok",
+  "comp": "",
+  "site": "Agoda (офис в Бангкоке)",
+  "link": "https://job-boards.greenhouse.io/agoda/jobs/6219574",
+  "date": "2026-12-10T04:36:40-05:00",
+  "tags": [
+   "офис_бангкок"
+  ],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/6219574 | Agoda (офис в Бангкоке) | Marketing Data Analyst (Bangkok Based, Relocation provided) | Bangkok |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_55d5352c14e6": {
+  "source": "web",
+  "title": "⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117795651736019559",
+  "date": "2026-12-16T11:03:22+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117795651736019559 | @Remotely@mastodon.social | ⚡ Remote Business Intelligence Analytics Engineer at Carrot. ✅ Apply here: https:// jobicy.com/jobs/162465-busines… | mastodon.world |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_b30b104db4fc": {
+  "source": "web",
+  "title": "Software Engineer, Data Infrastructure",
+  "company": "Genesis",
+  "location": "London",
+  "comp": "",
+  "site": "Genesis",
+  "link": "https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf",
+  "date": "2026-09-07T13:50:02.877000+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf | Genesis | Software Engineer, Data Infrastructure | London |  | posted: 2026-09-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_9e2964ac2cf1": {
+  "source": "web",
+  "title": "Senior Manager, Data Engineering",
+  "company": "Headway",
+  "location": "New York City",
+  "comp": "",
+  "site": "Headway",
+  "link": "https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671",
+  "date": "2026-06-12T17:18:34.801000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671 | Headway | Senior Manager, Data Engineering | New York City |  | posted: 2026-06-12",
   "status": "new",
   "fav": false
  }
