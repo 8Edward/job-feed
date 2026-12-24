@@ -496,7 +496,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_f0cc4b56b0ab": {
@@ -16444,177 +16444,6 @@
    "text": "come join our family at in-n-out burger! in-n-out burger's it infrastructure department has an excellent opportunity for a data engineer iii located in san dimas, ca . in this role, you'll operate in a highly collaborative environment where data engineers work across data integration, development, data platform operations, and business intelligence teams to support and implement reporting and analytics used by in-n-out burger. our data platform currently runs on oracle, with an active move toward modern cloud and lakehouse tooling underway. prior oracle experience is a plus, not a requirement. strong sql fundamentals and the ability to ramp up quickly on new platforms matter more than which specific platform you've used before. *this role is based full-time in office and may be located in either san dimas, ca or irvine, ca. general responsibilities design, build and maintain data architectures, integrations and pipelines that align with business and technical requirements. develop reliable data sets, data models and curated data layers to support analytics, reporting, dashboard and business intelligence solutions. partner with the analytics team and business stakeholders to design and deliver curated datasets that enable reporting, data visualizations, self-service analytics and data-driven decision-making. identify opportunities to improve data reliability, efficiency, scalability and overall data quality. build and support api integrations to handle increasing data volume, system complexity and business demand. engineer scalable data pipelines and curated data layers that integrate, transform, and standardize complex data from disparate source systems to meet business, analytical and technical requirements. implement data quality monitoring, validation, and control processes to ensure production data is accurate, complete, timely, and reliable for business users, reporting, analytics and downstream processes. perform data analysis to troubleshoot data related issues, identify root causes and assist with issue resolution. work closely with frontend engineers, backend engineers, product managers, analysts, and business teams to support long-term data platform strategy. monitor performance of data pipelines, integrations, data flows and sql based systems. optimize sql (and pl/sql, where applicable) workloads, transformation processes, and data flows to support scalable analytics, integration, and reporting solutions. document data pipelines, source-to-target mappings, business rules, transformation logic and operational processes. maintain confidentiality and security of sensitive, confidential, and business critical data. work schedule and benefits full-time position, exempt office hours in san dimas, ca: monday-friday, 8:00 am-5:00 pm department needs may require occasional overtime occasional work outside of standard business hours may be required excellent benefits to include medical, dental, vision, life insurance, fsa’s, 401(k)/profit sharin"
   }
  },
- "w_a065689e2d28": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "JBHired",
-  "location": "Thailand",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/jbhired/jobs/senior-data-engineer-9173046992?utm_source=api",
-  "date": "2026-12-24T09:32:43.831427+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/jbhired/jobs/senior-data-engineer-9173046992?utm_source=api | JBHired | Senior Data Engineer | Thailand |  | posted: 2026-12-24",
-  "countries": [
-   "Thailand"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 80 дн."
-  },
-  "archived": true
- },
- "w_ecc2266c7d6d": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "RevenueBase Inc",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api",
-  "date": "2026-12-24T09:32:43.831595+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api | RevenueBase Inc | Data Engineer | Worldwide |  | posted: 2026-12-24",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 80 дн."
-  },
-  "archived": true
- },
- "w_2848878ec8ca": {
-  "source": "web",
-  "title": "Senior Data Engineer (AWS & Confluent Data/AI Projects) | Remote",
-  "company": "TASQ Staffing Solutions",
-  "location": "American Samoa, Australia, Bangladesh, Bhutan +50",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-data-engineer-aws-confluent-data-ai-projects-remote?utm_source=api",
-  "date": "2026-12-24T09:32:43.832003+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-data-engineer-aws-confluent-data-ai-projects-remote?utm_source=api | TASQ Staffing Solutions | Senior Data Engineer (AWS & Confluent Data/AI Projects) / Remote | American Samoa, Australia, Bangladesh, Bhutan +50 |  | posted: 2026-12-24",
-  "countries": [
-   "American Samoa",
-   "Australia",
-   "Bangladesh",
-   "Bhutan",
-   "British Indian Ocean Territory",
-   "Brunei Darussalam",
-   "Cambodia",
-   "China",
-   "Christmas Island",
-   "Cocos (Keeling) Islands",
-   "Fiji",
-   "French Polynesia",
-   "Guam",
-   "Hong Kong",
-   "India",
-   "Indonesia",
-   "Japan",
-   "Kiribati",
-   "Lao People's Democratic Republic",
-   "Macao",
-   "Malaysia",
-   "Maldives",
-   "Marshall Islands",
-   "Micronesia, Federated States of",
-   "Mongolia",
-   "Myanmar",
-   "Nauru",
-   "Nepal",
-   "New Caledonia",
-   "New Zealand",
-   "Niue",
-   "Norfolk Island",
-   "Northern Mariana Islands",
-   "Pakistan",
-   "Palau",
-   "Papua New Guinea",
-   "Philippines",
-   "Pitcairn",
-   "Russian Federation",
-   "Samoa",
-   "Singapore",
-   "Solomon Islands",
-   "South Korea",
-   "Sri Lanka",
-   "Taiwan",
-   "Thailand",
-   "Timor-Leste",
-   "Tokelau",
-   "Tonga",
-   "Tuvalu",
-   "United States Minor Outlying Islands",
-   "Vanuatu",
-   "Vietnam",
-   "Wallis and Futuna"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 53 дн."
-  },
-  "archived": true
- },
- "1002129026036_550624": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 550624,
-  "date": "2026-12-24T09:36:20+00:00",
-  "link": "https://t.me/revacancy_global/550624",
-  "text": "🟥 Senior Analytics Engineer | 5 year(s) | Senior | IC\n▫️ Handshake | Artificial Intelligence\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, sql, bigquery\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Analytics Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/handshake-senior-analytics-engineer-763408",
-   "title": "Senior Analytics Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about handshake ai human data is the core infrastructure to ai advancement. frontier ai labs currently improve model capabilities with various data-intensive post-training techniques. we believe that data spend for ai training will increase by 3-5x in the next few years and continue for much longer as models take on new domains. handshake ai supports all of the frontier ai labs, working on their most complex data at the largest scale. about the role handshake ai is hiring a senior analytics engineer to own the data models behind how we staff, measure, pay for, and deliver ai training data. today, every project dashboard, customer delivery report, quality metric, and pay reconciliation runs on our dbt mart in bigquery: roughly 160 models and 40k+ lines of sql, up about 50% in a single quarter. our data scientists build and maintain that layer on top of their analysis work. you will be the first dedicated analytics engineer on the data science team, and you will turn a fast-grown mart into a designed one. this is an architecture role, not a ticket queue. we want you to design each layer once, leave a pattern behind, and raise the bar for everyone who ships sql after you. what you'll do - design the shared modeling layer own the architecture of our core fact and dimension models (tasks, task activity, project metrics, fellow funnel, pay), so every team gets the same number from the same definition. collapse duplicated grain models (hourly, daily, weekly, and monthly copies of the same logic) into one shared semantic layer, so a metric definition changes in one place instead of eight. model newly ingested customer and partner sources into clean, documented domains, so operations teams can act on delivery, quality, and fraud signals without opening a data science request. make the mart reliable and cheap to run set materialization, partitioning, and clustering strategy across an hourly dag where most models are still full rebuilds, to cut slot pressure, cost, and run time. build freshness and staleness alerting (including clear lineage), so there is trust in numbers being published by ds as well as alerts are thrown when something changes upstream that may affect a metric. write tests that guard the joins and definitions that break, replacing tribal knowledge with enforced contracts. shorten the path from merged pr to queryable model, and set the review standards and documentation that keep a high-commit-volume project healthy. tie delivery data to pay and billing, so variance is surfaced in a model instead of discovered after the fact. partner across the business work with data scientists, operations leads, and finance to turn recurring one-off analyses into reusable, tested models. work with broader engineering org to keep abreast of changes happening in infra and apply them as appropriate to the team. must-haves 5+ years in analytics engineering, data engineering, or data architecture, including ownership of a production dbt project. expert sql and"
-  }
- },
- "1002129026036_550628": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 550628,
-  "date": "2026-12-24T09:36:51+00:00",
-  "link": "https://t.me/revacancy_global/550628",
-  "text": "🟪 Data Engineering Technical Lead | 9 year(s) | Senior | Lead\n▫️ Capital Technology Group | IT Consulting\n▫️ 140k - 170k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, spark, aws, opensearch, git, ci/cd\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineering Technical Lead 9 year(s) Senior Lead",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/capital-technology-group-data-engineering-technical-lead-763412",
-   "title": "Data Engineering Technical Lead",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: data engineering technical lead location: remote capital technology group provides expert consulting services software development, digital transformation, human-centered design, data analytics and visualization, and cybersecurity. our multidisciplinary teams use agile methodologies to rapidly and incrementally deliver value in close collaboration with our clients. for over a decade, we have been trusted by both federal and commercial clients to solve complex, mission-critical business challenges. the quality of our work has been recognized by our partners and peers through our inclusion in the digital services coalition, a group of forward- thinking firms recognized for excellence in delivering it services. client requirements: applicants must be us citizens and be able to obtain public trust clearance the ctg experience at capital technology group (ctg), our teams are passionate about modernizing how the federal government delivers software. we partner with federal agencies to build secure, scalable, and mission-driven solutions that make a meaningful impact on millions of people. recognized by the washington post as a top workplace in 2025 and 2026. ctg fosters a culture rooted in our core values. our values guide how we work together and support one another, creating an environment where employees feel trusted, empowered, and encouraged to grow both personally and professionally. about the role ctg is hiring a hands-on data engineering technical lead to stand up a new data engineering team for a federal financial regulatory agency. the team turns unstructured content, such as documents, filings and text, into governed, ai-ready datasets on aws. it also builds the semantic layer that gives analysts and ai applications consistent, trusted business definitions. you will set the technical direction, write production code and grow a small team of engineers. you will get to design and build pipelines that ingest and process unstructured and semi-structured content (pdf, html, text, json, xml): extraction, parsing, chunking, metadata enrichment and lineage. make datasets ai-ready by building embeddings, knowledge bases and vector stores that support retrieval-augmented generation (rag) and machine learning. build and extend the semantic layer: curated tables and views that apply business logic consistently and perform well in the query engines. work on the client’s aws data platform: s3, spark on emr, glue, airflow (mwaa), step functions, lambda, iceberg and parquet, trino and athena, bedrock and opensearch. turn business definitions from client data officers and subject matter experts into models and documentation. lead design and code reviews, sets team standards with the program tech lead, and mentors junior and mid-level engineers. qualifications bachelor’s degree in business, information systems computer science, or a related field (or equivalent experience) 9+ years of relevant experience. hands-on data engineering in python and spark, "
-  },
-  "archived": true
- },
  "1002129026036_550639": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17206,6 +17035,97 @@
     "United States of America"
    ],
    "text": "why work here headquarters is in charlotte, nc recently expanded to nearshore isolved ranked for smb payroll in 2023 sapient report voted top places to work in usa 2025 summary/objective the senior data analytics engineer is a senior individual contributor who shapes isolved's analytics platform, semantic layer, and ai-ready data foundations, with a data science specialty and deep databricks expertise. this person combines data modeling, predictive analytics, machine learning, and ai engineering with strong analytics engineering craft, building the governed semantic and context layers, metric definitions, models, dashboards, and ai-powered experiences that turn raw data into trusted, decision-ready insight. this is a hands-on, high-impact role that partners closely with data engineers, data architects, product teams, and business stakeholders, and provides technical mentorship to analytics engineers and analysts. core job duties lead the design and evolution of isolved's semantic layer and analytics data models, including dimensional models, metric definitions, and reusable data products, built on databricks and dbt. design, build, and maintain databricks metric views and materialized views that provide consistent, governed, and performant definitions of business metrics. design and develop the ai context layer, including ontology, business semantics, metadata, and curated context that allows ai models and agents to reason accurately over isolved's data. build and configure databricks genie spaces and integrate with the genie api to deliver natural-language analytics and ai-assisted data discovery to business users. design, train, validate, and deploy predictive and statistical models (e.g., regression, classification, clustering, time series forecasting) and manage them through the full machine learning lifecycle using mlflow and related databricks services. build ai engineering solutions on databricks, including feature pipelines, model serving, retrieval and vector search patterns, and ai agents, with appropriate evaluation, monitoring, and guardrails. build feature pipelines and model-ready datasets (e.g., feature stores, training and scoring datasets) in partnership with data engineers and data architects. develop reporting, dashboards, and visualizations (e.g., databricks ai/bi dashboards, power bi, tableau, looker) that communicate insight clearly to technical and non-technical audiences. own the lifecycle of metrics and definitions, ensuring consistency, trust, and reusability across the organization. define and enforce best practices in data transformation, versioning, testing, documentation, and automated data quality checks. contribute to governance initiatives, including unity catalog access controls, data cataloging, lineage, quality monitoring, and standards for approved ai tool usage. optimize and tune databricks workloads for performance, cost, and scale, including identifying opportunities to automate recurring optimization and m"
+  },
+  "archived": true
+ },
+ "1001654483967_20713": {
+  "chat": "CY IT HR Vacancy",
+  "chat_id": -1001654483967,
+  "msg_id": 20713,
+  "date": "2026-12-24T16:50:47+00:00",
+  "link": "https://t.me/cyithr/20713",
+  "text": "Product Manager | iGaming\n\n📍 Кипр | Релокация\nМеждународная продуктовая iGaming-компания расширяет продуктовую команду и ищет Product Managers для развития четырёх направлений.\n\nНаправления:\nCrypto Casino\nОпыт развития продукта криптоказино.\nПонимание особенностей поведения криптоигроков.\nРазвитие бонусных механик, геймификации и удержания игроков.\n\nGamification\nРазработка и внедрение механик геймификации.\nРазвитие бонусных магазинов, программ лояльности и наград.\nПонимание влияния геймификации на бизнес-показатели.\n\nCRM / Customer Data Platform\nОпыт продуктовой разработки CRM/CDP.\nРазвитие платформ автоматизации и персонализации.\nРабота с клиентскими данными и сегментацией пользователей.\nРазвитие собственной CRM/CDP-системы.\n\nWhite Label / Turnkey — B2C, Tier 1\nОпыт развития B2C iGaming-продуктов на Tier 1 рынках.\nРабота с White Label или Turnkey решениями.\nЗапуск новой функциональности.\nРазвитие программ лояльности и сегментации игроков.\n\nЧто предлагаем:\nРелокацию на Кипр.\nПолный релокационный пакет.\nИндивидуальное обсуждение финансовых условий без фиксированной зарплатной вилки.\nВозможность развивать отдельное продуктовое направление.\nРассматриваем кандидатов с релевантным опытом в одном или нескольких направлениях.\n\n📩 Для связи: @Iryna_it_recruiter, присылайте CV\n#vacancy #Cyprus",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Product Manager iGaming"
+ },
+ "1002129026036_551211": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551211,
+  "date": "2026-12-24T16:51:12+00:00",
+  "link": "https://t.me/revacancy_global/551211",
+  "text": "⬜️ HR Data Analyst | IC\n▫️ CX_3001 | Retail\n▫️ United Kingdom | Leicester\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, databricks, power_bi, tableau, google_data_studio, google_suite\nTags: #grey #hr #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "HR Data Analyst IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cx-3001-hr-data-analyst-764116",
+   "title": "HR Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we are looking for a hr data analyst to join our head office hr team! based from next ho in enderby, leicester! this is an office based role with flexibility to work from home 2 days per week. the role: based in our established hr services data team at next head office in enderby, as a data analyst you’ll turn “people data” into clear, actionable workforce insights that shape employee initiatives across the business. balancing core day to day reporting with a pipeline of strategic hr projects, you’ll manage the full analytics lifecycle - from gathering requirements and governing data to building automated solutions and using machine learning to forecast trends. you’ll partner with teams right across next, including hr, recruitment, reward, payroll and health & safety. this is an office based role with the flexibility to work from home in line with our hybrid working guidelines and you’ll be welcomed into a collaborative team that will help you get to grips with our data platforms and people systems. what you’ll take on: design, build and deploy intuitive, real time dashboards that track key performance indicators (kpis) and workforce performance for hr and store management. strengthen people data analysis and apply statistical modelling and machine learning in databricks to forecast attrition and inform evidence based decisions. collaborate with hr teams on annual and ad-hoc deep dive analyses - such as salary reviews, talent snapshots, recruitment dashboards and engagement surveys. work with hr, recruitment, reward and payroll to gather reporting requirements, validate data accuracy and present clear insights to non technical stakeholders. maintain high standards of data quality, security and confidentiality while developing scalable people data processes across next. what you'll bring experience interrogating and interpreting complex datasets, paired with good working knowledge of sql and familiarity with modern cloud data platforms like databricks. hands-on ability to turn complex data into clear dashboards using tools such as power bi, google data studio, or tableau, alongside strong working knowledge of google workspace (particularly sheets, forms, and slides). the ability to tailor and present analytical findings plainly to non technical audiences at all levels, building strong working relationships across departments. a solid understanding of gdpr and data integrity standards, with proven experience handling personally identifiable information (pii) and confidential data. strong attention to detail and time management, with a proactive approach to balancing shifting priorities in a collaborative team environment. a degree level qualification or equivalent experience in an analytical, quantitative, or business related field. (experience with oracle hcm, applying machine learning to workforce data, or using google apps script for automation would be an added advantage.)"
+  }
+ },
+ "1001454051708_1062": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1062,
+  "date": "2026-12-24T17:17:18+00:00",
+  "link": "https://t.me/dataeng_jobs/1062",
+  "text": "Mid-Level Data Engineer\nFINARTIX Fintech Solutions S.A.\n📍 Athens, Attica, Greece\n🧰 Azure Data Factory · Databricks\nMid-level Data Engineer role in Athens supporting clients' data ecosystems. The position involves developing, testing, and maintaining data solutions using SQL Server, ETL tools, Azure data services, and Databricks. English and Greek language skills are required.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Mid-Level Data Engineer"
+ },
+ "1001454051708_1063": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1063,
+  "date": "2026-12-24T17:17:25+00:00",
+  "link": "https://t.me/dataeng_jobs/1063",
+  "text": "Analytics Engineer\nVusionGroup SA\n📍 Paris, Île-de-France, France\n🧰 Databricks · Delta Lake · Unity Catalog · dbt\nThe role is an Analytics Engineer supporting retail clients by implementing dbt and SQL transformations, Databricks jobs, and data marts. It includes data audits, modeling, testing, observability, and collaboration with product, platform, and client teams.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics Engineer"
+ },
+ "1002129026036_551227": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551227,
+  "date": "2026-12-24T17:23:16+00:00",
+  "link": "https://t.me/revacancy_global/551227",
+  "text": "🟩 FLEX Data Analyst | Junior | IC\n▫️ Asmexternalcareersite\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, java, csharp, javascript, html, python, xml\nTags: #green #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "FLEX Data Analyst Junior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/asmexternalcareersite-flex-data-analyst-764137",
+   "title": "FLEX Data Analyst",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "this is a limited engagement position to complete specific task-oriented goals. these tasks are expected to conclude no later than august 2027. it is possible they may conclude sooner. this position is part of our flex workforce, which designates this job as an assignment-based, non-exempt (hourly) role tied to a specific client project. designs and builds programs using a variety of software applications, techniques, and development tools. writes basic or more routine programs according to specifications provided. develops user interface features, site animation, and special effects. develops code using java, c#, html, javascript, or other programming languages. performs functionality and navigation testing. tests logical structure to meet program requirements. duties write sql queries to fulfill data requests from key stakeholders. attain subject matter expertise in core data tables, schemas, and system functionalities. validate and quality-check query results to ensure accuracy, completeness, and consistency. document query logic, data definitions, and assumptions, and clearly communicate results and limitations to requesters. required qualifications intermediate proficiency with sql, including joins, aggregations, and subqueries. strong ability to interpret business questions and translate them into precise data requirements and query specifications. attention to detail, with strong analytical, problem-solving, and written communication skills. associate's degree in computer science, information systems or a related field, or equivalent relevant experience. 0-2 years of experience with programming or web development activities. preferred qualifications bachelor's degree preferred. experience working with scalable databases and developing applications against a relational database such as oracle or sql server preferred. must be detail oriented, as well as able to work well with clients. experience with java, c#, python, xml, javascript, or other programming languages in order to design and develop prototypes from the ground up. participate in all phases of web application or software development with a focus on design, development, and implementation using java, c#, sql, javascript, or other programming language. experience working with scalable databases and developing applications against a relational database such as oracle or sql server preferred. strong verbal and written communication skills. designs, develops, enhances, debugs, and implements software. troubleshoots production problems related to software applications. ability to multi-task, work well under pressure, and work in a closed environment with others. maintains current knowledge of relevant technology. demonstrates problem solving, logic, and analytic skills. must be able to apply knowledge of technologies, applications, methodologies, processes and tools to support a client, project or entity. compensation ranges compensation ranges for asm research positions vary depending "
   },
   "archived": true
  }
