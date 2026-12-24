@@ -17124,5 +17124,79 @@
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/sr-data-engineer-at-lamb-weston-apac-4506197781 | Lamb Weston APAC | Sr Data Engineer | Удалённо · Eagle, ID |  | posted: 2026-12-24",
   "status": "new",
   "fav": false
+ },
+ "w_1e403c0c21cf": {
+  "source": "web",
+  "title": "Старший инженер доступности баз данных",
+  "company": "VK · Дата-сервисы VK Tech",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "VK",
+  "link": "https://team.vk.company/vacancy/55034/",
+  "date": "2026-12-24T23:40:38.404137+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_9efa9030a215": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx",
+  "date": "2026-12-24T23:40:38.404701+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_03b91f84857e": {
+  "source": "web",
+  "title": "ML Engineer / Data Scientist (Data Quality)",
+  "company": "USETECH",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality",
+  "date": "2026-12-24T23:40:38.404942+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality | USETECH | ML Engineer / Data Scientist (Data Quality) | Удалённо |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_cff1403e6e62": {
+  "source": "web",
+  "title": "Аналитик данных, Группа аналитики контактного центра",
+  "company": "Ozon",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra",
+  "date": "2026-12-24T23:40:38.406180+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_55a212631c99": {
+  "source": "web",
+  "title": "Data Analyst , Promo Аналитик данных, промо",
+  "company": "AliExpress",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1557280/data-analyst-promo-analitik-dannyx-promo",
+  "date": "2026-12-24T23:40:38.406549+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1557280/data-analyst-promo-analitik-dannyx-promo | AliExpress | Data Analyst , Promo Аналитик данных, промо | Удалённо |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
  }
 }
