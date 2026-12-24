@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 100 дн."
+   "why": "висит 101 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 91 дн."
+   "why": "висит 92 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 110 дн."
+   "why": "висит 111 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -4520,7 +4520,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139804197 | ДЖИЭМАЙ ГРУПП | Data engineer Senior | Екатеринбург |  | posted: 2026-11-24",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_982daa90f5d6": {
   "source": "web",
@@ -4534,7 +4539,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139804398 | ДЖИЭМАЙ ГРУПП | Аналитик данных | Екатеринбург |  | posted: 2026-11-24",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_384e6c6ab203": {
   "source": "web",
@@ -4549,7 +4559,12 @@
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30191739 | Частная клиника пластической хирургии | Frontend Developer (mobile) | Удалённо · весь мир |  | posted: 2026-11-24",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_4b182892dc8e": {
   "source": "web",
@@ -4563,7 +4578,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139806110 | МАГНИТ, Розничная сеть. IT | Системный аналитик DWH | Москва |  | posted: 2026-11-24",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1001512435004_3289": {
   "chat": "СЕТИ — IT & Digital вакансии",
@@ -13505,7 +13525,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-associate-analytics-engineer-at-new-york-life-4492493206 | New York Life | Senior Associate - Analytics Engineer | Удалённо · New York, NY |  | posted: 2026-12-11",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_2c0f786f2f3d": {
   "source": "web",
@@ -16471,51 +16496,6 @@
   "source": "tg",
   "title": "Engineering Manager / Uzum"
  },
- "w_d11f4b0033d8": {
-  "source": "web",
-  "title": "Senior BI DATA ANALYST Manhattan WMS, MAWM.",
-  "company": "Kapres Technology, S.L.",
-  "location": "Argentina, Bangladesh, Brazil, Bulgaria +20",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-bi-data-analyst-manhattan-wms-mawm?utm_source=api",
-  "date": "2026-12-24T08:32:19.425204+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-bi-data-analyst-manhattan-wms-mawm?utm_source=api | Kapres Technology, S.L. | Senior BI DATA ANALYST Manhattan WMS, MAWM. | Argentina, Bangladesh, Brazil, Bulgaria +20 |  | posted: 2026-12-24",
-  "countries": [
-   "Argentina",
-   "Bangladesh",
-   "Brazil",
-   "Bulgaria",
-   "Colombia",
-   "Côte d'Ivoire",
-   "Egypt",
-   "India",
-   "Indonesia",
-   "Kenya",
-   "Lebanon",
-   "Malaysia",
-   "Mexico",
-   "Morocco",
-   "Panama",
-   "Peru",
-   "Philippines",
-   "South Africa",
-   "Thailand",
-   "Turkey",
-   "Uganda",
-   "Ukraine",
-   "Vietnam",
-   "Zimbabwe"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 73 дн."
-  },
-  "archived": true
- },
  "1002129026036_550492": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16559,81 +16539,6 @@
    "countries": [],
    "text": "come join our family at in-n-out burger! in-n-out burger's it infrastructure department has an excellent opportunity for a data engineer iii located in san dimas, ca . in this role, you'll operate in a highly collaborative environment where data engineers work across data integration, development, data platform operations, and business intelligence teams to support and implement reporting and analytics used by in-n-out burger. our data platform currently runs on oracle, with an active move toward modern cloud and lakehouse tooling underway. prior oracle experience is a plus, not a requirement. strong sql fundamentals and the ability to ramp up quickly on new platforms matter more than which specific platform you've used before. *this role is based full-time in office and may be located in either san dimas, ca or irvine, ca. general responsibilities design, build and maintain data architectures, integrations and pipelines that align with business and technical requirements. develop reliable data sets, data models and curated data layers to support analytics, reporting, dashboard and business intelligence solutions. partner with the analytics team and business stakeholders to design and deliver curated datasets that enable reporting, data visualizations, self-service analytics and data-driven decision-making. identify opportunities to improve data reliability, efficiency, scalability and overall data quality. build and support api integrations to handle increasing data volume, system complexity and business demand. engineer scalable data pipelines and curated data layers that integrate, transform, and standardize complex data from disparate source systems to meet business, analytical and technical requirements. implement data quality monitoring, validation, and control processes to ensure production data is accurate, complete, timely, and reliable for business users, reporting, analytics and downstream processes. perform data analysis to troubleshoot data related issues, identify root causes and assist with issue resolution. work closely with frontend engineers, backend engineers, product managers, analysts, and business teams to support long-term data platform strategy. monitor performance of data pipelines, integrations, data flows and sql based systems. optimize sql (and pl/sql, where applicable) workloads, transformation processes, and data flows to support scalable analytics, integration, and reporting solutions. document data pipelines, source-to-target mappings, business rules, transformation logic and operational processes. maintain confidentiality and security of sensitive, confidential, and business critical data. work schedule and benefits full-time position, exempt office hours in san dimas, ca: monday-friday, 8:00 am-5:00 pm department needs may require occasional overtime occasional work outside of standard business hours may be required excellent benefits to include medical, dental, vision, life insurance, fsa’s, 401(k)/profit sharin"
   }
- },
- "1002129026036_550494": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 550494,
-  "date": "2026-12-24T08:59:57+00:00",
-  "link": "https://t.me/revacancy_global/550494",
-  "text": "🟨 Data Analyst | 3 year(s) | Middle | IC\n▫️ Upward Health | Healthcare\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: power_bi, mssql, sql, azure\nTags: #yellow #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst 3 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/upward-health-data-analyst-763262",
-   "title": "Data Analyst",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Canada",
-    "Montenegro",
-    "United States",
-    "United Kingdom",
-    "Germany"
-   ],
-   "countries": [
-    "Canada",
-    "Montenegro",
-    "United States",
-    "United Kingdom",
-    "Germany",
-    "France",
-    "Spain",
-    "Italy",
-    "Netherlands",
-    "Ireland",
-    "Portugal",
-    "Poland",
-    "Sweden",
-    "Finland",
-    "Denmark",
-    "Norway",
-    "Belgium",
-    "Austria",
-    "Switzerland",
-    "Czech Republic",
-    "Estonia",
-    "Latvia",
-    "Lithuania",
-    "Greece",
-    "Romania",
-    "Bulgaria",
-    "Hungary",
-    "Croatia",
-    "Slovenia",
-    "Slovakia",
-    "Cyprus",
-    "Malta",
-    "Iceland",
-    "Luxembourg",
-    "Ukraine",
-    "Georgia",
-    "United Arab Emirates",
-    "Saudi Arabia",
-    "Israel",
-    "South Africa",
-    "Egypt",
-    "Kenya",
-    "Nigeria"
-   ],
-   "text": "title: data analyst location: remote company overview: upward health is an in-home, multidisciplinary medical group providing 24/7 whole-person care. our clinical team treats physical, behavioral, and social health needs when and where a patient needs help. everyone on our team from our doctors, nurses, and care specialists to our hr, technology, and business services staff are driven by a desire to improve the lives of our patients. we are able to treat a wide range of needs – everything from addressing poorly controlled blood sugar to combatting anxiety to accessing medically tailored meals – because we know that health requires care for the whole person. it’s no wonder 98% of patients report being fully satisfied with upward health! job title & role description: the data analyst at upward health will play a crucial role in transforming complex data into accessible and actionable insights. this individual will be responsible for creating and editing visual content, including maps, charts, and graphs, to present data in ways that are easy to interpret and spot patterns, trends, and correlations. the ideal candidate will work in a fast-paced environment, developing scalable reporting features and becoming fluent in data warehouse models. they will analyze functional needs, design and develop software solutions, and ensure adherence to security policies and quality assurance best practices. this role requires the ability to meet deadlines, test code, document technical designs, and collaborate effectively with users and business analysts to translate requirements into technical solutions. additionally, they will support and supervise technology projects in production environments. skills required: 3 years of experience as a data or business analyst, preferably in the healthcare industry, with a focus on data management and analytics. bachelor’s degree in information systems, data analytics, computer science, or related field proficiency in power bi, microsoft sql server, and structured query language (sql). expertise in creating data representations such as charts, graphs, and infographics. strong written and verbal communication skills, with the ability to explain technical concepts to non-technical users. ability to work independently and collaboratively in a virtual environment. strong curiosity and desire to learn new skills and technologies. ability to work with large datasets and see the bigger picture. key behaviors: attention to detail: ensures accuracy in data representation, identifying patterns, trends, and correlations effectively. time management: manages multiple tasks and meets deadlines in a fast-paced environment. adaptability: thrives in a dynamic work setting, adjusting quickly to evolving project needs and requirements. problem-solving: identifies issues and devises creative, actionable solutions to transform complex data into clear insights. collaboration: works effectively with both technical and non-technical stakeholders, p"
-  },
-  "archived": true
  },
  "w_b7d5b408ff39": {
   "source": "web",
@@ -16770,7 +16675,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 52 дн."
+   "why": "висит 53 дн."
   },
   "archived": true
  },
@@ -17172,7 +17077,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4503750822 | DHL Supply Chain | Business Data Analyst II | Удалённо · Houston, TX |  | posted: 2026-12-22",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 31 дн."
+  },
+  "archived": true
  },
  "w_dbd1706885a3": {
   "source": "web",
@@ -17256,5 +17166,79 @@
    "countries": [],
    "text": "conduct in-depth analysis of product performance and provide actionable recommendations. lead projects to optimize product processes and workflows. collaborate with product managers to support product development and launch activities. develop and maintain dashboards and reports for stakeholders. mentor and guide junior analysts. lead the implementation of new tools and enhancements, ensuring they meet operational needs and are integrated with existing systems. develop and refine kpi tracking systems. analyze kpi data to provide insights and recommendations for performance improvements. coordinate with product teams to establish engagement strategies and track user interaction metrics. provide analysis and recommendations based on user feedback. lead the collection and synthesis of advanced analysis of product performance, usage, market trends, etc, including dashboards and reports own change management strategy for tooling and process initiatives, including stakeholder engagement, impact assessment, risk mitigation, and adoption tracking. lead and manage complex projects within the product operations space, focused on process and product team efficiency and optimization. drive the establishment of best practices for product management and pdlc, ensuring all teams leverage tools and processes effectively. mentoring and coaching junior product operations analysts strategic advisor to product and business leaders customer advocate, synthesizing feedback and insights for future development organization and documentation, templates, guidelines, reference materials must be able to work from denver, co office 3 times a week. advanced skills in kpi development, analysis, and interpretation to drive data-informed decision-making. exceptional analytical skills, with the ability to derive strategic insights from complex data sets. proven experience leading cross-functional initiatives and managing projects with significant complexity and scale. excellent communication and presentation skills, capable of conveying complex insights to diverse audiences. strong change management skills and demonstrated experience in rolling out cross-functional changes. ability to influence and collaborate effectively with stakeholders across various levels and functions. highly detail-oriented with a demonstrated ability to manage multiple priorities and deadlines. advanced knowledge in product management, pdlc, continuous discovery and agile methodologies proficient in microsoft office suite; familiarity with jira & confluence is a plus. discover some of the global benefits that empower our people to become the best version of themselves: finance: competitive salary package, share plan, company performance bonuses, value-based recognition awards, referral bonus; career development: career coaching, global career opportunities, non-linear career paths, internal development programmes for management and technical leadership; learning opportunities: complex projects, rotations"
   }
+ },
+ "1002129026036_550987": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550987,
+  "date": "2026-12-24T13:47:31+00:00",
+  "link": "https://t.me/revacancy_global/550987",
+  "text": "🟥 HR Data Analyst\n▫️ NEXT | Retail\n▫️ 38k - 47k GBP Annually\n▫️ United Kingdom | Leicester\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, databricks, power_bi, tableau, google_data_studio, google_suite\nTags: #red #hr #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "HR Data Analyst",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/next-hr-data-analyst-763836",
+   "title": "HR Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we are looking for a hr data analyst to join our head office hr team! based from next ho in enderby, leicester! this is an office based role with flexibility to work from home 2 days per week."
+  }
+ },
+ "1002129026036_550995": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550995,
+  "date": "2026-12-24T13:57:03+00:00",
+  "link": "https://t.me/revacancy_global/550995",
+  "text": "🟥 Senior Software Engineer - Data Offload | Senior | IC\n▫️ Zoox | Autonomous vehicles\n▫️ United States of America | Foster City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Software Engineer - Data Offload Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/zoox-senior-software-engineer-data-offload-763850",
+   "title": "Senior Software Engineer - Data Offload",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "shipping the software that powers zoox’s autonomous vehicles is an extremely challenging job. our systems connect real-time vehicle software with the engineering and operational workflows requiring fleet data. this includes making critical data available for development, validation, fleet operations, incident investigation, and continuous improvement of the autonomous driving stack. we are looking for engineers who are passionate about managing data at scale. as a core data offload lead engineer, you will be responsible for the efficient transfer of data from zoox robots. you will implement the software frameworks to perform the data transfer, you will optimize the code for maximum efficiency and you will work with our network and operations teams to ensure sufficient offload capacity as we scale the zoox robot fleet. you will also provide regular support for triaging and debugging data transfer issues in the field."
+  }
+ },
+ "w_7284de1f00c3": {
+  "source": "web",
+  "title": "Business Data Analyst II",
+  "company": "DHL Supply Chain",
+  "location": "Удалённо · Westerville, OH",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4505900461",
+  "date": "2026-12-23T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4505900461 | DHL Supply Chain | Business Data Analyst II | Удалённо · Westerville, OH |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "w_2f5df1bf59fb": {
+  "source": "web",
+  "title": "Data Engineer (Databricks) - Tieto Tech Consulting (m/f/d)",
+  "company": "Tieto",
+  "location": "Удалённо · Brno, South Moravia, Czechia",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://cz.linkedin.com/jobs/view/data-engineer-databricks-tieto-tech-consulting-m-f-d-at-tieto-4482440585",
+  "date": "2026-12-24T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://cz.linkedin.com/jobs/view/data-engineer-databricks-tieto-tech-consulting-m-f-d-at-tieto-4482440585 | Tieto | Data Engineer (Databricks) - Tieto Tech Consulting (m/f/d) | Удалённо · Brno, South Moravia, Czechia |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
  }
 }
