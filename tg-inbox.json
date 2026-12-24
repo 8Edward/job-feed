@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -17063,48 +17063,6 @@
   },
   "archived": true
  },
- "w_627a43198ffe": {
-  "source": "web",
-  "title": "Data Engineering Director",
-  "company": "OKX (APAC, часть remote)",
-  "location": "APAC",
-  "comp": "",
-  "site": "OKX (APAC, часть remote)",
-  "link": "https://job-boards.greenhouse.io/okx/jobs/7693151003",
-  "date": "2026-08-07T05:33:06-04:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7693151003 | OKX (APAC, часть remote) | Data Engineering Director | APAC |  | posted: 2026-08-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 139 дн."
-  },
-  "archived": true
- },
- "w_b782fb18efec": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "OKX (APAC, часть remote)",
-  "location": "Hong Kong, Hong Kong SAR",
-  "comp": "",
-  "site": "OKX (APAC, часть remote)",
-  "link": "https://job-boards.greenhouse.io/okx/jobs/7686177003",
-  "date": "2026-08-07T05:33:06-04:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7686177003 | OKX (APAC, часть remote) | Senior Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-08-07",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 139 дн."
-  },
-  "archived": true
- },
  "w_a5da05773ae8": {
   "source": "web",
   "title": "Senior Market & Trading Data Engineer",
@@ -17123,63 +17081,6 @@
   "reality": {
    "kind": "stale",
    "why": "висит 85 дн."
-  },
-  "archived": true
- },
- "w_ea90f5b42d72": {
-  "source": "web",
-  "title": "Engineering Manager - Data Platform",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Home based - Worldwide",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/5667860",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5667860 | Canonical (Home based, весь мир) | Engineering Manager - Data Platform | Home based - Worldwide |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "evergreen",
-   "why": "висит 140 дн., 16 копий сразу"
-  },
-  "archived": true
- },
- "w_63ca98deec3c": {
-  "source": "web",
-  "title": "Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Home based - Worldwide",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/5703396",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5703396 | Canonical (Home based, весь мир) | Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics | Home based - Worldwide |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 140 дн."
-  },
-  "archived": true
- },
- "w_aae21ca084dd": {
-  "source": "web",
-  "title": "Python Engineer - Data Center Hardware Integration (Taipei)",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Office Based - Taipei, Taiwan",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/4536726",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/4536726 | Canonical (Home based, весь мир) | Python Engineer - Data Center Hardware Integration (Taipei) | Office Based - Taipei, Taiwan |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 140 дн."
   },
   "archived": true
  },
@@ -17363,5 +17264,91 @@
   "source": "tg",
   "title": "ОТП Банк. IT",
   "archived": true
+ },
+ "1002129026036_550700": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550700,
+  "date": "2026-12-24T10:35:51+00:00",
+  "link": "https://t.me/revacancy_global/550700",
+  "text": "🟥 Senior Engineer, Data Foundation | 5 year(s) | Senior | IC\n▫️ Cppib | Investment management\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, javascript, typescript, spark, aws\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Engineer, Data Foundation 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cppib-senior-engineer-data-foundation-763508",
+   "title": "Senior Engineer, Data Foundation",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "purpose. performance. people. joining cpp investments means joining one of the world’s most admired and respected institutional investors to drive a single mandate: to deliver strong, sustainable returns for generations of canadians. with a long-term horizon and global reach, we deploy capital at scale across public and private markets. our size, stability, and disciplined investment philosophy allow us to pursue complex opportunities and build enduring partnerships worldwide. for our people, this means meaningful work with tangible impact, real opportunity, and collaboration with exceptional colleagues who value partnership and performance. here, you’ll contribute to outcomes that matter alongside team members committed to excellence and shared success. the role as senior engineer, data foundation, you will design, build and support enterprise-scale data and ai platforms, shared services and reusable frameworks that enable business and technology teams to manage, govern and consume data efficiently. drawing on your expertise in data engineering, agentic ai, cloud-native application development and devops, you will deliver secure, scalable solutions that advance automation, self-service and operational excellence across cpp investments. the team the data foundation team builds and operates enterprise-wide data and ai platforms, services, frameworks and tools that enable consistent and efficient data management and consumption across cpp investments. its capabilities include data factory-as-a-service, data quality-as-a-service, bi-as-a-service and the enterprise data q&a agent. the team simplifies data engineering, reduces technology complexity and empowers business and technology teams through reusable, governed and self-service platform capabilities. accountabilities design, develop, test, deploy and support enterprise-scale data and ai platforms, shared services and frameworks in an agile environment. build reusable capabilities for data ingestion, transformation, orchestration, quality, metadata management and consumption. develop agentic ai solutions, including agent orchestration, tool integration, context management, evaluation, explainability, observability, secure data access and graph-based retrieval. develop cloud-native applications, backend services, apis and intuitive user interfaces that enable self-service. advance standardization, automation and reusability while embedding security, governance, scalability, reliability and cost efficiency into platform design. apply devops practices, including automated testing, ci/cd, infrastructure-as-code and monitoring, while investigating production incidents and addressing root causes. partner with architecture, business, technology and vendor teams to evaluate emerging technologies, provide technical guidance, coach colleagues and drive continuous improvement. what you bring we value versatility, strong software engineering fundamentals and a willingness to learn. you are not expected to ha"
+  }
+ },
+ "1002129026036_550715": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550715,
+  "date": "2026-12-24T10:42:59+00:00",
+  "link": "https://t.me/revacancy_global/550715",
+  "text": "🟪 Data Platform & Integration Engineer (Contract) | Senior | IC\n▫️ Impiricus | Life Sciences Technology\n▫️ 90 USD Hourly\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, terraform, airflow, dbt, hubspot, netsuite\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "contract",
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Platform & Integration Engineer (Contract) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/impiricus-data-platform-integration-engineer-contract-763525",
+   "title": "Data Platform & Integration Engineer (Contract)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: data platform & integration engineer (contract) location: remote, usa job title: data platform & integration engineer (contract) location: remote, usa emplo status: temporary, contract who we are impiricus is the first and only ai-powered hcp engagement engine. in 2025, deloitte named impiricus the #1 fastest growing company in north america for their prestigious fast 500 list. founded by a practicing physician and a senior pharmaceutical executive, impiricus was created to transform how life sciences companies support physicians. we ethically connect hcps to pharma resources, reduce go-to-market costs and accelerate patient access to the treatments they need. with our unique access to the largest opted-in network of hcps, their insights, and clinical expertise, we are the leading provider of ai technology and real-time channels that life science companies need to deliver clear, reliable, and evidence-based resources directly into the hands of hcps. guided by a council of 2000+ trusted hcp advisors, we ensure every interaction is clinically meaningful, ethically grounded and leads to better patient care. about the project we are looking for a senior data/platform engineer to deliver a defined set of projects on our data platform: infrastructure and ci/cd, saas-to-snowflake ingestion, analytical marts, a semantic layer for bi dashboards, and integrations across saas systems such as hubspot and netsuite. this is a fixed-scope engagement , not an ongoing role. work is organized into milestones, each with a clear scope and completion criteria. the engagement ends when the milestones are accepted, followed by an optional, time-limited support period. what you will deliver milestone 1: platform foundation complete the setup of terraform/spacelift infrastructure with remote state management, and the build of ci/cd pipelines with test and staging environments. deployment to staging must succeed, state management must be verified, and the configuration must be documented. milestone 2: data ingestion pipelines finish building saas-to-snowflake pipelines (e.g., netsuite, clay, juro, etc.) using airbyte, airflow, or snowpark, including historical backfill. ingested data must reconcile with source systems for accuracy and completeness, and the pipeline architecture must be documented. milestone 3: analytical marts, ontology & data catalog deliver dbt staging models, marts, and seed files, along with a business ontology and data catalog (metric definitions, entities, lineage, ownership). outputs must be validated against legacy etl logic and defined test queries, and the catalog and documentation must be handed over. milestone 4: metric layer & dashboard optimization complete the build of metric views, to our specifications, that support sigma dashboards and in-house apps, and finish optimizing existing sql/python and snowflake queries. views must be confirmed functional and accurate in sigma, logic errors must be corrected, and before/after performance"
+  },
+  "archived": true
+ },
+ "w_f7daf013ea3e": {
+  "source": "web",
+  "title": "Senior Data Engineer / Data Analyst",
+  "company": "Сбер",
+  "location": "Москва · 250000–350000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst",
+  "date": "2026-12-17T09:10:19.577405+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst | Сбер | Senior Data Engineer / Data Analyst | Москва · 250000–350000 RUB |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_550739": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550739,
+  "date": "2026-12-24T11:13:04+00:00",
+  "link": "https://t.me/revacancy_global/550739",
+  "text": "🟥 Senior Full Stack Software Engineer - Data Services | Senior | IC\n▫️ Mgl\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, fastapi, sql, aws, react, typescript\nTags: #red #it #fullstack\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Full Stack Software Engineer - Data Services Senior IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
  }
 }
