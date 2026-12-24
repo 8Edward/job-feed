@@ -5689,25 +5689,6 @@
   "status": "new",
   "fav": false
  },
- "w_b1c735b9456a": {
-  "source": "web",
-  "title": "Energy Data Analyst",
-  "company": "Ember",
-  "location": "London, United Kingdom, Remote",
-  "comp": "",
-  "site": "4 Day Week",
-  "link": "https://4dayweek.io/job/energy-data-analyst-at-ember-d6e2dc95",
-  "date": "2026-11-24T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://4dayweek.io/job/energy-data-analyst-at-ember-d6e2dc95 | Ember | Energy Data Analyst | London, United Kingdom, Remote | posted: 2026-11-24",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_14297f589f27": {
   "source": "web",
   "title": "Senior Network Engineer/NetOps",
@@ -17016,5 +16997,58 @@
    "text": "title: educational data analyst location: remote - us we are seeking a skilled educational data analyst to join our dynamic team. this role involves direct interaction with school district administrators to understand their data analysis needs and challenges. the ideal candidate will be responsible for designing, implementing, and maintaining custom data dashboards while managing and updating data integrations. this role will report to the head of data science. why you’ll love this role: engage with school district leaders and educators to understand their data analytics needs and to educate diverse stakeholders on how to effectively use the dashboards to interpret data. design and develop customized metrics and dashboards. utilize sql for database management and queries, ensuring accurate and accessible data solutions. provide ongoing support and maintenance for the data dashboards by troubleshooting, diagnosing, and resolving platform and data quality issues to ensure reliable reporting and effective data modeling. collaborate with data scientists, engineers, and product to enhance the data platform. why you’re a great fit: experience in working with educational data and familiarity with k-12 schools. experience working with data visualization tools and dashboard design. ability to translate complex data into digestible and actionable information. advanced sql skills. experience working independently on projects. excellent communication and interpersonal skills. passion for education and improving educational outcomes. +4 years of experience as a data analyst, data engineer, or similar role. nice to have: experience with python for data cleaning, analysis, and automation. nice to have: experience working with a k12 student information system such as infinite campus, powerschool, skyward, or aeries. why you’ll love working at newsela: health & wellness: comprehensive medical benefits with employer contribution to premiums and to hsa accounts. additional benefits such as gym reimbursement, pet insurance, free access to the calm app, rocket lawyer and more to help you stay healthy: mind, body, and soul. work from home: we are a fully remote company. we provide a monthly tech stipend to support your wfh needs! supporting all families: inclusive benefits to support you and your family, including parental leave, fertility support, adoption, and more! financial wellbeing: invest in your future with our 401(k) plan, which includes a employer match to help you build long-term financial security. time off: flexible pto, paid sick time off, company holidays plus winter break (dec 24th - jan 1st). professional development: newsela offers an annual learning and development allowance to employees to attend external training sessions, classes, workshops, conferences, and educational materials to foster professional growth within their current role and career aspirations at newsela. make a difference: no matter your role or department, the work you do each day"
   },
   "archived": true
+ },
+ "1002129026036_549656": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 549656,
+  "date": "2026-12-24T01:21:21+00:00",
+  "link": "https://t.me/revacancy_global/549656",
+  "text": "🟥 Senior Data Engineer (SAP BW) | 6 year(s) | Senior | IC\n▫️ Agile Actors | IT Services\n▫️ Greece | Athens\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sap_bw, sap, abap, sql, databricks, dbt, microsoft_fabric\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (SAP BW) 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/agile-actors-senior-data-engineer-sap-bw-762139",
+   "title": "Senior Data Engineer (SAP BW)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "two worlds. one truth. you connect them. most migrations fail quietly, in the numbers nobody checked. this one needs someone who does check, and who can explain every difference. as a senior sap bw/bo consultant, you help move an sap bw and sap businessobjects estate to a lakehouse on azure databricks, with dbt for transformations and microsoft fabric for reporting. you find out how the existing system works and how people really use it, uncover the logic inside bw data flows and bo reports, and rebuild it in the new platform or help the team do so. before each flow is switched off, you lead the reconciliation that shows the new numbers can be trusted. you are an agile actors colleague whose day-to-day work is with our clients, as an equal member of their team, working with clients in greece and across europe from your home base in greece. your coach, your development plan and your chapter stay with you on every account. what you need: strong sap bw/bo and reconciliation skills are a must. the target stack (databricks, dbt) is something you can learn on the job. the role at a glance your scope: the path from sap bw/bo to the new platform, from profiling and mapping to rebuilding and reconciliation. your starting point: sap bw 7.x (classic bw on hana) and sap bo with universes and webi. your target stack: azure databricks, dbt and microsoft fabric. your mandate: lead the reconciliation work before each flow is switched off, within tolerances agreed with business owners. your work model: flexible working conditions, tailored to your assigned account. what you’ll do find out what’s really there profile the bw and bo landscape: data volumes, data quality, and report and query usage. separate what is used from what can be retired. take stock of bo universes and webi reports: what is used, by whom and how critical it is. decode the logic map bw data flows end to end, from bo report and bex query down to infoproviders, transformations and source tables. reverse-engineer bw data flows and bo reports, and document the source-to-target mappings. read abap start, end and field routines and document the business logic behind them, including hidden joins and lookups. rebuild it on a modern platform rebuild flows in dbt on databricks, or support the team in rebuilding them. source data from the core systems rather than from bw. support the move of report users to fabric semantic models. prove the numbers match lead the reconciliation work before each flow is switched off, so that the data in the new platform matches the old system. reconcile bw and databricks outputs during parallel runs. trace every gap down to the lowest grain, and explain or resolve it within the tolerances agreed with business owners. what you bring you know sap bw from the inside, and you don’t let go of a number until it adds up. 6+ years of experience with sap bw 7.x (classic bw on hana): dsos, infocubes, multiproviders, transformations, dtps and process chains. the ability to read and "
+  }
+ },
+ "w_e62702eeaba0": {
+  "source": "web",
+  "title": "Data Engineer в команду SMT",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
+  "date": "2026-12-24T01:29:51.215057+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_e3bbd65aadf6": {
+  "source": "web",
+  "title": "Business Data Analyst",
+  "company": "Evlo AI",
+  "location": "Удалённо · Raleigh, NC",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/business-data-analyst-at-evlo-ai-4504907825",
+  "date": "2026-12-23T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/business-data-analyst-at-evlo-ai-4504907825 | Evlo AI | Business Data Analyst | Удалённо · Raleigh, NC |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
  }
 }
