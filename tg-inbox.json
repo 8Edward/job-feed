@@ -16973,25 +16973,6 @@
   },
   "archived": true
  },
- "w_e3bbd65aadf6": {
-  "source": "web",
-  "title": "Business Data Analyst",
-  "company": "Evlo AI",
-  "location": "Удалённо · Raleigh, NC",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/business-data-analyst-at-evlo-ai-4504907825",
-  "date": "2026-12-23T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/business-data-analyst-at-evlo-ai-4504907825 | Evlo AI | Business Data Analyst | Удалённо · Raleigh, NC |  | posted: 2026-12-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 51 дн."
-  },
-  "archived": true
- },
  "1002129026036_549697": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17014,5 +16995,66 @@
    "countries": [],
    "text": "at rezilient, we’re redefining primary care by making access to healthcare more convenient, timely, and seamless. our innovative cloudclinic model combines virtual provider visits with cutting-edge technology to create a personalized digital healthcare experience that puts patients at the center of their care. by streamlining care delivery and continuously expanding specialty services, we empower our care team to focus on patient well-being while providing the most comprehensive and accessible care possible. rezilient health is seeking a skilled, detail-oriented data engineer to build and maintain the trusted data infrastructure behind our mission. you’ll partner with operations, clinical, and engineering leaders to turn fragmented healthcare data into trustworthy insights that shorten time-to-care and keep patients at the center. the data engineer will implement reliable data pipelines, integrations, and data products that support operational data sharing, business intelligence and ai-enabled applications, including claims, wearable and multimodal clinical data. your work will enable cutting-edge analytics and reporting, directly improving our care delivery and operational efficiency. key responsibilities: develop reusable, tested and documented data pipelines that support clinical data integration, analytics and downstream operational data products collaborate with data engineers, analytics engineers, analysts, and business stakeholders to translate requirements into reliable, tested data pipelines and integrations implement and maintain the ingestion and transformation layers of the data warehouse, including batch and streaming pipelines, orchestration and data products. optimize query performance and data pipelines to handle large, complex datasets ensure data integrity, accuracy, and security across the data ecosystem, and support compliance with healthcare regulations (e.g., hipaa). implement and validate data contracts, apis, and event-based or batch interfaces that enable reliable data exchange across internal applications, third-party systems and the data warehouse. develop well-documented datasets that support future machine learning and ai use cases, including reproducible feature development, historical analysis, training and evaluation datasets, and reliable consumption of model outputs. implement and maintain automated data quality tests, documentation, lineage, monitoring and alerting, and establish standards that make data trusted and reusable. document data models, pipeline dependencies, data contracts, and data engineering processes so people and downstream systems can interpret data consistently stay current with industry best practices and emerging technologies in data engineering, data integration, and ml/ai data enablement. requirements bachelor’s degree in computer science, clinical informatics, data science, engineering, or a related field. 3+ years of experience in data engineering, analytics engineering, healthcare infor"
   }
+ },
+ "1002129026036_549756": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 549756,
+  "date": "2026-12-24T02:34:26+00:00",
+  "link": "https://t.me/revacancy_global/549756",
+  "text": "🟪 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Real Chemistry | Healthcare communications and marketing\n▫️ 115k - 130k USD Annually\n▫️ New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, pandas, aws, snowflake, redshift, bigquery\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1001454051708_1060": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1060,
+  "date": "2026-12-24T03:13:30+00:00",
+  "link": "https://t.me/dataeng_jobs/1060",
+  "text": "Data Engineer Cloud AWS / GCP (Permanent Contract)\nTalan\n📍 Remote · Hybrid · Toulouse, Occitanie, France\n🧰 Glue · Redshift · BigQuery · Snowflake\nData Engineer joining Talan's Data & AI team in Toulouse to design, develop, and maintain batch and real-time data pipelines. The role works with cloud data platforms such as AWS, GCP, Snowflake, Databricks, and Dataiku to build modern data warehouses and lakehouses. It is a hybrid, client-facing position within a consulting environment.\n🔗 View the job",
+  "tags": [
+   "contract",
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer Cloud AWS / GCP (Permanent Contract)"
+ },
+ "1001454051708_1061": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1061,
+  "date": "2026-12-24T03:13:50+00:00",
+  "link": "https://t.me/dataeng_jobs/1061",
+  "text": "Senior Data Engineer\nAIR Communities\n📍 Denver, Colorado, United States · Chicago, Illinois, United States\n💰 US$125k–145k / year\n🧰 Iceberg\nAIR Communities is hiring a Senior Data Engineer to design, build, and optimize scalable data pipelines and cloud-based data platforms. The role includes SQL or Python development, data integration, performance tuning, governance, and monitoring. It is an in-office position in Denver or Chicago with an expected base salary range of $125,000 to $145,000 plus an annual bonus.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer"
+ },
+ "w_7341198791e1": {
+  "source": "web",
+  "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
+  "company": "G2i",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32017210",
+  "date": "2026-12-24T03:10:30.237000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32017210 | G2i | Software Engineer, Data, Databases and Storage (AI Task Creation) | Удалённо · весь мир |  | posted: 2026-12-24",
+  "countries": [],
+  "status": "new",
+  "fav": false
  }
 }
