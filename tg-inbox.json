@@ -52,7 +52,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   },
   "archived": true
  },
@@ -10999,7 +10999,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37342-bi-analitik-razrabotchik-analiticheskikh-reshenii | X5 Tech | BI-аналитик / Разработчик аналитических решений | Удалённо · Москва (Добрынинская) |  | posted: 2026-11-24",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_3907a57b8c27": {
   "source": "web",
@@ -16747,102 +16752,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_549600": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 549600,
-  "date": "2026-12-23T23:55:11+00:00",
-  "link": "https://t.me/revacancy_global/549600",
-  "text": "🟪 Educational Data Analyst | 4 year(s) | Middle | IC\n▫️ Newsela | Education technology\n▫️ 110k - 120k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Educational Data Analyst 4 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/newsela-educational-data-analyst-762076",
-   "title": "Educational Data Analyst",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: educational data analyst location: remote - us we are seeking a skilled educational data analyst to join our dynamic team. this role involves direct interaction with school district administrators to understand their data analysis needs and challenges. the ideal candidate will be responsible for designing, implementing, and maintaining custom data dashboards while managing and updating data integrations. this role will report to the head of data science. why you’ll love this role: engage with school district leaders and educators to understand their data analytics needs and to educate diverse stakeholders on how to effectively use the dashboards to interpret data. design and develop customized metrics and dashboards. utilize sql for database management and queries, ensuring accurate and accessible data solutions. provide ongoing support and maintenance for the data dashboards by troubleshooting, diagnosing, and resolving platform and data quality issues to ensure reliable reporting and effective data modeling. collaborate with data scientists, engineers, and product to enhance the data platform. why you’re a great fit: experience in working with educational data and familiarity with k-12 schools. experience working with data visualization tools and dashboard design. ability to translate complex data into digestible and actionable information. advanced sql skills. experience working independently on projects. excellent communication and interpersonal skills. passion for education and improving educational outcomes. +4 years of experience as a data analyst, data engineer, or similar role. nice to have: experience with python for data cleaning, analysis, and automation. nice to have: experience working with a k12 student information system such as infinite campus, powerschool, skyward, or aeries. why you’ll love working at newsela: health & wellness: comprehensive medical benefits with employer contribution to premiums and to hsa accounts. additional benefits such as gym reimbursement, pet insurance, free access to the calm app, rocket lawyer and more to help you stay healthy: mind, body, and soul. work from home: we are a fully remote company. we provide a monthly tech stipend to support your wfh needs! supporting all families: inclusive benefits to support you and your family, including parental leave, fertility support, adoption, and more! financial wellbeing: invest in your future with our 401(k) plan, which includes a employer match to help you build long-term financial security. time off: flexible pto, paid sick time off, company holidays plus winter break (dec 24th - jan 1st). professional development: newsela offers an annual learning and development allowance to employees to attend external training sessions, classes, workshops, conferences, and educational materials to foster professional growth within their current role and career aspirations at newsela. make a difference: no matter your role or department, the work you do each day"
-  },
-  "archived": true
- },
- "1002129026036_549656": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 549656,
-  "date": "2026-12-24T01:21:21+00:00",
-  "link": "https://t.me/revacancy_global/549656",
-  "text": "🟥 Senior Data Engineer (SAP BW) | 6 year(s) | Senior | IC\n▫️ Agile Actors | IT Services\n▫️ Greece | Athens\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sap_bw, sap, abap, sql, databricks, dbt, microsoft_fabric\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer (SAP BW) 6 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/agile-actors-senior-data-engineer-sap-bw-762139",
-   "title": "Senior Data Engineer (SAP BW)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "two worlds. one truth. you connect them. most migrations fail quietly, in the numbers nobody checked. this one needs someone who does check, and who can explain every difference. as a senior sap bw/bo consultant, you help move an sap bw and sap businessobjects estate to a lakehouse on azure databricks, with dbt for transformations and microsoft fabric for reporting. you find out how the existing system works and how people really use it, uncover the logic inside bw data flows and bo reports, and rebuild it in the new platform or help the team do so. before each flow is switched off, you lead the reconciliation that shows the new numbers can be trusted. you are an agile actors colleague whose day-to-day work is with our clients, as an equal member of their team, working with clients in greece and across europe from your home base in greece. your coach, your development plan and your chapter stay with you on every account. what you need: strong sap bw/bo and reconciliation skills are a must. the target stack (databricks, dbt) is something you can learn on the job. the role at a glance your scope: the path from sap bw/bo to the new platform, from profiling and mapping to rebuilding and reconciliation. your starting point: sap bw 7.x (classic bw on hana) and sap bo with universes and webi. your target stack: azure databricks, dbt and microsoft fabric. your mandate: lead the reconciliation work before each flow is switched off, within tolerances agreed with business owners. your work model: flexible working conditions, tailored to your assigned account. what you’ll do find out what’s really there profile the bw and bo landscape: data volumes, data quality, and report and query usage. separate what is used from what can be retired. take stock of bo universes and webi reports: what is used, by whom and how critical it is. decode the logic map bw data flows end to end, from bo report and bex query down to infoproviders, transformations and source tables. reverse-engineer bw data flows and bo reports, and document the source-to-target mappings. read abap start, end and field routines and document the business logic behind them, including hidden joins and lookups. rebuild it on a modern platform rebuild flows in dbt on databricks, or support the team in rebuilding them. source data from the core systems rather than from bw. support the move of report users to fabric semantic models. prove the numbers match lead the reconciliation work before each flow is switched off, so that the data in the new platform matches the old system. reconcile bw and databricks outputs during parallel runs. trace every gap down to the lowest grain, and explain or resolve it within the tolerances agreed with business owners. what you bring you know sap bw from the inside, and you don’t let go of a number until it adds up. 6+ years of experience with sap bw 7.x (classic bw on hana): dsos, infocubes, multiproviders, transformations, dtps and process chains. the ability to read and "
-  }
- },
- "w_e62702eeaba0": {
-  "source": "web",
-  "title": "Data Engineer в команду SMT",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "2ГИС",
-  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
-  "date": "2026-12-24T01:29:51.215057+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 80 дн."
-  },
-  "archived": true
- },
- "1002129026036_549697": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 549697,
-  "date": "2026-12-24T01:52:57+00:00",
-  "link": "https://t.me/revacancy_global/549697",
-  "text": "🟨 Data Engineer | 3 year(s) | Middle | IC\n▫️ Rezilient Health | Healthcare\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, dbt, snowflake, bigquery, redshift, aws, git\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rezilient-health-data-engineer-762185",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "at rezilient, we’re redefining primary care by making access to healthcare more convenient, timely, and seamless. our innovative cloudclinic model combines virtual provider visits with cutting-edge technology to create a personalized digital healthcare experience that puts patients at the center of their care. by streamlining care delivery and continuously expanding specialty services, we empower our care team to focus on patient well-being while providing the most comprehensive and accessible care possible. rezilient health is seeking a skilled, detail-oriented data engineer to build and maintain the trusted data infrastructure behind our mission. you’ll partner with operations, clinical, and engineering leaders to turn fragmented healthcare data into trustworthy insights that shorten time-to-care and keep patients at the center. the data engineer will implement reliable data pipelines, integrations, and data products that support operational data sharing, business intelligence and ai-enabled applications, including claims, wearable and multimodal clinical data. your work will enable cutting-edge analytics and reporting, directly improving our care delivery and operational efficiency. key responsibilities: develop reusable, tested and documented data pipelines that support clinical data integration, analytics and downstream operational data products collaborate with data engineers, analytics engineers, analysts, and business stakeholders to translate requirements into reliable, tested data pipelines and integrations implement and maintain the ingestion and transformation layers of the data warehouse, including batch and streaming pipelines, orchestration and data products. optimize query performance and data pipelines to handle large, complex datasets ensure data integrity, accuracy, and security across the data ecosystem, and support compliance with healthcare regulations (e.g., hipaa). implement and validate data contracts, apis, and event-based or batch interfaces that enable reliable data exchange across internal applications, third-party systems and the data warehouse. develop well-documented datasets that support future machine learning and ai use cases, including reproducible feature development, historical analysis, training and evaluation datasets, and reliable consumption of model outputs. implement and maintain automated data quality tests, documentation, lineage, monitoring and alerting, and establish standards that make data trusted and reusable. document data models, pipeline dependencies, data contracts, and data engineering processes so people and downstream systems can interpret data consistently stay current with industry best practices and emerging technologies in data engineering, data integration, and ml/ai data enablement. requirements bachelor’s degree in computer science, clinical informatics, data science, engineering, or a related field. 3+ years of experience in data engineering, analytics engineering, healthcare infor"
-  }
- },
  "1002129026036_549756": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17074,7 +16983,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-24",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 80 дн."
+  },
+  "archived": true
  },
  "w_16876032e5c9": {
   "source": "web",
@@ -17090,6 +17004,63 @@
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-24",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 48 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_550032": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550032,
+  "date": "2026-12-24T05:30:33+00:00",
+  "link": "https://t.me/revacancy_global/550032",
+  "text": "🟥 Data Analyst | 2 year(s) | Middle | IC\n▫️ Spruce | Renewable energy software\n▫️ 35k - 45k GBP Annually\n▫️ United Kingdom | Bristol\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: excel, powerquery, python\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/spruce-data-analyst-762593",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. the assets themselves already work brilliantly, but getting them into homes is still slow, complex and painful. our mission is to change that: to make it wildly easier and more profitable to run a renewables installation business, and get homes off fossil fuels way faster. in under three years we've become the leading platform for heat pump installers in the uk and ireland, with around half of all heat pump installations now being managed on spruce. we've just launched our solar and battery product, and we're building on that to go after even bigger opportunities: every other type of job these installers do, the rest of how they run their business, and a bunch of new countries. we're now looking for a data analyst to join spruce: someone who is always thinking about how to improve the process, cares deeply about getting the detail right, and wants to help build the data that powers everything our installers do. 🌲 about spruce almost 20% of the uk's carbon emissions comes from heating homes – there's simply no way to reach net zero without phasing out gas and oil boilers. the alternatives are ready: heat pumps, with their almost-magical ability to turn 1 kw of electricity into 3-5 kw of heat (🤯), and solar and batteries to power them. but getting them installed is slow, inefficient, and just so painful. this makes it hard for installers to grow their businesses and puts off gas engineers from making the switch. perhaps most critically, it means you can't currently offer a heat pump when someone's boiler breaks and they urgently need heating. we're fixing this. we've built a platform for heat pump, solar and battery installers to manage the whole installation journey from initial enquiry through to final compliance paperwork, freeing up their time to focus on what really matters: doing high-quality installations, providing great customer service, and scaling their business. despite only getting started at the beginning of 2024, we're having a massive impact on installation businesses: halving the time they spend on each job and doubling their sales conversion rates. we raised a chunky seed round last year from top-tier investors and this year have doubled the team and grown revenue 4x. we've expanded into ireland and are increasingly becoming the operating system for the whole home renewables supply chain. if you can picture a combination of servicetitan, procore, and autocad, you might get a sense of where we're headed… 🥖 the role our product runs on data: heat pump specs, radiator tables, solar panels, customer metrics. you'll shape how that data is gathered, checked and used, and you'll keep finding smarter ways to do it as we grow. you'll work closely with spruce's other data analyst, and together you'll make sure the product and commercial teams have the data they need to thrive. no"
+  }
+ },
+ "1002129026036_550120": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550120,
+  "date": "2026-12-24T05:51:51+00:00",
+  "link": "https://t.me/revacancy_global/550120",
+  "text": "🟥 Delivery Manager, Data Engineering 4D | Senior | Lead\n▫️ Genpact | Information Technology Services\n▫️ 80k - 100k USD Annually\n▫️ United States of America | Dublin\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: bigquery, airflow, gcp, looker, azure, aws\nTags: #red #it #remote #it_project_mgmt\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Delivery Manager, Data Engineering 4D Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/genpact-delivery-manager-data-engineering-4d-762764",
+   "title": "Delivery Manager, Data Engineering 4D",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "delivery manager, data engineering ready to turn bold ideas into real-world impact? at genpact, we don’t just adapt to change, we lead it. ai and digital innovation are transforming the way businesses work, and we’re at the forefront of it. genpact’s ai gigafactory , our industry-first accelerator, exemplifies how we scale advanced technology solutions to help global enterprises work smarter, grow faster, and transform at scale. whether tackling complex challenges through large-scale models or agentic ai , our breakthrough solutions tackle companies’ most complex challenges. if you thrive in a fast-moving, innovation-driven environment, love building and deploying cutting-edge ai solutions, and want to push the boundaries of what’s possible, this is your moment. genpact (nyse: g) is an agentic and advanced technology solutions company. we leverage process intelligence and artificial intelligence to deliver measurable outcomes. with a strong partner ecosystem and decades of client trust, we provide innovative solutions that transform how businesses run. powered by a team with an active learning mindset and client centricity at its core, we deliver lasting value for the world’s leading enterprises. get to know us at genpact.com and on linkedin , youtube , x , and facebook . job description key responsibilities delivery & program management: own overall delivery accountability for the gcp data engineering support project, managing both onshore and offshore resource pools as a single, unified delivery team. drive sprint/iteration planning, resource allocation, capacity management, and workload balancing across time zones. establish and enforce delivery governance mechanisms — status reporting, raid logs, escalation paths, and change control — to maintain predictable, zero-defect delivery. track slas/kpis for incident resolution, enhancement delivery, and production support, and drive continuous improvement in turnaround time and quality. stakeholder & client management: serve as the primary onsite point of contact for stakeholders, building trust through consistent, transparent communication. lead steering committee updates, status reviews, and escalation discussions with client leadership. translate business priorities into actionable delivery plans, and proactively flag risks, dependencies, and trade-offs to stakeholders. technical oversight (techno-functional) : provide hands-on architectural and technical guidance across the gcp data engineering stack, including: bigquery — data warehousing, query optimization, cost and slot management cloud composer / apache airflow — dag orchestration, scheduling, and monitoring dataflow / dataproc — batch and streaming data pipeline execution cloud storage — data lake structuring and lifecycle management pub/sub — event-driven and real-time data ingestion cloud functions / cloud run — serverless automation and microservices iam & service account governance — access control, key rotation, least-privilege enforc"
+  },
+  "archived": true
  }
 }
