@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_82d342147843": {
@@ -4475,106 +4475,6 @@
   "source": "tg",
   "title": "Аналитик данных в Xoxwe IT"
  },
- "w_bdeccca81ef3": {
-  "source": "web",
-  "title": "DevOps-инженер платформы данных",
-  "company": "СимбирСофт",
-  "location": "Краснодар",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139785737",
-  "date": "2026-11-24T11:13:02.495000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139785737 | СимбирСофт | DevOps-инженер платформы данных | Краснодар |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_08122d982c0b": {
-  "source": "web",
-  "title": "Аналитик данных (Senior)",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38075844",
-  "date": "2026-11-24T09:08:02.276335+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38075844 | Finder.work (удалёнка) | Аналитик данных (Senior) | Удалённо |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_3b9c951036e8": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Aston",
-  "location": "Санкт-Петербург",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139789298",
-  "date": "2026-11-24T12:12:35.373000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139789298 | Aston | Data Engineer | Санкт-Петербург |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_596ff1ce1140": {
-  "source": "web",
-  "title": "Разработчик DWH и BI ЕХД",
-  "company": "ПАО МТС-Банк",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/731766799556673655",
-  "date": "2026-11-24T10:02:53.723058+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/731766799556673655 | ПАО МТС-Банк | Разработчик DWH и BI ЕХД | Москва |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_4017b2fd1348": {
-  "source": "web",
-  "title": "DevOps-инженер платформы данных",
-  "company": "СимбирСофт",
-  "location": "Екатеринбург",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139794642",
-  "date": "2026-11-24T13:51:14.426000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139794642 | СимбирСофт | DevOps-инженер платформы данных | Екатеринбург |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_a4f514540ac9": {
   "source": "web",
   "title": "Advanced Full-Stack Software Engineer (Java / Spring / Data) | EU Institutions",
@@ -4588,7 +4488,12 @@
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30174901 | Ayesa Digital | Advanced Full-Stack Software Engineer (Java / Spring / Data) / EU Institutions | Удалённо · весь мир |  | posted: 2026-11-24",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1001483488834_2859": {
   "chat": "Data jobs — вакансии по data science, анализу данных, аналитике, искусственному интеллекту",
@@ -4694,25 +4599,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139798022 | Альфа-Банк. Центральный офис | Аналитик данных (CRM) | Москва |  | posted: 2026-11-24",
   "status": "new",
   "fav": false
- },
- "w_8e6f74457bcc": {
-  "source": "web",
-  "title": "DevOps-инженер платформы данных",
-  "company": "СимбирСофт",
-  "location": "Самара",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139803999",
-  "date": "2026-11-24T16:41:33.517000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139803999 | СимбирСофт | DevOps-инженер платформы данных | Самара |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_384e6c6ab203": {
   "source": "web",
@@ -5132,25 +5018,6 @@
    "fail": "<urlopen error _ssl.c:993: The handshake operation timed out>"
   }
  },
- "w_42e360db60cc": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Aston",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139781258",
-  "date": "2026-11-24T10:30:33.284000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139781258 | Aston | Data Analyst | Москва |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_7f38cf6a3886": {
   "source": "web",
   "title": "Data engineer (РСХБ-Автоматизация)",
@@ -5483,25 +5350,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139880719 | FinFort | Техлид команды данных / Lead Data Engineer | Москва |  | posted: 2026-11-26",
   "status": "new",
   "fav": false
- },
- "w_7b658050c702": {
-  "source": "web",
-  "title": "Аналитик данных (team-lead)",
-  "company": "Лига Цифровой Экономики",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139789782",
-  "date": "2026-11-24T12:22:45.824000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139789782 | Лига Цифровой Экономики | Аналитик данных (team-lead) | Москва |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_dca26836da3d": {
   "source": "web",
@@ -16729,63 +16577,6 @@
   },
   "archived": true
  },
- "w_6fd7f365cf2e": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "X5 Tech",
-  "location": "Удалённо · Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37605-senior-data-engineer",
-  "date": "2026-12-17T06:02:15.488469+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37605-senior-data-engineer | X5 Tech | Senior Data Engineer | Удалённо · Россия |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 80 дн."
-  },
-  "archived": true
- },
- "w_be3d2eb6b265": {
-  "source": "web",
-  "title": "Data Scientist / Data Analyst (Коммерция, Управление выгодой)",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (м. Добрынинская), Москва, Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36761-data-scientist-data-analyst-kommertsiia",
-  "date": "2026-12-03T12:59:51.398934+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36761-data-scientist-data-analyst-kommertsiia | X5 Tech | Data Scientist / Data Analyst (Коммерция, Управление выгодой) | Удалённо · Москва (м. Добрынинская), Москва, Россия |  | posted: 2026-12-03",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 70 дн."
-  },
-  "archived": true
- },
- "w_2fa1afd9be39": {
-  "source": "web",
-  "title": "Data Engineer в команду SMT",
-  "company": "2ГИС",
-  "location": "Удалённо · Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37397-data-engineer-v-komandu-smt",
-  "date": "2026-11-27T10:25:18.510614+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37397-data-engineer-v-komandu-smt | 2ГИС | Data Engineer в команду SMT | Удалённо · Россия |  | posted: 2026-11-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 80 дн."
-  },
-  "archived": true
- },
  "w_d1ecad65889a": {
   "source": "web",
   "title": "Разработчик хранилищ данных",
@@ -16841,124 +16632,6 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts | Сбер | Data Engineer в команду GigaChat (TTS) | Москва |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 80 дн."
-  },
-  "archived": true
- },
- "w_1bfa4ce43c95": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Сбер",
-  "location": "Москва (м. Кутузовская) · 250000–275000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34504-data-analyst",
-  "date": "2026-12-20T09:10:16.864937+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34504-data-analyst | Сбер | Data Analyst | Москва (м. Кутузовская) · 250000–275000 RUB |  | posted: 2026-12-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 80 дн."
-  },
-  "archived": true
- },
- "w_ab13e15e3437": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Usetech",
-  "location": "Маскат (Оман) · 300000–340000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36775-data-engineer",
-  "date": "2026-12-13T09:10:18.239150+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36775-data-engineer | Usetech | Data Engineer | Маскат (Оман) · 300000–340000 RUB |  | posted: 2026-12-13",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 70 дн."
-  },
-  "archived": true
- },
- "w_e848bb97b358": {
-  "source": "web",
-  "title": "Руководитель команды Data Platform (Team Lead)",
-  "company": "MAGNIT TECH",
-  "location": "Москва (Савёловская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37524-rukovoditel-komandy-data-platform-team-lead",
-  "date": "2026-12-09T09:42:16.072270+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37524-rukovoditel-komandy-data-platform-team-lead | MAGNIT TECH | Руководитель команды Data Platform (Team Lead) | Москва (Савёловская) |  | posted: 2026-12-09",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 56 дн."
-  },
-  "archived": true
- },
- "w_875dd54a4af4": {
-  "source": "web",
-  "title": "Data Analyst (Middle+)",
-  "company": "МегаФон",
-  "location": "Москва (м. Маяковская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37142-data-analyst-middle",
-  "date": "2026-12-03T09:08:50.043374+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37142-data-analyst-middle | МегаФон | Data Analyst (Middle+) | Москва (м. Маяковская) |  | posted: 2026-12-03",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 48 дн."
-  },
-  "archived": true
- },
- "w_d64f723cae00": {
-  "source": "web",
-  "title": "Data Engineer (фулл-тайм офис, со знанием англ. яз.)",
-  "company": "Сбер",
-  "location": "Москва (м. Тульская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34691-data-engineer-full-taim-ofis-so-znaniem",
-  "date": "2026-12-01T09:09:44.426349+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34691-data-engineer-full-taim-ofis-so-znaniem | Сбер | Data Engineer (фулл-тайм офис, со знанием англ. яз.) | Москва (м. Тульская) |  | posted: 2026-12-01",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 80 дн."
-  },
-  "archived": true
- },
- "w_17e6b9cf5ce6": {
-  "source": "web",
-  "title": "BI Developer",
-  "company": "Usetech",
-  "location": "Оман · 200000–340000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36321-bi-developer",
-  "date": "2026-11-28T09:01:58.653298+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36321-bi-developer | Usetech | BI Developer | Оман · 200000–340000 RUB |  | posted: 2026-11-28",
   "status": "new",
   "fav": false,
   "reality": {
@@ -17264,7 +16937,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2026-12-24",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 72 дн."
+  },
+  "archived": true
  },
  "w_a065689e2d28": {
   "source": "web",
@@ -17281,7 +16959,12 @@
    "Thailand"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 80 дн."
+  },
+  "archived": true
  },
  "w_ecc2266c7d6d": {
   "source": "web",
@@ -17296,7 +16979,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api | RevenueBase Inc | Data Engineer | Worldwide |  | posted: 2026-12-24",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 80 дн."
+  },
+  "archived": true
  },
  "w_2848878ec8ca": {
   "source": "web",
@@ -17368,7 +17056,12 @@
    "Wallis and Futuna"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 52 дн."
+  },
+  "archived": true
  },
  "w_627a43198ffe": {
   "source": "web",
@@ -17384,7 +17077,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7693151003 | OKX (APAC, часть remote) | Data Engineering Director | APAC |  | posted: 2026-08-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 139 дн."
+  },
+  "archived": true
  },
  "w_b782fb18efec": {
   "source": "web",
@@ -17400,7 +17098,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7686177003 | OKX (APAC, часть remote) | Senior Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-08-07",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 139 дн."
+  },
+  "archived": true
  },
  "w_a5da05773ae8": {
   "source": "web",
@@ -17416,7 +17119,12 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7673457003 | OKX (APAC, часть remote) | Senior Market & Trading Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-09-30",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 85 дн."
+  },
+  "archived": true
  },
  "w_ea90f5b42d72": {
   "source": "web",
@@ -17430,7 +17138,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5667860 | Canonical (Home based, весь мир) | Engineering Manager - Data Platform | Home based - Worldwide |  | posted: 2026-08-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "evergreen",
+   "why": "висит 140 дн., 16 копий сразу"
+  },
+  "archived": true
  },
  "w_63ca98deec3c": {
   "source": "web",
@@ -17444,7 +17157,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5703396 | Canonical (Home based, весь мир) | Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics | Home based - Worldwide |  | posted: 2026-08-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 140 дн."
+  },
+  "archived": true
  },
  "w_aae21ca084dd": {
   "source": "web",
@@ -17458,7 +17176,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/4536726 | Canonical (Home based, весь мир) | Python Engineer - Data Center Hardware Integration (Taipei) | Office Based - Taipei, Taiwan |  | posted: 2026-08-05",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 140 дн."
+  },
+  "archived": true
  },
  "w_e718e8366dab": {
   "source": "web",
@@ -17474,6 +17197,171 @@
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/8194692 | Agoda (офис в Бангкоке) | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) | Bangkok |  | posted: 2026-12-10",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 80 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_550624": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550624,
+  "date": "2026-12-24T09:36:20+00:00",
+  "link": "https://t.me/revacancy_global/550624",
+  "text": "🟥 Senior Analytics Engineer | 5 year(s) | Senior | IC\n▫️ Handshake | Artificial Intelligence\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, sql, bigquery\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Analytics Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/handshake-senior-analytics-engineer-763408",
+   "title": "Senior Analytics Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about handshake ai human data is the core infrastructure to ai advancement. frontier ai labs currently improve model capabilities with various data-intensive post-training techniques. we believe that data spend for ai training will increase by 3-5x in the next few years and continue for much longer as models take on new domains. handshake ai supports all of the frontier ai labs, working on their most complex data at the largest scale. about the role handshake ai is hiring a senior analytics engineer to own the data models behind how we staff, measure, pay for, and deliver ai training data. today, every project dashboard, customer delivery report, quality metric, and pay reconciliation runs on our dbt mart in bigquery: roughly 160 models and 40k+ lines of sql, up about 50% in a single quarter. our data scientists build and maintain that layer on top of their analysis work. you will be the first dedicated analytics engineer on the data science team, and you will turn a fast-grown mart into a designed one. this is an architecture role, not a ticket queue. we want you to design each layer once, leave a pattern behind, and raise the bar for everyone who ships sql after you. what you'll do - design the shared modeling layer own the architecture of our core fact and dimension models (tasks, task activity, project metrics, fellow funnel, pay), so every team gets the same number from the same definition. collapse duplicated grain models (hourly, daily, weekly, and monthly copies of the same logic) into one shared semantic layer, so a metric definition changes in one place instead of eight. model newly ingested customer and partner sources into clean, documented domains, so operations teams can act on delivery, quality, and fraud signals without opening a data science request. make the mart reliable and cheap to run set materialization, partitioning, and clustering strategy across an hourly dag where most models are still full rebuilds, to cut slot pressure, cost, and run time. build freshness and staleness alerting (including clear lineage), so there is trust in numbers being published by ds as well as alerts are thrown when something changes upstream that may affect a metric. write tests that guard the joins and definitions that break, replacing tribal knowledge with enforced contracts. shorten the path from merged pr to queryable model, and set the review standards and documentation that keep a high-commit-volume project healthy. tie delivery data to pay and billing, so variance is surfaced in a model instead of discovered after the fact. partner across the business work with data scientists, operations leads, and finance to turn recurring one-off analyses into reusable, tested models. work with broader engineering org to keep abreast of changes happening in infra and apply them as appropriate to the team. must-haves 5+ years in analytics engineering, data engineering, or data architecture, including ownership of a production dbt project. expert sql and"
+  }
+ },
+ "1002129026036_550628": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550628,
+  "date": "2026-12-24T09:36:51+00:00",
+  "link": "https://t.me/revacancy_global/550628",
+  "text": "🟪 Data Engineering Technical Lead | 9 year(s) | Senior | Lead\n▫️ Capital Technology Group | IT Consulting\n▫️ 140k - 170k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, spark, aws, opensearch, git, ci/cd\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineering Technical Lead 9 year(s) Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capital-technology-group-data-engineering-technical-lead-763412",
+   "title": "Data Engineering Technical Lead",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: data engineering technical lead location: remote capital technology group provides expert consulting services software development, digital transformation, human-centered design, data analytics and visualization, and cybersecurity. our multidisciplinary teams use agile methodologies to rapidly and incrementally deliver value in close collaboration with our clients. for over a decade, we have been trusted by both federal and commercial clients to solve complex, mission-critical business challenges. the quality of our work has been recognized by our partners and peers through our inclusion in the digital services coalition, a group of forward- thinking firms recognized for excellence in delivering it services. client requirements: applicants must be us citizens and be able to obtain public trust clearance the ctg experience at capital technology group (ctg), our teams are passionate about modernizing how the federal government delivers software. we partner with federal agencies to build secure, scalable, and mission-driven solutions that make a meaningful impact on millions of people. recognized by the washington post as a top workplace in 2025 and 2026. ctg fosters a culture rooted in our core values. our values guide how we work together and support one another, creating an environment where employees feel trusted, empowered, and encouraged to grow both personally and professionally. about the role ctg is hiring a hands-on data engineering technical lead to stand up a new data engineering team for a federal financial regulatory agency. the team turns unstructured content, such as documents, filings and text, into governed, ai-ready datasets on aws. it also builds the semantic layer that gives analysts and ai applications consistent, trusted business definitions. you will set the technical direction, write production code and grow a small team of engineers. you will get to design and build pipelines that ingest and process unstructured and semi-structured content (pdf, html, text, json, xml): extraction, parsing, chunking, metadata enrichment and lineage. make datasets ai-ready by building embeddings, knowledge bases and vector stores that support retrieval-augmented generation (rag) and machine learning. build and extend the semantic layer: curated tables and views that apply business logic consistently and perform well in the query engines. work on the client’s aws data platform: s3, spark on emr, glue, airflow (mwaa), step functions, lambda, iceberg and parquet, trino and athena, bedrock and opensearch. turn business definitions from client data officers and subject matter experts into models and documentation. lead design and code reviews, sets team standards with the program tech lead, and mentors junior and mid-level engineers. qualifications bachelor’s degree in business, information systems computer science, or a related field (or equivalent experience) 9+ years of relevant experience. hands-on data engineering in python and spark, "
+  },
+  "archived": true
+ },
+ "1002129026036_550639": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550639,
+  "date": "2026-12-24T09:40:23+00:00",
+  "link": "https://t.me/revacancy_global/550639",
+  "text": "🟥 Data Engineering Tech Lead | 7 year(s) | Senior | Lead\n▫️ YourCode Recruitment | Live entertainment and digital commerce\n▫️ Germany | Berlin, Hamburg, Bremen\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, gcp, bigquery, kafka, airflow, dbt\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineering Tech Lead 7 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/yourcode-recruitment-data-engineering-tech-lead-763428",
+   "title": "Data Engineering Tech Lead",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineering tech lead (f/m/d) location: hamburg/bremen/berlin (germany) employment type: permanent commitment: full-time style: hybrid (4 days/w onsite) company & role overview yourcode group is currently supporting a leading international technology business operating in the live entertainment and digital commerce sector. its data and technology teams build the platforms and integrations that help create connected, personalised customer experiences across multiple digital channels. we are looking for an experienced tech lead – data engineering (customer data & crm) to take end-to-end technical ownership of a cross-functional product team’s solutions. working closely with the product manager, you will translate product needs into robust technical designs and shape the architecture connecting internal systems with customer data and engagement platforms. this is a hands-on technical leadership role. you will guide engineering decisions, support and develop other engineers, and remain closely involved in implementation and delivery. the position does not include disciplinary people-management responsibility. key responsibilities translating product requirements into technical designs, advising on feasibility, dependencies, risks, technical debt and architectural trade-offs; leading technical decisions and design scalable integrations between internal systems and customer data and engagement platforms; designing, building and evolving real-time, near-real-time and batch data pipelines, apis, event streams and data transformations; guiding engineers through design and code reviews, establish engineering standards, mentor colleagues and contribute directly to development; defining data models, data contracts, interface standards and documentation to ensure consistency and reliability across systems; ensuring solutions are secure, reliable, scalable, observable and cost-efficient, with appropriate testing, monitoring and operational processes; overseeing technical safeguards for customer data, including identity and access management, consent, permissions and gdpr compliance; driving root-cause analysis and sustainable resolution of complex production issues, while identifying and managing technical debt and operational risks; key requirements at least seven years of experience in data engineering, software engineering or a related technical field, with proven ownership of production systems; demonstrated experience leading technical design and engineering decisions in cross-functional product teams, with the ability to influence through technical expertise rather than formal authority; strong hands-on skills in sql, python, cloud data platforms (ideally gcp and bigquery), apis and distributed data-processing architectures; deep experience designing and operating real-time and batch data pipelines, using technologies such as kafka, pub/sub, airflow, dbt, dataflow or comparable tools; strong understanding of data modelling, software and data archite"
+  }
+ },
+ "1002129026036_550651": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550651,
+  "date": "2026-12-24T09:42:08+00:00",
+  "link": "https://t.me/revacancy_global/550651",
+  "text": "🟥 Senior Data Engineer | Senior | IC\n▫️ Incode Technologies | Identity verification software\n▫️ Serbia | Belgrade\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: kafka, airflow, dbt, iceberg, trino, aws, python, sql\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/incode-technologies-senior-data-engineer-763441",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: senior data engineer location: belgrade, serbia power a world of trust incode is the leading provider of world-class identity solutions that is reinventing the way humans authenticate and verify their identities online to power a world of digital trust. through our revolutionary identity solutions, we are unleashing the business potential of universal industries including finance, government, retail, hospitality, gaming, and more, by reducing fraud and transforming human interactions with data, products, and services. we’re in the process of rapidly scaling our diverse global team and we’re looking for entrepreneurial individuals and leaders who are curious, driven, and excited by ownership to join a unicorn-status scale-up! about incode incode is a series b unicorn ($2 b valuation) rewriting how the world proves identity. our ai-powered platform lets leading banks, fintechs, marketplaces, and governments deliver friction-free experiences while defeating fraud and safeguarding privacy. customers such as citi, airbnb, block, chime, sixt, and tiktok rely on incode to power their identity verification and security. recently named a leader in the gartner® magic quadrant™ for identity verification, we’re scaling fast. the impact you’ll make as our senior data engineer , you will build and run the data pipelines behind incode’s identity verification products. your work will ensure every model, insight, and decision is built on a foundation of trustworthy, high-quality data. you’ll design pipelines that scale as we grow, automate manual work, and keep the platform reliable. you’ll work with machine learning, backend, product, and data analytics teams, who rely on this data to train models, build features, and report on the business. our stack kafka airflow dbt iceberg trino superset aws python, sql what you’ll own & drive data automation & quality automate data extraction from diverse external sources to ensure accuracy, timeliness, and reliability. build automated quality-control and verification systems that safeguard the integrity of all incoming data. pipeline architecture & scalability design, build, and manage scalable pipelines leveraging apache kafka for real-time and batch data processing. develop and maintain robust etl pipelines to power analytical reporting and business insights. data platform evolution support, enhance, and modernize our core data infrastructure to meet the needs of a fast-growing identity platform. champion best practices in data engineering, contributing to the technical direction of our data systems. cross-functional partnership collaborate closely with machine learning, backend, product, and data analytics teams to ensure data is reliable, discoverable, and actionable. translate business needs into scalable data solutions that unlock new product capabilities. the qualities that set you apart architect-level thinker - you design data systems that are durable, scalable, and optimized for both real-time and analytic"
+  }
+ },
+ "1002129026036_550661": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550661,
+  "date": "2026-12-24T09:43:41+00:00",
+  "link": "https://t.me/revacancy_global/550661",
+  "text": "🟥 Data Engineer | 5 year(s) | Senior | IC\n▫️ SolarEdge | Renewable energy technology\n▫️ Bulgaria | Sofia\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, airflow, spark, aws, pandas, polars, mlflow\nTags: #red #research_and_development #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/solaredge-data-engineer-763453",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "are you ready to power the future? at solaredge (nasdaq: sedg), we're a global leader in smart energy technology, with over 4,000 employees, offices in 34 countries, and millions of installations worldwide. our solutions include solar inverters, battery storage, backup systems, ev charging, and ai-based energy management. we're committed to making clean, green energy the primary power source for homes, businesses, and beyond. with growing demand for electricity, the need for smart, clean energy sources keeps rising. solaredge offers real opportunities to develop your skills in a multidisciplinary environment, from research and development to production and customer supply. work with talented colleagues, tackle exciting challenges, and help create a sustainable future in an industry that is always evolving. join a company that values creativity, agility, and impactful work. our ai & algorithms group builds the intelligence behind solaredge products. we work on advanced models, optimization, simulation, and generative ai, using data from millions of installations. our work runs in real homes and businesses, and it shapes how energy is produced, stored, and used. as a senior data engineer , you will work with researchers and engineers to build the data pipelines and infrastructure behind our machine learning models and research across solaredge platforms. what you will do: build and maintain large-scale training datasets from diverse sources, including fleet telemetry and sensor data. work closely with algorithm researchers to understand data requirements and deliver well-structured inputs for experimentation and model development. build and maintain robust data pipelines for ingestion, feature creation, transformation, and storage, giving reliable and scalable data access for modeling, research experiments, forecast generation, and online model deployment. own the standards for dataset versioning, reproducibility, metadata, lineage, and data quality validation, and make them part of the team's experiment tracking. ensure data quality, integrity, and continuity across all pipelines, and detect shifts and anomalies early, before they affect forecasts, model training, or online inference. support the team's experiment infrastructure: batch jobs, simulation workflows, and evaluation pipelines. bsc in computer science, data engineering, or a related field. at least 5 years of software engineering experience, including at least 3 years in data engineering. strong software engineering and system design skills, with experience building production-grade etl/elt pipelines in python, including data manipulation with pandas, polars, or similar libraries. experience with modern cloud and distributed data-processing tools: object storage (e.g., s3), workflow orchestration (e.g., airflow), and distributed computing frameworks (spark, dask, ray, or similar). experience with data modeling, schema design, columnar storage formats, partitioning strategies, and buildi"
+  }
+ },
+ "1002129026036_550670": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550670,
+  "date": "2026-12-24T09:50:12+00:00",
+  "link": "https://t.me/revacancy_global/550670",
+  "text": "⬜️ Data Analyst | IC\n▫️ UNC | Healthcare\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #research_and_development #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/unc-data-analyst-763462",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "flexible work arrangements, including virtual/hybrid work locations, are an integral part of the school of medicine's working forward initiative. as such, this position's work location is designated as hybrid. please note that the designated work location is subject to change based on the unit's business needs. the statewide north carolina workforce for health initiative will provide a forum for health employers, workers, educators, regulators, policymakers, and others throughout north carolina to convene, discuss challenges and opportunities, share best practices and lessons learned, identify potential solutions and metrics for success, and monitor progress toward developing, training and sustaining the health workforce required to meet population health needs. feedback from extensive stakeholder interviews indicates the desire for immediate solutions to these urgent problems, and support for a forum to share emerging best practices and assistance in identifying practical solutions. there is broad consensus that sustained collaborative work will be necessary to create a statewide plan and system of workforce development that meets the needs of the population and prioritizes whole-person care, including the social drivers of health. the data analyst position will support the initiative's associate director and partner with the collaborative groups across campus that built and sustain the initiative (nc area health education centers (ahec), nc institute of medicine (nciom), and the cecil g sheps center for health services research (sheps). as the initiative will both convene relevant stakeholders as well as execute direct research, the analyst will support various data efforts to amplify work already occurring in the state while also generating original research. this position will also be responsible for maintaining, developing, and administrating tools and solutions that address specific needs of the research committee for the purposes of administrating research."
+  }
+ },
+ "1001292405242_8224": {
+  "chat": "Python Job | Вакансии | Стажировки",
+  "chat_id": -1001292405242,
+  "msg_id": 8224,
+  "date": "2026-12-24T10:10:02+00:00",
+  "link": "https://t.me/job_python/8224",
+  "text": "#senior #гибрид\n\nОТП Банк. IT\nАрхитектор/Лид в команду Data Governance (Python)\nОпыт работы: более 6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: гибрид (Москва)\n\n☑️ Чем предстоит заниматься\n-Проектировать архитектуру и интеграции, согласовывать технические решения и контролировать их реализацию\n-Разрабатывать критичные компоненты и интеграции, создавать прототипы для проверки архитектурных решений\n-Планировать технические работы, координировать разработчиков и управлять техническими рисками\n-Проводить ревью кода, оценивать готовность релизов, координировать разбор инцидентов и развивать экспертизу команды\n\n☑️ Наши пожелания к кандидатам\n-От 5 лет в разработке ПО, из них от 2 лет с ответственностью за архитектурные решения и техническую координацию команды\n-Опыт самостоятельной разработки компонентов и интеграций, внедрения и сопровождения корпоративных систем\n-Навыки проектирования архитектуры приложений, моделей данных и API\n-Умение обосновывать и согласовывать технические решения, декомпозировать задачи, проводить ревью кода и оценивать готовность релизов\n-Уверенное владение Python и SQL\n-Опыт работы с FastAPI, реляционными СУБД, Apache Airflow, Git и Docker, опыт работы с linux\n-Понимание архитектуры приложений на Vue 3, принципов CI/CD, тестирования, мониторинга и управления доступом, а также процессов Data Governance и Data Quality\n\nКонтакты: rabota@otpbank.ru\n\nPython Job  в Telegram | в VK | в Max",
+  "tags": [
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "ОТП Банк. IT",
+  "archived": true
  }
 }
