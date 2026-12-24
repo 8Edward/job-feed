@@ -4508,44 +4508,6 @@
    "fail": "<urlopen error [Errno 11001] getaddrinfo failed>"
   }
  },
- "w_982daa90f5d6": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "ДЖИЭМАЙ ГРУПП",
-  "location": "Екатеринбург",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139804398",
-  "date": "2026-11-24T16:48:33.226000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139804398 | ДЖИЭМАЙ ГРУПП | Аналитик данных | Екатеринбург |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_4b182892dc8e": {
-  "source": "web",
-  "title": "Системный аналитик DWH",
-  "company": "МАГНИТ, Розничная сеть. IT",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139806110",
-  "date": "2026-11-24T17:23:59.533000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139806110 | МАГНИТ, Розничная сеть. IT | Системный аналитик DWH | Москва |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "1001512435004_3289": {
   "chat": "СЕТИ — IT & Digital вакансии",
   "chat_id": -1001512435004,
@@ -13474,25 +13436,6 @@
   "status": "new",
   "fav": false
  },
- "w_c427b822d854": {
-  "source": "web",
-  "title": "Senior Associate - Analytics Engineer",
-  "company": "New York Life",
-  "location": "Удалённо · New York, NY",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/senior-associate-analytics-engineer-at-new-york-life-4492493206",
-  "date": "2026-12-11T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-associate-analytics-engineer-at-new-york-life-4492493206 | New York Life | Senior Associate - Analytics Engineer | Удалённо · New York, NY |  | posted: 2026-12-11",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_2c0f786f2f3d": {
   "source": "web",
   "title": "Analytics Engineer",
@@ -16501,26 +16444,6 @@
    "text": "come join our family at in-n-out burger! in-n-out burger's it infrastructure department has an excellent opportunity for a data engineer iii located in san dimas, ca . in this role, you'll operate in a highly collaborative environment where data engineers work across data integration, development, data platform operations, and business intelligence teams to support and implement reporting and analytics used by in-n-out burger. our data platform currently runs on oracle, with an active move toward modern cloud and lakehouse tooling underway. prior oracle experience is a plus, not a requirement. strong sql fundamentals and the ability to ramp up quickly on new platforms matter more than which specific platform you've used before. *this role is based full-time in office and may be located in either san dimas, ca or irvine, ca. general responsibilities design, build and maintain data architectures, integrations and pipelines that align with business and technical requirements. develop reliable data sets, data models and curated data layers to support analytics, reporting, dashboard and business intelligence solutions. partner with the analytics team and business stakeholders to design and deliver curated datasets that enable reporting, data visualizations, self-service analytics and data-driven decision-making. identify opportunities to improve data reliability, efficiency, scalability and overall data quality. build and support api integrations to handle increasing data volume, system complexity and business demand. engineer scalable data pipelines and curated data layers that integrate, transform, and standardize complex data from disparate source systems to meet business, analytical and technical requirements. implement data quality monitoring, validation, and control processes to ensure production data is accurate, complete, timely, and reliable for business users, reporting, analytics and downstream processes. perform data analysis to troubleshoot data related issues, identify root causes and assist with issue resolution. work closely with frontend engineers, backend engineers, product managers, analysts, and business teams to support long-term data platform strategy. monitor performance of data pipelines, integrations, data flows and sql based systems. optimize sql (and pl/sql, where applicable) workloads, transformation processes, and data flows to support scalable analytics, integration, and reporting solutions. document data pipelines, source-to-target mappings, business rules, transformation logic and operational processes. maintain confidentiality and security of sensitive, confidential, and business critical data. work schedule and benefits full-time position, exempt office hours in san dimas, ca: monday-friday, 8:00 am-5:00 pm department needs may require occasional overtime occasional work outside of standard business hours may be required excellent benefits to include medical, dental, vision, life insurance, fsa’s, 401(k)/profit sharin"
   }
  },
- "w_b7d5b408ff39": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Hivex",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api",
-  "date": "2026-12-24T09:32:43.831227+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2026-12-24",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 72 дн."
-  },
-  "archived": true
- },
  "w_a065689e2d28": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -17026,25 +16949,6 @@
   "status": "new",
   "fav": false
  },
- "w_fbcc205085f6": {
-  "source": "web",
-  "title": "Business Data Analyst II",
-  "company": "DHL Supply Chain",
-  "location": "Удалённо · Houston, TX",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4503750822",
-  "date": "2026-12-22T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4503750822 | DHL Supply Chain | Business Data Analyst II | Удалённо · Houston, TX |  | posted: 2026-12-22",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 31 дн."
-  },
-  "archived": true
- },
  "w_dbd1706885a3": {
   "source": "web",
   "title": "BI Engineer - Branding & CTV Team",
@@ -17174,25 +17078,6 @@
    "text": "shipping the software that powers zoox’s autonomous vehicles is an extremely challenging job. our systems connect real-time vehicle software with the engineering and operational workflows requiring fleet data. this includes making critical data available for development, validation, fleet operations, incident investigation, and continuous improvement of the autonomous driving stack. we are looking for engineers who are passionate about managing data at scale. as a core data offload lead engineer, you will be responsible for the efficient transfer of data from zoox robots. you will implement the software frameworks to perform the data transfer, you will optimize the code for maximum efficiency and you will work with our network and operations teams to ensure sufficient offload capacity as we scale the zoox robot fleet. you will also provide regular support for triaging and debugging data transfer issues in the field."
   }
  },
- "w_7284de1f00c3": {
-  "source": "web",
-  "title": "Business Data Analyst II",
-  "company": "DHL Supply Chain",
-  "location": "Удалённо · Westerville, OH",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4505900461",
-  "date": "2026-12-23T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4505900461 | DHL Supply Chain | Business Data Analyst II | Удалённо · Westerville, OH |  | posted: 2026-12-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 31 дн."
-  },
-  "archived": true
- },
  "w_2f5df1bf59fb": {
   "source": "web",
   "title": "Data Engineer (Databricks) - Tieto Tech Consulting (m/f/d)",
@@ -17272,5 +17157,56 @@
   "fav": false,
   "source": "tg",
   "title": "Polymedia"
+ },
+ "1002129026036_551135": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551135,
+  "date": "2026-12-24T16:00:38+00:00",
+  "link": "https://t.me/revacancy_global/551135",
+  "text": "🟨 Data Quality Engineer | 2 year(s) | Middle | IC\n▫️ AI Robot Association (AIRoA) | Robotics and AI\n▫️ Japan | Tokyo\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇯🇵 🇬🇧\n\nSkills: python, linux, git\nTags: #yellow #it #relocation #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Quality Engineer 2 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ai-robot-association-airoa-data-quality-engineer-764016",
+   "title": "Data Quality Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "description about airoa ai robot association (airoa) is an organization dedicated to collecting large-scale real-world robot data, including data from humanoid robots, and advancing the development of generative ai foundation models in the field of robotics. airoa has been selected by japan's ministry of economy, trade and industry (meti) and nedo as an implementing organization for the development of a data platform for generative ai foundation models in robotics under the \"post-5g information and communication systems infrastructure enhancement r&d project.\" the project budget is jpy 20.5 billion. based on this foundation, airoa is working on a project to collect one million hours of humanoid robot operation data using more than 100 robots, and to develop a world-class vision-language-action (vla) model by leveraging this data. responsibilities in this role, you will be responsible for the following: analyzing robot operation data, sensor data, video data, and logs to detect missing data, timestamp misalignments, outliers, and inconsistencies in recorded data. analyzing trajectory and video data to identify issues in robot operation and data collection procedures, such as inefficient or jerky movements. investigating the conditions, root causes, and scope of impact of identified issues, and communicating findings and proposed improvements to robotics engineers and data collection teams as appropriate. collaborating with researchers to define what constitutes high-quality data, establishing measurable quality criteria, and determining whether data should be used, excluded, re-examined, or recollected. defining data selection criteria for training datasets based on their intended use and validating incorrect exclusions and missed detections using real-world data. evaluating the impact of data selection on model training and applying the findings to improve data collection and selection processes, in collaboration with the vla and mlops teams depending on the methods and scale of validation. automating data aggregation, visualization, and quality checks using python, and establishing standardized verification procedures. required qualifications experience in data processing and analysis using python. experience evaluating and validating measurement data from physical systems, sensor data, images, point clouds, logs, or similar types of data. ability to document investigation conditions, results, and the rationale behind decisions, communicate findings to stakeholders, and propose concrete corrective measures. ability to independently formulate hypotheses based on data analysis, define evaluation criteria and validation methods, and drive improvements in collaboration with relevant teams, even when the approach to solving a problem has not been established. experience developing in linux environments and using git. preferred qualifications industry or research experience in robotics, particularly with robotic arms or humanoid robots. experience in "
+  }
+ },
+ "1002129026036_551151": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551151,
+  "date": "2026-12-24T16:09:44+00:00",
+  "link": "https://t.me/revacancy_global/551151",
+  "text": "🟥 Senior Data Analytics Engineer | 5 year(s) | Senior | IC\n▫️ isolved | Human capital management (HCM) software\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, dbt, pyspark, python, sql, mlflow\nTags: #red #it #remote #data_analysis\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Analytics Engineer 5 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/isolved-senior-data-analytics-engineer-764038",
+   "title": "Senior Data Analytics Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "why work here headquarters is in charlotte, nc recently expanded to nearshore isolved ranked for smb payroll in 2023 sapient report voted top places to work in usa 2025 summary/objective the senior data analytics engineer is a senior individual contributor who shapes isolved's analytics platform, semantic layer, and ai-ready data foundations, with a data science specialty and deep databricks expertise. this person combines data modeling, predictive analytics, machine learning, and ai engineering with strong analytics engineering craft, building the governed semantic and context layers, metric definitions, models, dashboards, and ai-powered experiences that turn raw data into trusted, decision-ready insight. this is a hands-on, high-impact role that partners closely with data engineers, data architects, product teams, and business stakeholders, and provides technical mentorship to analytics engineers and analysts. core job duties lead the design and evolution of isolved's semantic layer and analytics data models, including dimensional models, metric definitions, and reusable data products, built on databricks and dbt. design, build, and maintain databricks metric views and materialized views that provide consistent, governed, and performant definitions of business metrics. design and develop the ai context layer, including ontology, business semantics, metadata, and curated context that allows ai models and agents to reason accurately over isolved's data. build and configure databricks genie spaces and integrate with the genie api to deliver natural-language analytics and ai-assisted data discovery to business users. design, train, validate, and deploy predictive and statistical models (e.g., regression, classification, clustering, time series forecasting) and manage them through the full machine learning lifecycle using mlflow and related databricks services. build ai engineering solutions on databricks, including feature pipelines, model serving, retrieval and vector search patterns, and ai agents, with appropriate evaluation, monitoring, and guardrails. build feature pipelines and model-ready datasets (e.g., feature stores, training and scoring datasets) in partnership with data engineers and data architects. develop reporting, dashboards, and visualizations (e.g., databricks ai/bi dashboards, power bi, tableau, looker) that communicate insight clearly to technical and non-technical audiences. own the lifecycle of metrics and definitions, ensuring consistency, trust, and reusability across the organization. define and enforce best practices in data transformation, versioning, testing, documentation, and automated data quality checks. contribute to governance initiatives, including unity catalog access controls, data cataloging, lineage, quality monitoring, and standards for approved ai tool usage. optimize and tune databricks workloads for performance, cost, and scale, including identifying opportunities to automate recurring optimization and m"
+  },
+  "archived": true
  }
 }
