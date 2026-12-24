@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 93 дн."
+   "why": "висит 94 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_983610b51830": {
@@ -4603,7 +4603,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139779129 | ИЦ АЙ-ТЕКО | Middle Data Engineer (СберAds) | Москва |  | posted: 2026-11-24",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_bdeccca81ef3": {
   "source": "web",
@@ -5717,7 +5722,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37345-starshii-analitik-dannykh-tsenoobrazovanie-avito-dostavki | Avito | Старший аналитик данных (Ценообразование Авито Доставки) | Удалённо · Москва (м. Белорусская), Россия |  | posted: 2026-11-24",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_f58cf81d4783": {
   "source": "web",
@@ -10986,25 +10996,6 @@
   "fav": false,
   "source": "tg",
   "title": "Data Scientist (Rate Scoring & Optimization) / Emerging Travel Group"
- },
- "w_e2823abcc37a": {
-  "source": "web",
-  "title": "BI-аналитик / Разработчик аналитических решений",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (Добрынинская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37342-bi-analitik-razrabotchik-analiticheskikh-reshenii",
-  "date": "2026-11-24T06:01:00.922135+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37342-bi-analitik-razrabotchik-analiticheskikh-reshenii | X5 Tech | BI-аналитик / Разработчик аналитических решений | Удалённо · Москва (Добрынинская) |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_3907a57b8c27": {
   "source": "web",
@@ -16752,23 +16743,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_549756": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 549756,
-  "date": "2026-12-24T02:34:26+00:00",
-  "link": "https://t.me/revacancy_global/549756",
-  "text": "🟪 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Real Chemistry | Healthcare communications and marketing\n▫️ 115k - 130k USD Annually\n▫️ New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, pandas, aws, snowflake, redshift, bigquery\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "none": true
-  }
- },
  "1001454051708_1060": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -16812,29 +16786,6 @@
   "countries": [],
   "status": "new",
   "fav": false
- },
- "1002129026036_549880": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 549880,
-  "date": "2026-12-24T03:38:00+00:00",
-  "link": "https://t.me/revacancy_global/549880",
-  "text": "🟥 Staff Data Engineer - Foundations | Senior | IC\n▫️ Legora | Legal technology\n▫️ Sweden | Stockholm\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, dbt, python, sql\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Data Engineer - Foundations Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/legora-staff-data-engineer-foundations-762395",
-   "title": "Staff Data Engineer - Foundations",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about us legora is redefining how legal work gets done. not built for lawyers, built with them. we work alongside the world’s best legal teams, who expect excellence, precision, and speed, and we hold ourselves to the same bar. our ai-native workspace lets legal professionals move faster, think more clearly, and operate with sharper precision. by analysing thousands of documents in minutes and powering end-to-end workflows, we cut through complexity, teams can focus on what matters: judgment, strategy, and outcomes. 2,100+ customers across 80+ countries trust us, including cleary gottlieb, goodwin, linklaters, white & case, dentons, and barclays. we’ve scaled to $200m+ in arr , with teams across europe, north america and apac, and continue to expand through acquisitions including qura, walter ai, graceview, cadastral, and wexler. we partner with world-class performers: including aaron judge and the new york yankees, ludvig åberg (and his caddie), and campaigns featuring jude law. joining legora means three things. we lean in: ownership over titles, outcomes over intentions. we fight for excellence: high standards, direct, ego-free feedback. we grow together: as a team and with our customers. mission before ego. everyone contributes. no one coasts. if you’re driven by impact, pace, and raising the bar. this is the place. the role legora is growing fast, and data is at the center of how we build, scale, and win. we're looking for a staff data engineer in stockholm to set the multi-quarter technical direction for our data foundations platform, covering core snowflake architecture, security, cost discipline, pipelines, semantic layer, and developer tooling. we're an ai-first data team. we believe the data function should be redesigned around what ai now makes possible, not retrofitted with it, and we want someone excited to help define what that looks like in practice. this isn't a role where you execute someone else's decisions. you'll own the platform architecture, drive build-vs-buy trade-offs, and build a data stack that is observable, secure by default, and operable by automated systems and ai agents, not a collection of pipelines someone has to babysit. you'll partner closely with our data engineers, product and growth data scientists, engineering, and security teams so the right data is in the right place, governed properly, and usable without filing a ticket. what you will be doing set multi-quarter platform direction: architect our stack across snowflake, dagster, dlt, dbt, metricflow, and hex, and own major build-vs-buy decisions. make data governance a security strength: design least-privilege access controls, oauth/role governance, lineage, and auditability built into workflows from the start. own snowflake performance and cost efficiency: establish warehouse architecture, compute sizing, query optimization, and cost guardrails as usage and ai workloads grow. raise the reliability and sla bar: set freshness and observability standards, tu"
-  }
  },
  "1002129026036_549882": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17062,5 +17013,369 @@
    "text": "delivery manager, data engineering ready to turn bold ideas into real-world impact? at genpact, we don’t just adapt to change, we lead it. ai and digital innovation are transforming the way businesses work, and we’re at the forefront of it. genpact’s ai gigafactory , our industry-first accelerator, exemplifies how we scale advanced technology solutions to help global enterprises work smarter, grow faster, and transform at scale. whether tackling complex challenges through large-scale models or agentic ai , our breakthrough solutions tackle companies’ most complex challenges. if you thrive in a fast-moving, innovation-driven environment, love building and deploying cutting-edge ai solutions, and want to push the boundaries of what’s possible, this is your moment. genpact (nyse: g) is an agentic and advanced technology solutions company. we leverage process intelligence and artificial intelligence to deliver measurable outcomes. with a strong partner ecosystem and decades of client trust, we provide innovative solutions that transform how businesses run. powered by a team with an active learning mindset and client centricity at its core, we deliver lasting value for the world’s leading enterprises. get to know us at genpact.com and on linkedin , youtube , x , and facebook . job description key responsibilities delivery & program management: own overall delivery accountability for the gcp data engineering support project, managing both onshore and offshore resource pools as a single, unified delivery team. drive sprint/iteration planning, resource allocation, capacity management, and workload balancing across time zones. establish and enforce delivery governance mechanisms — status reporting, raid logs, escalation paths, and change control — to maintain predictable, zero-defect delivery. track slas/kpis for incident resolution, enhancement delivery, and production support, and drive continuous improvement in turnaround time and quality. stakeholder & client management: serve as the primary onsite point of contact for stakeholders, building trust through consistent, transparent communication. lead steering committee updates, status reviews, and escalation discussions with client leadership. translate business priorities into actionable delivery plans, and proactively flag risks, dependencies, and trade-offs to stakeholders. technical oversight (techno-functional) : provide hands-on architectural and technical guidance across the gcp data engineering stack, including: bigquery — data warehousing, query optimization, cost and slot management cloud composer / apache airflow — dag orchestration, scheduling, and monitoring dataflow / dataproc — batch and streaming data pipeline execution cloud storage — data lake structuring and lifecycle management pub/sub — event-driven and real-time data ingestion cloud functions / cloud run — serverless automation and microservices iam & service account governance — access control, key rotation, least-privilege enforc"
   },
   "archived": true
+ },
+ "1002129026036_550240": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550240,
+  "date": "2026-12-24T06:31:59+00:00",
+  "link": "https://t.me/revacancy_global/550240",
+  "text": "⬜️ Application Software Engineer, Data & Analytics (f/m/d) | IC\n▫️ Isar Aerospace SE | Aerospace\n▫️ Germany | Parsdorf\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: typescript, react, cypress, playwright, gitlab\nTags: #grey #it #javascript\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Application Software Engineer, Data & Analytics (f/m/d) IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/isar-aerospace-se-application-software-engineer-data-analytics-f-m-d-762896",
+   "title": "Application Software Engineer, Data & Analytics (f/m/d)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: application software engineer, data & analytics (f/m/d) location: parsdorf, bavaria, germany mission brief our data platform consolidates structured and unstructured test, flight, and process data from across the company, so that engineering, analysis, and launch teams can make data-driven decisions from one place. as application software engineer on the data platform you build the web applications that make that data visually accessible: live monitoring of real-time data, exploration of time-series and frequency-domain measurements, and dashboards that hold up at high data rates. you work on our design system, contribute to shared component libraries, and own the performance of the features you ship. your role in our space mission build and maintain complex web applications with a focus on application and frontend development. create applications for monitoring real-time data with a range of visualisation types. develop on top of our design system and contribute reusable components to our shared libraries. visualise high-frequency scientific data - time series and frequency-domain measurements - live in the browser. improve the performance and responsiveness of our applications, and measure the effect of your changes. contribute to architectural decisions through trade-off analysis, and help design the apis behind the frontend. author technical and user documentation for the features you own. review code and share your know-how, growing towards mentoring less experienced engineers. qualification checklist degree in software engineering, computer science, data science, or comparable. solid typescript skills, with hands-on experience building production web applications. practical experience with at least one major frontend framework, preferably react. experience charting large or high-frequency datasets (time series, frequency domain), including the rendering-performance constraints. working knowledge of microservice-based backends and api design; comfortable with rest and websocket apis. experience with automated testing (unit and functional), especially cypress or playwright. experience with ci/cd, preferably gitlab. experience in working effectively and efficiently with ai-assisted or agentic coding. familiarity with data platforms such as fabric, azure data factory, databricks, or snowflake. nice to have redux, mobx, styled-components, tailwind, or another css framework. storybook for component library development. restful and websocket-based applications built with java and spring, or services in c#/.net. kafka or other streaming technology; infrastructure, cloud, and networking basics. interest in aerospace engineering use cases. benefits employee participation program: share in our success through our virtual company share program 30 days of vacation: enjoy the days off to relax and recharge company pension plan: secure your future with our company pension plan, featuring a 20% employer contribution after the probation period subsid"
+  }
+ },
+ "1002129026036_550245": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550245,
+  "date": "2026-12-24T06:32:29+00:00",
+  "link": "https://t.me/revacancy_global/550245",
+  "text": "🟥 Senior Application Software Engineer, Data & Analyitcs (f/m/d) | Senior | IC\n▫️ Isar Aerospace SE | Aerospace\n▫️ Germany | Parsdorf\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: typescript, react, redux, mobx, cypress, playwright, gitlab, storybook\nTags: #red #research_and_development #javascript\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Application Software Engineer, Data & Analyitcs (f/m/d) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/isar-aerospace-se-senior-application-software-engineer-data-analyitcs-f-m-d-762901",
+   "title": "Senior Application Software Engineer, Data & Analyitcs (f/m/d)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: senior application software engineer, data & analyitcs (f/m/d) location: parsdorf, bavaria, germany mission brief our data platform consolidates structured and unstructured test, flight, and process data from across the company, so that engineering, analysis, and launch teams can make data-driven decisions from one place. as senior application software engineer on the data platform you own the application and frontend architecture and build the web applications that make that data usable: live monitoring of real-time data, exploration of time-series and frequency-domain measurements, and dashboards that hold up at high data rates. you set the direction of our design system, define how high-frequency data is rendered, and own the performance and maintainability of the platform. your role in our space mission: own the application and frontend architecture of the data platform, make trade-offs explicit, and record the reasoning. build and maintain complex web applications, including real-time monitoring with a range of visualisation types for test and launch campaigns. define how high-frequency data is rendered in the browser - strategy, downsampling, data budgets - and own our performance targets. lead the evolution of the component libraries other teams build on. co-design the apis and services behind the frontend with backend and data engineers. author technical and user documentation guide less experienced engineers through code review, pairing, and mentoring. qualification checklist degree in software engineering, computer science, data science, or comparable. strong typescript skills, with substantial experience owning production web applications, preferably react. demonstrated experience charting high-frequency scientific data and its rendering constraints. experience owning frontend architecture: state and module boundaries, component libraries, maintainability across teams. in-depth knowledge of implementing websockets, streaming technologies or similar technolgies with realtime high frequency data. microservice architecture and api design, co-designing apis with backend and data teams. automated testing (unit and functional), especially cypress or playwright; ci/cd, preferably gitlab. redux and mobx in large-state applications; styled-components or tailwind. storybook-driven component libraries and design-system governance knowledge in data platforms such as databricks, fabric, azure data factory, snowflake or similar. experience in working effectively and efficiently with ai-assisted or agentic coding. mentoring engineers and leading technical work without formal authority. bonus skills kafka or other streaming technology; infrastructure and cloud basics. experience with use cases for realtime telemetry interpretation, such as aerospace operations, racing or similar. benefits employee participation program: share in our success through our virtual company share program 30 days of vacation: enjoy the days off to relax and recharge c"
+  }
+ },
+ "1002129026036_550288": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550288,
+  "date": "2026-12-24T07:06:10+00:00",
+  "link": "https://t.me/revacancy_global/550288",
+  "text": "🟥 Senior Data Engineer (Onsite) | 6 year(s) | Senior | IC\n▫️ ATI | Automotive robotics\n▫️ United States of America | Woburn\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: bigquery, gcp, airflow, opentelemetry, grafana, terraform, python\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (Onsite) 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ati-senior-data-engineer-onsite-762952",
+   "title": "Senior Data Engineer (Onsite)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about ati: automated tire (ati) is on a mission to reinvent tire changing and wheel balancing using cutting-edge robotics. we are transforming a process that hasn’t fundamentally changed in decades into an automated, high-performance system built for the future of automotive service. ati was founded by the entrepreneurs behind simpletire and is backed by leading players across the automotive and tire industries. we’re based in woburn, ma, in one of the world’s leading robotics ecosystems. our team combines deep robotics expertise with real-world deployment and moves fast from prototype to production. position overview: we’re looking for a senior data engineer to own the data platform that tells us how our robots are performing. every robot in the field produces a continuous stream of telemetry, logs, traces, events, and inspection data. you’ll build the pipelines that collect it, the warehouse that organizes it, and the dashboards and reports that turn it into decisions. this is a hands-on senior role on a small team. you’ll design and run data pipelines on google cloud, model large data sets in bigquery, and help define our observability stack. your users will be roboticists debugging failures, field teams supporting customers, and leadership tracking fleet health. you’ll also help set data standards for the engineers who produce the data in the first place. responsibilities: design, build, and operate batch and streaming pipelines that move robot telemetry, logs, traces, and events from the fleet into google cloud own our bigquery data model: schemas, partitioning and clustering, retention, and cost control for large and fast-growing data sets run and extend our observability pipeline, including collectors, exporters, and the routing of metrics, traces, and logs to the right stores choose, operate, and tune time-series storage for high-rate robot metrics, and decide what lives in a time-series store versus the warehouse build dashboards, alerts, and recurring reports for fleet health and operational metrics (uptime, intervention rate, cycle time, throughput, mtbf, failure modes) make data trustworthy: validation, data quality checks, lineage, backfills, and clear ownership of each data set partner with robotics and autonomy engineers to define what gets instrumented on the robot and how events are named and structured give roboticists, field teams, and leadership self-serve access to data, so a question about the fleet doesn’t need a custom query from an engineer manage pipeline infrastructure as code, with ci/cd, monitoring, and on-call support for the data platform communicate trade-offs and risks clearly, and mentor other engineers on data practices requirements 6+ years of professional software or data engineering experience, including 3+ years building and running production data pipelines hands-on experience with google cloud data analytics, especially bigquery (schema design, partitioning, query optimization, and cost management on large"
+  }
+ },
+ "w_cc7fc1ea38b5": {
+  "source": "web",
+  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
+  "company": "ООО МТС Веб Сервисы",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/722771772289581355",
+  "date": "2026-12-24T07:32:03.111828+00:00",
+  "tags": [
+   "contract",
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_c465fab30a07": {
+  "source": "web",
+  "title": "PHP-разработчик Bitrix24",
+  "company": "ПАО МГТС",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/624857696176182816",
+  "date": "2026-12-24T07:32:03.113562+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_df77986062f9": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40550",
+  "date": "2026-12-24T07:32:03.114397+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40550 | Wildberries (RWB) | Data Engineer | Удалённо · |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_2b4fbe2daabc": {
+  "source": "web",
+  "title": "SOC Engineer ETL",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40361",
+  "date": "2026-12-24T07:32:03.114708+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_580e173d0091": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40730",
+  "date": "2026-12-24T07:32:03.115033+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_3e1d7045d6d9": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40731",
+  "date": "2026-12-24T07:32:03.115291+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_6a7cfabf3cf3": {
+  "source": "web",
+  "title": "Аналитик данных Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/32795",
+  "date": "2026-12-24T07:32:03.115523+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/32795 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_b40fe09c2f0e": {
+  "source": "web",
+  "title": "Data analyst (Внутренний контроль)",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40199",
+  "date": "2026-12-24T07:32:03.116142+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_3c2887f71bb7": {
+  "source": "web",
+  "title": "Data Analyst в Сортировочный Центр",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39905",
+  "date": "2026-12-24T07:32:03.116422+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_521a91fc41fd": {
+  "source": "web",
+  "title": "Data analyst в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36886",
+  "date": "2026-12-24T07:32:03.116953+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_63abde86c7d4": {
+  "source": "web",
+  "title": "Аналитик данных (BI)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40370",
+  "date": "2026-12-24T07:32:03.117595+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_429f21d9e425": {
+  "source": "web",
+  "title": "BI-аналитик в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36877",
+  "date": "2026-12-24T07:32:03.117844+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_d7c9f067aef5": {
+  "source": "web",
+  "title": "Аналитик данных в закупки",
+  "company": "Lamoda",
+  "location": "Москва",
+  "comp": "",
+  "site": "Lamoda",
+  "link": "https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377",
+  "date": "2026-10-26T12:53:18+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377 | Lamoda | Аналитик данных в закупки | Москва |  | posted: 2026-10-26",
+  "status": "new",
+  "fav": false
+ },
+ "w_720d72b699fb": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "МКБ",
+  "location": "Удалённо · Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35836-analitik-dwh",
+  "date": "2026-12-16T09:10:19.506304+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_80d04fbf583e": {
+  "source": "web",
+  "title": "Senior DevOps Engineer",
+  "company": "Data Driven Lab",
+  "location": "Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37560-senior-devops-engineer",
+  "date": "2026-12-14T08:57:14.124354+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37560-senior-devops-engineer | Data Driven Lab | Senior DevOps Engineer | Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_e7201517c347": {
+  "source": "web",
+  "title": "Старший инженер данных, Ozon Банк",
+  "company": "Ozon Банк",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank",
+  "date": "2026-12-09T09:10:16.622746+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank | Ozon Банк | Старший инженер данных, Ozon Банк | Удалённо · Москва |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "w_e2823abcc37a": {
+  "source": "web",
+  "title": "BI-аналитик / Разработчик аналитических решений",
+  "company": "X5 Tech",
+  "location": "Удалённо · Москва (Добрынинская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37342-bi-analitik-razrabotchik-analiticheskikh-reshenii",
+  "date": "2026-11-24T06:01:00.922135+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37342-bi-analitik-razrabotchik-analiticheskikh-reshenii | X5 Tech | BI-аналитик / Разработчик аналитических решений | Удалённо · Москва (Добрынинская) |  | posted: 2026-11-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_ab89afd0a157": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Haystack",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4504412248",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4504412248 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_930cdc43356b": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Decskill",
+  "location": "Удалённо · Lisbon Metropolitan Area",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://pt.linkedin.com/jobs/view/data-analyst-at-decskill-4502884295",
+  "date": "2026-12-21T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://pt.linkedin.com/jobs/view/data-analyst-at-decskill-4502884295 | Decskill | Data Analyst | Удалённо · Lisbon Metropolitan Area |  | posted: 2026-12-21",
+  "status": "new",
+  "fav": false
  }
 }
