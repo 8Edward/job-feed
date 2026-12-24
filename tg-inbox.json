@@ -1948,7 +1948,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_4bba52a08409": {
@@ -4508,25 +4508,6 @@
    "fail": "<urlopen error [Errno 11001] getaddrinfo failed>"
   }
  },
- "w_a6424726afc4": {
-  "source": "web",
-  "title": "Data engineer Senior",
-  "company": "ДЖИЭМАЙ ГРУПП",
-  "location": "Екатеринбург",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139804197",
-  "date": "2026-11-24T16:45:51.736000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139804197 | ДЖИЭМАЙ ГРУПП | Data engineer Senior | Екатеринбург |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_982daa90f5d6": {
   "source": "web",
   "title": "Аналитик данных",
@@ -4538,26 +4519,6 @@
   "date": "2026-11-24T16:48:33.226000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139804398 | ДЖИЭМАЙ ГРУПП | Аналитик данных | Екатеринбург |  | posted: 2026-11-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_384e6c6ab203": {
-  "source": "web",
-  "title": "Frontend Developer (mobile)",
-  "company": "Частная клиника пластической хирургии",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/30191739",
-  "date": "2026-11-24T13:56:30.920000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30191739 | Частная клиника пластической хирургии | Frontend Developer (mobile) | Удалённо · весь мир |  | posted: 2026-11-24",
-  "countries": [],
   "status": "new",
   "fav": false,
   "reality": {
@@ -17225,7 +17186,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4505900461 | DHL Supply Chain | Business Data Analyst II | Удалённо · Westerville, OH |  | posted: 2026-12-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 31 дн."
+  },
+  "archived": true
  },
  "w_2f5df1bf59fb": {
   "source": "web",
@@ -17240,5 +17206,71 @@
   "pipeline_line": "- [ ] https://cz.linkedin.com/jobs/view/data-engineer-databricks-tieto-tech-consulting-m-f-d-at-tieto-4482440585 | Tieto | Data Engineer (Databricks) - Tieto Tech Consulting (m/f/d) | Удалённо · Brno, South Moravia, Czechia |  | posted: 2026-12-24",
   "status": "new",
   "fav": false
+ },
+ "w_c6145ea57633": {
+  "source": "web",
+  "title": "Technical Operations and Data Analyst",
+  "company": "Unique Media",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/863662-technical-operations-and-data-analyst/",
+  "date": "2026-12-24T16:38:39.465898+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/863662-technical-operations-and-data-analyst/ | Unique Media | Technical Operations and Data Analyst | Удалённо · |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_b5182cf046c0": {
+  "source": "web",
+  "title": "⚡ Remote Senior Data Analyst at ShopFully. ✅ Apply here: https:// jobicy.com/jobs/171170-senior- data-analyst-8",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117841999787923990",
+  "date": "2026-12-24T15:30:17+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117841999787923990 | @Remotely@mastodon.social | ⚡ Remote Senior Data Analyst at ShopFully. ✅ Apply here: https:// jobicy.com/jobs/171170-senior- data-analyst-8 | mastodon.world |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_6a94a0575c63": {
+  "source": "web",
+  "title": "Data Analyst – Nairobi",
+  "company": "Yellow Pages Kenya",
+  "location": "Удалённо · Nairobi, Nairobi County, Kenya",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://ke.linkedin.com/jobs/view/data-analyst-%E2%80%93-nairobi-at-yellow-pages-kenya-4506169973",
+  "date": "2026-12-24T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://ke.linkedin.com/jobs/view/data-analyst-%E2%80%93-nairobi-at-yellow-pages-kenya-4506169973 | Yellow Pages Kenya | Data Analyst – Nairobi | Удалённо · Nairobi, Nairobi County, Kenya |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "1001292405242_8226": {
+  "chat": "Python Job | Вакансии | Стажировки",
+  "chat_id": -1001292405242,
+  "msg_id": 8226,
+  "date": "2026-12-24T15:10:11+00:00",
+  "link": "https://t.me/job_python/8226",
+  "text": "#senior #удаленка #гибрид\n\nPolymedia\nSenior Python разработчик (AI, LLM, RAG)\nОпыт работы: более 6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо или гибрид\n\n☑️ Чем предстоит заниматься\n-Работа над AI-модулем Visiology Cortex и смежными частями платформы. Задачи могут быть очень разными — важно уметь переключаться и быстро обучаться. Возможные задачи:\n-Развитие архитектуры Cortex: LangGraph-агенты, маршрутизация запросов, мультиагентные сценарии\n-Разработка и оптимизация RAG-пайплайна: индексация документов, работа с эмбеддингами и реранкерами, поиск по векторным представлениям\n-Интеграция с LLM (Claude / OpenAI / GigaChat / open-source модели), контроль стоимости инференса, стриминг ответов (SSE)\n-Разработка backend-сервисов на Python\n-Работа с PostgreSQL, в т.ч. с хранением и поиском по векторам\n-Интеграция с ядром платформы Visiology через REST API (дашборды, метрики, модели данных)\n-Точечные задачи на Angular/TypeScript (UI Cortex) и C#/.NET (при стыковке с сервисами платформы)\n-Использование AI-ассистентов (Claude Code, Cursor и аналогов) для полного цикла работы над фичей: анализ — реализация — тестирование — ревью\n-Проведение технических исследований, прототипирование AI-сценариев\n-Написание unit-и интеграционных тестов\n-Разработка технической документации\n-Участие в технических обсуждениях и событиях Scrum\n\n☑️ Наши пожелания к кандидатам\n-Опыт коммерческой разработки от 6 лет\n-Уверенное знание Python, опыт построения backend-сервисов\n-Опыт работы с PostgreSQL\n-Понимание базовых принципов работы с LLM и RAG: эмбеддинги, векторный поиск, prompt engineering, ограничения контекста\n-Практический опыт работы с AI-ассистентами разработки (Claude Code, Cursor, Copilot или аналогами) — умение декомпозировать задачу, дать корректный контекст агенту, проверить и доработать результат\n-Понимание работы веб-приложений (HTTP, REST API)\n-Знание структур данных и шаблонов проектирования, умение их применять\n-Умение проводить качественное code review (в том числе сгенерированного AI кода)\n-Опыт работы с системами контроля версий (Git)\n-Знание английского языка на уровне чтения технической документации\n-Готовность изучать новые технологии и работать на стыке нескольких языков\n\n☑️ Будет плюсом\n-Production-опыт работы с LLM-фреймворками (LangGraph, LangChain, LlamaIndex)\n-Опыт построения RAG-систем: векторные БД (FAISS, Qdrant, Milvus, pgvector), реранкеры, гибридный поиск\n-Опыт интеграции с API LLM-провайдеров (Anthropic Claude, OpenAI, GigaChat, YandexGPT) и контроля стоимости инференса\n-Опыт работы с MCP (Model Context Protocol) и агентными паттернами\n-Опыт работы с TypeScript / Angular или C# / .NET\n-Опыт работы с реляционными и векторными базами данных\n-Опыт работы в Agile/Scrum командах\n-Опыт работы с DWH/BI-системами, понимание DAX/OLAP/моделей данных\n-Опыт работы с Docker и CI/CD (TeamCity / GitHub Actions)\n\nКонтакты: hr@polymedia.ru\n\nPython Job  в Telegram | в VK | в Max",
+  "tags": [
+   "remote",
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Polymedia"
  }
 }
