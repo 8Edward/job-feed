@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_39d461b606b1": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 78 дн."
+   "why": "висит 79 дн."
   }
  },
  "1002129026036_471221": {
@@ -4570,7 +4570,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139799739 | RWB (Wildberries & Russ) | Системный аналитик DWH | Москва |  | posted: 2026-11-24",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_982daa90f5d6": {
   "source": "web",
@@ -4598,7 +4603,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139798022 | Альфа-Банк. Центральный офис | Аналитик данных (CRM) | Москва |  | posted: 2026-11-24",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_384e6c6ab203": {
   "source": "web",
@@ -17063,27 +17073,6 @@
   },
   "archived": true
  },
- "w_a5da05773ae8": {
-  "source": "web",
-  "title": "Senior Market & Trading Data Engineer",
-  "company": "OKX (APAC, часть remote)",
-  "location": "Hong Kong, Hong Kong SAR",
-  "comp": "",
-  "site": "OKX (APAC, часть remote)",
-  "link": "https://job-boards.greenhouse.io/okx/jobs/7673457003",
-  "date": "2026-09-30T03:35:06-04:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7673457003 | OKX (APAC, часть remote) | Senior Market & Trading Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-09-30",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 85 дн."
-  },
-  "archived": true
- },
  "w_e718e8366dab": {
   "source": "web",
   "title": "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)",
@@ -17332,7 +17321,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst | Сбер | Senior Data Engineer / Data Analyst | Москва · 250000–350000 RUB |  | posted: 2026-12-17",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 80 дн."
+  },
+  "archived": true
  },
  "1002129026036_550739": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17349,6 +17343,29 @@
   "archived": true,
   "orig": {
    "none": true
+  }
+ },
+ "1002129026036_550769": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 550769,
+  "date": "2026-12-24T11:59:41+00:00",
+  "link": "https://t.me/revacancy_global/550769",
+  "text": "🟥 Data Analyst | IC\n▫️ Autotrader | Automotive marketplace\n▫️ 40k - 60k GBP Annually\n▫️ United Kingdom | Manchester\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, python, r, google_analytics\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/autotrader-data-analyst-763590",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: data analyst location: manchester about us you've probably heard of autotrader, but do you know what we're all about? we're the most trusted, most visited automotive marketplace in the uk. a heritage brand and a tech innovator. we bring together vehicle buyers and sellers to give them real choices. cars may be what we're best known for but we’re also the place for pretty much everything else on wheels, from e-bikes to caravans. in the automotive world, change is a constant, that’s why we take our job of untangling the complex car-buying journey very seriously. at our core, we’re all about people. we go our own way while embracing diversity and celebrating our differences. we dedicate ourselves to the idea that we work better together. autotrader is a beautiful, surprising and vibrant place to work. we might not be for everyone, but we could be perfect for you. about the job data plays a big part in how we make decisions at autotrader, from improving the experience of millions of people using our marketplace to helping our teams solve complex business challenges. we're looking for a data analyst who enjoys solving problems, challenging assumptions and turning complex data into meaningful insights that make a difference. you'll be part of a cross-functional team, working closely with engineers, data scientists, product leads and other specialists to develop data products, understand performance and identify opportunities for improvement. our data analysts work across different areas of the business, contributing to projects that support our wider objectives. from understanding consumer behaviour and improving our digital products to supporting our commercial teams and shaping business strategy, you'll use data to solve a wide range of challenges. our data analysts usually: work with stakeholders to understand business challenges, ask the right questions and use data to inform decisions. develop and monitor key metrics, making sure our data is accurate, reliable and useful. analyse complex datasets to identify trends, uncover opportunities and make recommendations that drive improvements. collaborate with engineers to develop and maintain data products, using tools such as sql and dbt. design and analyse experiments, including a/b tests, to understand the impact of changes and support evidence-led decisions. build dashboards and reporting tools that make insights accessible and help teams confidently use data in their day-to-day work. work alongside other analysts, engineers and data scientists, sharing knowledge and using collaborative development practices such as pairing to deliver high-quality work. beyond your immediate team, you'll be part of our wider analytics community of more than 40 data analysts and data scientists, bringing together different skills, experiences and perspectives. it's a place to share knowledge, learn from each other and continue improving how we use data across autotrader. when you're considering a new role, a j"
   }
  }
 }
