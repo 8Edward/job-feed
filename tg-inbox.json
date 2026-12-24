@@ -17059,5 +17059,37 @@
    "text": "location: fully remote (europe +_ time zone ) employment type: full-time about trg trg is on a mission to make the world a safer place. we build intelligence and data-fusion solutions that help law-enforcement and intelligence agencies worldwide connect information across multiple domains and turn complex data into actionable insights. our technology brings together large volumes of fragmented data across different intelligence domains, helping investigators and analysts uncover connections, accelerate investigations and make better-informed decisions. we operate with the ambition of a technology company that wants to lead the market, not simply follow it. speed, experimentation, technical creativity and the ability to turn difficult ideas into real capabilities are fundamental to how we work. about the role you are the company-wide technical authority for data at trg. you own how we ingest, model, resolve, store, search and serve data across every system. you set the direction and the standards, and you run the data guild that puts them into practice. customers make important decisions with our products, so their data must be accurate, traceable and secure. responsibilities data fusion own data fusion end to end, from raw source to the connected view our users work with. fuse records, documents, images and other data types into one model. decide when to copy data and when to query it where it lives. data technology ownership own the direction for data at trg: what we adopt, what we deprecate and when. own the canonical data model and the ontology layers that adapt it to each product domain. lead the choice of document, relational, search, vector and graph stores. every choice must also run in sovereign and on-premises deployments, favouring open standards and open source. speed to customer value cut the time from the first demo to live customer data to days. make source onboarding repeatable, with reusable connectors, mappings and quality checks. ensure the same data platform, including every store, deploys cleanly as saas, in sovereign and on-premises environments. shared identity across products establish one shared definition of each core entity across our products. replace duplicate identity logic with one entity resolution capability that all products use. measure match accuracy, and keep every merge explainable and reversible. data engineering best practices use best patterns and defaults for ingestion, schema design, change data capture, entity resolution, indexing and query. set measurable standards for data quality, testing, observability, security and performance. define how we record provenance, lineage, confidence and retention for every entity and relationship. coherence across teams keep models, identifiers and defaults consistent across pillars, unless we choose a difference deliberately. run the data guild with tech leads and staff engineers to agree practices, roll them out and surface problems early. decide significant data arc"
   },
   "archived": true
+ },
+ "w_3db66a597bfc": {
+  "source": "web",
+  "title": "Аналитик данных, Ozon Select",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/139281759",
+  "date": "2026-12-24T05:31:33.163101+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "w_16876032e5c9": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "ПАО МТС-Банк",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/724201952522534984",
+  "date": "2026-12-24T05:31:33.165088+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
  }
 }
