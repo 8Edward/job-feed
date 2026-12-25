@@ -52,7 +52,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   },
   "archived": true
  },
@@ -11529,27 +11529,6 @@
   "status": "new",
   "fav": false
  },
- "w_31cf30c789c2": {
-  "source": "web",
-  "title": "Lead Analytics Engineer",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n34bs6g2hk2r",
-  "date": "2026-11-25T04:05:33.649000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n34bs6g2hk2r | @remote-work-app.bsky.social | Lead Analytics Engineer | Bluesky |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_1574c6e6d673": {
   "source": "web",
   "title": "Data Analyst Senior, Gerencia Walmart Tech",
@@ -16483,52 +16462,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_550987": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 550987,
-  "date": "2026-12-24T13:47:31+00:00",
-  "link": "https://t.me/revacancy_global/550987",
-  "text": "🟥 HR Data Analyst\n▫️ NEXT | Retail\n▫️ 38k - 47k GBP Annually\n▫️ United Kingdom | Leicester\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, databricks, power_bi, tableau, google_data_studio, google_suite\nTags: #red #hr #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "HR Data Analyst",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/next-hr-data-analyst-763836",
-   "title": "HR Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are looking for a hr data analyst to join our head office hr team! based from next ho in enderby, leicester! this is an office based role with flexibility to work from home 2 days per week."
-  }
- },
- "1002129026036_550995": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 550995,
-  "date": "2026-12-24T13:57:03+00:00",
-  "link": "https://t.me/revacancy_global/550995",
-  "text": "🟥 Senior Software Engineer - Data Offload | Senior | IC\n▫️ Zoox | Autonomous vehicles\n▫️ United States of America | Foster City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Software Engineer - Data Offload Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/zoox-senior-software-engineer-data-offload-763850",
-   "title": "Senior Software Engineer - Data Offload",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "shipping the software that powers zoox’s autonomous vehicles is an extremely challenging job. our systems connect real-time vehicle software with the engineering and operational workflows requiring fleet data. this includes making critical data available for development, validation, fleet operations, incident investigation, and continuous improvement of the autonomous driving stack. we are looking for engineers who are passionate about managing data at scale. as a core data offload lead engineer, you will be responsible for the efficient transfer of data from zoox robots. you will implement the software frameworks to perform the data transfer, you will optimize the code for maximum efficiency and you will work with our network and operations teams to ensure sufficient offload capacity as we scale the zoox robot fleet. you will also provide regular support for triaging and debugging data transfer issues in the field."
-  }
- },
  "w_2f5df1bf59fb": {
   "source": "web",
   "title": "Data Engineer (Databricks) - Tieto Tech Consulting (m/f/d)",
@@ -16630,35 +16563,6 @@
    "countries": [],
    "text": "description about airoa ai robot association (airoa) is an organization dedicated to collecting large-scale real-world robot data, including data from humanoid robots, and advancing the development of generative ai foundation models in the field of robotics. airoa has been selected by japan's ministry of economy, trade and industry (meti) and nedo as an implementing organization for the development of a data platform for generative ai foundation models in robotics under the \"post-5g information and communication systems infrastructure enhancement r&d project.\" the project budget is jpy 20.5 billion. based on this foundation, airoa is working on a project to collect one million hours of humanoid robot operation data using more than 100 robots, and to develop a world-class vision-language-action (vla) model by leveraging this data. responsibilities in this role, you will be responsible for the following: analyzing robot operation data, sensor data, video data, and logs to detect missing data, timestamp misalignments, outliers, and inconsistencies in recorded data. analyzing trajectory and video data to identify issues in robot operation and data collection procedures, such as inefficient or jerky movements. investigating the conditions, root causes, and scope of impact of identified issues, and communicating findings and proposed improvements to robotics engineers and data collection teams as appropriate. collaborating with researchers to define what constitutes high-quality data, establishing measurable quality criteria, and determining whether data should be used, excluded, re-examined, or recollected. defining data selection criteria for training datasets based on their intended use and validating incorrect exclusions and missed detections using real-world data. evaluating the impact of data selection on model training and applying the findings to improve data collection and selection processes, in collaboration with the vla and mlops teams depending on the methods and scale of validation. automating data aggregation, visualization, and quality checks using python, and establishing standardized verification procedures. required qualifications experience in data processing and analysis using python. experience evaluating and validating measurement data from physical systems, sensor data, images, point clouds, logs, or similar types of data. ability to document investigation conditions, results, and the rationale behind decisions, communicate findings to stakeholders, and propose concrete corrective measures. ability to independently formulate hypotheses based on data analysis, define evaluation criteria and validation methods, and drive improvements in collaboration with relevant teams, even when the approach to solving a problem has not been established. experience developing in linux environments and using git. preferred qualifications industry or research experience in robotics, particularly with robotic arms or humanoid robots. experience in "
   }
- },
- "1002129026036_551151": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551151,
-  "date": "2026-12-24T16:09:44+00:00",
-  "link": "https://t.me/revacancy_global/551151",
-  "text": "🟥 Senior Data Analytics Engineer | 5 year(s) | Senior | IC\n▫️ isolved | Human capital management (HCM) software\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, dbt, pyspark, python, sql, mlflow\nTags: #red #it #remote #data_analysis\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Analytics Engineer 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/isolved-senior-data-analytics-engineer-764038",
-   "title": "Senior Data Analytics Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "why work here headquarters is in charlotte, nc recently expanded to nearshore isolved ranked for smb payroll in 2023 sapient report voted top places to work in usa 2025 summary/objective the senior data analytics engineer is a senior individual contributor who shapes isolved's analytics platform, semantic layer, and ai-ready data foundations, with a data science specialty and deep databricks expertise. this person combines data modeling, predictive analytics, machine learning, and ai engineering with strong analytics engineering craft, building the governed semantic and context layers, metric definitions, models, dashboards, and ai-powered experiences that turn raw data into trusted, decision-ready insight. this is a hands-on, high-impact role that partners closely with data engineers, data architects, product teams, and business stakeholders, and provides technical mentorship to analytics engineers and analysts. core job duties lead the design and evolution of isolved's semantic layer and analytics data models, including dimensional models, metric definitions, and reusable data products, built on databricks and dbt. design, build, and maintain databricks metric views and materialized views that provide consistent, governed, and performant definitions of business metrics. design and develop the ai context layer, including ontology, business semantics, metadata, and curated context that allows ai models and agents to reason accurately over isolved's data. build and configure databricks genie spaces and integrate with the genie api to deliver natural-language analytics and ai-assisted data discovery to business users. design, train, validate, and deploy predictive and statistical models (e.g., regression, classification, clustering, time series forecasting) and manage them through the full machine learning lifecycle using mlflow and related databricks services. build ai engineering solutions on databricks, including feature pipelines, model serving, retrieval and vector search patterns, and ai agents, with appropriate evaluation, monitoring, and guardrails. build feature pipelines and model-ready datasets (e.g., feature stores, training and scoring datasets) in partnership with data engineers and data architects. develop reporting, dashboards, and visualizations (e.g., databricks ai/bi dashboards, power bi, tableau, looker) that communicate insight clearly to technical and non-technical audiences. own the lifecycle of metrics and definitions, ensuring consistency, trust, and reusability across the organization. define and enforce best practices in data transformation, versioning, testing, documentation, and automated data quality checks. contribute to governance initiatives, including unity catalog access controls, data cataloging, lineage, quality monitoring, and standards for approved ai tool usage. optimize and tune databricks workloads for performance, cost, and scale, including identifying opportunities to automate recurring optimization and m"
-  },
-  "archived": true
  },
  "1001654483967_20713": {
   "chat": "CY IT HR Vacancy",
@@ -17282,5 +17186,44 @@
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117844890460231143 | @Remotely@mastodon.social | ⚡ Remote Senior Data Engineer at Socure. ✅ Apply here: https:// jobicy.com/jobs/171353-senior- data-engineer-16 | mastodon.world |  | posted: 2026-12-25",
   "status": "new",
   "fav": false
+ },
+ "w_31cf30c789c2": {
+  "source": "web",
+  "title": "Lead Analytics Engineer",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n34bs6g2hk2r",
+  "date": "2026-11-25T04:05:33.649000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n34bs6g2hk2r | @remote-work-app.bsky.social | Lead Analytics Engineer | Bluesky |  | posted: 2026-11-25",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_551586": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551586,
+  "date": "2026-12-25T06:40:02+00:00",
+  "link": "https://t.me/revacancy_global/551586",
+  "text": "⬜️ Commercial Data Analyst - SQL - Advanced Analytics - Commercial/business Insights | IC\n▫️ Retail | Retail\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, r\nTags: #grey #operations #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Commercial Data Analyst - SQL - Advanced Analytics - Commercial/business Insights IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/retail-commercial-data-analyst-sql-advanced-analytics-commercial-business-insights-764575",
+   "title": "Commercial Data Analyst - SQL - Advanced Analytics - Commercial/business Insights",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "why join us? this is an exciting time to join argos. as we embark on a new chapter, you'll have the opportunity to shape the future of one of the uk's most recognisable retail brands. working in a fast-paced, customer-focused environment, you'll tackle meaningful challenges, collaborate with talented colleagues, and see the impact of your work on millions of customers. if you're looking for ownership, growth and the chance to make a real difference, argos is the place for you. a bit about the role: the argos analytics team is undergoing significant transformation, leveraging data to drive change. this analyst role in argos commercial analytics focuses on commercial strategy, including evaluating price campaigns and identifying key steps for pricing strategy development. we want you to have a point of view, combining commercial insight, curiosity, and an understanding of our business to provide recommendations and identify opportunities for improvement. as an analyst at argos, you'll play a key role in unlocking the value of our data to drive commercial success. working within a high-performing team of analysts and supported by analytics managers, you’ll help shape and deliver argos’s strategic ambitions through data-driven insight. deliver commercial value: focus on generating analytical insights that support our commercial business, helping inform pricing strategies and business decisions. apply analytical thinking in context: use your strong analytical foundation to understand how argos operates, recommending tailored approaches to data analysis that reflect our unique business model. collaborate with stakeholders: build and maintain strong relationships across the business, championing a collaborative approach to requirements gathering and analysis development. confidently challenge assumptions and contribute to strategic thinking. stay purpose-driven: work at pace while maintaining high standards of accuracy and professionalism. always stay connected to the “why” behind each project - ensuring your analysis is aligned with business goals and decision-making needs. communicate with impact: present findings with empathy and clarity, translating complex data into compelling stories that resonate with non-technical audiences and inspire action. live our values: embrace values of owning it, making it better, and being human—bringing curiosity, and accountability to everything you do. what you need to know and show: analytical mindset & problem solving: apply logical, creative thinking to complex commercial challenges. leverage novel data sources and predictive techniques to uncover opportunities. technical proficiency: skilled in sql and either r or python, with a numerate background with a solid grasp of statistical methods, including their practical applications and limitations. strategic pricing & analysis: conduct in-depth competitor pricing analysis and evaluate product trends to develop data-driven pricing strategies that enhance profitabili"
+  }
  }
 }
