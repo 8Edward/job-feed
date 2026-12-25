@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_82d342147843": {
@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -4909,75 +4909,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139835804 | Азиатско-Тихоокеанский Банк | Главный аналитик данных (DWH) | Москва |  | posted: 2026-11-25",
   "status": "new",
-  "fav": false
- },
- "w_b7abb8c4ef76": {
-  "source": "web",
-  "title": "Аналитик данных (CRM)",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38129976",
-  "date": "2026-11-25T10:47:01.757864+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38129976 | Finder.work (удалёнка) | Аналитик данных (CRM) | Удалённо |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false
- },
- "w_b5342543b630": {
-  "source": "web",
-  "title": "Системный аналитик DWH",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38126350",
-  "date": "2026-11-25T10:47:01.790865+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38126350 | Finder.work (удалёнка) | Системный аналитик DWH | Удалённо |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false
- },
- "w_dd88bc58837a": {
-  "source": "web",
-  "title": "Старший аналитик данных (финансы)",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38157239",
-  "date": "2026-11-25T10:47:01.808859+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38157239 | Finder.work (удалёнка) | Старший аналитик данных (финансы) | Удалённо |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false
- },
- "w_c45f21d8b96e": {
-  "source": "web",
-  "title": "Middle Data Engineer (СберAds)",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38140432",
-  "date": "2026-11-25T10:47:01.816871+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38140432 | Finder.work (удалёнка) | Middle Data Engineer (СберAds) | Удалённо |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_5ec1de756b6c": {
   "source": "web",
@@ -4993,7 +4930,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/35354 | Wildberries (RWB) | Senior Data Engineer | Удалённо · |  | posted: 2026-11-25",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_0f78cdc88b8b": {
   "source": "web",
@@ -5128,7 +5070,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39733 | Wildberries (RWB) | Data Analyst в направление Cross-border | Удалённо · Москва |  | posted: 2026-11-25",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_0ab00b678f96": {
   "source": "web",
@@ -17262,5 +17209,73 @@
   "fav": false,
   "source": "tg",
   "title": "Вакансии для аналитиков данных на Хабр Карьере."
+ },
+ "w_11b9b28c30d3": {
+  "source": "web",
+  "title": "⚡ Remote Staff Data Engineer at BetterHelp. ✅ Apply here: https:// jobicy.com/jobs/171465-staff-d ata-engineer-7",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117846330755735750",
+  "date": "2026-12-25T09:51:42+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117846330755735750 | @Remotely@mastodon.social | ⚡ Remote Staff Data Engineer at BetterHelp. ✅ Apply here: https:// jobicy.com/jobs/171465-staff-d ata-engineer-7 | mastodon.world |  | posted: 2026-12-25",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_551813": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551813,
+  "date": "2026-12-25T11:02:44+00:00",
+  "link": "https://t.me/revacancy_global/551813",
+  "text": "🟥 Microsoft Fabric Data & BI Engineer | 5 year(s) | Senior | IC\n▫️ Skyline Group of Companies | Capital management and real estate investment\n▫️ from 110k CAD Annually\n▫️ Canada | Guelph\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: microsoft_fabric, sql, dax, power_bi, microsoft_purview, snowflake, salesforce\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Microsoft Fabric Data & BI Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/skyline-group-of-companies-microsoft-fabric-data-bi-engineer-764860",
+   "title": "Microsoft Fabric Data & BI Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we're growing! we’re looking for passionate, driven and energetic candidates to join our technology solutions team for the position of microsoft fabric data & bi engineer located at our office in guelph, ontario. compensation: starting at $110,000.00 annually plus bonus. we are looking for an innovative microsoft fabric data & bi engineer. as the successful candidate you will be the hands-on technical owner for skyline’s microsoft fabric environment. this role involves building, operating, and continuously improving enterprise data pipelines, fabric capacity management, and semantic models, with governance embedded throughout development. these capabilities deliver trusted, secure, and reliable analytics and reporting across skyline, supporting our shared goal of creating meaningful value and an exceptional experience for our customers, our people, and our communities. what you’ll be doing: build, run and continuously improve skyline’s microsoft fabric environment throughout the development, testing, and production lifecycle. this includes fabric capacity management across workspaces, and data storage and processing within onelake, in line with approved architecture and governance standards. build and maintain enterprise-grade, automated pipelines that integrate data from salesforce, snowflake, yardi and other approved source systems, with reliable scheduling, monitoring, alerting and failure recovery. develop and maintain data solutions following established medallion architecture principles, transforming raw data into trusted, governed and reusable semantic models ready for reporting, analytics and ai. leverage approved agentic ai tools to accelerate development lifecycles, improve engineering efficiency and maintain high standards of accuracy and quality. implement and maintain structured data governance through microsoft purview, embedding governance into new solutions as they are built. this includes data classification, sensitivity labeling, lineage, and cataloguing, in alignment with approved governance standards. support and enhance skyline’s power bi products through advanced semantic modelling, optimized dax measures and performance tuning, ensuring fast, reliable and secure reporting experiences. what you bring: deep hands-on expertise with microsoft fabric or complementarity cloud technologies. you bring strong sql skills, practical experience writing and validating code, and a solid understanding of data transformation principles, complemented by modern engineering and ai-assisted development tools. you’re passionate about data and bring advanced expertise in data modelling, semantic models and dax, with a focus on building accurate, efficient and reusable analytical solutions. you collaborate naturally with business stakeholders, application developers, vendors and governance partners to achieve shared outcomes. you can communicate complex concepts and turn that knowledge into clear internal documentation, standards and practices. m"
+  }
+ },
+ "1002129026036_551829": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551829,
+  "date": "2026-12-25T11:41:18+00:00",
+  "link": "https://t.me/revacancy_global/551829",
+  "text": "⬜️ DWH Developer | IC\n▫️ A1\n▫️ North Macedonia | Skopje\n\nOffice 🏢\nRequired languages: 🇬🇧 🇩🇪\n\nSkills: oracle\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "DWH Developer IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/a1-dwh-developer-764878",
+   "title": "DWH Developer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "what you do implementation and support the corporate data warehouse system developing ad-hoc report queries following the standard development process in the company database development - relational or dimensional data models what you offer knowledge of oracle pl/sql programming experience in informatica powercenter analytical skills and ability to translate user requirements into models and processes communicative, responsible personality, willing to study and advance in new technologies fluently in both spoken and written english nice to have knowledge of etl tools e.g. informatica powercenter, microsoft ssis, sap data services knowledge of reporting and analysis tools e.g. ms ssrs, sap bo, power bi, qlikview knowledge of teradata and/or ms azure experience in generic software development good command in both spoken and written german"
+  }
  }
 }
