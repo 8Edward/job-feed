@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 105 дн."
+   "why": "висит 106 дн."
   }
  },
  "1002129026036_358300": {
@@ -16473,29 +16473,6 @@
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117844181975901395 | @Remotely@mastodon.social | ⚡ Remote Senior Health Informatics Data Analyst at Wellth. ✅ Apply here: https:// jobicy.com/jobs/171312-senior-… | mastodon.world |  | posted: 2026-12-25",
   "status": "new",
   "fav": false
- },
- "1002129026036_551413": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551413,
-  "date": "2026-12-25T01:54:26+00:00",
-  "link": "https://t.me/revacancy_global/551413",
-  "text": "⬜️ Data Engineering | IC\n▫️ Newbridge | Maritime\n▫️ Singapore\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, sql, pyspark, python, sap, anaplan\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineering IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/newbridge-data-engineering-764375",
-   "title": "Data Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data engineer / analyst | 6-month contract | singapore our client, a maritime business, is looking for a hands-on databricks engineer to build out its finance data platform. singapore, on-site min. 3 days/week start: feb 2027 (earliest) duration: 6 months domain: finance (maritime industry) what you'll do priority: onboard net-new data sources (sap, coupa, anaplan, imos) to databricks and build the full pipeline from raw ingestion through bronze and silver then build gold-layer tables and a semantic layer (uc metrics & pages), ready for ai and business use audit and improve the existing data engineering framework work across it and business teams on requirements and delivery must-haves strong hands-on databricks: delta lake, unity catalog, workflows, sql production etl/elt pipelines across the full medallion architecture (raw to bronze to silver to gold) advanced sql and python/pyspark finance systems experience: sap, coupa, anaplan or imos clear communicator who can translate between technical and business stakeholders nice-to-haves maritime finance data modelling (for the gold layer) maritime, shipping or energy industry experience ai/ml data prep, delta live tables, databricks asset bundles interested? send me your cv, availability and expected rate. before you post: no client name appeared in the text you pasted , so there was nothing to strip. i added \"our client, a maritime business\", so check that's accurate if you're working through a consultancy. the client may still be identifiable. maritime plus sap, coupa, anaplan and imos is a narrow combination in singapore. for a public post, swap the four systems for \"erp, procurement, planning and voyage management systems\" and share the names on the call. no rate given. get the day or monthly budget before you source, as contractors will ask first."
-  }
  },
  "1002129026036_551435": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
