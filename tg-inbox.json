@@ -496,7 +496,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_f0cc4b56b0ab": {
@@ -4897,45 +4897,6 @@
    "fail": "<urlopen error _ssl.c:993: The handshake operation timed out>"
   }
  },
- "w_0f78cdc88b8b": {
-  "source": "web",
-  "title": "Системный аналитик DWH/OLAP",
-  "company": "Пивоварни Бочкарев",
-  "location": "Санкт-Петербург",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139847996",
-  "date": "2026-11-25T14:01:10.336000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139847996 | Пивоварни Бочкарев | Системный аналитик DWH/OLAP | Санкт-Петербург |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_e527b6126f17": {
-  "source": "web",
-  "title": "Senior Data Analyst (Онлайн-маркетинг)",
-  "company": "Runello",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/30287951",
-  "date": "2026-11-25T13:29:51.667000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30287951 | Runello | Senior Data Analyst (Онлайн-маркетинг) | Удалённо · весь мир |  | posted: 2026-11-25",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "1001490004436_15697": {
   "chat": "careerspace",
   "chat_id": -1001490004436,
@@ -4995,26 +4956,6 @@
   "fav": false,
   "source": "tg",
   "title": "Junior / Middle DevOps"
- },
- "w_cba070c51dff": {
-  "source": "web",
-  "title": "AI Benchmark Engineer, Inference Performance",
-  "company": "Silicon Data",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/30291132",
-  "date": "2026-11-25T14:20:43.623000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30291132 | Silicon Data | AI Benchmark Engineer, Inference Performance | Удалённо · весь мир |  | posted: 2026-11-25",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_3abf2ec1621e": {
   "source": "web",
@@ -17341,5 +17282,33 @@
   "fav": false,
   "source": "tg",
   "title": "Data Engineer"
+ },
+ "1001483488834_2894": {
+  "chat": "Data jobs — вакансии по data science, анализу данных, аналитике, искусственному интеллекту",
+  "chat_id": -1001483488834,
+  "msg_id": 2894,
+  "date": "2026-12-25T17:21:01+00:00",
+  "link": "https://t.me/datajob/2894",
+  "text": "💻 Data Engineer\nМосква · офис · полная занятость\n\nСбер ищет инженера для DWH, DataLake и LakeHouse. В задачах batch-поставка данных и оптимизация Spark jobs.\n\nТребования:\n— Опыт 1–3 года и промышленные ETL-потоки\n— SQL, Hadoop, Spark, Iceberg\n— Оркестрация, CI/CD, Python или Scala\n\nОфис находится у Кутузовской.\n\n➡️ Подробнее о вакансии на hh.ru",
+  "tags": [
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer"
+ },
+ "1001454051708_1065": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1065,
+  "date": "2026-12-25T17:37:27+00:00",
+  "link": "https://t.me/dataeng_jobs/1065",
+  "text": "ETL Developer\nSopra Steria\n📍 Hybrid · Nantes, Pays de la Loire, France\n🧰 Oracle · PostgreSQL · SQL Server · Talend\nThe role involves designing and developing complex ETL pipelines for a major banking client transformation project. Responsibilities include data architecture, performance optimization, data quality, maintenance, documentation, and collaboration with business, BI, and IT teams. The technical environment includes DataStage and databases such as Oracle, PostgreSQL, and SQL Server.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "ETL Developer"
  }
 }
