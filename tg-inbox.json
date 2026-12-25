@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 105 дн."
+   "why": "висит 106 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 105 дн."
+   "why": "висит 106 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -16437,87 +16437,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_551381": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551381,
-  "date": "2026-12-25T00:55:51+00:00",
-  "link": "https://t.me/revacancy_global/551381",
-  "text": "🟥 Data Engineer | 7 year(s) | Senior | IC\n▫️ EUROPEAN DYNAMICS | Software, Information and Communication Technologies\n▫️ Europe | Paris\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: azure, pyspark, spark, python, sql\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 7 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/european-dynamics-data-engineer-764338",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium"
-   ],
-   "countries": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium",
-    "Bulgaria",
-    "Switzerland",
-    "Cyprus",
-    "Czech Republic",
-    "Germany",
-    "Denmark",
-    "Estonia",
-    "Spain",
-    "Finland",
-    "Faroe Islands",
-    "France",
-    "United Kingdom",
-    "Georgia",
-    "Guernsey",
-    "Gibraltar",
-    "Greece",
-    "Croatia",
-    "Hungary",
-    "Ireland",
-    "Isle of Man",
-    "Iceland",
-    "Italy",
-    "Jersey",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Latvia",
-    "Monaco",
-    "Montenegro",
-    "North Macedonia",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Sweden",
-    "Slovenia",
-    "Svalbard and Jan Mayen",
-    "Slovakia",
-    "San Marino",
-    "Ukraine",
-    "Holy See"
-   ],
-   "text": "we currently have a vacancy for a data engineer fluent in english, to offer his/her services as an expert remotely (within eu) . in the context of the first assignment, the successful candidate will be integrated in the development team of the company that will closely cooperate with a major client’s it team. your tasks develop and maintain data pipelines, data marts, etl processes, data transformations and data export processes; design and implement analytical data models, including data historization and data lineage; implement and maintain data quality controls, validation mechanisms and monitoring processes to ensure data accuracy, consistency and reliability; develop and optimize data processing solutions using azure databricks, python, pyspark, sql and delta lake; perform testing, troubleshooting, performance optimization and operational diagnostics of data pipelines and transformations; support continuous application and data operations, maintenance, deployment and shared platform activities; collaborate with the lead data engineer and other technical teams to ensure reliable and efficient data processing, including regulatory data processing. requirements university degree in it combined with relevant it professional experience of minimum 7 years; experience in data engineering, including the development and maintenance of data pipelines, etl processes and data marts; experience with azure databricks, apache spark, python and pyspark; strong knowledge of sql and experience with complex data transformations and query optimisation; experience with delta lake and analytical data modelling; experience in implementing data quality controls, data validation, data lineage and data historization; experience in testing, troubleshooting, performance optimisation and operational diagnostics of data processing solutions; experience in deployment, maintenance and operational support of data platforms and pipelines; excellent command of the english language. benefits if you are seeking a career in an exciting and dynamic company, where you will offer your services as part of a team of a major european institution, operating in an international, multilingual and multicultural environment where you can expect real chances to make a difference, please send us your detailed cv in english, quoting reference: (22790/12/26). we offer a competitive remuneration (either on contract basis or remuneration with full benefits package), based on qualifications and experience. all applications will be treated as confidential. european dynamics ( www.eurodyn.com ) is a leading software, information and communication technologies company, operating internationally (athens, brussels, luxembourg, copenhagen, stockholm, london, nicosia, hong-kong, valetta, etc). the company employs over 1000 engineers, it experts and consultants (around 3% phd, 36% msc and 53% bsc or equivalent). we design and develop software applications using state-of-the-art technology. the group gene"
-  },
-  "archived": true
- },
  "w_8f5d89a4d6aa": {
   "source": "web",
   "title": "Data Architect (Marketing Data Platform)",
@@ -17285,19 +17204,26 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39733 | Wildberries (RWB) | Data Analyst в направление Cross-border | Удалённо · Москва |  | posted: 2026-12-25",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
- "w_8ff2e1c829de": {
+ "w_2836bc71a194": {
   "source": "web",
-  "title": "Senior Oracle Data Engineer (m/w/d)",
-  "company": "virtual7 GmbH",
-  "location": "Homeoffice, Remote",
+  "title": "Data Engineer",
+  "company": "Ozon",
+  "location": "Москва",
   "comp": "",
-  "site": "Arbeitnow",
-  "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
-  "date": "2026-12-25T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997 | virtual7 GmbH | Senior Oracle Data Engineer (m/w/d) | Homeoffice, Remote | posted: 2026-12-25",
-  "tags": [],
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/141105834",
+  "date": "2026-12-25T18:56:38.488378+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/141105834 | Ozon | Data Engineer | Москва |  | posted: 2026-12-25",
   "status": "new",
   "fav": false
  }
