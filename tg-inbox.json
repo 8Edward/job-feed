@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 101 дн."
+   "why": "висит 102 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 92 дн."
+   "why": "висит 93 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 111 дн."
+   "why": "висит 112 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -4936,26 +4936,6 @@
   },
   "archived": true
  },
- "w_999a7cf769de": {
-  "source": "web",
-  "title": "Senior Data Engineer / DWH",
-  "company": "unknown",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/30287949",
-  "date": "2026-11-25T13:29:51.150000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30287949 | unknown | Senior Data Engineer / DWH | Удалённо · весь мир |  | posted: 2026-11-25",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "1001490004436_15697": {
   "chat": "careerspace",
   "chat_id": -1001490004436,
@@ -5029,7 +5009,12 @@
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30291132 | Silicon Data | AI Benchmark Engineer, Inference Performance | Удалённо · весь мир |  | posted: 2026-11-25",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_3abf2ec1621e": {
   "source": "web",
@@ -16995,7 +16980,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 53 дн."
+   "why": "висит 54 дн."
   },
   "archived": true
  },
