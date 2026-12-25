@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 92 дн."
+   "why": "висит 93 дн."
   }
  },
  "w_21438d9126b0": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 94 дн."
+   "why": "висит 95 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -16610,27 +16610,6 @@
   "status": "new",
   "fav": false
  },
- "w_cff1403e6e62": {
-  "source": "web",
-  "title": "Аналитик данных, Группа аналитики контактного центра",
-  "company": "Ozon",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra",
-  "date": "2026-12-24T23:40:38.406180+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 81 дн."
-  },
-  "archived": true
- },
  "w_55a212631c99": {
   "source": "web",
   "title": "Data Analyst , Promo Аналитик данных, промо",
@@ -17244,6 +17223,29 @@
    "only": [],
    "countries": [],
    "text": "title: bi engineer - branding & ctv team location: ljubljana about teads teads is a leading omnichannel advertising platform building the future of digital advertising where quality content, trusted publishers, ambitious brands, and human creativity can thrive. operating at true scale - processing 18 billion ad opportunities every single day - we connect global brands with a monthly reach of over 2.2 billion unique users. at teads, we believe your impact travels further . we are a borderless team of 1,700+ innovators across 30+ countries who favor outcome over tenure, value trusted autonomy, and use predictive ai to amplify human ingenuity rather than replace it. we move at pace, tackle genuinely complex problems, and foster a high-accountability culture that stays genuinely human. if you are looking for room to build and meaningful scope, you belong here. learn more at www.teads.com . about the opportunity & team this role sits within the branding & ctv product organization, reporting directly to the vp product, branding & ctv. following our recent scaling phases and the rapid growth of connected tv, this team drives our omnichannel advertising product strategy across all our markets. you will collaborate daily with product managers, engineering, product ops, sales, the central bi team, and publisher partnerships to solve complex market challenges, uncover revenue opportunities, and shape the future of the branding & ctv ecosystem at teads. about the role core mission: be the embedded analytics engineer of the branding & ctv product team: build the reliable, well-modeled data foundation on top of massive ad-serving and programmatic data, then turn it into insights and stories that guide roadmap decisions, campaign performance, and supply integrations. two sides of the job, one person: you build the pipelines and models (dbt, sql, git), and you present the results, from looker dashboards to executive presentations, to audiences that are not technical. team alignment: work closely with the vp product and senior leaders across product, sales, studio, publisher development, and tech to translate product and business questions into robust data models, kpi frameworks, and self-service bi. scope of ownership: end-to-end ownership of product analytics across ctv instream/native formats, omnichannel attribution, incrementality measurement, and supply-side monetization, from raw data to the decision it supports. impact metric: success in this role means identifying and improving the key metrics of the branding & ctv portfolio, with data-backed work that directly drives product adoption, yield optimization, and ctv revenue growth. how we work ownership: you see the gap and shape the solution end to end. pace: you act today, not tomorrow. curiosity & learning agility: the way we work is changing fast, and so does your job. you question the status quo, learn quickly, and, above all, turn what you learn into concrete action. curiosity matters to us when it le"
+  }
+ },
+ "1002129026036_551738": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551738,
+  "date": "2026-12-25T08:56:11+00:00",
+  "link": "https://t.me/revacancy_global/551738",
+  "text": "🟥 Director of Data Engineering | 3 year(s) | Senior | Lead\n▫️ CityOfNewYork | Government / Criminal Justice\n▫️ United States of America | Queens\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Director of Data Engineering 3 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cityofnewyork-director-of-data-engineering-764756",
+   "title": "Director of Data Engineering",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "the new york city department of correction (doc) is an integral part of the city’s evolving criminal justice system, participating in reform initiatives and strategies aimed to move the city towards a smaller jail system without compromising public safety. the doc is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers and people in our custody. importantly, safe jails enable doc to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. the doc operates facilities and court commands across the five boroughs with more than 9,500 diverse professionals and knowledgeable experts. the information technology division (itd) is seeking a director of data engineering to lead the strategy, architecture and delivery of doc's enterprise data platform as the agency becomes a modern digital agency. the ideal candidate is a hands-on technical leader who can modernize legacy data systems, build a high-performing team and set the standards that make doc's data trusted, secure and accessible. you will work with itd leadership, architects, application teams and business stakeholders across the agency to make sure doc's data strategy supports its operational needs and strategic vision. responsibilities include but are not limited to: - define and carry out doc's enterprise data strategy and roadmap, including how the agency modernizes legacy data systems and builds a unified data platform for operations, applications and analytics. - lead, mentor and grow a team of data engineers and database developers. set priorities, assign work, manage performance and build a culture of quality, accountability and continuous improvement. - oversee the design and delivery of data pipelines, integrations, migrations and reporting solutions from planning through production, making sure projects meet scope, schedule and quality goals. - set and enforce data governance, security, privacy and quality standards across the agency, including access control, auditing, data retention and documentation, in line with cjis and agency requirements. - work with itd leadership, enterprise architects, application teams and business stakeholders to turn agency priorities into data initiatives, and report progress, risks and results to executive leadership. - evaluate and recommend data technologies, tools and vendors. manage contracts, budgets and partnerships to make sure solutions are cost-effective, scalable and sustainable. computer systems manager - 1005d 1. a master's degree in computer science from an accredited college or university and three (3) years of progressively more responsible, full-time, satisfactory experience in information technology (it) including applications development, systems development, data communications and networking, database administration, data processing, or user services. at least eighteen (18) months of this experience must have been in an administrative, ma"
   }
  }
 }
