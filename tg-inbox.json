@@ -1948,7 +1948,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_4bba52a08409": {
@@ -17293,5 +17293,53 @@
   "fav": false,
   "source": "tg",
   "title": "Senior Data Engineer"
+ },
+ "w_a5d9609b1a55": {
+  "source": "web",
+  "title": "Now hiring: Senior Analytical Data Modeler RemoFirst · Remote, Tunisia Full-time. 5+ years in data modeling, with advanced SQL and dbt…",
+  "company": "@AikiPal",
+  "location": "mastodon.social",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@AikiPal/117847562235766247",
+  "date": "2026-12-25T15:04:53.705000+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@AikiPal/117847562235766247 | @AikiPal | Now hiring: Senior Analytical Data Modeler RemoFirst · Remote, Tunisia Full-time. 5+ years in data modeling, with advanced SQL and dbt… | mastodon.social |  | posted: 2026-12-25",
+  "status": "new",
+  "fav": false
+ },
+ "1001347539956_7526": {
+  "chat": "Job for Frontend (JavaScript + Node.js) Developers",
+  "chat_id": -1001347539956,
+  "msg_id": 7526,
+  "date": "2026-12-25T16:26:01+00:00",
+  "link": "https://t.me/forfrontend/7526",
+  "text": "Миддл / Сеньор Разработчик Vertica / Инженер данных (Node.js)\nв Смарт Геймс Девелопмент — разработчик мобильных игр и приложений, включая жанры «три-в-ряд», головоломки и симуляторы.\nОфис (Санкт-Петербург). Гибкое начало рабочего дня.\nОписание вакансии на GeekJob.ru",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Миддл / Сеньор Разработчик Vertica / Инженер данных (Node.js)"
+ },
+ "1001381822968_5476": {
+  "chat": "Job for Python",
+  "chat_id": -1001381822968,
+  "msg_id": 5476,
+  "date": "2026-12-25T16:38:01+00:00",
+  "link": "https://t.me/forpython/5476",
+  "text": "Data Engineer\nTMC Middle East is the Middle East division of the international high-tech consulting company TMC, specializing in engineering, artificial intelligence, data and cloud technologies.\nOn-site (Dubai, UAE).\nJob description on LinkedIn.\nMore details in Kashiefa Van Der Schyff's post on LinkedIn.",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer"
  }
 }
