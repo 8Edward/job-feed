@@ -975,7 +975,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_2488a2ab963c": {
@@ -1011,7 +1011,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_8456184ecd98": {
@@ -1047,7 +1047,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_b8e24b4bc5c6": {
@@ -1083,7 +1083,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_926accbe52d2": {
@@ -1130,7 +1130,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_fe72a8fe6731": {
@@ -4957,27 +4957,6 @@
   "source": "tg",
   "title": "Junior / Middle DevOps"
  },
- "w_3abf2ec1621e": {
-  "source": "web",
-  "title": "Data Analyst в направление Cross-border",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/39733",
-  "date": "2026-11-25T15:15:28.957960+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39733 | Wildberries (RWB) | Data Analyst в направление Cross-border | Удалённо · Москва |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_0ab00b678f96": {
   "source": "web",
   "title": "Старший аналитик качества и сверки данных / Senior Data Quality Analyst",
@@ -7876,25 +7855,6 @@
   "countries": [],
   "status": "new",
   "fav": false
- },
- "w_8294a5c1a960": {
-  "source": "web",
-  "title": "Azure Database Engineer / DBA (MS SQL, Hyperscale, Terraform)",
-  "company": "Diya",
-  "location": "Удалённо · UA",
-  "comp": "",
-  "site": "Djinni (IT, Украина и удалёнка)",
-  "link": "https://djinni.co/jobs/853371-azure-database-engineer-dba-ms-sql-hyperscale/",
-  "date": "2026-12-03T14:04:56.762382+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://djinni.co/jobs/853371-azure-database-engineer-dba-ms-sql-hyperscale/ | Diya | Azure Database Engineer / DBA (MS SQL, Hyperscale, Terraform) | Удалённо · UA |  | posted: 2026-12-03",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_ac9085335525": {
   "source": "web",
@@ -17310,5 +17270,35 @@
   "fav": false,
   "source": "tg",
   "title": "ETL Developer"
+ },
+ "w_3abf2ec1621e": {
+  "source": "web",
+  "title": "Data Analyst в направление Cross-border",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39733",
+  "date": "2026-12-25T17:56:11.168178+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39733 | Wildberries (RWB) | Data Analyst в направление Cross-border | Удалённо · Москва |  | posted: 2026-12-25",
+  "status": "new",
+  "fav": false
+ },
+ "w_8ff2e1c829de": {
+  "source": "web",
+  "title": "Senior Oracle Data Engineer (m/w/d)",
+  "company": "virtual7 GmbH",
+  "location": "Homeoffice, Remote",
+  "comp": "",
+  "site": "Arbeitnow",
+  "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
+  "date": "2026-12-25T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997 | virtual7 GmbH | Senior Oracle Data Engineer (m/w/d) | Homeoffice, Remote | posted: 2026-12-25",
+  "tags": [],
+  "status": "new",
+  "fav": false
  }
 }
