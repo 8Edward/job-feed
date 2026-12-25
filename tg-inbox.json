@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 94 дн."
+   "why": "висит 95 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 97 дн."
+   "why": "висит 98 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_983610b51830": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 79 дн."
+   "why": "висит 80 дн."
   }
  },
  "w_076b08a90289": {
@@ -4896,34 +4896,6 @@
   "orig": {
    "fail": "<urlopen error _ssl.c:993: The handshake operation timed out>"
   }
- },
- "w_7f38cf6a3886": {
-  "source": "web",
-  "title": "Data engineer (РСХБ-Автоматизация)",
-  "company": "РСХБ-Интех",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139826855",
-  "date": "2026-11-25T10:48:10.087000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139826855 | РСХБ-Интех | Data engineer (РСХБ-Автоматизация) | Москва |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false
- },
- "w_c628de251d76": {
-  "source": "web",
-  "title": "BI-аналитик / аналитик данных",
-  "company": "Онлайн-школа №1",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139822859",
-  "date": "2026-11-25T09:37:23.891000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139822859 | Онлайн-школа №1 | BI-аналитик / аналитик данных | Москва |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false
  },
  "w_38fd4d52eb1f": {
   "source": "web",
@@ -16577,29 +16549,6 @@
   "source": "tg",
   "title": "Product Manager iGaming"
  },
- "1002129026036_551211": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551211,
-  "date": "2026-12-24T16:51:12+00:00",
-  "link": "https://t.me/revacancy_global/551211",
-  "text": "⬜️ HR Data Analyst | IC\n▫️ CX_3001 | Retail\n▫️ United Kingdom | Leicester\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, databricks, power_bi, tableau, google_data_studio, google_suite\nTags: #grey #hr #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "HR Data Analyst IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cx-3001-hr-data-analyst-764116",
-   "title": "HR Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are looking for a hr data analyst to join our head office hr team! based from next ho in enderby, leicester! this is an office based role with flexibility to work from home 2 days per week. the role: based in our established hr services data team at next head office in enderby, as a data analyst you’ll turn “people data” into clear, actionable workforce insights that shape employee initiatives across the business. balancing core day to day reporting with a pipeline of strategic hr projects, you’ll manage the full analytics lifecycle - from gathering requirements and governing data to building automated solutions and using machine learning to forecast trends. you’ll partner with teams right across next, including hr, recruitment, reward, payroll and health & safety. this is an office based role with the flexibility to work from home in line with our hybrid working guidelines and you’ll be welcomed into a collaborative team that will help you get to grips with our data platforms and people systems. what you’ll take on: design, build and deploy intuitive, real time dashboards that track key performance indicators (kpis) and workforce performance for hr and store management. strengthen people data analysis and apply statistical modelling and machine learning in databricks to forecast attrition and inform evidence based decisions. collaborate with hr teams on annual and ad-hoc deep dive analyses - such as salary reviews, talent snapshots, recruitment dashboards and engagement surveys. work with hr, recruitment, reward and payroll to gather reporting requirements, validate data accuracy and present clear insights to non technical stakeholders. maintain high standards of data quality, security and confidentiality while developing scalable people data processes across next. what you'll bring experience interrogating and interpreting complex datasets, paired with good working knowledge of sql and familiarity with modern cloud data platforms like databricks. hands-on ability to turn complex data into clear dashboards using tools such as power bi, google data studio, or tableau, alongside strong working knowledge of google workspace (particularly sheets, forms, and slides). the ability to tailor and present analytical findings plainly to non technical audiences at all levels, building strong working relationships across departments. a solid understanding of gdpr and data integrity standards, with proven experience handling personally identifiable information (pii) and confidential data. strong attention to detail and time management, with a proactive approach to balancing shifting priorities in a collaborative team environment. a degree level qualification or equivalent experience in an analytical, quantitative, or business related field. (experience with oracle hcm, applying machine learning to workforce data, or using google apps script for automation would be an added advantage.)"
-  }
- },
  "1001454051708_1062": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -17187,22 +17136,6 @@
   "status": "new",
   "fav": false
  },
- "w_31cf30c789c2": {
-  "source": "web",
-  "title": "Lead Analytics Engineer",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n34bs6g2hk2r",
-  "date": "2026-11-25T04:05:33.649000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n34bs6g2hk2r | @remote-work-app.bsky.social | Lead Analytics Engineer | Bluesky |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false
- },
  "1002129026036_551586": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17225,5 +17158,77 @@
    "countries": [],
    "text": "why join us? this is an exciting time to join argos. as we embark on a new chapter, you'll have the opportunity to shape the future of one of the uk's most recognisable retail brands. working in a fast-paced, customer-focused environment, you'll tackle meaningful challenges, collaborate with talented colleagues, and see the impact of your work on millions of customers. if you're looking for ownership, growth and the chance to make a real difference, argos is the place for you. a bit about the role: the argos analytics team is undergoing significant transformation, leveraging data to drive change. this analyst role in argos commercial analytics focuses on commercial strategy, including evaluating price campaigns and identifying key steps for pricing strategy development. we want you to have a point of view, combining commercial insight, curiosity, and an understanding of our business to provide recommendations and identify opportunities for improvement. as an analyst at argos, you'll play a key role in unlocking the value of our data to drive commercial success. working within a high-performing team of analysts and supported by analytics managers, you’ll help shape and deliver argos’s strategic ambitions through data-driven insight. deliver commercial value: focus on generating analytical insights that support our commercial business, helping inform pricing strategies and business decisions. apply analytical thinking in context: use your strong analytical foundation to understand how argos operates, recommending tailored approaches to data analysis that reflect our unique business model. collaborate with stakeholders: build and maintain strong relationships across the business, championing a collaborative approach to requirements gathering and analysis development. confidently challenge assumptions and contribute to strategic thinking. stay purpose-driven: work at pace while maintaining high standards of accuracy and professionalism. always stay connected to the “why” behind each project - ensuring your analysis is aligned with business goals and decision-making needs. communicate with impact: present findings with empathy and clarity, translating complex data into compelling stories that resonate with non-technical audiences and inspire action. live our values: embrace values of owning it, making it better, and being human—bringing curiosity, and accountability to everything you do. what you need to know and show: analytical mindset & problem solving: apply logical, creative thinking to complex commercial challenges. leverage novel data sources and predictive techniques to uncover opportunities. technical proficiency: skilled in sql and either r or python, with a numerate background with a solid grasp of statistical methods, including their practical applications and limitations. strategic pricing & analysis: conduct in-depth competitor pricing analysis and evaluate product trends to develop data-driven pricing strategies that enhance profitabili"
   }
+ },
+ "w_5f61a7ea273e": {
+  "source": "web",
+  "title": "Risk Data Analyst [Integrated Risk Management]",
+  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+  "location": "Worldwide",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api",
+  "date": "2026-12-25T06:52:28.175480+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api | Banco Plata, S.A., Institución de Banca Múltiple | Risk Data Analyst [Integrated Risk Management] | Worldwide |  | posted: 2026-12-25",
+  "countries": [],
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 53 дн."
+  },
+  "archived": true
+ },
+ "w_57771bca838c": {
+  "source": "web",
+  "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
+  "company": "G2i Inc.",
+  "location": "Worldwide",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation?utm_source=api",
+  "date": "2026-12-25T06:52:28.175836+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation?utm_source=api | G2i Inc. | Software Engineer, Data, Databases and Storage (AI Task Creation) | Worldwide |  | posted: 2026-12-25",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_ea9cb93ad4b8": {
+  "source": "web",
+  "title": "⚡ Remote Senior Data Engineer at Nearform. ✅ Apply here: https:// jobicy.com/jobs/171414-senior- data-engineer-17",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117845568511217175",
+  "date": "2026-12-25T06:37:51+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117845568511217175 | @Remotely@mastodon.social | ⚡ Remote Senior Data Engineer at Nearform. ✅ Apply here: https:// jobicy.com/jobs/171414-senior- data-engineer-17 | mastodon.world |  | posted: 2026-12-25",
+  "status": "new",
+  "fav": false
+ },
+ "1001601022378_1961": {
+  "chat": "Data Science Jobs",
+  "chat_id": -1001601022378,
+  "msg_id": 1961,
+  "date": "2026-12-25T07:36:37+00:00",
+  "link": "https://t.me/datascienceml_jobs/1961",
+  "text": "Вакансия Старшего аналитика данных (антифрод) в компании «ДАР»\n\nДепартамент аналитических решений (ДАР) погружен во все современные направления работы с данными: BI-системы и системы аналитической отчетности, хранилища и витрины данных, продвинутая аналитика и Big Data, прикладные продукты с использованием Machine Learning, управление данными (Data Governance, Data Quality), разработка методологии и стратегии работы с данными, разработка GenAI платформ.\n\nМы ищем опытного аналитика данных из антифрода и консалтинга, который самостоятельно проводит исследования по банковским транзакциям, ищет подозрительные схемы и напрямую работает с заказчиком - от выявления потребностей до готового прототипа решения.\n\nВажная часть роли - участие в пресейлах: взаимодействие с заказчиками, выявление потребностей, формирование концепций и защита решений.\n\n➡️ Узнай подробнее о вакансии и откликайся",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Вакансия Старшего аналитика данных (антифрод) в компании «ДАР»"
  }
 }
