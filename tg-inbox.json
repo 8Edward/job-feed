@@ -4897,46 +4897,6 @@
    "fail": "<urlopen error _ssl.c:993: The handshake operation timed out>"
   }
  },
- "w_38fd4d52eb1f": {
-  "source": "web",
-  "title": "Главный аналитик данных (DWH)",
-  "company": "Азиатско-Тихоокеанский Банк",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139835804",
-  "date": "2026-11-25T12:28:50.074000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139835804 | Азиатско-Тихоокеанский Банк | Главный аналитик данных (DWH) | Москва |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_5ec1de756b6c": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо ·",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/35354",
-  "date": "2026-11-25T11:33:07.751011+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/35354 | Wildberries (RWB) | Senior Data Engineer | Удалённо · |  | posted: 2026-11-25",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_0f78cdc88b8b": {
   "source": "web",
   "title": "Системный аналитик DWH/OLAP",
@@ -4949,7 +4909,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139847996 | Пивоварни Бочкарев | Системный аналитик DWH/OLAP | Санкт-Петербург |  | posted: 2026-11-25",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_e527b6126f17": {
   "source": "web",
@@ -7988,7 +7953,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://djinni.co/jobs/853371-azure-database-engineer-dba-ms-sql-hyperscale/ | Diya | Azure Database Engineer / DBA (MS SQL, Hyperscale, Terraform) | Удалённо · UA |  | posted: 2026-12-03",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_ac9085335525": {
   "source": "web",
@@ -17276,6 +17246,44 @@
    "only": [],
    "countries": [],
    "text": "what you do implementation and support the corporate data warehouse system developing ad-hoc report queries following the standard development process in the company database development - relational or dimensional data models what you offer knowledge of oracle pl/sql programming experience in informatica powercenter analytical skills and ability to translate user requirements into models and processes communicative, responsible personality, willing to study and advance in new technologies fluently in both spoken and written english nice to have knowledge of etl tools e.g. informatica powercenter, microsoft ssis, sap data services knowledge of reporting and analysis tools e.g. ms ssrs, sap bo, power bi, qlikview knowledge of teradata and/or ms azure experience in generic software development good command in both spoken and written german"
+  }
+ },
+ "1001011903786_76640": {
+  "chat": "Хабр Карьера",
+  "chat_id": -1001011903786,
+  "msg_id": 76640,
+  "date": "2026-12-25T12:19:19+00:00",
+  "link": "https://t.me/habr_career/76640",
+  "text": "Работа в СНГ и за рубежом.\n\nData Analyst в Aston. Минск.\n\nСистемный аналитик (Ташкент) в SimbirSoft. Ташкент.\n\nFlutter-разработчик в hirix. Можно удаленно. Белград.\n\nFullstack-разработчик (Golang+React) в Employ City. Можно удаленно. Белград, Лимассол.\n\nПентестер (офис Кипр) в Employ City. Лимассол.\n\nБольше вакансий\n\n#foreign_countries",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Работа в СНГ и за рубежом."
+ },
+ "1002129026036_551874": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551874,
+  "date": "2026-12-25T12:28:29+00:00",
+  "link": "https://t.me/revacancy_global/551874",
+  "text": "⬜️ Data Engineer (f/m/x) | IC\n▫️ Tourlane | Travel\n▫️ Germany | Berlin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, snowflake, dbt, dagster, aws, terraform\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer (f/m/x) IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/tourlane-data-engineer-f-m-x-764933",
+   "title": "Data Engineer (f/m/x)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "embrace the world: hop on your next adventure with us! welcome to tourlane! we're a tech company on a mission to provide the best experience in travel. we know that vacation time is precious. our goal is to help customers discover the world and create lasting memories. that’s why our ambition is to offer the best experience in travel by seamlessly planning and booking multi-stop trips - led by real experts, fully orchestrated, and worry-free from start to finish. 60 destinations around the world and counting - and with over 150,000 travelers in the dach region, france and the us, we’re on our way to becoming europe’s, and the world's, leading travel company. what is the role about? at tourlane, data engineers are part of the data team and own the data infrastructure used by analytics engineers, data analysts and data scientists. they build data integrations with external platforms and internal services, moving data into and out of the data warehouse using both external tools and pipelines built in-house. they also develop and maintain the platform the data science team relies on to run training pipelines and ml/llm services. beyond the data team, they work closely with engineering and product to define how data is generated, collected and shared across systems. within the data team, they set engineering standards and act as advisors, helping colleagues build reliable data products. as a data engineer, you will: develop and maintain data pipelines, both for ingesting data into the warehouse and for delivering it to downstream tools and services. develop and maintain the data platform, including the infrastructure for training, deploying and serving ml and llm models. build privacy and compliance into data pipelines, including consent handling, protection of personal data and deletion requests in line with gdpr. turn engineering standards into templates and tooling, and help colleagues across the data team apply them. partner with software engineers and product managers to adopt data contracts and integration patterns, so our systems produce data that’s reliable and ready to use. what will you need to be successful? a software engineering background: strong python knowledge and an eye for system design. solid sql and experience with a cloud data warehouse (we use snowflake) and relational databases. hands-on experience with a cloud platform (we use aws) and with containerised deployment. experience with infrastructure as code (we use terraform). experience running jobs and data pipelines on an orchestrator (we use dagster), including reverse etl. working knowledge of dbt and modern data modelling concepts. clear communication with engineers and non-engineers, and the ability to influence peers and take them along. nice to have experience supporting ml or llm-based services in production (model registry, inference pipelines, experiment tracking) data governance, access control and gdpr tooling hands-on experience beyond our current stack (for exampl"
   }
  }
 }
