@@ -16575,35 +16575,6 @@
   "source": "tg",
   "title": "Analytics Engineer"
  },
- "1002129026036_551227": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551227,
-  "date": "2026-12-24T17:23:16+00:00",
-  "link": "https://t.me/revacancy_global/551227",
-  "text": "🟩 FLEX Data Analyst | Junior | IC\n▫️ Asmexternalcareersite\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, java, csharp, javascript, html, python, xml\nTags: #green #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "FLEX Data Analyst Junior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/asmexternalcareersite-flex-data-analyst-764137",
-   "title": "FLEX Data Analyst",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "this is a limited engagement position to complete specific task-oriented goals. these tasks are expected to conclude no later than august 2027. it is possible they may conclude sooner. this position is part of our flex workforce, which designates this job as an assignment-based, non-exempt (hourly) role tied to a specific client project. designs and builds programs using a variety of software applications, techniques, and development tools. writes basic or more routine programs according to specifications provided. develops user interface features, site animation, and special effects. develops code using java, c#, html, javascript, or other programming languages. performs functionality and navigation testing. tests logical structure to meet program requirements. duties write sql queries to fulfill data requests from key stakeholders. attain subject matter expertise in core data tables, schemas, and system functionalities. validate and quality-check query results to ensure accuracy, completeness, and consistency. document query logic, data definitions, and assumptions, and clearly communicate results and limitations to requesters. required qualifications intermediate proficiency with sql, including joins, aggregations, and subqueries. strong ability to interpret business questions and translate them into precise data requirements and query specifications. attention to detail, with strong analytical, problem-solving, and written communication skills. associate's degree in computer science, information systems or a related field, or equivalent relevant experience. 0-2 years of experience with programming or web development activities. preferred qualifications bachelor's degree preferred. experience working with scalable databases and developing applications against a relational database such as oracle or sql server preferred. must be detail oriented, as well as able to work well with clients. experience with java, c#, python, xml, javascript, or other programming languages in order to design and develop prototypes from the ground up. participate in all phases of web application or software development with a focus on design, development, and implementation using java, c#, sql, javascript, or other programming language. experience working with scalable databases and developing applications against a relational database such as oracle or sql server preferred. strong verbal and written communication skills. designs, develops, enhances, debugs, and implements software. troubleshoots production problems related to software applications. ability to multi-task, work well under pressure, and work in a closed environment with others. maintains current knowledge of relevant technology. demonstrates problem solving, logic, and analytic skills. must be able to apply knowledge of technologies, applications, methodologies, processes and tools to support a client, project or entity. compensation ranges compensation ranges for asm research positions vary depending "
-  },
-  "archived": true
- },
  "w_3a027fbd844d": {
   "source": "web",
   "title": "Shield AI is hiring Staff Data & Analytics Engineer, Domain Enablement (R6112) 🔧 🌎 Dallas, Texas ⏰ Full-time 🏢 Shield AI Job details…",
@@ -16638,65 +16609,6 @@
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/sr-data-engineer-at-lamb-weston-apac-4506197781 | Lamb Weston APAC | Sr Data Engineer | Удалённо · Eagle, ID |  | posted: 2026-12-24",
   "status": "new",
   "fav": false
- },
- "w_1e403c0c21cf": {
-  "source": "web",
-  "title": "Старший инженер доступности баз данных",
-  "company": "VK · Дата-сервисы VK Tech",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/55034/",
-  "date": "2026-12-24T23:40:38.404137+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 66 дн."
-  },
-  "archived": true
- },
- "w_9efa9030a215": {
-  "source": "web",
-  "title": "Data Quality Engineer в платформу данных",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx",
-  "date": "2026-12-24T23:40:38.404701+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 69 дн."
-  },
-  "archived": true
- },
- "w_03b91f84857e": {
-  "source": "web",
-  "title": "ML Engineer / Data Scientist (Data Quality)",
-  "company": "USETECH",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality",
-  "date": "2026-12-24T23:40:38.404942+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1536006/ml-engineer-data-scientist-data-quality | USETECH | ML Engineer / Data Scientist (Data Quality) | Удалённо |  | posted: 2026-12-24",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 49 дн."
-  },
-  "archived": true
  },
  "w_cff1403e6e62": {
   "source": "web",
@@ -17230,5 +17142,108 @@
   "fav": false,
   "source": "tg",
   "title": "Вакансия Старшего аналитика данных (антифрод) в компании «ДАР»"
+ },
+ "1002129026036_551641": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551641,
+  "date": "2026-12-25T07:45:56+00:00",
+  "link": "https://t.me/revacancy_global/551641",
+  "text": "🟩 Summer 2027 - Data Analyst  Internship | Junior | IC\n▫️ Summit Logo | Financial services\n▫️ United States of America | Cottage Grove\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #green #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Summer 2027 - Data Analyst Internship Junior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/summit-logo-summer-2027-data-analyst-internship-764647",
+   "title": "Summer 2027 - Data Analyst  Internship",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: summer 2027 - data analyst internship location: cottage grove-home office love working with data and uncovering insights? join summit credit union as a data analyst intern! you'll gain hands-on experience exploring data, developing innovative solutions, and collaborating with technology professionals on real-world projects. build your technical and analytical skills while discovering how data can make a meaningful difference in the lives of our members and communities."
+  },
+  "archived": true
+ },
+ "1002129026036_551720": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551720,
+  "date": "2026-12-25T08:37:07+00:00",
+  "link": "https://t.me/revacancy_global/551720",
+  "text": "🟪 DevOps/Data Engineer | 6 year(s) | Senior | IC\n▫️ Capital Technology Group | IT consulting and software services\n▫️ 110k - 130k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: aws, python, github, terraform, pytest, dbt\nTags: #purple #it #remote #devops\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "DevOps/Data Engineer 6 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capital-technology-group-devops-data-engineer-764733",
+   "title": "DevOps/Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: devops/data engineer location: remote capital technology group provides expert consulting services software development, digital transformation, human-centered design, data analytics and visualization, and cybersecurity. our multidisciplinary teams use agile methodologies to rapidly and incrementally deliver value in close collaboration with our clients. for over a decade, we have been trusted by both federal and commercial clients to solve complex, mission-critical business challenges. the quality of our work has been recognized by our partners and peers through our inclusion in the digital services coalition, a group of forward- thinking firms recognized for excellence in delivering it services. client requirements: applicants must be us citizens and be able to obtain public trust clearance the ctg experience at capital technology group (ctg), our teams are passionate about modernizing how the federal government delivers software. we partner with federal agencies to build secure, scalable, and mission-driven solutions that make a meaningful impact on millions of people. recognized by the washington post as a top workplace in 2025 and 2026. ctg fosters a culture rooted in our core values. our values guide how we work together and support one another, creating an environment where employees feel trusted, empowered, and encouraged to grow both personally and professionally. about the role ctg is seeking a versatile engineer to build deployment and quality for a new data engineering team at a federal financial regulatory agency. you will automate the path from commit to production, build the tests that prove unstructured data pipelines and semantic-layer logic are correct, and use ai-assisted tools to move faster without losing rigor. you will get to build and maintain ci/cd pipelines and infrastructure as code for the team's aws services, including glue, emr, airflow, lambda, containers, opensearch and bedrock resources. build and maintain data pipelines and associated infrastructure writes automated tests for data pipelines: unit tests, data quality checks, schema and contract tests, and regression tests for semantic-layer business logic. builds evaluation checks for unstructured and ai outputs, such as extraction accuracy, chunking and metadata completeness, and retrieval quality for vector search. shortens deployment windows by automating test evidence and release steps that independent testers (iv&v) and change control review. sets up monitoring and alerting so failed jobs and data issues surface quickly. works inside the team as a builder; picks up engineering work when it is needed. who you are a strategic data engineer who enjoys designing complex systems and solving complex challenges strong in modern cloud-based solution design comfortable balancing business needs with technical constraints and long-term strategy a strong communicator collaborative, proactive, and comfortable navigating ambiguity qualifications bachelor's degree in"
+  },
+  "archived": true
+ },
+ "1002129026036_551728": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551728,
+  "date": "2026-12-25T08:39:39+00:00",
+  "link": "https://t.me/revacancy_global/551728",
+  "text": "🟥 BI Engineer - Branding & CTV Team | 5 year(s) | Senior | IC\n▫️ Teads | Digital advertising technology\n▫️ France | Paris\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: dbt, sql, git, looker, bigquery, snowflake\nTags: #red #it #relocation #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "BI Engineer - Branding & CTV Team 5 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/teads-bi-engineer-branding-ctv-team-764741",
+   "title": "BI Engineer - Branding & CTV Team",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: bi engineer - branding & ctv team location: paris about teads teads is a leading omnichannel advertising platform building the future of digital advertising where quality content, trusted publishers, ambitious brands, and human creativity can thrive. operating at true scale - processing 18 billion ad opportunities every single day - we connect global brands with a monthly reach of over 2.2 billion unique users. at teads, we believe your impact travels further . we are a borderless team of 1,700+ innovators across 30+ countries who favor outcome over tenure, value trusted autonomy, and use predictive ai to amplify human ingenuity rather than replace it. we move at pace, tackle genuinely complex problems, and foster a high-accountability culture that stays genuinely human. if you are looking for room to build and meaningful scope, you belong here. learn more at www.teads.com . about the opportunity & team this role sits within the branding & ctv product organization, reporting directly to the vp product, branding & ctv. following our recent scaling phases and the rapid growth of connected tv, this team drives our omnichannel advertising product strategy across all our markets. you will collaborate daily with product managers, engineering, product ops, sales, the central bi team, and publisher partnerships to solve complex market challenges, uncover revenue opportunities, and shape the future of the branding & ctv ecosystem at teads. about the role core mission: be the embedded analytics engineer of the branding & ctv product team: build the reliable, well-modeled data foundation on top of massive ad-serving and programmatic data, then turn it into insights and stories that guide roadmap decisions, campaign performance, and supply integrations. two sides of the job, one person: you build the pipelines and models (dbt, sql, git), and you present the results, from looker dashboards to executive presentations, to audiences that are not technical. team alignment: work closely with the vp product and senior leaders across product, sales, studio, publisher development, and tech to translate product and business questions into robust data models, kpi frameworks, and self-service bi. scope of ownership: end-to-end ownership of product analytics across ctv instream/native formats, omnichannel attribution, incrementality measurement, and supply-side monetization, from raw data to the decision it supports. impact metric: success in this role means identifying and improving the key metrics of the branding & ctv portfolio, with data-backed work that directly drives product adoption, yield optimization, and ctv revenue growth. how we work ownership: you see the gap and shape the solution end to end. pace: you act today, not tomorrow. curiosity & learning agility: the way we work is changing fast, and so does your job. you question the status quo, learn quickly, and, above all, turn what you learn into concrete action. curiosity matters to us when it leads "
+  }
+ },
+ "1002129026036_551729": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551729,
+  "date": "2026-12-25T08:39:39+00:00",
+  "link": "https://t.me/revacancy_global/551729",
+  "text": "🟥 BI Engineer - Branding & CTV Team | 5 year(s) | Senior | IC\n▫️ Teads | AdTech / digital advertising\n▫️ Slovenia | Ljubljana\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, git, looker, bigquery, snowflake\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "BI Engineer - Branding & CTV Team 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/teads-bi-engineer-branding-ctv-team-764742",
+   "title": "BI Engineer - Branding & CTV Team",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: bi engineer - branding & ctv team location: ljubljana about teads teads is a leading omnichannel advertising platform building the future of digital advertising where quality content, trusted publishers, ambitious brands, and human creativity can thrive. operating at true scale - processing 18 billion ad opportunities every single day - we connect global brands with a monthly reach of over 2.2 billion unique users. at teads, we believe your impact travels further . we are a borderless team of 1,700+ innovators across 30+ countries who favor outcome over tenure, value trusted autonomy, and use predictive ai to amplify human ingenuity rather than replace it. we move at pace, tackle genuinely complex problems, and foster a high-accountability culture that stays genuinely human. if you are looking for room to build and meaningful scope, you belong here. learn more at www.teads.com . about the opportunity & team this role sits within the branding & ctv product organization, reporting directly to the vp product, branding & ctv. following our recent scaling phases and the rapid growth of connected tv, this team drives our omnichannel advertising product strategy across all our markets. you will collaborate daily with product managers, engineering, product ops, sales, the central bi team, and publisher partnerships to solve complex market challenges, uncover revenue opportunities, and shape the future of the branding & ctv ecosystem at teads. about the role core mission: be the embedded analytics engineer of the branding & ctv product team: build the reliable, well-modeled data foundation on top of massive ad-serving and programmatic data, then turn it into insights and stories that guide roadmap decisions, campaign performance, and supply integrations. two sides of the job, one person: you build the pipelines and models (dbt, sql, git), and you present the results, from looker dashboards to executive presentations, to audiences that are not technical. team alignment: work closely with the vp product and senior leaders across product, sales, studio, publisher development, and tech to translate product and business questions into robust data models, kpi frameworks, and self-service bi. scope of ownership: end-to-end ownership of product analytics across ctv instream/native formats, omnichannel attribution, incrementality measurement, and supply-side monetization, from raw data to the decision it supports. impact metric: success in this role means identifying and improving the key metrics of the branding & ctv portfolio, with data-backed work that directly drives product adoption, yield optimization, and ctv revenue growth. how we work ownership: you see the gap and shape the solution end to end. pace: you act today, not tomorrow. curiosity & learning agility: the way we work is changing fast, and so does your job. you question the status quo, learn quickly, and, above all, turn what you learn into concrete action. curiosity matters to us when it le"
+  }
  }
 }
