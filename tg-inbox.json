@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1209,7 +1209,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_213481c5409b": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1481,7 +1481,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "1002129026036_358704": {
@@ -17247,5 +17247,20 @@
    "countries": [],
    "text": "the new york city department of correction (doc) is an integral part of the city’s evolving criminal justice system, participating in reform initiatives and strategies aimed to move the city towards a smaller jail system without compromising public safety. the doc is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers and people in our custody. importantly, safe jails enable doc to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. the doc operates facilities and court commands across the five boroughs with more than 9,500 diverse professionals and knowledgeable experts. the information technology division (itd) is seeking a director of data engineering to lead the strategy, architecture and delivery of doc's enterprise data platform as the agency becomes a modern digital agency. the ideal candidate is a hands-on technical leader who can modernize legacy data systems, build a high-performing team and set the standards that make doc's data trusted, secure and accessible. you will work with itd leadership, architects, application teams and business stakeholders across the agency to make sure doc's data strategy supports its operational needs and strategic vision. responsibilities include but are not limited to: - define and carry out doc's enterprise data strategy and roadmap, including how the agency modernizes legacy data systems and builds a unified data platform for operations, applications and analytics. - lead, mentor and grow a team of data engineers and database developers. set priorities, assign work, manage performance and build a culture of quality, accountability and continuous improvement. - oversee the design and delivery of data pipelines, integrations, migrations and reporting solutions from planning through production, making sure projects meet scope, schedule and quality goals. - set and enforce data governance, security, privacy and quality standards across the agency, including access control, auditing, data retention and documentation, in line with cjis and agency requirements. - work with itd leadership, enterprise architects, application teams and business stakeholders to turn agency priorities into data initiatives, and report progress, risks and results to executive leadership. - evaluate and recommend data technologies, tools and vendors. manage contracts, budgets and partnerships to make sure solutions are cost-effective, scalable and sustainable. computer systems manager - 1005d 1. a master's degree in computer science from an accredited college or university and three (3) years of progressively more responsible, full-time, satisfactory experience in information technology (it) including applications development, systems development, data communications and networking, database administration, data processing, or user services. at least eighteen (18) months of this experience must have been in an administrative, ma"
   }
+ },
+ "1001011903786_76638": {
+  "chat": "Хабр Карьера",
+  "chat_id": -1001011903786,
+  "msg_id": 76638,
+  "date": "2026-12-25T10:12:00+00:00",
+  "link": "https://t.me/habr_career/76638",
+  "text": "Вакансии для аналитиков данных на Хабр Карьере.\n\nData analyst / data engineer (LLM/AI, Data) в Top Selection. Можно удаленно. 240 000 — 250 000 ₽.\n\nИнженер поддержки данных (data steward) в Cloud .ru. Москва.\n\nГлавный дата-инженер в Альфа-Банк. Москва.\n\nData engineer в Top Selection. Можно удаленно.\n\nDWH developer в Employ City. Брянск.\n\nБольше вакансий\n\n#data_engineering",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Вакансии для аналитиков данных на Хабр Карьере."
  }
 }
