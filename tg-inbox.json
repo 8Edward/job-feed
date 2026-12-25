@@ -11543,7 +11543,12 @@
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n34bs6g2hk2r | @remote-work-app.bsky.social | Lead Analytics Engineer | Bluesky |  | posted: 2026-11-25",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_1574c6e6d673": {
   "source": "web",
@@ -17240,5 +17245,42 @@
    "countries": [],
    "text": "title: senior/staff data engineer location: san francisco, ca, us #### **about justai** justai is a full-stack agentic marketing platform. we help growth & marketing teams run hyper-personalized marketing using ai. justai learns what works for each person, gets better on its own, and shows exactly how much revenue it drove. brands like coursera, notion, experian and acorns rely on justai to reach their customers. our series a is backed by base10, peak xv and yc, and we’re based in san francisco’s financial district. #### **the role** you’ll own data end to end at justai. that means getting customer data into the platform, making it usable by marketers and agents, building models that improve what each person receives, and measuring how much incremental revenue those decisions drive. our larger customers have tens of millions of profiles each. this role combines hands-on data engineering with deep applied data science. you might trace an unexpected lift result back to an event-tracking issue, redesign the experiment, and ship the pipeline or model change yourself. you’ll also work directly with our agentic infrastructure so agents can use customer data to make decisions and we can measure the quality of their outputs. #### **what you’ll do** * **data engineering.** build and operate the pipelines that ingest customer profiles and events into postgres and clickhouse on aws. own integrations and two-way sync with tools like iterable, braze, klaviyo, [customer.io]( and customer warehouses, including data quality, backfills and replay. * **data science and experimentation.** frame ambiguous product and customer questions as testable hypotheses. design experiments and holdouts, investigate unexpected results, and quantify incremental impact on engagement, conversion and revenue. * **machine learning.** build features and training datasets, then train, ship and monitor models for personalization and decision-making. use offline evaluation and online experiments to determine when a heuristic, ranking model or contextual bandit works best. * **data analytics.** use sql to investigate customer behavior and campaign performance. build the data models and metric definitions behind segmentation, reporting and revenue measurement. * **agentic infrastructure.** work in the agent runtime to connect agents to customer context, features and model outputs. trace how agents use those inputs and build evaluations for ai-generated copy and journeys. * **technical leadership.** write design docs, review data and modeling decisions, and mentor engineers and interns. #### **hard requirements** * 6+ years of professional software engineering experience, not counting internships. * you have held a senior or higher title in software or data engineering. * you’re based in san francisco or willing to relocate. #### **you’ll also bring** * **deep applied data science experience.** you’ve designed experiments, analyzed noisy behavioral data, and made decisions under uncertainty"
   }
+ },
+ "w_3ddc9fa33fbc": {
+  "source": "web",
+  "title": "Data Platform Engineer (Python)",
+  "company": "Alignerr",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32066061",
+  "date": "2026-12-25T04:21:41.573000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32066061 | Alignerr | Data Platform Engineer (Python) | Удалённо · весь мир |  | posted: 2026-12-25",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_0e2d914180ea": {
+  "source": "web",
+  "title": "⚡ Remote Senior Data Engineer at Socure. ✅ Apply here: https:// jobicy.com/jobs/171353-senior- data-engineer-16",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117844890460231143",
+  "date": "2026-12-25T03:45:25+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117844890460231143 | @Remotely@mastodon.social | ⚡ Remote Senior Data Engineer at Socure. ✅ Apply here: https:// jobicy.com/jobs/171353-senior- data-engineer-16 | mastodon.world |  | posted: 2026-12-25",
+  "status": "new",
+  "fav": false
  }
 }
