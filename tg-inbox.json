@@ -16450,46 +16450,6 @@
    "text": "about teads teads is a leading omnichannel advertising platform building the future of digital advertising where quality content, trusted publishers, ambitious brands, and human creativity can thrive. operating at true scale - processing 18 billion ad opportunities every single day - we connect global brands with a monthly reach of over 2.2 billion unique users. at teads, we believe your impact travels further . we are a borderless team of 1,700+ innovators across 30+ countries who favor outcome over tenure, value trusted autonomy, and use predictive ai to amplify human ingenuity rather than replace it. we move at pace, tackle genuinely complex problems, and foster a high-accountability culture that stays genuinely human. if you are looking for room to build and meaningful scope, you belong here. learn more at www.teads.com . about the opportunity & team this role sits within the branding & ctv product organization, reporting directly to the vp product, branding & ctv. following our recent scaling phases and the rapid growth of connected tv, this team drives our omnichannel advertising product strategy across all our markets. you will collaborate daily with product managers, engineering, product ops, sales, the central bi team, and publisher partnerships to solve complex market challenges, uncover revenue opportunities, and shape the future of the branding & ctv ecosystem at teads. about the role core mission: be the embedded analytics engineer of the branding & ctv product team: build the reliable, well-modeled data foundation on top of massive ad-serving and programmatic data, then turn it into insights and stories that guide roadmap decisions, campaign performance, and supply integrations. two sides of the job, one person: you build the pipelines and models (dbt, sql, git), and you present the results, from looker dashboards to executive presentations, to audiences that are not technical. team alignment: work closely with the vp product and senior leaders across product, sales, studio, publisher development, and tech to translate product and business questions into robust data models, kpi frameworks, and self-service bi. scope of ownership: end-to-end ownership of product analytics across ctv instream/native formats, omnichannel attribution, incrementality measurement, and supply-side monetization, from raw data to the decision it supports. impact metric: success in this role means identifying and improving the key metrics of the branding & ctv portfolio, with data-backed work that directly drives product adoption, yield optimization, and ctv revenue growth. how we work ownership: you see the gap and shape the solution end to end. pace: you act today, not tomorrow. curiosity & learning agility: the way we work is changing fast, and so does your job. you question the status quo, learn quickly, and, above all, turn what you learn into concrete action. curiosity matters to us when it leads to something built, tested, or improved. accountability: "
   }
  },
- "1002129026036_550875": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 550875,
-  "date": "2026-12-24T12:50:39+00:00",
-  "link": "https://t.me/revacancy_global/550875",
-  "text": "🟥 Engineering Program Manager - Applied Machine Learning, IS&T Ai & Data Platforms | 5 year(s) | Senior\n▫️ Apple | Technology\n\nOffice 🏢\nRequired languages: 🇬🇧 🇨🇳\n\nSkills: ecs, powerpoint, keynote\nTags: #red #it #it_project_mgmt\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Engineering Program Manager - Applied Machine Learning, IS&T Ai & Data Platforms 5 year(s)",
-  "archived": true,
-  "orig": {
-   "none": true
-  }
- },
- "1002129026036_550877": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 550877,
-  "date": "2026-12-24T12:50:44+00:00",
-  "link": "https://t.me/revacancy_global/550877",
-  "text": "🟪 Staff Data Engineer - Agentic AI & Databricks | 8 year(s) | Senior | IC\n▫️ Cruise | Automotive\n▫️ 165k - 270.9k USD Annually\n▫️ United States of America | Austin, Warren\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: pyspark, spark, databricks, python, sql, github\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Data Engineer - Agentic AI & Databricks 8 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cruise-staff-data-engineer-agentic-ai-databricks-763703",
-   "title": "Staff Data Engineer - Agentic AI & Databricks",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description this role is categorized as hybrid. this means the successful candidate is expected to report to warren global technical center or austin technical center three times per week, at minimum [or other frequency dictated by the business if more than 3 days]. the role the quality & safety data platform team builds the governed data products behind gm quality, warranty, dealer, and vehicle analytics. we are hiring a hands-on staff data engineer who writes spark and pyspark every day, builds production solutions on azure databricks, and designs and ships agentic ai systems that do real engineering work: generating and testing pipeline code, validating data, triaging failures, and answering questions over governed data. this is a hands-on individual contributor role with no direct reports. most of your time goes into designing, writing, testing, and shipping code. the interview process includes a live pyspark coding exercise and a technical walkthrough of an agentic ai or rag solution you built and deployed. what you’ll do write, test, and tune production spark and pyspark code for batch and streaming data products on azure databricks. build pipelines with spark declarative pipelines (lakeflow), delta lake, unity catalog, and bronze/silver/gold lakehouse patterns that quality, warranty, and ai applications can trust. implement incremental processing, change data capture, schema evolution, and performance tuning (partitioning, liquid clustering, join strategies, caching) on large datasets. build automated data-quality checks, reconciliation tests, lineage, and alerting; investigate and fix pipeline issues in production. package and deploy code with databricks asset bundles, workflows/jobs, github actions, and secure workload identity. build data services and apis that expose trusted, well-documented data to applications and agents. agentic ai engineering design, build, deploy, and operate ai agents and agentic workflows that automate data-engineering tasks such as code generation and conversion, pipeline testing, validation triage, troubleshooting, and documentation. implement multi-step and multi-agent orchestration: task decomposition, tool and function calling, state and context handling, retries, timeouts, and recovery from partial failures. connect agents to databricks workloads, governed data, apis, and engineering tools through model context protocol (mcp) servers or equivalent interfaces with scoped permissions and auditable actions. package what you build as reusable agents, tools, libraries, and templates that other engineers can adopt. retrieval-augmented generation (rag) design, build, and deploy end-to-end rag solutions over enterprise documents and governed tables: ingestion and parsing, chunking, metadata enrichment, embedding, indexing, and incremental refresh as source data changes. implement retrieval strategies that fit the data: vector, keyword, and hybrid search, metadata filtering, query rewriting, and reranking. buil"
-  }
- },
  "w_3e85e556465e": {
   "source": "web",
   "title": "Architect Data Engineer (Oracle EBS) IRC310710",
@@ -16517,52 +16477,6 @@
   "pipeline_line": "- [ ] https://si.linkedin.com/jobs/view/bi-engineer-branding-ctv-team-at-teads-4504201643 | Teads | BI Engineer - Branding & CTV Team | Удалённо · Ljubljana, Ljubljana, Slovenia |  | posted: 2026-12-24",
   "status": "new",
   "fav": false
- },
- "1002129026036_550913": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 550913,
-  "date": "2026-12-24T13:27:00+00:00",
-  "link": "https://t.me/revacancy_global/550913",
-  "text": "🟪 Senior Data Engineer | 8 year(s) | Senior | IC\n▫️ AIRCommunities | Real Estate\n▫️ 125k - 145k USD Annually\n▫️ United States of America | Denver\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 8 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/aircommunities-senior-data-engineer-763752",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are seeking an experienced senior data engineer to join our dynamic data team. the ideal candidate has a deep background in designing, building, and optimizing modern data pipelines and cloud‑based data platforms. in this role, you will contribute to the development of scalable data infrastructure that supports analytics, machine learning, and essential business applications across the organization. what you will do: design, develop, and maintain scalable data pipelines for ingesting, transforming, and delivering large and diverse datasets. write efficient, reusable sql and/or python code for data ingestion, transformation, automation, and integration. optimize data workflows for performance, reliability, security, and cost‑efficiency in cloud environments. collaborate with data scientists, analysts, application teams, and business stakeholders to understand data needs and deliver solutions. implement data governance and security practices across pipeline components and data assets. monitor data flows, troubleshoot issues, and ensure data quality, availability, and integrity. integrate data from a wide range of internal and external sources into centralized data platforms. contribute to knowledge sharing and provide guidance to less‑experienced engineers when needed. stay informed on emerging tools and architectures and contribute insights for continuous improvement. perform performance tuning and optimization across ingestion, transformation, and storage layers. what you should have: bachelor’s degree in computer science, engineering, or related field, or equivalent experience. 8+ years of experience in data or related engineering roles, with 5+ years focused on data engineering. advanced proficiency in sql and/or python for data processing, transformation, and automation. hands‑on experience building and optimizing data pipelines and integration workflows. strong understanding of data modeling, performance optimization, and query tuning. experience working with cloud platforms and their data ecosystems. knowledge of etl/elt concepts, orchestration patterns, and automated data workflows. understanding of data governance, security, and handling sensitive or regulated data (e.g., pii). experience with version control and ci/cd practices. strong problem‑solving skills and comfort working with complex or unstructured datasets. strong analytical and troubleshooting abilities, including root‑cause analysis. preferred: experience with distributed data processing or declarative pipeline frameworks. familiarity with cloud‑native functions and workflow orchestration tools. experience with data governance frameworks, metadata management, or cataloging solutions. knowledge of columnar storage and big‑data file formats. familiarity with modern table formats such as parquet, delta, or iceberg. required soft skills: strong communication skills and the ability to articulate technical concepts clearly. collaborative mindset with experience working across cros"
-  }
- },
- "1002129026036_550914": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 550914,
-  "date": "2026-12-24T13:27:00+00:00",
-  "link": "https://t.me/revacancy_global/550914",
-  "text": "🟪 Data Engineer - Avanade Conversion | 7 year(s) | Senior | IC\n▫️ Accenture Federal Services | Information Technology Services\n▫️ 103.2k - 196.4k USD Annually\n▫️ United States of America | Washington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer - Avanade Conversion 7 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/accenture-federal-services-data-engineer-avanade-conversion-763753",
-   "title": "Data Engineer - Avanade Conversion",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: data engineer - avanade conversion location: washington, dc at accenture federal services, nothing matters more than helping the us federal government make the nation stronger and safer and life better for people. our 13,000+ people are united in a shared purpose to pursue the limitless potential of technology and ingenuity for clients across defense, national security, public safety, civilian, and military health organizations. join accenture federal services, a technology company within global accenture. recognized as a glassdoor top 100 best place to work, we offer a collaborative and caring community where you feel like you belong and are empowered to grow, learn and thrive through hands-on experience, certifications, industry training and more. join us to drive positive, lasting change that moves missions and the government forward! key responsibilities apply data engineering principles to develop reusable workflows for data ingestion, data quality, transformation, and optimization. build and maintain scalable data pipelines using etl tools and processes. deploy data solutions into production environments. migrate data from legacy data warehouses using modern cloud architecture principles. automate data flows to enable efficient and reliable data consumption. design and implement business processes that support data governance. develop and advise on data quality rules and standards. establish and maintain data compliance policies and governance frameworks. optimize data workflows and ensure efficient data processing across systems. required qualifications bachelor’s degree or equivalent experience, or 4 years of relevant experience in lieu of a degree. 7 additional years of relevant professional experience. experience as a data engineer designing and implementing data pipelines. hands-on experience with etl tools and data integration processes. experience deploying data solutions into production environments. experience migrating data from legacy data warehouses to cloud-based platforms. knowledge of cloud architecture principles. experience with microsoft azure sql environments. experience automating data ingestion, transformation, and delivery processes. understanding of data governance, data quality, and data compliance practices. preferred experience experience developing reusable data engineering workflows and frameworks. exposure to cloud-based data migration initiatives. experience designing and implementing data governance frameworks. experience establishing data quality rules and compliance policies. experience optimizing large-scale data workflows and etl processes. experience deploying and supporting solutions within cloud environments. familiarity with modern data architecture and enterprise data management best practices. experience supporting automated, scalable data platforms in azure-based environments. as required by local law, accenture federal services provides reasonable ranges of compensation for hired roles based"
-  }
  },
  "1002129026036_550928": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17183,6 +17097,86 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 81 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_551474": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551474,
+  "date": "2026-12-25T02:42:56+00:00",
+  "link": "https://t.me/revacancy_global/551474",
+  "text": "🟥 Senior Application Software Engineer, Data & Analyitcs (f/m/d) | Senior | IC\n▫️ Isar Aerospace | Aerospace\n▫️ Germany | Vaterstetten\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: typescript, react, redux, mobx, cypress, playwright, storybook, gitlab\nTags: #red #it #reactjs\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Application Software Engineer, Data & Analyitcs (f/m/d) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/isar-aerospace-senior-application-software-engineer-data-analyitcs-f-m-d-764443",
+   "title": "Senior Application Software Engineer, Data & Analyitcs (f/m/d)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "mission brief our data platform consolidates structured and unstructured test, flight, and process data from across the company, so that engineering, analysis, and launch teams can make data-driven decisions from one place. as senior application software engineer on the data platform you own the application and frontend architecture and build the web applications that make that data usable: live monitoring of real-time data, exploration of time-series and frequency-domain measurements, and dashboards that hold up at high data rates. you set the direction of our design system, define how high-frequency data is rendered, and own the performance and maintainability of the platform. your role in our space mission: own the application and frontend architecture of the data platform, make trade-offs explicit, and record the reasoning. build and maintain complex web applications, including real-time monitoring with a range of visualisation types for test and launch campaigns. define how high-frequency data is rendered in the browser - strategy, downsampling, data budgets - and own our performance targets. lead the evolution of the component libraries other teams build on. co-design the apis and services behind the frontend with backend and data engineers. author technical and user documentation guide less experienced engineers through code review, pairing, and mentoring. qualification checklist degree in software engineering, computer science, data science, or comparable. strong typescript skills, with substantial experience owning production web applications, preferably react. demonstrated experience charting high-frequency scientific data and its rendering constraints. experience owning frontend architecture: state and module boundaries, component libraries, maintainability across teams. in-depth knowledge of implementing websockets, streaming technologies or similar technolgies with realtime high frequency data. microservice architecture and api design, co-designing apis with backend and data teams. automated testing (unit and functional), especially cypress or playwright; ci/cd, preferably gitlab. redux and mobx in large-state applications; styled-components or tailwind. storybook-driven component libraries and design-system governance knowledge in data platforms such as databricks, fabric, azure data factory, snowflake or similar. experience in working effectively and efficiently with ai-assisted or agentic coding. mentoring engineers and leading technical work without formal authority. bonus skills kafka or other streaming technology; infrastructure and cloud basics. experience with use cases for realtime telemetry interpretation, such as aerospace operations, racing or similar. benefits employee participation program: share in our success through our virtual company share program 30 days of vacation: enjoy the days off to relax and recharge company pension plan: secure your future with our company pension plan, featuring a 20% employer contributio"
+  }
+ },
+ "1002129026036_551477": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551477,
+  "date": "2026-12-25T02:42:57+00:00",
+  "link": "https://t.me/revacancy_global/551477",
+  "text": "⬜️ Application Software Engineer, Data & Analytics (f/m/d) | IC\n▫️ Isar Aerospace | Aerospace\n▫️ Germany | Parsdorf\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: typescript, react, cypress, playwright, gitlab, azure, databricks\nTags: #grey #it #reactjs\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Application Software Engineer, Data & Analytics (f/m/d) IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/isar-aerospace-application-software-engineer-data-analytics-f-m-d-764447",
+   "title": "Application Software Engineer, Data & Analytics (f/m/d)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "mission brief our data platform consolidates structured and unstructured test, flight, and process data from across the company, so that engineering, analysis, and launch teams can make data-driven decisions from one place. as application software engineer on the data platform you build the web applications that make that data visually accessible: live monitoring of real-time data, exploration of time-series and frequency-domain measurements, and dashboards that hold up at high data rates. you work on our design system, contribute to shared component libraries, and own the performance of the features you ship. your role in our space mission build and maintain complex web applications with a focus on application and frontend development. create applications for monitoring real-time data with a range of visualisation types. develop on top of our design system and contribute reusable components to our shared libraries. visualise high-frequency scientific data - time series and frequency-domain measurements - live in the browser. improve the performance and responsiveness of our applications, and measure the effect of your changes. contribute to architectural decisions through trade-off analysis, and help design the apis behind the frontend. author technical and user documentation for the features you own. review code and share your know-how, growing towards mentoring less experienced engineers. qualification checklist degree in software engineering, computer science, data science, or comparable. solid typescript skills, with hands-on experience building production web applications. practical experience with at least one major frontend framework, preferably react. experience charting large or high-frequency datasets (time series, frequency domain), including the rendering-performance constraints. working knowledge of microservice-based backends and api design; comfortable with rest and websocket apis. experience with automated testing (unit and functional), especially cypress or playwright. experience with ci/cd, preferably gitlab. experience in working effectively and efficiently with ai-assisted or agentic coding. familiarity with data platforms such as fabric, azure data factory, databricks, or snowflake. nice to have redux, mobx, styled-components, tailwind, or another css framework. storybook for component library development. restful and websocket-based applications built with java and spring, or services in c#/.net. kafka or other streaming technology; infrastructure, cloud, and networking basics. interest in aerospace engineering use cases. benefits employee participation program: share in our success through our virtual company share program 30 days of vacation: enjoy the days off to relax and recharge company pension plan: secure your future with our company pension plan, featuring a 20% employer contribution after the probation period subsidised lunch: stay energised with delicious, subsidised lunches every day rental clothing with laundry"
+  }
+ },
+ "1002129026036_551494": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551494,
+  "date": "2026-12-25T03:03:07+00:00",
+  "link": "https://t.me/revacancy_global/551494",
+  "text": "🟨 Data Analyst | 2 year(s) | Middle | IC\n▫️ Sensor Tower | Digital intelligence\n▫️ United Kingdom | London\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, r, tableau, grafana, apache_superset\nTags: #yellow #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst 2 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/sensor-tower-data-analyst-764465",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United Kingdom"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "text": "sensor tower’s digital intelligence platform provides unparalleled insight into market trends, advertising, competitor’s strategies, and consumer/user audience across mobile, web, and gaming. sensor tower’s insights are trusted by more than 2,500 enterprises worldwide across tech, retail/commerce, entertainment/media, gaming, consumer packaged goods and finance. about this role: we are seeking an outstanding data analyst interested in working in the hot space of mobile and digital analytics to join the data science organization at sensor tower. sensor tower is the gold standard for the mobile app market and first party data, leveraging a variety of data sources, machine learning algorithms, artificial intelligence, data science methodologies, and software engineering to create market estimates, market insights, and other kpi’s for mobile apps, websites and beyond. we need self-driven and motivated performers who can take full ownership of the tasks they work on to join our stellar team. as a data analyst at sensor tower, you will help analyze, monitor, and deliver comprehensive and high-quality app and web market data to professionals. you will be empowered to work independently with the support of team members spread across the world. you will also be the key contributor to the new and existing product data quality analysis and convert it into actionable insight for internal and external stakeholders. you will help build, maintain, and enhance the monitoring system with systematic and statistical measurements to ensure quality of the core intelligence data products. you will work closely with product managers, data scientists, and the engineering team to develop, sustain and improve our products and deliver estimates to customers with pride. what you will focus on: data profiling, data cleansing, data quality monitoring, and root cause analysis. taking full responsibility for core intelligence product data quality. deep understanding of the data structure and relationships in large, complex datasets. owning regular data monitoring activities. identifying and implementing improvements to monitoring and data quality control. developing high-quality automated and reusable monitoring and improvement solutions to secure ongoing data quality. working at the front lines to troubleshoot quickly and efficiently when issues arise. handle client queries and ad-hoc requests from external teams to keep trust in our data quality. perform in-depth analysis of new product quality and provide strong support to stakeholders such as product managers, data scientists, and engineers. understand the end-to-end data pipeline and the methodology and work together with data scientists and engineers to suggest improvements. developing quality indicators and diagnostic tests for implementation of machine learning models. identifying relationships within large and seemingly unrelated data. analyzing public data that could be used to complement current and future projects. "
+  },
+  "archived": true
  }
 }
