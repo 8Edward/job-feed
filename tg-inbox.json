@@ -16474,52 +16474,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_551435": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551435,
-  "date": "2026-12-25T02:35:31+00:00",
-  "link": "https://t.me/revacancy_global/551435",
-  "text": "⬜️ Experienced Data Engineer | IC\n▫️ Back Market | E-commerce\n▫️ France | Paris\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, airflow, bigquery, kafka, dbt, terraform, kubernetes\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Experienced Data Engineer IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/back-market-experienced-data-engineer-764401",
-   "title": "Experienced Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "hi, we’re back market. we’re here to help make tech reliable, affordable, and better than new . we're a global marketplace for refurbished devices, helping lower our collective environmental impact by providing trustworthy, affordable tech with 92% less carbon emissions than new. yep, you read that right. turns out refurbished tech is way better for the planet than new. in fact, with every device purchased on back market, our positive impact on the planet grows. from our customer care representatives to our software engineer, every individual at back market cuts the planet — and consumers — a break. our mission is simple: to do more with what we already have. are you ready to join us? within the bot (bureau of technology) department, the platform tribe plays a central role in designing and maintaining the core technical components of our infrastructure, providing key tools, services, and solutions to support the development of our products and engineers. the data platform team’s role is to design, build, and scale the data infrastructure, pipelines, and self-service tools to support data-driven decision making across all teams. our goal is to enable our users, from raw data ingestion to actionable business intelligence. as a data engineer within this team, you’ll join a passionate group dedicated to removing data friction, automating complex processes, and accelerating analytics innovation across all our squads. your mission we are looking for an experienced data engineer to help us build & operate a set of data services to support the growth of the business: you will help take care of the data collection, processing, and delivery infrastructure behind the scenes. you will also contribute to the operational event-driven architecture by building, improving and maintaining the inter-services communication components. you will be working in an agile “build it and run it” environment where engineering teams build, launch, monitor, and support the product that they own. what you’ll work on self-service data platform : build and improve the data ecosystem, making it seamless for analysts, scientists, developers and business users to produce, access, explore, and analyze data independently. operational data platform : improve and maintain the inter service event-driven architecture, making it seamless for developers to produce and exchange operational data in a standardized, controlled, easy to use and monitor manner. data architecture & engineering : design and maintain scalable data pipelines, warehouses, and lake architectures that handle large volumes of internal and external data efficiently. collaboration : work closely with data scientists, analysts, business teams, marketing, and product to understand their data needs and provide tailored solutions for dashboards, reporting, and analytics. platform reliability : ensure the scalability, security, stability, and availability of our data infrastructure, implementing best practices for data governan"
-  }
- },
- "1002129026036_551455": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551455,
-  "date": "2026-12-25T02:41:42+00:00",
-  "link": "https://t.me/revacancy_global/551455",
-  "text": "🟥 Senior Data Quality Analyst | 4 year(s) | Senior | IC\n▫️ Huntington | Financial Services\n▫️ United States of America | Columbus\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #red #it #data_analysis\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Quality Analyst 4 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/huntington-senior-data-quality-analyst-764424",
-   "title": "Senior Data Quality Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "description summary: the senior data quality analyst will understand metadata for critical data and data issue management and be able to work collaboratively with internal teams and business partners to maximize resolution of data quality issues. duties and responsibilities: works with business partners to understand requirements for data use, analysis, and quality. monitors business perception of data quality to establish subjective quality measures. profiles data from internal and external sources. informs solution design and improvements to meet data quality goals. liaises with data governance to communicate data quality issues and consults on remediation initiatives. establishes parameters for a data/data set. implements systematic data quality monitoring for both objective and subjective measures. reports findings and works proactively with data governance, data curators, business systems to identify root cause and facilitate the remediation and improvement of data quality. coordinates with data curators to ensure data accessibility and quality. contributes to management of central data stores and metadata to establish quality expectations. manages processes associated with data quality. perform other duties as assigned. basic qualifications: bachelor’s degree (computer science, business administration, economics or related fields) or equivalent relevant work experience 4+ years of experience with data quality and demonstrated experience with the following: working with or in business operations and reporting processes, executing data quality analysis exercises within complex, federated data, and system architecture, and/or translating business data needs into technical language and partnering with it teams to ensure effective qa / uat of solution delivery preferred qualifications: strong interpersonal and communication skills strong problem-solving skills, focusing on outcomes and results understanding of olap, sql, query skills, and business intelligence technologies/concepts understand dataops and devops operational styles understanding of data management and data quality principles, best practices and processes technical knowledge, skills and experience using data management and specifically data quality tools, including understanding of relational databases, data warehouse concepts and sql and query writing skills working knowledge of available data sources and how they relate to each other collaborative working style and ability to facilitate cooperation with business stakeholders and analysts willingness and ability to learn new technologies on the job financial services background exempt status: (yes = not eligible for overtime pay) ( no = eligible for overtime pay) yes workplace type: office our approach to office workplace type certain positions outside our branch network may be eligible for a flexible work arrangement. we’re combining the best of both worlds: in-office and work from home. our approach enables our teams to deepen c"
-  }
- },
  "1002129026036_551474": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17218,7 +17172,12 @@
   ],
   "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-25",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 70 дн."
+  },
+  "archived": true
  },
  "w_28c5e19813a3": {
   "source": "web",
@@ -17232,165 +17191,112 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-25",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 60 дн."
+  },
+  "archived": true
  },
- "w_a18d0b56bb98": {
+ "w_cd5ed007b566": {
   "source": "web",
-  "title": "Data Analyst",
-  "company": "Top Selection",
-  "location": "Удалённо · от 265 000 до 280 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000170238",
-  "date": "2026-12-24T14:27:12+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170238 | Top Selection | Data Analyst | Удалённо · от 265 000 до 280 000 ₽ |  | posted: 2026-12-24",
-  "status": "new",
-  "fav": false
- },
- "w_872c05a3ba9b": {
-  "source": "web",
-  "title": "Тимлид разработки в команду DWH",
-  "company": "Авито",
-  "location": "Удалённо · от 500 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168291",
-  "date": "2026-12-23T12:27:14+03:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-23",
-  "status": "new",
-  "fav": false
- },
- "w_ddc14a35520b": {
-  "source": "web",
-  "title": "Backend-разработчик BItrix/PHP (cтажер)",
-  "company": "ИТ-компания «Лоция»",
+  "title": "Разработчик баз данных BI/DWH",
+  "company": "Монетка",
   "location": "Удалённо",
   "comp": "",
   "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168358",
-  "date": "2026-12-22T10:27:36+03:00",
+  "link": "https://career.habr.com/vacancies/1000151387",
+  "date": "2026-12-23T08:02:46+03:00",
   "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168358 | ИТ-компания «Лоция» | Backend-разработчик BItrix/PHP (cтажер) | Удалённо |  | posted: 2026-12-22",
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000151387 | Монетка | Разработчик баз данных BI/DWH | Удалённо |  | posted: 2026-12-23",
   "status": "new",
   "fav": false
  },
- "w_87d7dded3da3": {
-  "source": "web",
-  "title": "Data Analyst / Data Engineer (LLM/AI, Data)",
-  "company": "Top Selection",
-  "location": "Удалённо · от 240 000 до 250 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169259",
-  "date": "2026-12-21T23:30:22+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false
- },
- "w_05f2dc4776ff": {
-  "source": "web",
-  "title": "Аналитик DWH",
-  "company": "Top Selection",
-  "location": "Удалённо · от 200 000 до 250 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000170935",
-  "date": "2026-12-21T13:30:39+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false
- },
- "w_5eee22a900d5": {
+ "w_00fe6ed80716": {
   "source": "web",
   "title": "Data Engineer",
   "company": "Top Selection",
-  "location": "Удалённо · от 190 000 до 200 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000171101",
-  "date": "2026-12-21T01:52:43+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171101 | Top Selection | Data Engineer | Удалённо · от 190 000 до 200 000 ₽ |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false
- },
- "w_abf551a026fc": {
-  "source": "web",
-  "title": "Аналитик DWH",
-  "company": "Top Selection",
-  "location": "Удалённо · от 190 000 до 210 000 ₽",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000171029",
-  "date": "2026-12-21T01:12:53+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false
- },
- "w_7f17bfd7a7ff": {
-  "source": "web",
-  "title": "Системный аналитик DWH/Проектная работа/ АУТСТАФФ",
-  "company": "Extyl",
   "location": "Удалённо",
   "comp": "",
   "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169643",
-  "date": "2026-12-19T14:27:09+03:00",
+  "link": "https://career.habr.com/vacancies/1000167921",
+  "date": "2026-12-21T11:27:30+03:00",
   "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-19",
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-21",
   "status": "new",
   "fav": false
  },
- "w_5a5729af4668": {
+ "w_4ed60acf5391": {
   "source": "web",
-  "title": "Senior Аналитик DWH / Аналитик данных",
-  "company": "Top Selection",
-  "location": "Удалённо · от 210 000 до 225 000 ₽",
+  "title": "Senior Data Engineer",
+  "company": "Джетлин",
+  "location": "Удалённо",
   "comp": "",
   "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169560",
-  "date": "2026-12-18T13:27:14+03:00",
+  "link": "https://career.habr.com/vacancies/1000169350",
+  "date": "2026-12-19T10:27:22+03:00",
   "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-18",
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-19",
   "status": "new",
   "fav": false
  },
- "w_9890ee7dcdef": {
+ "w_cbb9f835110b": {
   "source": "web",
-  "title": "Software Engineer, Data Infrastructure",
-  "company": "Genesis",
-  "location": "San Carlos, CA",
+  "title": "BI-аналитик",
+  "company": "Иви",
+  "location": "Москва (Дмитровская)",
   "comp": "",
-  "site": "Genesis",
-  "link": "https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c",
-  "date": "2026-04-30T18:37:18.519000+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c | Genesis | Software Engineer, Data Infrastructure | San Carlos, CA |  | posted: 2026-04-30",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37221-bi-analitik",
+  "date": "2026-12-10T09:10:18.748385+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37221-bi-analitik | Иви | BI-аналитик | Москва (Дмитровская) |  | posted: 2026-12-10",
   "status": "new",
   "fav": false
  },
- "w_f3cc8ebfb0da": {
+ "w_fdf5ffda668c": {
+  "source": "web",
+  "title": "Marketing Data Analyst (Bangkok Based, Relocation provided)",
+  "company": "Agoda (офис в Бангкоке)",
+  "location": "Bangkok",
+  "comp": "",
+  "site": "Agoda (офис в Бангкоке)",
+  "link": "https://job-boards.greenhouse.io/agoda/jobs/6219574",
+  "date": "2026-12-10T04:36:40-05:00",
+  "tags": [
+   "офис_бангкок"
+  ],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/6219574 | Agoda (офис в Бангкоке) | Marketing Data Analyst (Bangkok Based, Relocation provided) | Bangkok |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_b30b104db4fc": {
   "source": "web",
   "title": "Software Engineer, Data Infrastructure",
   "company": "Genesis",
-  "location": "Paris",
+  "location": "London",
   "comp": "",
   "site": "Genesis",
-  "link": "https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553",
-  "date": "2026-04-30T18:37:05.871000+00:00",
+  "link": "https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf",
+  "date": "2026-09-07T13:50:02.877000+00:00",
   "tags": [
    "ru-company"
   ],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553 | Genesis | Software Engineer, Data Infrastructure | Paris |  | posted: 2026-04-30",
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf | Genesis | Software Engineer, Data Infrastructure | London |  | posted: 2026-09-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_9e2964ac2cf1": {
+  "source": "web",
+  "title": "Senior Manager, Data Engineering",
+  "company": "Headway",
+  "location": "New York City",
+  "comp": "",
+  "site": "Headway",
+  "link": "https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671",
+  "date": "2026-06-12T17:18:34.801000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671 | Headway | Senior Manager, Data Engineering | New York City |  | posted: 2026-06-12",
   "status": "new",
   "fav": false
  }
