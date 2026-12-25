@@ -16428,36 +16428,6 @@
    "text": "come join our family at in-n-out burger! in-n-out burger's it infrastructure department has an excellent opportunity for a data engineer iii located in san dimas, ca . in this role, you'll operate in a highly collaborative environment where data engineers work across data integration, development, data platform operations, and business intelligence teams to support and implement reporting and analytics used by in-n-out burger. our data platform currently runs on oracle, with an active move toward modern cloud and lakehouse tooling underway. prior oracle experience is a plus, not a requirement. strong sql fundamentals and the ability to ramp up quickly on new platforms matter more than which specific platform you've used before. *this role is based full-time in office and may be located in either san dimas, ca or irvine, ca. general responsibilities design, build and maintain data architectures, integrations and pipelines that align with business and technical requirements. develop reliable data sets, data models and curated data layers to support analytics, reporting, dashboard and business intelligence solutions. partner with the analytics team and business stakeholders to design and deliver curated datasets that enable reporting, data visualizations, self-service analytics and data-driven decision-making. identify opportunities to improve data reliability, efficiency, scalability and overall data quality. build and support api integrations to handle increasing data volume, system complexity and business demand. engineer scalable data pipelines and curated data layers that integrate, transform, and standardize complex data from disparate source systems to meet business, analytical and technical requirements. implement data quality monitoring, validation, and control processes to ensure production data is accurate, complete, timely, and reliable for business users, reporting, analytics and downstream processes. perform data analysis to troubleshoot data related issues, identify root causes and assist with issue resolution. work closely with frontend engineers, backend engineers, product managers, analysts, and business teams to support long-term data platform strategy. monitor performance of data pipelines, integrations, data flows and sql based systems. optimize sql (and pl/sql, where applicable) workloads, transformation processes, and data flows to support scalable analytics, integration, and reporting solutions. document data pipelines, source-to-target mappings, business rules, transformation logic and operational processes. maintain confidentiality and security of sensitive, confidential, and business critical data. work schedule and benefits full-time position, exempt office hours in san dimas, ca: monday-friday, 8:00 am-5:00 pm department needs may require occasional overtime occasional work outside of standard business hours may be required excellent benefits to include medical, dental, vision, life insurance, fsa’s, 401(k)/profit sharin"
   }
  },
- "1002129026036_550715": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 550715,
-  "date": "2026-12-24T10:42:59+00:00",
-  "link": "https://t.me/revacancy_global/550715",
-  "text": "🟪 Data Platform & Integration Engineer (Contract) | Senior | IC\n▫️ Impiricus | Life Sciences Technology\n▫️ 90 USD Hourly\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, terraform, airflow, dbt, hubspot, netsuite\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "contract",
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Platform & Integration Engineer (Contract) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/impiricus-data-platform-integration-engineer-contract-763525",
-   "title": "Data Platform & Integration Engineer (Contract)",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: data platform & integration engineer (contract) location: remote, usa job title: data platform & integration engineer (contract) location: remote, usa emplo status: temporary, contract who we are impiricus is the first and only ai-powered hcp engagement engine. in 2025, deloitte named impiricus the #1 fastest growing company in north america for their prestigious fast 500 list. founded by a practicing physician and a senior pharmaceutical executive, impiricus was created to transform how life sciences companies support physicians. we ethically connect hcps to pharma resources, reduce go-to-market costs and accelerate patient access to the treatments they need. with our unique access to the largest opted-in network of hcps, their insights, and clinical expertise, we are the leading provider of ai technology and real-time channels that life science companies need to deliver clear, reliable, and evidence-based resources directly into the hands of hcps. guided by a council of 2000+ trusted hcp advisors, we ensure every interaction is clinically meaningful, ethically grounded and leads to better patient care. about the project we are looking for a senior data/platform engineer to deliver a defined set of projects on our data platform: infrastructure and ci/cd, saas-to-snowflake ingestion, analytical marts, a semantic layer for bi dashboards, and integrations across saas systems such as hubspot and netsuite. this is a fixed-scope engagement , not an ongoing role. work is organized into milestones, each with a clear scope and completion criteria. the engagement ends when the milestones are accepted, followed by an optional, time-limited support period. what you will deliver milestone 1: platform foundation complete the setup of terraform/spacelift infrastructure with remote state management, and the build of ci/cd pipelines with test and staging environments. deployment to staging must succeed, state management must be verified, and the configuration must be documented. milestone 2: data ingestion pipelines finish building saas-to-snowflake pipelines (e.g., netsuite, clay, juro, etc.) using airbyte, airflow, or snowpark, including historical backfill. ingested data must reconcile with source systems for accuracy and completeness, and the pipeline architecture must be documented. milestone 3: analytical marts, ontology & data catalog deliver dbt staging models, marts, and seed files, along with a business ontology and data catalog (metric definitions, entities, lineage, ownership). outputs must be validated against legacy etl logic and defined test queries, and the catalog and documentation must be handed over. milestone 4: metric layer & dashboard optimization complete the build of metric views, to our specifications, that support sigma dashboards and in-house apps, and finish optimizing existing sql/python and snowflake queries. views must be confirmed functional and accurate in sigma, logic errors must be corrected, and before/after performance"
-  },
-  "archived": true
- },
  "1002129026036_550739": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17108,6 +17078,124 @@
   "date": "2026-12-24T23:40:38.406549+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1557280/data-analyst-promo-analitik-dannyx-promo | AliExpress | Data Analyst , Promo Аналитик данных, промо | Удалённо |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_551381": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 551381,
+  "date": "2026-12-25T00:55:51+00:00",
+  "link": "https://t.me/revacancy_global/551381",
+  "text": "🟥 Data Engineer | 7 year(s) | Senior | IC\n▫️ EUROPEAN DYNAMICS | Software, Information and Communication Technologies\n▫️ Europe | Paris\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: azure, pyspark, spark, python, sql\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 7 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/european-dynamics-data-engineer-764338",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Andorra",
+    "Albania",
+    "Austria",
+    "Bosnia and Herzegovina",
+    "Belgium"
+   ],
+   "countries": [
+    "Andorra",
+    "Albania",
+    "Austria",
+    "Bosnia and Herzegovina",
+    "Belgium",
+    "Bulgaria",
+    "Switzerland",
+    "Cyprus",
+    "Czech Republic",
+    "Germany",
+    "Denmark",
+    "Estonia",
+    "Spain",
+    "Finland",
+    "Faroe Islands",
+    "France",
+    "United Kingdom",
+    "Georgia",
+    "Guernsey",
+    "Gibraltar",
+    "Greece",
+    "Croatia",
+    "Hungary",
+    "Ireland",
+    "Isle of Man",
+    "Iceland",
+    "Italy",
+    "Jersey",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Latvia",
+    "Monaco",
+    "Montenegro",
+    "North Macedonia",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Sweden",
+    "Slovenia",
+    "Svalbard and Jan Mayen",
+    "Slovakia",
+    "San Marino",
+    "Ukraine",
+    "Holy See"
+   ],
+   "text": "we currently have a vacancy for a data engineer fluent in english, to offer his/her services as an expert remotely (within eu) . in the context of the first assignment, the successful candidate will be integrated in the development team of the company that will closely cooperate with a major client’s it team. your tasks develop and maintain data pipelines, data marts, etl processes, data transformations and data export processes; design and implement analytical data models, including data historization and data lineage; implement and maintain data quality controls, validation mechanisms and monitoring processes to ensure data accuracy, consistency and reliability; develop and optimize data processing solutions using azure databricks, python, pyspark, sql and delta lake; perform testing, troubleshooting, performance optimization and operational diagnostics of data pipelines and transformations; support continuous application and data operations, maintenance, deployment and shared platform activities; collaborate with the lead data engineer and other technical teams to ensure reliable and efficient data processing, including regulatory data processing. requirements university degree in it combined with relevant it professional experience of minimum 7 years; experience in data engineering, including the development and maintenance of data pipelines, etl processes and data marts; experience with azure databricks, apache spark, python and pyspark; strong knowledge of sql and experience with complex data transformations and query optimisation; experience with delta lake and analytical data modelling; experience in implementing data quality controls, data validation, data lineage and data historization; experience in testing, troubleshooting, performance optimisation and operational diagnostics of data processing solutions; experience in deployment, maintenance and operational support of data platforms and pipelines; excellent command of the english language. benefits if you are seeking a career in an exciting and dynamic company, where you will offer your services as part of a team of a major european institution, operating in an international, multilingual and multicultural environment where you can expect real chances to make a difference, please send us your detailed cv in english, quoting reference: (22790/12/26). we offer a competitive remuneration (either on contract basis or remuneration with full benefits package), based on qualifications and experience. all applications will be treated as confidential. european dynamics ( www.eurodyn.com ) is a leading software, information and communication technologies company, operating internationally (athens, brussels, luxembourg, copenhagen, stockholm, london, nicosia, hong-kong, valetta, etc). the company employs over 1000 engineers, it experts and consultants (around 3% phd, 36% msc and 53% bsc or equivalent). we design and develop software applications using state-of-the-art technology. the group gene"
+  },
+  "archived": true
+ },
+ "w_8f5d89a4d6aa": {
+  "source": "web",
+  "title": "Data Architect (Marketing Data Platform)",
+  "company": "N-iX",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32062796",
+  "date": "2026-12-25T01:12:19.932000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32062796 | N-iX | Data Architect (Marketing Data Platform) | Удалённо · весь мир |  | posted: 2026-12-25",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_22287d96d8b3": {
+  "source": "web",
+  "title": "⚡ Remote Senior Health Informatics Data Analyst at Wellth. ✅ Apply here: https:// jobicy.com/jobs/171312-senior-…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117844181975901395",
+  "date": "2026-12-25T00:45:15+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117844181975901395 | @Remotely@mastodon.social | ⚡ Remote Senior Health Informatics Data Analyst at Wellth. ✅ Apply here: https:// jobicy.com/jobs/171312-senior-… | mastodon.world |  | posted: 2026-12-25",
   "status": "new",
   "fav": false
  }
