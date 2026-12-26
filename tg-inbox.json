@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 112 дн."
+   "why": "висит 113 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -4987,25 +4987,6 @@
   "date": "2026-11-26T13:20:38.921000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139881544 | MY.GAMES | Data Analyst | Сербия |  | posted: 2026-11-26",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_14297f589f27": {
-  "source": "web",
-  "title": "Senior Network Engineer/NetOps",
-  "company": "Data Driven Lab",
-  "location": "Удалённо · Весь мир · 4000–4500 EUR",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37385-senior-network-engineer-netops",
-  "date": "2026-11-26T12:15:25.406906+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37385-senior-network-engineer-netops | Data Driven Lab | Senior Network Engineer/NetOps | Удалённо · Весь мир · 4000–4500 EUR |  | posted: 2026-11-26",
   "status": "new",
   "fav": false,
   "reality": {
@@ -17241,6 +17222,35 @@
     "Ukraine"
    ],
    "text": "title: senior data engineer, marketing data & ai location: ukraine - remote why valtech? we’re the experience innovation company - a trusted partner to the world’s most recognized brands. to our people we offer growth opportunities, a values -driven culture, international careers and the chance to shape the future of experience. the opportunity at valtech, you’ll find an environment designed for continuous learning, meaningful impact, and professional growth. whether you're pioneering new digital solutions, challenging conventional thinking or building the next generation of customer experiences, your work will help transform industries. we are proud of: the work we do and the innovation we drive our values of share, care a nd dare a workplace culture that fosters creativity, diversity and autonomy our borderless, global framework, which enables seamless collaboration the role we are looking for an experienced senior data engineer to design, build, and optimize a modern, cloud-based marketing data platform that powers analytics, ai, and data products. beyond technical delivery, we want someone genuinely curious about the business problems behind the data, who applies common sense, detailed analysis, and experience-based recommendations to help shape business requirements, not just implement them as given. the core objective of this role is to connect the marketing data platform to our existing unified and centralised business intelligence layer. much of the work is about building bridges to existing models and layers, so we don’t reinvent the wheel each time. you will deliver high-quality curated datasets with robust governance, security, and observability, and prepare marketing data structures for ai consumption, including machine learning and llm-powered applications such as rag and agent-based systems. you are likely to be the only data engineer in the team to begin with. you will have peers to collaborate and share knowledge with, but they sit outside your immediate team (for example, the sister website team with front-end and back-end developers). you will work closely with data analysts, marketing automation specialists, performance marketers, and marketing business owners. platforms our platform is currently built on google cloud (bigquery) , with microsoft fabric likely in the longer term. we are looking for engineers with deep expertise in one cloud who are t-shaped: comfortable working across clouds and keen to broaden their platform experience. role responsibilities build & data platform engineering design and implement scalable data platforms and pipelines on gcp and bigquery, adapting to azure/fabric as our platform evolves. build ingestion, transformation, and curation workflows for structured and unstructured marketing and sales data (e.g., social media, organic, web, crm, cms, email). implement lakehouse/warehouse patterns and layered data modelling (e.g., medallion: bronze, silver, gold), ensuring reusable, scalable systems align"
+  },
+  "archived": true
+ },
+ "1002129026036_554613": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554613,
+  "date": "2026-12-26T13:54:31+00:00",
+  "link": "https://t.me/revacancy_global/554613",
+  "text": "🟪 Senior Data Engineer (with German) | Senior | IC\n▫️ Struct4 | Information Technology\n▫️ 35 - 56 EUR Hourly\n▫️ Poland | Warszawa, Kraków, Wrocław, Gdańsk, Poznań\n\nRemote 📡\nRequired languages: 🇬🇧 🇩🇪\n\nSkills: python, sql, restapi, etl, ci/cd, spark, kubernetes, cloud_services\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (with German) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/struct4-senior-data-engineer-with-german-767946",
+   "title": "Senior Data Engineer (with German)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Poland"
+   ],
+   "countries": [
+    "Poland"
+   ],
+   "text": "🚀 join struct4 as a data engineer! 🚀 who are we? struct4 is a dynamic technology company delivering advanced it solutions in the areas of data and event-driven systems. we support clients worldwide in building innovative products that shape the future of technology. if you want to grow your career in an environment where innovation meets business, join our team! about the project you will join a team working on a long-term project for a global client in the industrial data & ai sector. the project is built around an industrial dataops platform that integrates data from it and ot systems, such as erp, scada/plc, and historians, and then structures and contextualizes this data. the data is used to develop analytical applications, ml models, and ai-powered solutions. as a data engineer, you will be responsible for building and developing integrations, data pipelines, and data models. your responsibilities designing and building integrations and data pipelines. extracting, transforming, and integrating data from various sources. working with python, sql, and rest apis. creating and developing data models. writing production-grade code and ensuring high code quality. configuring and developing ci/cd processes. working with large datasets. collaborating with data scientists, solution architects, and project managers. working closely with client-side experts to integrate source systems. language requirements german – b2 or higher (required). english - b2 or higher (required). technologies python | sql | rest api | etl | data pipelines | ci/cd | git | apache spark | kubernetes | cloud | data modeling | data engineering what we offer up to 250 pln/h net + vat on a b2b contract, depending on experience. 100% remote work. a long-term project. the opportunity to work on cutting-edge industrial data & ai solutions. collaboration with an experienced technical team. recruitment process interview with struct4 (online). technical interview with the client (online). final decision and cooperation offer."
   },
   "archived": true
  }
