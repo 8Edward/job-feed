@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_39d461b606b1": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 114 дн."
+   "why": "висит 115 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "1002129026036_471221": {
@@ -4988,7 +4988,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139881544 | MY.GAMES | Data Analyst | Сербия |  | posted: 2026-11-26",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_14297f589f27": {
   "source": "web",
@@ -5002,7 +5007,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37385-senior-network-engineer-netops | Data Driven Lab | Senior Network Engineer/NetOps | Удалённо · Весь мир · 4000–4500 EUR |  | posted: 2026-11-26",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_f58cf81d4783": {
   "source": "web",
@@ -9927,7 +9937,12 @@
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31471619 | Ember | Energy Data Analyst, Japan (Remote) | Удалённо · весь мир · GBP35–35k / год |  | posted: 2026-12-15",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_7787fa759590": {
   "source": "web",
