@@ -16901,63 +16901,6 @@
   },
   "archived": true
  },
- "w_d8f993bb18d8": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Sigma Computing",
-  "location": "San Francisco, CA",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003",
-  "date": "2026-08-12T01:02:00-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003 | Sigma Computing | Data Engineer | San Francisco, CA |  | posted: 2026-08-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 135 дн."
-  },
-  "archived": true
- },
- "w_2b04b0ed1f0c": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Sigma Computing",
-  "location": "New York City, NY",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003",
-  "date": "2026-08-12T01:02:00-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003 | Sigma Computing | Data Engineer | New York City, NY |  | posted: 2026-08-12",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 135 дн."
-  },
-  "archived": true
- },
- "w_39f4f6ff8d69": {
-  "source": "web",
-  "title": "Senior Security Engineer - Data Security",
-  "company": "Sigma Computing",
-  "location": "San Francisco, CA and New York, New York",
-  "comp": "",
-  "site": "Sigma Computing",
-  "link": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003",
-  "date": "2026-08-27T10:27:15-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/sigmacomputing/jobs/7774471003 | Sigma Computing | Senior Security Engineer - Data Security | San Francisco, CA and New York, New York |  | posted: 2026-08-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 120 дн."
-  },
-  "archived": true
- },
  "1002129026036_553457": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17087,5 +17030,72 @@
    "countries": [],
    "text": "at johnson & johnson, we believe health is everything. our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. through our expertise in innovative medicine and medtech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. learn more at jnj.com as guided by our credo, johnson & johnson is responsible to our employees who work with us throughout the world. we provide an inclusive work environment where each person is considered as an individual. at johnson & johnson, we respect the diversity and dignity of our employees and recognize their merit. job function: data analytics & computational sciences job sub function: business intelligence job category: professional all job posting locations: jacksonville, florida, united states of america job description: we are currently recruiting for a data analyst, cx insights to be located fully on site in jacksonville, fl. about vision fueled by innovation at the intersection of biology and technology, we’re developing the next generation of smarter, less invasive, more personalized treatments. are you passionate about improving and expanding on the possibilities of vision treatments? ready to join a team that’s reimagining how vision is improved? our vision team solves the toughest health challenges. help combine cutting-edge insights, science, technology, and people to encourage eye care professionals and patients to proactively protect, correct and enhance healthy sight for life. our products and services address these needs – from the pediatric to aging eye – in a patient’s lifetime. your unique talents will help patients on their journey to wellness. learn more at the senior data analyst, cx insights contributes to the business intelligence team as an entry to developing individual contributor, who works under close supervision. helps implement projects, programs, and processes in support of the organization's overall data analytics & computational sciences strategy. applies theoretical knowledge of the business intelligence field to carry out procedures and plans for the area. key responsibilities lead complex analyses of customer interactions, sentiment, effort, themes, surveys, and operational performance to identify experience drivers and priority opportunities. develop and optimize advanced sql queries and analytical workflows in databricks to integrate, validate, and analyze large datasets. build and maintain decision-ready dashboards, kpi reporting, and executive-level visualizations using qualtrics xm discover , power bi, tableau, or comparable tools. translate ambiguous business questions into structured analytical approaches, testable hypotheses, and clear deliverables. conduct root-cause, trend, and predictive analyses. convert"
   }
+ },
+ "1002129026036_553577": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 553577,
+  "date": "2026-12-26T03:37:56+00:00",
+  "link": "https://t.me/revacancy_global/553577",
+  "text": "🟪 Senior Manager, Data Platform Engineering | 8 year(s) | Senior | Lead\n▫️ iRhythm | Digital healthcare (cardiac monitoring)\n▫️ 151k - 196k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, databricks, sql, python, aws, dbt, kubernetes\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Manager, Data Platform Engineering 8 year(s) Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/irhythm-senior-manager-data-platform-engineering-766807",
+   "title": "Senior Manager, Data Platform Engineering",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "career-defining. life-changing. at irhythm, you’ll have the opportunity to grow your skills and your career while impacting the lives of people around the world. irhythm is shaping a future where everyone, everywhere can access the best possible cardiac health solutions. every day, we collaborate, create, and constantly reimagine what’s possible. we think big and move fast, driven by our commitment to put patients first and improve lives. we need builders like you. curious and innovative problem solvers looking for the chance to meaningfully shape the future of cardiac health, our company, and your career about this role: about the role: we are seeking a senior manager, data platform engineering to lead the engineering organization and technical direction for our enterprise data platform. this leader will build a reliable, secure, scalable, and well-governed foundation for enterprise analytics, reporting, operational data products, secure data sharing, and ai-enabled use cases. the role sits at the intersection of data engineering, platform engineering, architecture, governance, security, and business enablement. it combines people leadership and roadmap ownership with hands-on technical engagement in architecture reviews, engineering standards, platform health, and critical design decisions. the leader will also partner with internal teams and managed-service providers to ensure production operations and continuous improvement meet enterprise expectations. what you will be doing data platform strategy & architecture · own and evolve the enterprise data-platform roadmap, translating business, analytics, governance, regulatory, and ai requirements into prioritized platform capabilities. · lead architecture across ingestion, storage, processing, orchestration, modeling, consumption, apis, and secure data-sharing patterns. · establish architectural and engineering standards for scalable, maintainable, reusable data products and pipelines. · drive platform modernization while balancing capability, reliability, technical debt, security, performance, and cost. · maintain hands-on technical engagement through architecture reviews, design reviews, engineering standards, and critical technical decisions. data engineering & data products · lead the design and delivery of robust ingestion pipelines, transformation frameworks, curated data models, semantic assets, and reusable data products. · establish standards for data modeling, schema evolution, testing, documentation, pipeline dependencies, backfills, and data validation. · partner with analytics and business stakeholders to translate decision needs into trusted datasets, metrics, and data products. · advance data-as-a-product practices with clear ownership, interfaces, quality expectations, documentation, lineage, and lifecycle management. · develop common engineering patterns that improve reuse, maintainability, quality, and developer productivity. reliability & platform operations · establish reliabi"
+  },
+  "archived": true
+ },
+ "1002129026036_553604": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 553604,
+  "date": "2026-12-26T04:17:01+00:00",
+  "link": "https://t.me/revacancy_global/553604",
+  "text": "🟥 Data Analyst I or II | 2 year(s) | Middle | IC\n▫️ Bcidaho | Health insurance\n▫️ 68k - 95.2k USD Annually\n▫️ United States of America | Meridian\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi, excel, python\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst I or II 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/bcidaho-data-analyst-i-or-ii-766841",
+   "title": "Data Analyst I or II",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data analysts play a meaningful role at blue cross of idaho, developing reports, performing data analysis, and collaborating with internal and external customers to understand and support their business needs. they use processes and controls to ensure reporting and data outputs are accurate, consistent, and reliable. they perform analysis to support business decisions and get results through the organization. the commercial analytics team within healthcare economics supports blue cross of idaho's commercial business through client-facing reporting, data analysis, and analytical solutions that drive informed decision-making. our team partners with internal stakeholders and external customers to deliver meaningful insights, modernize reporting capabilities, and identify opportunities for automation and process improvement. we leverage technologies and platforms such as cedar gate to improve efficiency, expand access to data, and support the evolving analytical needs of the business. location: this position has preference to be based in meridian idaho and offers hybrid work location; potential consideration for working fully remote within a mutually acceptable location. we're looking for a data analyst with: analyst i: preference for data, business analysis, sql development, and/or health industry experience at enterprise level. analyst ii: 2+ years' health industry or related experience, preferably including sql report development and data analysis. preferred skills include: experience in sql, power bi, and excel. python experience preferred for analyst ii. education: bachelor’s degree math, statistics, data science, actuarial, economics, finance, engineering, computer science, accounting, or related field; or equivalent work experience (two years’ relevant work experience is equivalent to one-year college) your day may look like building and maintaining documents around policies, procedures, and business requirements. evaluating existing reports and making recommendations for report consolidation. providing information to analytics teams with enterprise data requirements. participating in and providing support for enterprise-wide data initiatives and master data management projects. collaborating and participating in cross-departmental and multi-functional data teams. developing reports using sql, applying existing reporting solutions, and modifying reports to meet business requirements. performing data analysis to identify trends, investigate discrepancies, and support business decisions. working directly with internal and external customers to understand reporting and analytical needs, clarify requirements, and communicate findings. monitoring incoming requests and providing responses analyst ii additional responsibilities subject matter expert (sme) in multiple tools relevant to work you're doing. may also provide in-depth training presentations on standard methodologies within multiple tools. validates, reviews, and reconciles data and reports"
+  }
+ },
+ "1001454051708_1066": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1066,
+  "date": "2026-12-26T04:17:55+00:00",
+  "link": "https://t.me/dataeng_jobs/1066",
+  "text": "Machine Learning Platform Engineer\nReddit\n📍 Remote (United States) · United States\n💰 US$185.8k–260.1k / year\n🧰 Spark · Iceberg · Kubernetes\nReddit is hiring a remote Machine Learning Platform Engineer in the United States to build and scale infrastructure for machine learning products. The role covers ML data platform and indexing platform work, including batch and streaming data processing, ingestion, indexing, and low-latency retrieval. It requires experience with cloud ML platforms, Spark, Iceberg, Kubernetes, and Python.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Machine Learning Platform Engineer"
  }
 }
