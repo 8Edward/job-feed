@@ -1742,7 +1742,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_74e769697eac": {
@@ -1788,7 +1788,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_7b0d8976a3d8": {
@@ -9851,28 +9851,6 @@
   "status": "new",
   "fav": false
  },
- "w_314334480a70": {
-  "source": "web",
-  "title": "Energy Data Analyst, Japan (Remote)",
-  "company": "Ember",
-  "location": "Удалённо · весь мир · GBP35–35k / год",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/31471619",
-  "date": "2026-12-15T12:03:36.491000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31471619 | Ember | Energy Data Analyst, Japan (Remote) | Удалённо · весь мир · GBP35–35k / год |  | posted: 2026-12-15",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_7787fa759590": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -17264,5 +17242,34 @@
   "fav": false,
   "source": "tg",
   "title": "Data and AI - Data Architect or Data Engineer (Senior Consultant/Manager)"
+ },
+ "w_04f1e63e6dc9": {
+  "source": "web",
+  "title": "Market Data Analyst",
+  "company": "Inca Digital",
+  "location": "Удалённо · весь мир · $2–4k / мес",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32093465",
+  "date": "2026-12-26T17:34:36.462000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32093465 | Inca Digital | Market Data Analyst | Удалённо · весь мир · $2–4k / мес |  | posted: 2026-12-26",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_bcf0e57f24a5": {
+  "source": "web",
+  "title": "Data Analyst Junior : Power BI et IA",
+  "company": "Expleo Group",
+  "location": "Удалённо · Tangier, Tanger-Tetouan-Al Hoceima, Morocco",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://ma.linkedin.com/jobs/view/data-analyst-junior-power-bi-et-ia-at-expleo-group-4504272548",
+  "date": "2026-12-25T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://ma.linkedin.com/jobs/view/data-analyst-junior-power-bi-et-ia-at-expleo-group-4504272548 | Expleo Group | Data Analyst Junior : Power BI et IA | Удалённо · Tangier, Tanger-Tetouan-Al Hoceima, Morocco |  | posted: 2026-12-25",
+  "status": "new",
+  "fav": false
  }
 }
