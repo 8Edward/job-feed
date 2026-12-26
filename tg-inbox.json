@@ -1389,7 +1389,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_968039711731": {
@@ -16639,126 +16639,6 @@
   "source": "tg",
   "title": "Machine Learning Platform Engineer"
  },
- "1002129026036_554245": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554245,
-  "date": "2026-12-26T06:36:38+00:00",
-  "link": "https://t.me/revacancy_global/554245",
-  "text": "⬜️ ML Research Engineer, Data | IC\n▫️ Weave Robotics | Robotics\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, s3, spark, airflow, kubeflow\nTags: #grey #research_and_development #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "ML Research Engineer, Data IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/weave-robotics-ml-research-engineer-data-767531",
-   "title": "ML Research Engineer, Data",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: ml research engineer, data location: san francisco, ca ### **join us, and ship robots** weave was founded to build the robots we’d want to have in our own home. we believe the next generation of robotics will transform everyday life by enabling people to do more and to reclaim time to spend on what’s important. we also believe robots are in a sense like any other product: to matter, they have to ship. our robots are already operating in real homes and businesses, giving us the opportunity to rapidly improve from real-world experience. with a growing team, strong customer demand, and capital for expansion, we’re entering an exciting stage of growth—and we’re looking for people with exceptional talent and standards to help bring home robotics to millions of households. ### **the role** most robot learning research is graded on evals that don't survive contact with the field. ours is graded by robots doing useful work in real homes and businesses, every day. our fleet generates robot data at terabyte scale that’s ingested by training runs every week. our models are only as good as what we feed them, and you’ll architect and build the pipeline that drives their behavior. you'll turn raw fleet data (video, proprioception, actions, sensor streams) into the datasets our models train on, and follow that data into the training loop: sampling ratios, data mixes, and curricula are decisions you'll shape with the research team. the job is equal parts data engineering and data understanding: build the platform that processes millions of episodes and feeds them to training, and know the data well enough to say what correlates with good and bad model behavior. ### **responsibilities** - **know the data:** characterize coverage, redundancy, and drift: spectral analysis on time-series, distributional statistics, clustering over embeddings. - **find the needles:** dig bad data out of terabytes of episodes: bad trajectories, bad annotations, dropped frames, desynced streams, then automate the catch so it never gets through again. - **build the data lifecycle:** curation, preprocessing, annotation, augmentation, versioning, and the training-ingest formats and loaders that serve it at full throughput. - **use models as instruments:** embedding search to mine scenarios, model loss and disagreement as quality signals, vlm-assisted filtering and labeling. - **improve models through data:** partner with researchers on model failures, then build the datasets, processing steps and samplers that target specific capabilities and failure modes, and own the sampling and mixture decisions that go into each run. - build the eval datasets and benchmarks that measure performance across tasks, environments, embodiments, and model versions. ### **what you'll bring** - **data engineering at scale:** pipelines over terabytes, object stores (s3, gcs), distributed storage, and indexing. - **training ingest:** high-throughput formats and dataloaders. - **working ml experience:** y"
-  }
- },
- "1002129026036_554278": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554278,
-  "date": "2026-12-26T06:39:37+00:00",
-  "link": "https://t.me/revacancy_global/554278",
-  "text": "🟪 Senior Staff Data Engineer | 7 year(s) | Senior | IC\n▫️ BD | Medical technology\n▫️ 161.4k - 258.2k USD Annually\n▫️ United States of America | Irvine\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: redshift, sql, python, aws\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Staff Data Engineer 7 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/bd-senior-staff-data-engineer-767565",
-   "title": "Senior Staff Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "&#xa;&#xa; we are the people who give possibilities purpose bd is one of the largest global medical technology companies in the world. advancing the world of health™ is our purpose, and it’s no small feat. it takes the imagination and passion of all of us—from design and engineering to the manufacturing and marketing of our billions of medtech products per year—to look at the impossible and find transformative solutions that turn dreams into possibilities. &#xa;&#xa; job description position summary own the data foundation for bd connected care's ai work. you design and build the ingestion pipelines, schemas, and access patterns that make high-quality, well-modeled, governed data available to machine learning engineers, and you set the architecture and standards the rest of the team builds against. this is a hands-on role: you write pipeline code and tune queries, and you also make the architectural decisions that determine how the ai data platform evolves over the next several years. you own data quality as an outcome, not only pipeline uptime. you proactively identify gaps, drive decisions, and deliver with a genuine commitment to bd's mission to advance the world of health and improve patient outcomes. key responsibilities architecture and technical direction: own the data architecture for the team's ai workflows, including the warehouse, lake, and serving layers. set the technical direction and standards that engineers across the team build against, make long-term ai data platform decisions , and design for source diversity so a new device, emr, or supply chain source can be onboarded without redefining the model. ingestion and integration: propose, design, and implement ingestion from bd product, operational, and clinical-adjacent sources into the analytics and ml data layers, spanning device transactions, inventory, ordering, purchasing, and supply signals, in batch, streaming, and change-data-capture modes. data modeling: design relational and analytical schemas in the cloud data warehouse and the s3-based lake for forecasting, analytics, and feature stores. author and tune complex sql, build dimensional and event-based models, manage incremental loads, slowly changing dimensions, and late-arriving data, and deliver analytics-ready models for downstream consumers. reconciled histories: build continuous, reconciled records that align events across systems with different refresh cadences and timestamps, covering procurement, storage, distribution, dispense, administration, waste, and return. capture the observation time of each value alongside the value itself. data quality and contracts: own data quality as an outcome. negotiate and enforce data contracts with producing teams, establish automated validation across completeness, accuracy, consistency, and timeliness, apply confidence scoring to feeds that business and clinical claims depend on, and detect missing, stale, or implausible records upstream of the models. reliability and operatio"
-  }
- },
- "1002129026036_554284": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554284,
-  "date": "2026-12-26T06:40:38+00:00",
-  "link": "https://t.me/revacancy_global/554284",
-  "text": "⬜️ Software Engineer, Data, Databases and Storage (AI Task Creation) | IC\n▫️ G2i Inc. | Artificial Intelligence\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #grey #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Software Engineer, Data, Databases and Storage (AI Task Creation) IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/g2i-inc-software-engineer-data-databases-and-storage-ai-task-creation-767575",
-   "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "remote | independent contractor | competitive pay per accepted task about the work g2i is looking for software engineers with real depth in data, databases and storage. that includes database engineers, storage engineers and data platform engineers. you'll build very hard, long-running coding tasks in your own field for a frontier ai research project, based on problems you know from experience. your field knowledge is what makes these tasks hard enough to test a frontier model. what you'll do design original coding tasks from your field build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an ai agent's attempt work through real build, test and refine cycles. a finished task takes an ai agent 4 to 8+ hours to run improve your tasks with feedback from reviewers and engineers who we're looking for hands-on experience in at least one of these: databases and storage engines, distributed data processing, data pipelines and workflows you write code as part of that work practical experience counts, with or without a degree clear written english nice to have a master's or phd, or published work experience working with ai coding agents experience building tasks or benchmarks for ai. if you have it, you may be able to skip training how it works apply with your resume. if your application moves forward, we'll email you a short questionnaire about your expertise. it isn't a coding test. our engineering team reviews it. if you pass, you'll complete an identity check and sign a contract. you'll join a training group. new groups start on an ongoing basis. training takes a few days for most people and up to a week for some. reviewers and engineers help you throughout. training time is unpaid. it ends with your first real task, which is paid once it's accepted and moves you into paid project work. pay is competitive and per accepted task, in us dollars, with no timesheets. the more tasks you get accepted, the more you earn. the work is fully remote and you set your own hours. we ask for at least 15 hours a week. passing the questionnaire doesn't guarantee a project. eligibility may vary depending on your location."
-  },
-  "archived": true
- },
- "1001292405242_8231": {
-  "chat": "Python Job | Вакансии | Стажировки",
-  "chat_id": -1001292405242,
-  "msg_id": 8231,
-  "date": "2026-12-26T07:10:03+00:00",
-  "link": "https://t.me/job_python/8231",
-  "text": "#senior #гибрид #офис\n\nЯндекс\nИнженер безопасности Яндекс Крауда и платформ данных\nФормат работы: гибрид или офис (Москва, Санкт-Петербург)\n\n☑️ Чем предстоит заниматься\n-Аудит архитектуры безопасности: Вы будете вместе с командами Яндекс Крауда и Yandex Platform Engineering выяснять, годятся ли текущие подходы, нужно ли их менять или требуется создать новые решения. Также вам предстоит проверять, насколько реализация соответствует архитектуре, искать уязвимости в коде и логике сервисов, написанных в том числе на Golang, Python, C/C++, Java. Среди задач — работа с watermark на данных, анализ безопасности новых фич Яндекс Заданий, обеспечение безопасного выполнения пользовательского кода в графовой системе и совместная с SOC разработка контролей для обнаружения компрометации сервисов\n-Консультирование по безопасности: Вам предстоит консультировать команды сервисов, которые почти каждый день сталкиваются с разными вопросами безопасности. Например, им нужно понимать, какие ИИ-агенты и модели можно использовать, как оценивать риски обмена данными с внешним партнёром по SFTP и какие есть альтернативы доступу через VPN\n-Разработка инструментов и автоматизаций: Нужно будет внедрять существующие инструменты в рабочие процессы команд, чтобы повышать безопасность. Также вам предстоит создавать новые инструменты — они помогут решать текущие и будущие проблемы. Среди задач — автоматизация работы с SAST/DAST, совершенствование внутренних процессов департамента информационной безопасности, разработка передовых решений в области workload identity и изоляции кода\n-Больше о безопасности в Яндексе — в канале Yandex for Security:\n\n☑️ Наши пожелания к кандидатам\n-Вели самостоятельно задачи безопасности: от выявления риска и выбора решения до внедрения и проверки результата\n-Понимаете механизмы безопасности Linux и контейнеров\n-Умеете анализировать архитектуру сервисов и распределённых систем, находить границы доверия и ошибки в аутентификации, авторизации и изоляции\n-Можете читать код, находить уязвимости в реализации и бизнес-логике, обсуждать исправления с разработчиками\n-Хотите и умеете автоматизировать работу, используя Golang или Python\n\nОткликнуться\n\nPython Job  в Telegram | в VK | в Max",
-  "tags": [
-   "ru-company"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Яндекс",
-  "archived": true
- },
- "1002129026036_554341": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554341,
-  "date": "2026-12-26T07:36:02+00:00",
-  "link": "https://t.me/revacancy_global/554341",
-  "text": "🟪 Senior Data Engineer | 8 year(s) | Senior | IC\n▫️ Vivsoft Technologies | Information Technology\n▫️ 160k - 180k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: spark, iceberg, aws, airflow, terraform, trino, kubernetes, python\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 8 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/vivsoft-technologies-senior-data-engineer-767636",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "job title: senior data engineer location: remote position type: full-time clearance required: secret clearance about the company: at vivsoft, we aim to solve complex federal problems using emerging and open technologies in a collaborative and rewarding environment. vivsoft is a diverse team of strategists, engineers, designers, and creators experienced in building high-performance, effective software, with a focus on impactful organisational design and software delivery dynamics. we build secure software factories based on dod reference designs and nist frameworks for cloud and devsecops. these factories deliver ai/ml applications, data science platforms, blockchain and microservices for dod, healthcare and civilian agencies job summary: we are seeking a senior data engineer to support a dow program responsible for building and operating a modern, scalable, and secure data platform. this role will lead the design and optimization of an enterprise lakehouse architecture on aws, leveraging apache iceberg, apache spark, and cloud-native technologies to enable advanced analytics, ai/ml initiatives, and operational reporting. the ideal candidate will possess deep expertise in large-scale data platforms, distributed processing, data governance, and cloud infrastructure while providing technical leadership and mentoring across engineering teams. key responsibilities: architect, build, and manage a cloud-based lakehouse environment using apache iceberg, aws s3, and aws glue catalog. develop and optimize apache spark data pipelines on emr and kubernetes environments. design and implement event-driven data ingestion solutions using s3 events and amazon sqs. optimize query performance across athena, trino, and spark sql environments. orchestrate data workflows and etl pipelines using apache airflow. manage infrastructure deployment and automation using terraform. develop, publish, monitor, and maintain data products and analytical dashboards. implement data quality, governance, lineage, access controls, and cost management best practices. create technical documentation, architectural designs, and operational runbooks. provide technical leadership and mentorship to junior engineering team members. required skills: must possess an active secret clearance 8+ years of professional experience in data engineering or large-scale data platform development. expertise in apache spark, including performance tuning, partitioning, memory optimization, and handling data skew. strong proficiency in python or scala and advanced sql development. experience with open table formats such as apache iceberg (preferred) or delta lake. strong understanding of distributed query engines, including athena, trino, and spark sql. hands-on experience with aws services, including s3, glue, emr, athena, ec2, sqs, and event-driven architectures. experience with apache airflow for workflow orchestration. proficiency with terraform and infrastructure as code (iac). experience working with ku"
-  },
-  "archived": true
- },
  "1002129026036_554355": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17271,5 +17151,65 @@
   "pipeline_line": "- [ ] https://ma.linkedin.com/jobs/view/data-analyst-junior-power-bi-et-ia-at-expleo-group-4504272548 | Expleo Group | Data Analyst Junior : Power BI et IA | Удалённо · Tangier, Tanger-Tetouan-Al Hoceima, Morocco |  | posted: 2026-12-25",
   "status": "new",
   "fav": false
+ },
+ "w_35ee2628998a": {
+  "source": "web",
+  "title": "Разработчик Vertica / Инженер данных (Node.js)",
+  "company": "Смарт Геймс Девелопмент",
+  "location": "",
+  "comp": "",
+  "site": "GeekJob (IT)",
+  "link": "https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf",
+  "date": "2026-12-26T21:17:02.576494+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf | Смарт Геймс Девелопмент | Разработчик Vertica / Инженер данных (Node.js) |  |  | posted: 2026-12-26",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_554697": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554697,
+  "date": "2026-12-26T21:17:15+00:00",
+  "link": "https://t.me/revacancy_global/554697",
+  "text": "🟪 Data Engineer, Mid | 2 year(s) | Middle | IC\n▫️ Booz Allen | Government consulting and technology services\n▫️ 62k - 141k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, sql, databricks, git, jenkins\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer, Mid 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-mid-768047",
+   "title": "Data Engineer, Mid",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer, mid the opportunity: as a data engineer, you know that reliable data is critical to building modern applications and enabling informed decision-making. we’re looking for a data engineer like you to help develop and automate data pipelines that transform complex data into usable, reliable information. as a data engineer on our team, you’ll work with experienced engineers and technical teams to design, develop, test, and maintain data pipelines and data processing workflows. you’ll use modern data engineering technologies such as databricks and python to integrate, transform, and move data across enterprise environments. this is an opportunity to grow your data engineering expertise while working with cloud technologies, automation, and modern data platforms. you’ll collaborate with developers, data engineers, and stakeholders to solve technical challenges and deliver scalable solutions. due to the nature of work performed within this facility, u.s. citizenship is required. what you’ll work on: develop and maintain data pipelines and automated data processing workflows. build data transformations and processing workflows using databricks, sql, and python. integrate data from multiple sources and formats. automate repetitive data processing and operational tasks. test, troubleshoot, and optimize data pipelines for reliability and performance. collaborate with senior engineers and technical teams to implement data solutions. participate in agile development, code reviews, testing, and deployment activities. contribute to technical documentation and data engineering best practices. work with us to use data for good. join us. the world can’t wait. you have: 2+ years of experience in data engineering, database development, or data warehousing experience developing data pipelines using python, and apache spark or pyspark for processing large datasets experience with git or github for source-code management and collaborative development experience with jenkins, sql, including complex queries, joins and aggregations, ctes, window functions, query optimization, and performance tuning, and relational databases, including database development, troubleshooting, and performance considerations knowledge of data warehousing concepts, including etl/elt, fact and dimension tables, star and snowflake schemas, slowly changing dimensions, and data integration, and data quality concepts, including data validation, completeness, accuracy, consistency, duplicate detection, and data reconciliation knowledge of data modeling, including conceptual, logical, and physical data models, and data governance, including data ownership and stewardship, metadata, data lineage, data security, data classification, and data standards knowledge of ci/cd pipelines, including automated builds, testing, and deployments ability to develop and support spark-based processing workflows ability to obtain and maintain a public trust or suitability/fitness determination based on cl"
+  }
+ },
+ "1002129026036_554698": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554698,
+  "date": "2026-12-26T21:17:15+00:00",
+  "link": "https://t.me/revacancy_global/554698",
+  "text": "🟪 Data Engineer, Senior | 5 year(s) | Senior | IC\n▫️ Booz Allen | Government Consulting\n▫️ 77.6k - 176k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, sql, python, spark, aws, github, ehr\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer, Senior 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-senior-768048",
+   "title": "Data Engineer, Senior",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer, senior the opportunity: as a data engineer, you know that well-designed data pipelines are the foundation for turning complex data into actionable insights. we’re looking for a data engineer like you to help build and modernize scalable data solutions that support mission-critical applications and analytics. as a data engineer on our team, you’ll design, develop, and maintain data pipelines and automated data workflows using modern cloud and data engineering technologies. you’ll work across technical teams to integrate data from multiple sources, transform and optimize datasets, and deliver reliable data products that support business and mission needs. you’ll have the opportunity to work with technologies such as databricks and aws, while applying modern engineering practices to automate and streamline data delivery. you’ll collaborate with data engineers, software developers, architects, and client stakeholders to solve complex data challenges and continuously improve the platform. due to the nature of work performed within this facility, u.s. citizenship is required. what you’ll work on: design, develop, test, and maintain scalable data pipelines and data processing workflows. build data solutions using databricks, including data transformation, processing, and orchestration. develop automated workflows to improve the reliability, efficiency, and repeatability of data processing. integrate data from multiple sources and formats into enterprise data platforms. develop and optimize data transformations using sql and python. troubleshoot data pipeline issues and identify opportunities for performance and reliability improvements. collaborate with software developers, data engineers, architects, and stakeholders to comprehend requirements and deliver technical solutions. apply agile development practices, version control, testing, and ci/cd throughout the software development lifecycle. work with us to use data for good. join us. the world can’t wait. you have: 5+ years of experience in data engineering, database development, or data warehousing experience with sql, including complex queries, joins and aggregations, ctes, window functions, query optimization, and performance tuning, and relational databases, including database development, troubleshooting, and performance tuning experience developing and maintaining data pipelines using python, and apache spark or pyspark for processing and transforming large datasets, including performance optimization and troubleshooting experience with data engineering platforms such as databricks experience with amazon web services (aws) and aws data services such as s3, emr, glue, lambda, or nosql databases experience with ci/cd pipelines, including using platforms such as github actions, including automated builds, testing, deployment, and promotion across environments knowledge of database design principles, and data warehousing concepts, including etl/elt, fact and dimension tables, star and"
+  }
  }
 }
