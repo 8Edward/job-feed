@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 93 дн."
+   "why": "висит 94 дн."
   }
  },
  "w_21438d9126b0": {
@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 98 дн."
+   "why": "висит 99 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_983610b51830": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 80 дн."
+   "why": "висит 81 дн."
   }
  },
  "w_076b08a90289": {
@@ -16820,173 +16820,6 @@
   "source": "tg",
   "title": "Machine Learning Platform Engineer"
  },
- "1002129026036_553783": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 553783,
-  "date": "2026-12-26T05:09:34+00:00",
-  "link": "https://t.me/revacancy_global/553783",
-  "text": "🟪 Sr. Data Platform Architect | 7 year(s) | Senior | IC\n▫️ McKesson | Healthcare\n▫️ 73.1k - 121.9k EUR Annually\n▫️ Cork\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, snowflake\nTags: #purple #it #it_infrastructure\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr. Data Platform Architect 7 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "none": true
-  }
- },
- "1002129026036_553785": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 553785,
-  "date": "2026-12-26T05:10:05+00:00",
-  "link": "https://t.me/revacancy_global/553785",
-  "text": "🟪 Senior Data Platform Engineer | Senior | IC\n▫️ McKesson | Healthcare\n▫️ 73.1k - 121.9k EUR Annually\n▫️ Europe | Cork\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: azure, terraform\nTags: #purple #it #remote #it_infrastructure\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Platform Engineer Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/mckesson-senior-data-platform-engineer-767034",
-   "title": "Senior Data Platform Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium"
-   ],
-   "countries": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium",
-    "Bulgaria",
-    "Switzerland",
-    "Cyprus",
-    "Czech Republic",
-    "Germany",
-    "Denmark",
-    "Estonia",
-    "Spain",
-    "Finland",
-    "Faroe Islands",
-    "France",
-    "United Kingdom",
-    "Georgia",
-    "Guernsey",
-    "Gibraltar",
-    "Greece",
-    "Croatia",
-    "Hungary",
-    "Ireland",
-    "Isle of Man",
-    "Iceland",
-    "Italy",
-    "Jersey",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Latvia",
-    "Monaco",
-    "Montenegro",
-    "North Macedonia",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Sweden",
-    "Slovenia",
-    "Svalbard and Jan Mayen",
-    "Slovakia",
-    "San Marino",
-    "Ukraine",
-    "Holy See"
-   ],
-   "text": "mckesson is an impact-driven, fortune 10 company that touches virtually every aspect of healthcare. we are known for delivering insights, products, and services that make quality care more accessible and affordable. here, we focus on the health, happiness, and well-being of you and those we serve – we care. what you do at mckesson matters. we foster a culture where you can grow, make an impact, and are empowered to bring new ideas. together, we thrive as we shape the future of health for patients, our communities, and our people. if you want to be part of tomorrow’s health today, we want to hear from you. job summary about the role mckesson is seeking a hands-on senior data platform engineer to engineer, automate, secure, and operate scalable enterprise cloud data platforms that enable data engineering, analytics, and ai/ml workloads. this role focuses on the platforms and services that teams use to build and run solutions, rather than primarily developing data pipelines or machine learning models. you will work across azure databricks, supporting azure services to deliver standardized configurations, infrastructure automation, secure access, observability, and reliable production operations. partnering with platform architects, cybersecurity, infrastructure, and data and ai teams, you will improve platform availability, governance, developer experience, and cost efficiency in a highly regulated healthcare environment. what you’ll do engineer, deploy, configure, administer, and optimize cloud data platforms, including azure databricks, and associated azure infrastructure and services. own hands-on platform lifecycle activities, including provisioning, upgrades, patching, capacity planning, configuration management, and decommissioning. build reusable infrastructure as code modules, automated deployment pipelines, and standardized platform configurations using terraform and ci/cd practices. implement and maintain platform security controls, including identity and access management, role-based access control, network connectivity and isolation, encryption, secrets management, and audit logging. apply enterprise governance and compliance requirements; identify and remediate vulnerabilities, configuration drift, and policy exceptions in partnership with security and governance teams. build monitoring, logging, alerting, and observability capabilities; investigate production incidents, perform root cause analysis, and implement preventive improvements. improve availability, resilience, disaster recovery readiness, performance, and operational supportability of enterprise data platforms. analyze compute and storage consumption, optimize platform performance and resource utilization, and contribute to finops and cost-management practices. develop secure self-service capabilities and repeatable onboarding patterns that enable data and ai teams to use approved platform services efficiently. support platform modernization, migration, and transformation ini"
-  },
-  "archived": true
- },
- "1002129026036_553802": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 553802,
-  "date": "2026-12-26T05:10:49+00:00",
-  "link": "https://t.me/revacancy_global/553802",
-  "text": "🟪 Lead Data Engineering | 10 year(s) | Senior | Lead\n▫️ McKesson | Healthcare\n▫️ 91.5k - 152.5k EUR Annually\n▫️ Ireland | Cork\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, spark, python, scala, sql, azure\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Lead Data Engineering 10 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/mckesson-lead-data-engineering-767049",
-   "title": "Lead Data Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "mckesson is an impact-driven, fortune 10 company that touches virtually every aspect of healthcare. we are known for delivering insights, products, and services that make quality care more accessible and affordable. here, we focus on the health, happiness, and well-being of you and those we serve – we care. what you do at mckesson matters. we foster a culture where you can grow, make an impact, and are empowered to bring new ideas. together, we thrive as we shape the future of health for patients, our communities, and our people. if you want to be part of tomorrow’s health today, we want to hear from you. job summary about the role mckesson is seeking a lead data engineer to drive the design, development, and evolution of enterprise-scale cloud data platforms and data products. this individual contributor leadership role will define technical direction, establish engineering best practices, and develop scalable solutions that enable analytics, ai, and business decision-making across the organization. the ideal candidate combines deep data engineering expertise with software engineering, cloud-native architecture, and devops practices to build reliable, secure, and high-performing data platforms on azure and databricks. what you'll do lead the architecture, development, and optimization of enterprise data platforms, data products, and reusable data assets. design and build scalable batch and streaming data pipelines using azure, databricks, spark, python, scala, and sql. develop cloud-native solutions leveraging azure data lake storage (adls), azure data factory, azure synapse analytics, and azure sql. establish software engineering standards, ci/cd pipelines, automated testing, code quality controls, and dataops practices. create reusable frameworks, accelerators, and engineering patterns that improve delivery speed and platform reliability. optimize platform performance, scalability, resiliency, and cloud cost efficiency across large-scale workloads. partner with architects, product owners, analytics teams, and business stakeholders to deliver trusted, market-ready data solutions. mentor engineers, promote technical excellence, and drive continuous improvement in data engineering practices. basic requirements 10+ years of professional experience in data engineering, software engineering, or data platform development. bachelor's degree in computer science, engineering, information systems, or a related field, or equivalent experience. strong hands-on programming experience with python, scala, and sql. proven experience designing and implementing enterprise-scale etl/elt pipelines. deep expertise with azure data technologies including adls, azure data factory, azure synapse analytics, and azure sql. strong experience with databricks and apache spark (pyspark and/or scala spark) in distributed data processing environments. experience implementing ci/cd pipelines, automated testing, source control, and devops best practices. experience designing sca"
-  }
- },
- "1002129026036_553823": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 553823,
-  "date": "2026-12-26T05:13:06+00:00",
-  "link": "https://t.me/revacancy_global/553823",
-  "text": "🟪 Azure Data Platform Compliance Engineering | 7 year(s) | Senior | IC\n▫️ McKesson | Healthcare and pharmaceutical distribution\n▫️ 81.5k - 108.6k USD Annually\n▫️ Canada | Mississauga\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, snowflake, terraform, entra_id\nTags: #purple #it #infosec\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Azure Data Platform Compliance Engineering 7 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/mckesson-azure-data-platform-compliance-engineering-767075",
-   "title": "Azure Data Platform Compliance Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "mckesson is an impact-driven, fortune 10 company that touches virtually every aspect of healthcare. we are known for delivering insights, products, and services that make quality care more accessible and affordable. here, we focus on the health, happiness, and well-being of you and those we serve – we care. what you do at mckesson matters. we foster a culture where you can grow, make an impact, and are empowered to bring new ideas. together, we thrive as we shape the future of health for patients, our communities, and our people. if you want to be part of tomorrow’s health today, we want to hear from you. job summary key accountabilities: implement, maintain, and continuously enhance security, compliance, and governance controls across azure data platforms, including azure databricks, delta lake, azure data factory, unity catalog, snowflake and related cloud services. design and enforce secure access models, including rbac, least-privilege access, privileged access management, and data access governance. manage and monitor data protection controls, including encryption, network security, secrets management, secure connectivity, logging, monitoring, and vulnerability remediation. ensure compliance with regulatory, security, and internal control requirements, including sox, hipaa, gdpr, itgc, and enterprise security standards. lead audit readiness activities by partnering with internal and external auditors, gathering evidence, validating controls, and coordinating remediation efforts. conduct risk assessments to identify security gaps, control weaknesses, vulnerabilities, and emerging threats across cloud data platforms. drive remediation activities and vulnerability management efforts in partnership with platform engineering, cybersecurity, infrastructure, and application teams. collaborate with cybersecurity and incident response teams to investigate, respond to, and learn from platform security events and incidents. develop and maintain security documentation, operational runbooks, policies, procedures, and compliance artifacts. monitor and report on security posture, compliance status, audit readiness, vulnerabilities, risks, and remediation progress. contribute to cloud security strategy, platform governance, and continuous improvement initiatives to enhance security, compliance, and operational maturity. partner with data engineering, cloud platform engineering, cybersecurity, compliance, audit, and business stakeholders to promote secure engineering practices and enterprise security standards. minimum requirements: 7+ years of experience in information security, cloud security, compliance, data platform engineering, or related technical roles, with hands-on experience securing azure-based enterprise data platforms including databricks, delta lake, azure data factory, and unity catalog. strong expertise in azure data platform security and governance, including identity and access management, rbac, privileged access management, encryption, ne"
-  }
- },
- "1002129026036_553837": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 553837,
-  "date": "2026-12-26T05:14:20+00:00",
-  "link": "https://t.me/revacancy_global/553837",
-  "text": "🟥 Senior Data Engineer, Marketing & GTM | 5 year(s) | Senior | IC\n▫️ Amplitude | Software (AI analytics platform)\n▫️ United States of America | San Francisco, New York City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: fivetran, dbt, snowflake, sql, python, salesforce, marketo, google_adwords\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer, Marketing & GTM 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/amplitude-senior-data-engineer-marketing-gtm-767088",
-   "title": "Senior Data Engineer, Marketing & GTM",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "amplitude is the leading ai analytics platform, helping over 5,200 customers—including atlassian, burger king, nbcuniversal, and square—build better products and digital experiences. with powerful ai agents embedded across our platform, teams can analyze, test, and optimize user experiences faster than ever. ranked #1 across multiple categories in g2’s winter 2026 report, amplitude is the best-in-class solution for product, data, and marketing teams. learn more at amplitude.com . as an organization, we deliver for our customers by living our values. we operate from a place of humility, take ownership of problems and successes, approach challenges with a growth mindset, and put our customers at the center of everything we do. about the role join the engineering team that builds the data products, integrations, and ai-enabled tools the rest of amplitude runs on. we partner closely with business teams, become experts in their problems, and build solutions that improve how they work. this role will specifically support marketing and go-to-market. you’ll partner with marketing operations, revenue operations, sales, and analytics to build reliable data pipelines, trusted business models, and reusable semantic and context layers. your work will help teams understand campaign performance, connect marketing engagement to pipeline and revenue, prioritize accounts, and bring consistent business context into analytics and ai workflows. we’re looking for a hands-on engineer who enjoys understanding how the business works and owning complex data projects from discovery through production support. you’ll combine strong data engineering fundamentals with curiosity, sound judgment, and a focus on delivering useful outcomes. as a senior data engineer, you will build and operate production data pipelines using fivetran, dbt, and snowflake, integrating crm, marketing automation, advertising, product usage, and other business data. develop custom api connectors when existing integrations don’t meet the need. create trusted marketing and gtm data products for campaign performance, funnel conversion, attribution, account engagement, intent scoring, and pipeline analysis. build and maintain semantic layers that define shared business entities, relationships, dimensions, and metrics so dashboards, analysts, and ai tools use consistent definitions. develop context layers for ai-enabled analytics, capturing business terminology, metric descriptions, synonyms, approved joins, business rules, and verified queries that help tools interpret data accurately. partner directly with business stakeholders to understand workflows, clarify ambiguous requirements, validate assumptions, and translate business problems into practical technical solutions. own data correctness and reliability, including source reconciliation, automated testing, freshness monitoring, failure alerts, root-cause analysis, and recovery procedures. own delivery end to end, from design and incremental developme"
-  }
- },
  "1002129026036_553854": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17192,5 +17025,97 @@
   "source": "tg",
   "title": "Яндекс",
   "archived": true
+ },
+ "1002129026036_554341": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554341,
+  "date": "2026-12-26T07:36:02+00:00",
+  "link": "https://t.me/revacancy_global/554341",
+  "text": "🟪 Senior Data Engineer | 8 year(s) | Senior | IC\n▫️ Vivsoft Technologies | Information Technology\n▫️ 160k - 180k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: spark, iceberg, aws, airflow, terraform, trino, kubernetes, python\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 8 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/vivsoft-technologies-senior-data-engineer-767636",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "job title: senior data engineer location: remote position type: full-time clearance required: secret clearance about the company: at vivsoft, we aim to solve complex federal problems using emerging and open technologies in a collaborative and rewarding environment. vivsoft is a diverse team of strategists, engineers, designers, and creators experienced in building high-performance, effective software, with a focus on impactful organisational design and software delivery dynamics. we build secure software factories based on dod reference designs and nist frameworks for cloud and devsecops. these factories deliver ai/ml applications, data science platforms, blockchain and microservices for dod, healthcare and civilian agencies job summary: we are seeking a senior data engineer to support a dow program responsible for building and operating a modern, scalable, and secure data platform. this role will lead the design and optimization of an enterprise lakehouse architecture on aws, leveraging apache iceberg, apache spark, and cloud-native technologies to enable advanced analytics, ai/ml initiatives, and operational reporting. the ideal candidate will possess deep expertise in large-scale data platforms, distributed processing, data governance, and cloud infrastructure while providing technical leadership and mentoring across engineering teams. key responsibilities: architect, build, and manage a cloud-based lakehouse environment using apache iceberg, aws s3, and aws glue catalog. develop and optimize apache spark data pipelines on emr and kubernetes environments. design and implement event-driven data ingestion solutions using s3 events and amazon sqs. optimize query performance across athena, trino, and spark sql environments. orchestrate data workflows and etl pipelines using apache airflow. manage infrastructure deployment and automation using terraform. develop, publish, monitor, and maintain data products and analytical dashboards. implement data quality, governance, lineage, access controls, and cost management best practices. create technical documentation, architectural designs, and operational runbooks. provide technical leadership and mentorship to junior engineering team members. required skills: must possess an active secret clearance 8+ years of professional experience in data engineering or large-scale data platform development. expertise in apache spark, including performance tuning, partitioning, memory optimization, and handling data skew. strong proficiency in python or scala and advanced sql development. experience with open table formats such as apache iceberg (preferred) or delta lake. strong understanding of distributed query engines, including athena, trino, and spark sql. hands-on experience with aws services, including s3, glue, emr, athena, ec2, sqs, and event-driven architectures. experience with apache airflow for workflow orchestration. proficiency with terraform and infrastructure as code (iac). experience working with ku"
+  },
+  "archived": true
+ },
+ "1002129026036_554355": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554355,
+  "date": "2026-12-26T08:09:05+00:00",
+  "link": "https://t.me/revacancy_global/554355",
+  "text": "🟥 Data Engineer-Data Platforms-AWS | 6 year(s) | Middle | IC\n▫️ IBM | IT consulting\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, redshift, dynamodb, airflow\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Data Platforms-AWS 6 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1002129026036_554366": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554366,
+  "date": "2026-12-26T08:27:07+00:00",
+  "link": "https://t.me/revacancy_global/554366",
+  "text": "⬜️ Cleared AWS Modeling &amp; Simulation Data Engineer - Herndon, VA | IC\n▫️ MSCCN | Defense & Government Services\n▫️ United States of America | Herndon\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, ec2\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Cleared AWS Modeling &amp Simulation Data Engineer - Herndon, VA IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/msccn-cleared-aws-modeling-amp-simulation-data-engineer-herndon-va-767664",
+   "title": "Cleared AWS Modeling & Simulation Data Engineer - Herndon, VA",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "attention military affiliated job seekers - our organization works with partner companies to source qualified talent for their open roles. the following position is available to veterans, transitioning military, national guard and reserve members, military spouses, wounded warriors, and their caregivers . if you have the required skill set, education requirements, and experience, please click the submit button and follow the next steps. all positions are onsite, unless otherwise stated. job type: full-time description: are you ready to put your aws expertise to work on cloud challenges that few engineers get the chance to tackle? virtual service operations (vso) is seeking an experienced aws modeling & simulation data engineer to join a highly skilled team delivering advanced cloud engineering capabilities for a mission-critical, security-sensitive initiative. build the data and compute backbone for advanced modeling and simulation. this role blends data engineering with scalable aws compute to help technical teams run demanding analytical workloads securely and efficiently. you will work with experienced technical partners in a collaborative environment where careful engineering and measurable results matter. the program you will be supporting is a highly classified, mission-critical modernization initiative. your roles will be to help build next-generation cloud infrastructure and integration platforms that connect fragmented intelligence, operational data, and mission systems through apis, mcp servers, and cloud-native technologies. key responsibilities: design data ingestion, storage, and processing pipelines for simulation workloads. support gpu-enabled compute and scalable workloads using amazon ec2, aws batch, or hpc patterns. optimize movement, organization, and retrieval of large datasets. work with engineers and analysts to improve repeatability, performance, and reliability."
+  }
+ },
+ "1002129026036_554372": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554372,
+  "date": "2026-12-26T08:30:39+00:00",
+  "link": "https://t.me/revacancy_global/554372",
+  "text": "🟥 Director of Data Engineering | 3 year(s) | Senior | Lead\n▫️ CityOfNewYork | Government\n▫️ United States of America | Queens\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Director of Data Engineering 3 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cityofnewyork-director-of-data-engineering-767670",
+   "title": "Director of Data Engineering",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "the new york city department of correction (doc) is an integral part of the city’s evolving criminal justice system, participating in reform initiatives and strategies aimed to move the city towards a smaller jail system without compromising public safety. the doc is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers and people in our custody. importantly, safe jails enable doc to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. the doc operates facilities and court commands across the five boroughs with more than 9,500 diverse professionals and knowledgeable experts. the information technology division (itd) is seeking a director of data engineering to lead the strategy, architecture and delivery of doc's enterprise data platform as the agency becomes a modern digital agency. the ideal candidate is a hands-on technical leader who can modernize legacy data systems, build a high-performing team and set the standards that make doc's data trusted, secure and accessible. you will work with itd leadership, architects, application teams and business stakeholders across the agency to make sure doc's data strategy supports its operational needs and strategic vision. responsibilities include but are not limited to: - define and carry out doc's enterprise data strategy and roadmap, including how the agency modernizes legacy data systems and builds a unified data platform for operations, applications and analytics. - lead, mentor and grow a team of data engineers and database developers. set priorities, assign work, manage performance and build a culture of quality, accountability and continuous improvement. - oversee the design and delivery of data pipelines, integrations, migrations and reporting solutions from planning through production, making sure projects meet scope, schedule and quality goals. - set and enforce data governance, security, privacy and quality standards across the agency, including access control, auditing, data retention and documentation, in line with cjis and agency requirements. - work with itd leadership, enterprise architects, application teams and business stakeholders to turn agency priorities into data initiatives, and report progress, risks and results to executive leadership. - evaluate and recommend data technologies, tools and vendors. manage contracts, budgets and partnerships to make sure solutions are cost-effective, scalable and sustainable. computer systems manager - 1005d 1. a master's degree in computer science from an accredited college or university and three (3) years of progressively more responsible, full-time, satisfactory experience in information technology (it) including applications development, systems development, data communications and networking, database administration, data processing, or user services. at least eighteen (18) months of this experience must have been in an administrative, ma"
+  }
  }
 }
