@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -1209,7 +1209,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_213481c5409b": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1481,7 +1481,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "1002129026036_358704": {
@@ -4998,39 +4998,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139881347 | FinFort | Старший инженер данных / Senior Data Engineer | Москва |  | posted: 2026-11-26",
   "status": "new",
   "fav": false
- },
- "w_e939e863843f": {
-  "source": "web",
-  "title": "Техлид команды данных / Lead Data Engineer",
-  "company": "FinFort",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139880719",
-  "date": "2026-11-26T13:04:37.126000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139880719 | FinFort | Техлид команды данных / Lead Data Engineer | Москва |  | posted: 2026-11-26",
-  "status": "new",
-  "fav": false
- },
- "w_dca26836da3d": {
-  "source": "web",
-  "title": "DevOps-инженер платформы данных",
-  "company": "АРЕАЛ",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139875592",
-  "date": "2026-11-26T11:27:10.607000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139875592 | АРЕАЛ | DevOps-инженер платформы данных | Москва |  | posted: 2026-11-26",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_f2845f7adeb0": {
   "source": "web",
@@ -17210,5 +17177,33 @@
   "fav": false,
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
+ },
+ "w_b645073ff851": {
+  "source": "web",
+  "title": "Research Data Analyst, Office of the Vice President for Research",
+  "company": "The University of Texas at Austin",
+  "location": "Удалённо · Austin, TX",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/research-data-analyst-office-of-the-vice-president-for-research-at-the-university-of-texas-at-austin-4505492269",
+  "date": "2026-12-26T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/research-data-analyst-office-of-the-vice-president-for-research-at-the-university-of-texas-at-austin-4505492269 | The University of Texas at Austin | Research Data Analyst, Office of the Vice President for Research | Удалённо · Austin, TX |  | posted: 2026-12-26",
+  "status": "new",
+  "fav": false
+ },
+ "w_1726d5d16f01": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "CHG Healthcare",
+  "location": "Удалённо · Midvale, UT",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-engineer-at-chg-healthcare-4498559794",
+  "date": "2026-12-26T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-engineer-at-chg-healthcare-4498559794 | CHG Healthcare | Data Engineer | Удалённо · Midvale, UT |  | posted: 2026-12-26",
+  "status": "new",
+  "fav": false
  }
 }
