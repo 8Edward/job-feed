@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -4987,91 +4987,6 @@
   "date": "2026-11-26T13:20:38.921000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139881544 | MY.GAMES | Data Analyst | Сербия |  | posted: 2026-11-26",
-  "status": "new",
-  "fav": false
- },
- "w_7583a3ad1582": {
-  "source": "web",
-  "title": "Старший инженер данных / Senior Data Engineer",
-  "company": "FinFort",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139881347",
-  "date": "2026-11-26T13:16:41.668000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139881347 | FinFort | Старший инженер данных / Senior Data Engineer | Москва |  | posted: 2026-11-26",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_f2845f7adeb0": {
-  "source": "web",
-  "title": "QA-инженер / аналитик качества данных (AI-видеоаналитика)",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38204462",
-  "date": "2026-11-26T12:04:53.645152+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38204462 | Finder.work (удалёнка) | QA-инженер / аналитик качества данных (AI-видеоаналитика) | Удалённо |  | posted: 2026-11-26",
-  "status": "new",
-  "fav": false
- },
- "w_45cb899d46b4": {
-  "source": "web",
-  "title": "Специалист по разметке данных (AI-видеоаналитика)",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38211690",
-  "date": "2026-11-26T12:04:53.647147+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38211690 | Finder.work (удалёнка) | Специалист по разметке данных (AI-видеоаналитика) | Удалённо |  | posted: 2026-11-26",
-  "status": "new",
-  "fav": false
- },
- "w_e6b068721bda": {
-  "source": "web",
-  "title": "Data engineer (РСХБ-Автоматизация)",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38191219",
-  "date": "2026-11-26T12:04:53.660158+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38191219 | Finder.work (удалёнка) | Data engineer (РСХБ-Автоматизация) | Удалённо |  | posted: 2026-11-26",
-  "status": "new",
-  "fav": false
- },
- "w_0a3fcd1e93a1": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "MY.GAMES",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/30376569",
-  "date": "2026-11-26T12:11:10.717000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30376569 | MY.GAMES | Data Analyst | Удалённо · весь мир |  | posted: 2026-11-26",
-  "countries": [],
   "status": "new",
   "fav": false
  },
@@ -17173,6 +17088,144 @@
     "United States of America"
    ],
    "text": "building name: uvmmc - out of state remote worker location address: 111 colchester ave., burlington vermont regular department: ssco - data and analytics: data platform & engineering full time standard hours: 40 biweekly scheduled hours: 80 shift: day/eve-8-10hr primary shift: 8:45 am - 5:00 pm weekend needs: none salary range: min $52.34 mid $65.43 max $78.51 recruiter: chelsea therrien job summary the data engineer, vista designs, builds and supports the data pipelines and lakehouse tables behind vermont's statewide transfer and bed capacity program, on the uvm health databricks on aws data platform. this role is responsible for the reliable, timely delivery of hl7 adt feeds, transfer center extracts, census files and transport data from epic and partner hospital systems into a unified capacity and transfer model. that model drives the state's grant kpis and the dashboards clinicians and transfer coordinators use to place patients. the data engineer owns vista data quality, validation and feed monitoring from build through ongoing operations, and works closely with interface analysts, bi analysts, security and partner hospital it teams. about vista vista is vermont's statewide program for coordinating patient transfers between facilities and seeing where care capacity is available. uvm health operates it under contract with the state. when a patient needs a level of care their hospital can't provide, vista helps find an open bed at the right facility and get the patient there quickly. today that picture is assembled by phone calls and separate systems at each hospital. vista is building one shared, near real-time view of staffed, open and occupied beds by unit type, along with how long each step of a transfer takes. the program is designed to grow over time to include facilities across the state. the opportunity this is the founding data engineering role for vista. you will join the data & analytics data platform team and own the vista data pipelines from first feed to validated dashboard, on a databricks on aws lakehouse. a state grant funds the work. your impact faster placement for patients: your pipelines put current bed availability in front of the clinicians and transfer coordinators placing patients, so fewer calls go to facilities with no room and patients wait less for the care they need. visible delays: by capturing transfer timing, delay reasons and transport times, you give the state and hospital leaders the first reliable measure of where transfers stall and why. trusted numbers: you build and validate the data behind every grant kpi, so the program's results to the state are accurate and defensible. a model for the state: the patterns you set with early partner hospitals become the template for bringing additional health systems on board. a first for uvm health's lakehouse: vista is one of the first production workloads on uvm health's new cloud lakehouse, so your work shapes the standards other teams will follow. core responsibil"
+  },
+  "archived": true
+ },
+ "w_3aaa0604c498": {
+  "source": "web",
+  "title": "⚡ Remote Senior Data Engineer at Nebius. ✅ Apply here: https:// jobicy.com/jobs/171818-senior- data-engineer-18",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117852470417470383",
+  "date": "2026-12-26T11:53:06+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117852470417470383 | @Remotely@mastodon.social | ⚡ Remote Senior Data Engineer at Nebius. ✅ Apply here: https:// jobicy.com/jobs/171818-senior- data-engineer-18 | mastodon.world |  | posted: 2026-12-26",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_554576": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554576,
+  "date": "2026-12-26T12:14:10+00:00",
+  "link": "https://t.me/revacancy_global/554576",
+  "text": "🟨 Data Engineer | 4 year(s) | Middle | IC\n▫️ Valtech | Digital experience and IT consulting\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, python, sql, mlflow\nTags: #yellow #it #remote #mlengineer\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 4 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/valtech-data-engineer-767904",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: data engineer location: united states - remote why valtech? we’re the experience innovation company - a trusted partner to the world’s most recognized brands. to our people we offer growth opportunities, a values -driven culture, international careers and the chance to shape the future of experience. the opportunity at valtech, you’ll find an environment designed for continuous learning, meaningful impact, and professional growth. whether you're pioneering new digital solutions, challenging conventional thinking or building the next generation of customer experiences, your work will help transform industries. we are proud of: the work we do and the innovation we drive our values of share, care a nd dare our borderless, global framework, which enables seamless collaboration about the opportunity as databricks scales their ability to support end-clients through their pso, valtech has achieved the required number of certifications and is poised to become a top-tier partner. once formally confirmed, we will be introduced to their consulting team and the practice lead for genai. the goal: build scalable practice capability and jointly deliver high-impact genai and machine-learning engagements. role overview we are seeking data engineer to join this exciting initiative, consultants who will operate at the intersection of data science, machine learning, generative ai and mlops, and who are comfortable in a client-facing consulting role. you will work directly with databricks and our joint clients, designing and implementing end-to-end ai/ml solutions on the databricks lakehouse platform. key responsibilities • design, build, deploy and support production machine learning and generative ai solutions on databricks. • translate business problems into technical requirements, selecting appropriate models, data-architectures, tools (vector search, agentbricks, genie rooms, mlflow, unity catalog) and orchestration pipelines. • lead consulting engagements: interact directly with clients, present and defend technical approaches, escalate issues, and ensure delivery excellence under the databricks partner model. • drive mlops practices: model lifecycle management (from experimentation, training/tuning, deployment, monitoring, drift detection), versioning, feature store usage, and scalable pipelines. • collaborate with databricks consulting team and valtech practice lead to build a repeatable methodology and help grow our genai/ml practice. • mentor and support less senior engineers in your project team, ensuring high quality and strong client outcomes. minimum qualifications & requirements • 4+ years of hands-on data science / machine learning / generative ai / mlops experience, including deployment of productionised models. • 3+ years of implementation experience in a customer-facing consulting role, interacting with clients, designing solutions, and leading technical delivery. • active databricks certification: at minimum • databricks certified generativ"
+  },
+  "archived": true
+ },
+ "1002129026036_554579": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554579,
+  "date": "2026-12-26T12:14:40+00:00",
+  "link": "https://t.me/revacancy_global/554579",
+  "text": "🟥 Lead Data Engineer | Senior | Lead\n▫️ Valtech | Digital experience and technology consulting\n▫️ Ukraine\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: spark, databricks, azure, python, sql\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Lead Data Engineer Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/valtech-lead-data-engineer-767906",
+   "title": "Lead Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Ukraine"
+   ],
+   "countries": [
+    "Ukraine"
+   ],
+   "text": "title: lead data engineer location: ukraine - remote why valtech? we’re the experience innovation company - a trusted partner to the world’s most recognized brands. to our people we offer growth opportunities, a values -driven culture, international careers and the chance to shape the future of experience. the opportunity at valtech, you’ll find an environment designed for continuous learning, meaningful impact, and professional growth. whether you're pioneering new digital solutions, challenging conventional thinking or building the next generation of customer experiences, your work will help transform industries. we are proud of: the work we do and the innovation we drive our values of share, care a nd dare a workplace culture that fosters creativity, diversity and autonomy our borderless, global framework, which enables seamless collaboration the role we are looking for an experienced lead data engineer to design, build, and optimize modern, cloud-based data platforms that power analytics, ai, and data products. beyond technical delivery, we want someone genuinely curious about the business problems behind the data, who applies common sense, detailed analysis, and experience-based recommendations to help shape business requirements, not just implement them as given. you will work on scalable batch, streaming, and near-real-time pipelines, delivering high-quality curated datasets with robust governance, security, and observability. you will also support ai and genai systems, enabling pipelines for machine learning, causal modeling, and llm-powered applications such as rag and agent-based systems, and collaborate closely with data scientists, ml engineers, and platform teams. platforms our work is centered on azure with databricks, with growing demand on aws and gcp, including cloud migration programs. we are looking for engineers with deep expertise in azure who are t-shaped: comfortable working across clouds and keen to broaden their platform experience. you’ll be staffed on projects that fit your strongest platform, with opportunities to expand. role responsibilities build & data platform engineering design and implement scalable data platforms and pipelines, primarily on azure and databricks, and on aws or gcp where projects require. develop reliable batch, streaming, and near-real-time pipelines using spark and delta lake. build ingestion, transformation, and curation workflows for structured and unstructured data. implement lakehouse patterns and medallion layering (bronze, silver, gold), ensuring reusable, scalable systems aligned with enterprise needs. contribute to cloud-to-cloud migrations, including re-platforming pipelines and data models. enable ai, genai & data products deliver model-ready, production-grade datasets for analytics, ml, causal modeling, and optimization. build data pipelines for genai use cases (llms, rag, vector-based data flows) and agent-based architectures. leverage databricks mlflow and unity catalog, or equival"
+  },
+  "archived": true
+ },
+ "1002129026036_554588": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554588,
+  "date": "2026-12-26T12:15:19+00:00",
+  "link": "https://t.me/revacancy_global/554588",
+  "text": "🟥 Senior Data Engineer, Marketing Data & AI | Senior | IC\n▫️ Valtech | Digital Experience and Marketing Technology\n▫️ North Macedonia\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, bigquery, gcp, dbt\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer, Marketing Data & AI Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/valtech-senior-data-engineer-marketing-data-ai-767919",
+   "title": "Senior Data Engineer, Marketing Data & AI",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "North Macedonia"
+   ],
+   "countries": [
+    "North Macedonia"
+   ],
+   "text": "title: senior data engineer, marketing data & ai location: north macedonia - remote why valtech? we’re the experience innovation company - a trusted partner to the world’s most recognized brands. to our people we offer growth opportunities, a values -driven culture, international careers and the chance to shape the future of experience. the opportunity at valtech, you’ll find an environment designed for continuous learning, meaningful impact, and professional growth. whether you're pioneering new digital solutions, challenging conventional thinking or building the next generation of customer experiences, your work will help transform industries. we are proud of: the work we do and the innovation we drive our values of share, care a nd dare a workplace culture that fosters creativity, diversity and autonomy our borderless, global framework, which enables seamless collaboration the role we are looking for an experienced senior data engineer to design, build, and optimize a modern, cloud-based marketing data platform that powers analytics, ai, and data products. beyond technical delivery, we want someone genuinely curious about the business problems behind the data, who applies common sense, detailed analysis, and experience-based recommendations to help shape business requirements, not just implement them as given. the core objective of this role is to connect the marketing data platform to our existing unified and centralised business intelligence layer. much of the work is about building bridges to existing models and layers, so we don’t reinvent the wheel each time. you will deliver high-quality curated datasets with robust governance, security, and observability, and prepare marketing data structures for ai consumption, including machine learning and llm-powered applications such as rag and agent-based systems. you are likely to be the only data engineer in the team to begin with. you will have peers to collaborate and share knowledge with, but they sit outside your immediate team (for example, the sister website team with front-end and back-end developers). you will work closely with data analysts, marketing automation specialists, performance marketers, and marketing business owners. platforms our platform is currently built on google cloud (bigquery) , with microsoft fabric likely in the longer term. we are looking for engineers with deep expertise in one cloud who are t-shaped: comfortable working across clouds and keen to broaden their platform experience. role responsibilities build & data platform engineering design and implement scalable data platforms and pipelines on gcp and bigquery, adapting to azure/fabric as our platform evolves. build ingestion, transformation, and curation workflows for structured and unstructured marketing and sales data (e.g., social media, organic, web, crm, cms, email). implement lakehouse/warehouse patterns and layered data modelling (e.g., medallion: bronze, silver, gold), ensuring reusable, scalable syste"
+  },
+  "archived": true
+ },
+ "1002129026036_554593": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554593,
+  "date": "2026-12-26T12:15:24+00:00",
+  "link": "https://t.me/revacancy_global/554593",
+  "text": "🟥 Senior Data Engineer, Marketing Data & AI | Senior | IC\n▫️ Valtech | Digital Experience and Marketing Technology\n▫️ Ukraine\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: bigquery, python, sql, gcp, dbt\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer, Marketing Data & AI Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/valtech-senior-data-engineer-marketing-data-ai-767920",
+   "title": "Senior Data Engineer, Marketing Data & AI",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Ukraine"
+   ],
+   "countries": [
+    "Ukraine"
+   ],
+   "text": "title: senior data engineer, marketing data & ai location: ukraine - remote why valtech? we’re the experience innovation company - a trusted partner to the world’s most recognized brands. to our people we offer growth opportunities, a values -driven culture, international careers and the chance to shape the future of experience. the opportunity at valtech, you’ll find an environment designed for continuous learning, meaningful impact, and professional growth. whether you're pioneering new digital solutions, challenging conventional thinking or building the next generation of customer experiences, your work will help transform industries. we are proud of: the work we do and the innovation we drive our values of share, care a nd dare a workplace culture that fosters creativity, diversity and autonomy our borderless, global framework, which enables seamless collaboration the role we are looking for an experienced senior data engineer to design, build, and optimize a modern, cloud-based marketing data platform that powers analytics, ai, and data products. beyond technical delivery, we want someone genuinely curious about the business problems behind the data, who applies common sense, detailed analysis, and experience-based recommendations to help shape business requirements, not just implement them as given. the core objective of this role is to connect the marketing data platform to our existing unified and centralised business intelligence layer. much of the work is about building bridges to existing models and layers, so we don’t reinvent the wheel each time. you will deliver high-quality curated datasets with robust governance, security, and observability, and prepare marketing data structures for ai consumption, including machine learning and llm-powered applications such as rag and agent-based systems. you are likely to be the only data engineer in the team to begin with. you will have peers to collaborate and share knowledge with, but they sit outside your immediate team (for example, the sister website team with front-end and back-end developers). you will work closely with data analysts, marketing automation specialists, performance marketers, and marketing business owners. platforms our platform is currently built on google cloud (bigquery) , with microsoft fabric likely in the longer term. we are looking for engineers with deep expertise in one cloud who are t-shaped: comfortable working across clouds and keen to broaden their platform experience. role responsibilities build & data platform engineering design and implement scalable data platforms and pipelines on gcp and bigquery, adapting to azure/fabric as our platform evolves. build ingestion, transformation, and curation workflows for structured and unstructured marketing and sales data (e.g., social media, organic, web, crm, cms, email). implement lakehouse/warehouse patterns and layered data modelling (e.g., medallion: bronze, silver, gold), ensuring reusable, scalable systems align"
   },
   "archived": true
  }
