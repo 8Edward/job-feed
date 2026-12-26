@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 95 дн."
+   "why": "висит 96 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -5025,7 +5025,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139875592 | АРЕАЛ | DevOps-инженер платформы данных | Москва |  | posted: 2026-11-26",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_f2845f7adeb0": {
   "source": "web",
@@ -16820,52 +16825,6 @@
   "source": "tg",
   "title": "Machine Learning Platform Engineer"
  },
- "1002129026036_553854": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 553854,
-  "date": "2026-12-26T05:15:07+00:00",
-  "link": "https://t.me/revacancy_global/553854",
-  "text": "⬜️ Domain Data Engineer - Manufacturing | IC\n▫️ Alleima | Manufacturing\n▫️ Sweden | Sandviken\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: microsoft_fabric, sql, python, ci/cd\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Domain Data Engineer - Manufacturing IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/alleima-domain-data-engineer-manufacturing-767099",
-   "title": "Domain Data Engineer - Manufacturing",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "location sandviken, sweden at alleima, we are strengthening our ability to use data, analytics and ai to improve manufacturing performance and create new opportunities across our operations. our manufacturing intelligence platform (mip) connects production data, technology and business needs to enable better insights, smarter decisions and continuous improvement. mip combines alleima's own edge solution, built using a mix of standard technologies and internally developed tools, with our microsoft fabric-based common data platform for analytics and ai. we are now looking for a domain data engineer – manufacturing who is passionate about technology and curious about manufacturing. you will help turn production data into reliable, reusable data products that enable better decisions, operational improvements and ai across alleima. while your primary focus will be manufacturing and mip, you will be part of our shared data engineering capability, collaborating with central engineers and contributing to other domains such as finance, sales & marketing and r&d when needed. this is an opportunity to combine hands-on data engineering, modern development practices and close collaboration with the business to create real value from data. placement: sandviken your role as domain data engineer – manufacturing, you will develop and maintain data solutions within alleima's common data platform, based on microsoft fabric. you will work closely with the manufacturing intelligence platform lead, production units, business specialists and other data engineers to understand manufacturing data and turn business needs into reliable technical solutions. you will work with edge, automation and it/ot specialists to understand the complete data journey from production equipment to analytics and ai. you will work with, among other things: developing and maintaining data pipelines, transformations, models and reusable data products within microsoft fabric. working with production units and manufacturing specialists to understand processes, source systems and data requirements. implementing data quality controls, monitoring, documentation and secure data access to ensure reliable and maintainable solutions. collaborating with central data engineers and the fabric architect to develop reusable solutions and contribute to common engineering practices across the platform. developing, testing, deploying and supporting data products throughout their lifecycle, following shared engineering standards and practices. collaborating with central data engineers and contributing to common components, reusable solutions and improvements across the platform. supporting other business domains, including finance, sales & marketing and r&d, when priorities and capacity require it. about you we believe that you have a background in it, computer science, data engineering or a related technical field, combined with practical experience in data engineering or modern data platforms. you have a rele"
-  }
- },
- "1002129026036_554190": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554190,
-  "date": "2026-12-26T06:00:37+00:00",
-  "link": "https://t.me/revacancy_global/554190",
-  "text": "🟨 Retail Data Engineer | 3 year(s) | Middle | IC\n▫️ RaceTrac | Retail\n▫️ United States of America | Atlanta\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, sap, oracle, dbt, airflow, fivetran, spark, snowflake\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Retail Data Engineer 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/racetrac-retail-data-engineer-767472",
-   "title": "Retail Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "racetrac company overview job description: the retail data engineer plays a critical role in managing the flow, transformation, and integrity of scan-level data within our retail data ecosystem. this role ensures that raw transactional data such as point-of-sale (pos), promotional, loyalty, and product data is clean, consistent, and fit for analysis. this individual will collaborate closely with merchandising, marketing, operations, and analytics teams to deliver trusted data that powers key business decisions in a dynamic retail environment. what you'll do works with business teams (e.g., category management, marketing, supply chain) to define and refine data needs. identifies gaps or ambiguities in retail scan data (e.g., barcode inconsistencies, vendor mappings). translates complex retail requirements into technical specifications for data ingestion and transformation. develops, schedules, and optimizes etl/elt processes to ingest large volumes of scan data (e.g., from pos, erp, loyalty programs). applies robust transformation logic to normalize data across vendors, stores, and systems. works with both structured and semi-structured retail datasets (csv, json, edi, etc.). implements data validation, reconciliation, and anomaly detection for incoming retail data feeds. designs and maintains audit trails and data lineage for scan data. investigates and resolves data discrepancies in collaboration with store systems, it, and vendors. conducts exploratory data analysis to uncover trends, seasonality, anomalies, and root causes. supports retail performance reporting, promotional effectiveness, and vendor analytics. provides clear documentation and logic traceability for analysts and business users. collaborates with cross-functional teams such as merchandising, inventory, loyalty, and finance to support retail kpis and data insights. acts as a data subject matter expert for scan and transaction data. provides guidance on best practices for data usage and transformation in retail contexts. what we're looking for bachelor’s or master’s degree in computer science, data engineering, information systems, or related field. 3–5 years of experience in data engineering, ideally in a retail environment. experience working with scan-level data from large retail chains or cpg vendors. familiarity with retail erp systems (e.g., sap, oracle), merchandising tools, and vendor data feeds. expert-level sql and experience working with retail schema structures (e.g., skus, upcs, store ids). proficient in data pipeline and orchestration tools such as dbt, airflow, fivetran, or apache spark. experience with cloud-based data platforms (snowflake, google bigquery, azure synapse, aws redshift). familiarity with retail concepts such as pos systems, promotional pricing, markdowns, units vs. dollars sold, sell-through rates, and planogram compliance. understanding of master data management (mdm) for products, stores, and vendors. experience with data profiling and quality fra"
-  }
- },
  "1002129026036_554203": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17117,5 +17076,139 @@
    "countries": [],
    "text": "the new york city department of correction (doc) is an integral part of the city’s evolving criminal justice system, participating in reform initiatives and strategies aimed to move the city towards a smaller jail system without compromising public safety. the doc is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers and people in our custody. importantly, safe jails enable doc to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. the doc operates facilities and court commands across the five boroughs with more than 9,500 diverse professionals and knowledgeable experts. the information technology division (itd) is seeking a director of data engineering to lead the strategy, architecture and delivery of doc's enterprise data platform as the agency becomes a modern digital agency. the ideal candidate is a hands-on technical leader who can modernize legacy data systems, build a high-performing team and set the standards that make doc's data trusted, secure and accessible. you will work with itd leadership, architects, application teams and business stakeholders across the agency to make sure doc's data strategy supports its operational needs and strategic vision. responsibilities include but are not limited to: - define and carry out doc's enterprise data strategy and roadmap, including how the agency modernizes legacy data systems and builds a unified data platform for operations, applications and analytics. - lead, mentor and grow a team of data engineers and database developers. set priorities, assign work, manage performance and build a culture of quality, accountability and continuous improvement. - oversee the design and delivery of data pipelines, integrations, migrations and reporting solutions from planning through production, making sure projects meet scope, schedule and quality goals. - set and enforce data governance, security, privacy and quality standards across the agency, including access control, auditing, data retention and documentation, in line with cjis and agency requirements. - work with itd leadership, enterprise architects, application teams and business stakeholders to turn agency priorities into data initiatives, and report progress, risks and results to executive leadership. - evaluate and recommend data technologies, tools and vendors. manage contracts, budgets and partnerships to make sure solutions are cost-effective, scalable and sustainable. computer systems manager - 1005d 1. a master's degree in computer science from an accredited college or university and three (3) years of progressively more responsible, full-time, satisfactory experience in information technology (it) including applications development, systems development, data communications and networking, database administration, data processing, or user services. at least eighteen (18) months of this experience must have been in an administrative, ma"
   }
+ },
+ "1002129026036_554377": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554377,
+  "date": "2026-12-26T08:42:10+00:00",
+  "link": "https://t.me/revacancy_global/554377",
+  "text": "🟨 Data Engineer | 2 year(s) | Middle | IC\n▫️ Curamando | IT Consulting\n▫️ Netherlands | Amsterdam, Rotterdam\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, dbt, snowflake, databricks, microsoft_fabric\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/curamando-data-engineer-767675",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about curamando curamando is a consultancy for ai, data and agentic commerce. we advise ambitious companies and help them build what the advice calls for, from data platforms and genai workflows to production-ready applications. we partner with clients like nvidia, polestar, heineken, rijksmuseum, meta, nike and hema. we're part of eidra, a collective of 1,500 consultants, designers and engineers. around 250 of them work in the netherlands, at companies such as q42, fabrique, essense and eidra consulting. our new data team curamando netherlands is growing step by step. so far we've built an ai engineering team of 15, and we've just founded our data team alongside it. you'll join as one of its founding members. you'll build data solutions for clients alongside our data lead, learn quickly by working on different projects, and have a say in how we work as a team. it's a small team with the spirit of a startup, backed by a much larger group. we run projects together with sister companies such as curamando sweden and elaboratum. curamando sweden has a mature data team of 30+ experts in data engineering, analytics and machine learning. from day one, you'll be part of that community and learn from colleagues who build data and ai solutions for large brands. your role as data engineer our clients increasingly want ai-driven insights, custom reporting apps and ai agents. those need solid pipelines, well-modelled data and a shared semantic layer. you'll build them, along with the platforms they run on. you'll own workstreams and work closely with clients and with colleagues across curamando and eidra. we're vendor agnostic and pick the stack that fits each client. that means you'll get to know different platforms and tools, instead of working on the same one for years. you're a data engineer who enjoys building reliable data foundations, and you want to explore how ai is changing that work. as part of the founding team, you'll work closely with our data lead and help shape how we do this in the netherlands. example of a project the management and board of an industrial group needed financial figures they could rely on. the challenge: their finance data was spread across several erp systems and a consolidation tool, so the same figure could differ from one report to the next. we built pipelines from each source into one data platform on microsoft fabric, modelled the data with dbt, and added automated tests that check every load against the consolidation figures. an important choice was which sources to connect first, so the first reports could go live while we were still building the rest. today, two financial controllers can build in 2 to 3 days what used to take 4 to 6 weeks of power bi work. in a project like this, you build and test the pipelines and data models, set up monitoring to catch issues early, and work with coding agents, reviewing their output as carefully as your own. what will you do? design and build cloud data platforms that fit each cl"
+  }
+ },
+ "1002129026036_554378": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554378,
+  "date": "2026-12-26T08:42:40+00:00",
+  "link": "https://t.me/revacancy_global/554378",
+  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | Lead\n▫️ Curamando | Consulting\n▫️ Europe | Amsterdam, Rotterdam\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, dbt, microsoft_fabric\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 5 year(s) Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/curamando-senior-data-engineer-767676",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Andorra",
+    "Albania",
+    "Austria",
+    "Bosnia and Herzegovina",
+    "Belgium"
+   ],
+   "countries": [
+    "Andorra",
+    "Albania",
+    "Austria",
+    "Bosnia and Herzegovina",
+    "Belgium",
+    "Bulgaria",
+    "Switzerland",
+    "Cyprus",
+    "Czech Republic",
+    "Germany",
+    "Denmark",
+    "Estonia",
+    "Spain",
+    "Finland",
+    "Faroe Islands",
+    "France",
+    "United Kingdom",
+    "Georgia",
+    "Guernsey",
+    "Gibraltar",
+    "Greece",
+    "Croatia",
+    "Hungary",
+    "Ireland",
+    "Isle of Man",
+    "Iceland",
+    "Italy",
+    "Jersey",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Latvia",
+    "Monaco",
+    "Montenegro",
+    "North Macedonia",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Sweden",
+    "Slovenia",
+    "Svalbard and Jan Mayen",
+    "Slovakia",
+    "San Marino",
+    "Ukraine",
+    "Holy See"
+   ],
+   "text": "are you an experienced data engineer or architect who knows a data foundation is more than a platform, and enjoys leading others to build one? about curamando curamando is a consultancy for ai, data and agentic commerce. we advise ambitious companies and help them build what the advice calls for, from data platforms and genai workflows to production-ready applications. we partner with clients like nvidia, polestar, heineken, rijksmuseum, meta, nike and hema. we're part of eidra, a collective of 1,500 consultants, designers and engineers. around 250 of them work in the netherlands, at companies such as q42, fabrique, essense and eidra consulting. our new data team curamando netherlands is growing step by step. so far we've built an ai engineering team of 15, and we've just founded our data team alongside it. together with our data lead, you'll build the team from the ground up as one of its founding members: how we work, how we work, which standards we set and what we take on first. it's a small team with the spirit of a startup, backed by a much larger group. we run projects together with sister companies such as curamando sweden and elaboratum. curamando sweden has a mature data team of 30+ experts in data engineering, analytics and machine learning. from day one, you'll be part of that community and learn from colleagues who build data and ai solutions for large brands. your role as senior data engineer our clients increasingly want ai-driven insights, custom apps and ai agents. those only work well with shared data models, a semantic layer and clear rules for what ai can access. you'll design and build the data foundations behind them. for us, that's more than a platform: it also means data models, governance, ownership and the teams around them. you start with the business: what does the client want to achieve, and which decisions depend on data? you work that out directly with their leadership, as an equal. then you design a foundation around their size, data maturity and goals. we're vendor agnostic and pick the stack that fits each client. sometimes that means advising a simpler solution than they had in mind. you'll lead your own part of each project, in different industries. you're an experienced data engineer or architect who enjoys leading others. as part of the founding team, you'll work alongside our data lead to shape how we build data foundations in the netherlands, from the standards we set to how we choose the right tools. as the team grows, you’ll lead its data engineers. example of a project the management and board of an industrial group needed financial figures they could rely on. the challenge: their finance data was spread across several erp systems and a consolidation tool, so the same figure could differ from one report to the next. we built one governed data foundation on microsoft fabric with dbt, and a semantic layer that feeds both their reporting app and an ai assistant. the hardest choice was how much of the existin"
+  },
+  "archived": true
+ },
+ "1001483488834_2895": {
+  "chat": "Data jobs — вакансии по data science, анализу данных, аналитике, искусственному интеллекту",
+  "chat_id": -1001483488834,
+  "msg_id": 2895,
+  "date": "2026-12-26T09:15:12+00:00",
+  "link": "https://t.me/datajob/2895",
+  "text": "💻 Старший Data Scientist — базовые ML-модели\nМосква · полная занятость\n\nOzon Tech ищет специалиста для платформы оценки качества моделей, от классического ML до LLM, и ML-пайплайнов полного цикла.\n\nТребования:\n— Опыт 3–6 лет\n— Python, PyTorch, Transformers\n— MLflow, ClearML или DVC, Label Studio\n— Triton, vLLM или SGLang, Airflow, SQL и Docker/Kubernetes\n\n➡️ Подробнее о вакансии на hh.ru",
+  "tags": [
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Старший Data Scientist — базовые ML-модели"
+ },
+ "1001011903786_76644": {
+  "chat": "Хабр Карьера",
+  "chat_id": -1001011903786,
+  "msg_id": 76644,
+  "date": "2026-12-26T09:31:38+00:00",
+  "link": "https://t.me/habr_career/76644",
+  "text": "Свежие вакансии на Хабр Карьере.\n\nFrontend engineer в Employ City. Москва.\n\nDWH-аналитик в Top Selection. Можно удаленно. 200 000 — 210 000 ₽.\n\nСервисный инженер в Extyl. Москва. До 220 000 ₽.\n\nАрхитектор облачных решений в Базис. Москва, Санкт-Петербург.\n\nProject manager в команду FBW в RWB. Москва.\n\nАналитик 1С (УМФО) в Альфа-Деньги. Можно удаленно. Москва.\n\nИнженер по автоматизированному тестированию (Java) в IBS. Москва, Пермь.\n\nСтарший UX-редактор в S7 TechLab. Москва.\n\nApplication security engineer в WMX. Москва.\n\nСистемный администратор платформы в Action tech. Можно удаленно. Москва.\n\nБольше вакансий\n\n#development",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Свежие вакансии на Хабр Карьере."
  }
 }
