@@ -211,7 +211,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_09a0b196053c": {
@@ -245,7 +245,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_38ab9cd54244": {
@@ -9495,34 +9495,6 @@
   "status": "new",
   "fav": false
  },
- "w_81657371e8ac": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "We Are Meta",
-  "location": "Remote",
-  "comp": "",
-  "site": "landing.jobs",
-  "link": "https://landing.jobs/at/we-are-meta/data-engineer-8e25dd64-2ec9-46fa-b915-5740d34479fe",
-  "date": "2026-11-26T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://landing.jobs/at/we-are-meta/data-engineer-8e25dd64-2ec9-46fa-b915-5740d34479fe | We Are Meta | Data Engineer | Remote | posted: 2026-11-26",
-  "tags": [],
-  "status": "new",
-  "fav": false
- },
- "w_bb7ffb536268": {
-  "source": "web",
-  "title": "Digital Analytics Engineer",
-  "company": "We Are Meta",
-  "location": "Remote",
-  "comp": "",
-  "site": "landing.jobs",
-  "link": "https://landing.jobs/at/we-are-meta/digital-analytics-engineer",
-  "date": "2026-11-26T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://landing.jobs/at/we-are-meta/digital-analytics-engineer | We Are Meta | Digital Analytics Engineer | Remote | posted: 2026-11-26",
-  "tags": [],
-  "status": "new",
-  "fav": false
- },
  "w_66d268a752ac": {
   "source": "web",
   "title": "Senior Data Engineer / Tech Lead",
@@ -16812,315 +16784,361 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_552137": {
+ "1002129026036_552800": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 552137,
-  "date": "2026-12-25T23:56:08+00:00",
-  "link": "https://t.me/revacancy_global/552137",
-  "text": "🟪 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Commerce | E-commerce software\n▫️ 111k - 138k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, airflow, dbt, sql, python, fivetran\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "msg_id": 552800,
+  "date": "2026-12-26T00:51:47+00:00",
+  "link": "https://t.me/revacancy_global/552800",
+  "text": "🟪 Senior Data Platform Architect | 10 year(s) | Senior | IC\n▫️ Banner Health | Healthcare\n▫️ 65 - 109 USD Hourly\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, aws, azure\nTags: #purple #it #remote #solution_architect\n\n👉 Contacts and Full Description",
   "tags": [
    "remote"
   ],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC",
+  "title": "Senior Data Platform Architect 10 year(s) Senior IC",
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/commerce-senior-data-engineer-765276",
+   "url": "https://app.rvc.global/vacancy/view/banner-health-senior-data-platform-architect-765970",
+   "title": "Senior Data Platform Architect",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "department name: it tech solution arch-corp work shift: day job category: information technology banner health was named to fortune’s most innovative companies in america 2025 list for the third consecutive year and named to newsweek's list of most trustworthy companies in america for the second year in a row. we’re proud to be recognized for our commitment to the latest health care advancements and excellent patient care. banner health's data platform team is building the modern data platform that runs on databricks and aws, supporting everything from claims and clinical data to population health analytics and ai-enabled by data. we're looking for a data architect to lead databricks solution architecture end to end — designing phi-compliant data patterns, defining the architectural standards for how data moves from bronze through gold and how entity resolution and claims data get handled, and partnering with enterprise and cloud architecture teams to make sure what we build fits inside banner's broader security posture. you'll be the person in the room when a new data pattern needs a phi-safe design, and the person who can explain why it's built that way to both a cloud architect and a compliance reviewer. you define the patterns and standards — engineering teams build against them. this isn't a design-and-hand-off role. you'll work directly with analytics leaders to translate platform capabilities into terms they can act on, and you'll work directly with data engineers on coding standards, ci/cd practices, and gold-layer development patterns — teaching the practices, not just documenting them. if you can move between an architecture review with enterprise architects and a working session teaching an analytics team how to build a compliant gold pipeline, and you understand both the technical and healthcare-data complexity underneath each, this is the role. this is a remote position. in this role you would work monday through friday normal business hours 8am - 5pm az time zone and can be a remote position if you live in the following states only: al, ak, ar, az, ca, co, fl, ga, ia, id, in, ks, ky, la, md, mi, mn, mo, ms, nc, nd, ne, nh, nm, nv, ny, oh, ok, or, pa, sc, tn, tx, ut, va, wa, wi, wv & wy. your pay and benefits (total rewards) are important components of your journey at banner health. banner health offers a variety of benefit plans to help you and your family. we provide health and financial security options, so you can focus on being the best at what you do and enjoying your life. within banner health corporate, you will have the opportunity to apply your unique experience and expertise in support of a nationally-recognized healthcare leader. we offer stimulating and rewarding careers in a wide array of disciplines. whether your background is in human resources, finance, information technology, legal, managed care programs or public relations, you'll find many options for contributing to our award-winning patient care. position summar"
+  },
+  "archived": true
+ },
+ "1002129026036_552802": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552802,
+  "date": "2026-12-26T00:51:47+00:00",
+  "link": "https://t.me/revacancy_global/552802",
+  "text": "🟪 Associate Director, AI & Data Engineering | 12 year(s) | Senior\n▫️ Spgi | Financial information services\n▫️ 140k - 175k USD Annually\n▫️ United States of America | New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, microsoft_fabric, snowflake, power_bi, tableau, informatica, alteryx, jira\nTags: #purple #it #it_product_mgmt\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Associate Director, AI & Data Engineering 12 year(s) Senior",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/spgi-associate-director-ai-data-engineering-765966",
+   "title": "Associate Director, AI & Data Engineering",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about the role: grade level (for internal use): 12 s&p global corporate the role: sr ai architect developer. location: nyc: 55 water street (2 days per week onsite) about the role: we are looking for a hands-on product leader who uses ai as a core way of working. in this role you will own a product line (or multiple product lines) of data and ai-enabled products from discovery through delivery, operations, and retirement. you will turn client and business problems into working prototypes quickly, use ai agents and automation to speed up discovery, build, testing, and reporting, and be accountable for measurable results such as adoption, reliability, cost efficiency, and client value. this is a technical product role for someone who builds, experiments, and shares what works, and who can also align senior stakeholders around a clear vision. what you will do: own outcomes. define the product vision, outcome-based goals, and roadmap for your products. set clear success measures and criteria for when to scale, change, or stop an initiative. prototype and build. turn ideas and client conversations into working prototypes and early releases in days, using ai tools alongside engineering partners. design human-and-agent workflows. decide where ai agents add the most value. define their scope, data and tool access, guardrails, escalation paths, and human review points. drive quality and evaluation. set evaluation standards for accuracy, safety, latency, and cost. ensure ai solutions are monitored and continuously improved in production. build on a trusted data foundation. work closely with data and platform engineers on data quality, governance, access controls, and reusable platform capabilities. know the client. keep a current understanding of user needs and pain points, and own support and satisfaction for your products. lead with evidence. build business cases, track value delivered, and give leadership concise, outcome-focused updates on results, risks, and decisions needed. manage business investments effectively. prioritize and allocate funding and resources across your products, back small bets with clear business cases, and scale what proves its value. govern responsibly. partner with security, legal, and risk teams on privacy, compliance, auditability, and cost controls for ai use. lead adoption. coach teams on ai-enabled ways of working, share reusable assets and best practices, and contribute to a strong product community. what you will bring: experience: 12+ years in product management, data or ai platforms, or technical leadership, including 2+ years delivering ai/ml or llm-based solutions into real use. hands-on ai skills (essential): practical experience building or leading llm or agent-based solutions, including prompting, retrieval, tool use, orchestration, evaluation, and guardrails, with a clear grasp of cost and performance trade-offs. ai in your daily work: you routinely use ai to research, analyze, prototype, and automate your own w"
+  }
+ },
+ "1002129026036_552806": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552806,
+  "date": "2026-12-26T00:51:55+00:00",
+  "link": "https://t.me/revacancy_global/552806",
+  "text": "🟪 Data & Analytics Engineer IV | 6 year(s) | Senior | IC\n▫️ Banner Health | Healthcare\n▫️ 58 - 97 USD Hourly\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, dbt, sql, python, power_bi, tableau\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data & Analytics Engineer IV 6 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/banner-health-data-analytics-engineer-iv-765967",
+   "title": "Data & Analytics Engineer IV",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "department name: corp rev cycle analytics work shift: day job category: information technology good health care is key to a good life. at banner health, we understand that, and that’s why we work hard every day to make a difference in people’s lives. do you like the idea of making a positive change in people’s lives – and your own? if so, this could be the perfect opportunity for you. by redesigning the unified data model for revenue cycle, our team ensures that critical financial and operational data is structured, accessible, and actionable. our dashboards and reports drive key decisions and workflows across revenue cycle, while our automated solutions deliver meaningful cost savings to the organization. we are dedicated to transforming complex data into clear, impactful insights — providing metrics on the overall financial performance of revenue cycle and empowering decision-makers to act with confidence. through this work, we directly support banner health's mission to deliver exceptional patient care and operational excellence. as a data & analytics engineer at banner health, no two days are the same. you will spend your time developing semantic views from gold layer tables to power impactful dashboards and visualizations, while collaborating with a dynamic team to build genie agents that enable self-service analytics capabilities. you will also dive deep into revenue cycle metrics, working alongside stakeholders to develop and refine the logic needed to accurately report on key performance indicators. with a flexible work schedule and a clear career progression path from levels i through iv, you will have every opportunity to grow professionally while making a meaningful impact on healthcare data and analytics. this is a remote position. in this role you would work monday through friday normal business hours and can be a remote position if you live in the following states only: al, ak, ar, az, ca, co, fl, ga, ia, id, in, ks, ky, la, md, mi, mn, mo, ms, nc, nd, ne, nh, nm, nv, ny, oh, ok, or, pa, sc, tn, tx, ut, va, wa, wi, wv & wy. no other states will be considered. your pay and benefits (total rewards) are important components of your journey at banner health. banner health offers a variety of benefit plans to help you and your family. we provide health and financial security options, so you can focus on being the best at what you do and enjoying your life. within banner health corporate, you will have the opportunity to apply your unique experience and expertise in support of a nationally-recognized healthcare leader. we offer stimulating and rewarding careers in a wide array of disciplines. whether your background is in human resources, finance, information technology, legal, managed care programs or public relations, you'll find many options for contributing to our award-winning patient care. position summary this position is principal-level technical leader who owns the long-term vision, architecture, and governance of enterprise data"
+  },
+  "archived": true
+ },
+ "1002129026036_552816": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552816,
+  "date": "2026-12-26T00:52:31+00:00",
+  "link": "https://t.me/revacancy_global/552816",
+  "text": "🟪 Data Engineer | 4 year(s) | Middle | IC\n▫️ Boeing | Aerospace\n▫️ 101k - 179k CAD Annually\n▫️ Canada | Richmond, Vancouver\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, azure, databricks\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 4 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/boeing-data-engineer-765978",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer company: boeing vancouver boeing vancouver is seeking a data engineer , reporting to the manager of data science & analytics working out of the richmond, bc office. this role will help boeing transform our industry through the application and continuous improvement of advanced analytics and machine learning in the aviation domain. the position will be embedded in a multi-disciplinary data science team producing industry-leading insights, and will use their data management, software development and infrastructure skills to help build bigger, faster, and better cloud-based tools and pipelines. they will be broadly responsible for the design, implementation and support of data pipelines, including the data models, data contracts, and model features. this is a challenging role, requiring versatile problem-solver with keen conceptual mind, ontological thinking, an understanding of data science and valuable data features, as well as computational load and performance. they will work closely with aviation engineers and data scientists in a problem-solving role, helping bridge the gap from data into working data science models and applications. although primarily responsible for data management, the data engineer must be a versatile team player and may be called upon to assist in back-end development, cloud deployment, and even data science from time to time. they must be able to adapt, find the knowledge they need, learn, and make decisions as needs arise. position responsibilities : leads cross-functional teams to determine, define and deploy complex predictive/prescriptive analytic solutions to meet business objectives. evaluates business objectives and determines stakeholder needs. chooses best fit methods, defines algorithms, validates and deploys models to achieve business results. performs necessary data preparation and enhancements to models. support team data science modeling, analytical applications, and problem-solving efforts. propose data engineering solutions to support different modeling strategies. design, build and support healthy, automated, and repeatable data ingestion and processing pipelines: raw data ingestion, cleansing, and data contracts. design data models and data contracts. monitor and maintain data quality, integrity, consistency. help design and build scalable, reliable, and high-performance systems and environments. effectively contribute to building the overall knowledge and expertise of the technical team. participate in work and code reviews with the team. take part in implementation and support of continuous integration and continuous delivery (ci/cd). work on systems to monitor system health, data quality and scientific performance. implement data access-control for compliance with data governance policies. contribute to technical documentation. collaborate with developers, data analysts, data scientists and organizational leaders to identify opportunities for process improvements. exhibit sound judgment"
+  }
+ },
+ "1002129026036_552870": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552870,
+  "date": "2026-12-26T01:00:31+00:00",
+  "link": "https://t.me/revacancy_global/552870",
+  "text": "🟪 Senior Software Engineer, Data Infrastructure | 10 year(s) | Senior | IC\n▫️ Salesforce | CRM software\n▫️ 172.5k - 260.1k USD Annually\n▫️ United States of America | San Francisco, Atlanta, Seattle, Bellevue\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, golang, sql, airflow, trino, kubernetes, terraform\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Software Engineer, Data Infrastructure 10 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/salesforce-senior-software-engineer-data-infrastructure-766044",
+   "title": "Senior Software Engineer, Data Infrastructure",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "to get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. job category software engineering job details about salesforce salesforce is the #1 ai crm, where humans with agents drive customer success together. here, ambition meets action. tech meets trust. and innovation isn’t a buzzword — it’s a way of life. the world of work as we know it is changing and we're looking for trailblazers who are passionate about bettering business and the world through ai, driving innovation, and keeping salesforce's core values at the heart of it all. ready to level-up your career at the company leading workforce transformation in the agentic era? you’re in the right place! agentforce is the future of ai, and you are the future of salesforce. the experience slack is looking for a senior software engineer to join the data infrastructure team within the broader data engineering organization. the mission of our team is to build secure, reliable, performant, scalable, and cost-efficient infrastructure with an ai-forward approach that powers slack’s data ecosystem. we design and operate the core data platforms that enable data engineers, analysts, and machine learning practitioners to deliver trusted insights and data products across slack. our systems power critical workflows — from batch and streaming ingestion to real-time analytics and orchestration. we’re looking for strong technical leaders who can combine hands-on expertise with strategic impact and mentorship-driven leadership to scale, and evolve the backbone of slack’s data infrastructure. what you’ll actually be doing: you’ll play a key role in the design, development, and operation of services that underpin data ingestion, transformation, storage, compute and orchestration at a massive scale. as a senior engineer, you’ll be a directly responsible individual (dri) for multiple core data services, accountable for uptime, reliability, and performance, and a subject matter expert (sme) across multiple systems. here are a few examples of what we work on: scaling our compute and orchestration layer with an ai-forward and data driven approach. enabling more realtime olap capabilities for internal and external customers creating and scaling agents, ai skills, and automation to enable engineers and users on their workflow and data needs what you will be doing design, build, and operate reliable and scalable data infrastructure powering slack’s analytics, ml, and data-driven decision-making. serve as dri for multiple core data services specifically on our analytics infrastructure (e.g. pinot, and trino), ensuring uptime, reliability, and our compute and orchestration services (e.g., airflow, spark on kubernetes, emr, hive metastore). drive improvements in security, cost efficiency, and developer experience across our data infrastructure. build automation and self-service tools that empower our team and other data teams to easily "
+  }
+ },
+ "1002129026036_552899": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552899,
+  "date": "2026-12-26T01:03:00+00:00",
+  "link": "https://t.me/revacancy_global/552899",
+  "text": "🟥 Senior Data Engineer, Investment Management | 5 year(s) | Senior | IC\n▫️ AGF | Asset management\n▫️ 92.5k - 107.5k CAD Annually\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, databricks, spark, pandas, numpy\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer, Investment Management 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/agf-senior-data-engineer-investment-management-766080",
+   "title": "Senior Data Engineer, Investment Management",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "who we are: founded in 1957, agf management limited (agf) is an independent and globally diverse asset management firm. our companies deliver excellence in investing in the public and private markets through three business lines: agf investments, agf capital partners and agf private wealth. agf brings a disciplined approach, focused on incorporating sound, responsible and sustainable corporate practices. the firm’s collective investment expertise, driven by its fundamental, quantitative and alternative investing capabilities, extends globally to a wide range of clients, from financial advisors and their clients to high-net worth and institutional investors including pension plans, corporate plans, sovereign wealth funds, endowments and foundations. headquartered in toronto, canada, agf has investment operations and client servicing teams on the ground in north america and europe. agf serves more than 820,000 investors. agf trades on the toronto stock exchange under the symbol agf.b. about the role: we are looking for an experienced, hands-on senior data engineer to join our investment management data engineering team. the role will focus on building and supporting scalable data pipelines, analytical services and shared engineering capabilities used across investment management. the individual will work closely with portfolio managers, quantitative researchers, analysts, ai deployment and technology to support investment data, portfolio and risk analytics, quantitative models and ai-enabled workflows. the successful candidate will combine strong python, sql, databricks and production-engineering skills with a practical understanding of financial and investment data. they should be able to work through ambiguous requirements, independently own solutions from design through production support, and identify opportunities to build reusable capabilities rather than one-off solutions. what will do in this role: · design, build, maintain and enhance production data pipelines and etl/elt processes supporting investment data, analytics and reporting. · build reusable datasets for securities, holdings, transactions, benchmarks, pricing, fundamentals, estimates, factors, risk and performance. · partner with portfolio managers, quantitative researchers and analysts to productionize models, analytics and research workflows. · troubleshoot and remediate issues in existing production pipelines, apis and data integrations, including time-sensitive incidents raised by investment users; determine root cause, restore service and implement preventative fixes. · develop validation, reconciliation, observability and alerting controls for completeness, timeliness, consistency and anomalous changes. · build and operate databricks/spark solutions and support unity catalog, delta lake, metadata, lineage, access controls and data discovery. · modernize legacy sql, file-based and scheduled processes into governed, testable and supportable pipelines. · integrate internal and "
+  }
+ },
+ "1002129026036_552973": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552973,
+  "date": "2026-12-26T01:08:59+00:00",
+  "link": "https://t.me/revacancy_global/552973",
+  "text": "🟪 Senior Data Engineer, Salesforce Data Health Insights | 5 year(s) | Senior | IC\n▫️ Salesforce | Software\n▫️ 148.5k - 223.9k USD Annually\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: spark, trino, flink, kafka, dbt, snowflake, aws\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer, Salesforce Data Health Insights 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/salesforce-senior-data-engineer-salesforce-data-health-insights-766155",
+   "title": "Senior Data Engineer, Salesforce Data Health Insights",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "to get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. job category software engineering job details about salesforce salesforce is the #1 ai crm, where humans with agents drive customer success together. here, ambition meets action. tech meets trust. and innovation isn’t a buzzword — it’s a way of life. the world of work as we know it is changing and we're looking for trailblazers who are passionate about bettering business and the world through ai, driving innovation, and keeping salesforce's core values at the heart of it all. ready to level-up your career at the company leading workforce transformation in the agentic era? you’re in the right place! agentforce is the future of ai, and you are the future of salesforce. what you'll be doing & why it matters salesforce is hiring a senior data engineer to build and run the data pipelines that help power salesforce health insights, a core product intelligence asset. you will design and deliver data products end to end, own critical pipelines and mentor engineers, working with the lead data engineer and reporting into the director of data engineering. core responsibilities & scope design, build and operate fault-tolerant batch and streaming pipelines for the health insights data platform using spark, trino, flink, kafka, dbt and snowflake, and contribute to technical design for telemetry ingestion, semantic modeling and metadata-driven discovery create data as a product: define, build and own governed, discoverable, well-documented datasets with clear owners, slas and consumer contracts, treating internal teams as customers write well-tested, observable and reliable code, follow and improve ci/cd and engineering standards, and apply metric governance, semantic consistency and trusted signal definitions in the data you ship participate in on-call, incident response and root-cause follow-through for critical pipelines mentor and coach junior and mid-level engineers, give thoughtful design and code reviews, and participate in hiring and interview loops partner with product, data science, ai platform, telemetry engineering and infrastructure teams, and explain technical trade-offs clearly to engineers and non-technical stakeholders deliver scoped features from the roadmap on schedule, flagging risks early minimum requirements 5+ years of experience in data or platform engineering building production data pipelines hands-on expertise with spark, trino/presto, dbt, snowflake and modern lakehouse architectures experience with streaming systems (flink, kafka), including topic design, partitioning and scaling solid understanding of semantic layers, data modeling and enterprise metrics systems experience with aws (s3, emr, ecs, iam) and containerized environments experience building well-governed, documented datasets that other teams rely on clear written and verbal communication and a record of working well across te"
+  }
+ },
+ "1002129026036_552981": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552981,
+  "date": "2026-12-26T01:09:35+00:00",
+  "link": "https://t.me/revacancy_global/552981",
+  "text": "🟪 Lead Data Engineer,  Salesforce Health Insights | 8 year(s) | Senior | Lead\n▫️ Salesforce | Software\n▫️ 172.5k - 260.1k USD Annually\n▫️ United States of America | San Francisco, Seattle\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: spark, trino, flink, kafka, dbt, snowflake, aws\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Lead Data Engineer, Salesforce Health Insights 8 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/salesforce-lead-data-engineer-salesforce-health-insights-766169",
+   "title": "Lead Data Engineer,  Salesforce Health Insights",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "to get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. job category software engineering job details about salesforce salesforce is the #1 ai crm, where humans with agents drive customer success together. here, ambition meets action. tech meets trust. and innovation isn’t a buzzword — it’s a way of life. the world of work as we know it is changing and we're looking for trailblazers who are passionate about bettering business and the world through ai, driving innovation, and keeping salesforce's core values at the heart of it all. ready to level-up your career at the company leading workforce transformation in the agentic era? you’re in the right place! agentforce is the future of ai, and you are the future of salesforce. what you'll be doing & why it matters salesforce is hiring a lead data engineer to build and run the data pipelines that help power salesforce health insights, a core product intelligence asset. you will be the senior hands-on technical owner for the platform, setting design standards and mentoring engineers while reporting into the director of data engineering. core responsibilities & scope build and operate fault-tolerant batch and streaming pipelines using spark, trino, flink, kafka, dbt and snowflake, and lead technical design for telemetry ingestion, semantic modeling and metadata-driven discovery create data as a product: define, build and own governed, discoverable, well-documented datasets with clear owners, slas and consumer contracts, treating internal teams as customers set standards for code quality, ci/cd, observability, reliability and metric governance, run design and code reviews, and own on-call readiness and incident response for critical pipelines lead a pod of engineers, mentor and coach the team, and contribute to hiring and interview loops partner with product, data science, ai platform, telemetry and infrastructure teams, explaining architecture, trade-offs and risks to senior leaders and non-technical stakeholders translate the director's roadmap into scoped, sequenced engineering plans, support managers and the director with delivery status, risks and capacity planning, evaluate emerging technologies, and help shape data and ai engineering standards beyond the health insights team minimum requirements 8+ years in data or platform engineering, including 2+ years leading technical design or guiding engineers track record of delivering and operating large-scale data systems in complex, cross-functional environments deep expertise with spark, trino/presto, dbt, snowflake and lakehouse architectures experience with streaming systems (flink, kafka), aws (s3, emr, ecs, iam) and containerized environments strong command of semantic layers, data modeling and enterprise metrics systems strong written and verbal communication, with the ability to influence without authority and present to senior leaders a related technical d"
+  }
+ },
+ "1002129026036_552998": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552998,
+  "date": "2026-12-26T01:10:56+00:00",
+  "link": "https://t.me/revacancy_global/552998",
+  "text": "🟪 Director, Data Engineering, Salesforce Health Insights | 15 year(s) | Senior | Lead\n▫️ Salesforce | Software\n▫️ 197.3k - 313.7k USD Annually\n▫️ United States of America | San Francisco, Seattle\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: spark, trino, flink, kafka, dbt, snowflake, aws\nTags: #purple #it #se_management\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Director, Data Engineering, Salesforce Health Insights 15 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/salesforce-director-data-engineering-salesforce-health-insights-766181",
+   "title": "Director, Data Engineering, Salesforce Health Insights",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "to get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. job category software engineering job details about salesforce salesforce is the #1 ai crm, where humans with agents drive customer success together. here, ambition meets action. tech meets trust. and innovation isn’t a buzzword — it’s a way of life. the world of work as we know it is changing and we're looking for trailblazers who are passionate about bettering business and the world through ai, driving innovation, and keeping salesforce's core values at the heart of it all. ready to level-up your career at the company leading workforce transformation in the agentic era? you’re in the right place! agentforce is the future of ai, and you are the future of salesforce. what you’ll be doing & why it matters salesforce is hiring a director of data engineering to lead the data platform behind salesforce health insights, one of its most critical product intelligence assets. in this high-visibility role, you’ll set the platform roadmap, architectural vision, and engineering standards for fault-tolerant batch and streaming systems (spark, trino, flink, kafka, dbt, snowflake). you’ll also drive governance for telemetry, semantic modeling, and metrics, and guide the platform toward ai-native, agentic product experiences. you’ll lead and grow multiple teams, including managers and senior engineers. you’ll own hiring, succession, and talent development, and partner with product, data science, ai platform, and infrastructure leaders. you’ll also communicate architecture and investment decisions to vp and c-suite stakeholders. core responsibilities & scope own the health insights data platform roadmap, align engineering investment with salesforce’s ai-first strategy, and drive convergence across product analytics, machine learning (ml) infrastructure, and ai data foundations. set the technical bar for fault-tolerant batch and streaming systems built on spark, trino, flink, kafka, dbt, and snowflake, with strong standards for quality, ci/cd, observability, and reliability. define governance for telemetry, semantic modeling, metrics, and metadata-driven discovery so teams across salesforce can trust and reuse the same signals. lead and grow multiple engineering teams, including managers and senior engineers, and communicate architecture and investment decisions to vp and c-suite stakeholders. minimum requirements 15+ years of experience in data or platform engineering, including 5+ years leading engineering managers and multi-team organizations. deep expertise with spark, trino or presto, dbt, snowflake, lakehouse architectures, and streaming systems such as flink and kafka. strong command of semantic layers, data modeling, and enterprise metrics systems, plus aws (s3, emr, ecs, iam) and containerized environments. proven track record of building and scaling high-performing engineering organizations and influencing e"
+  }
+ },
+ "1002129026036_553020": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 553020,
+  "date": "2026-12-26T01:14:10+00:00",
+  "link": "https://t.me/revacancy_global/553020",
+  "text": "🟨 Data Quality Analyst | 3 year(s) | Middle | IC\n▫️ Equifax | Data and Analytics\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, bigquery, python, hadoop\nTags: #yellow #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Quality Analyst 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/equifax-data-quality-analyst-766210",
+   "title": "Data Quality Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "synopsis of the role : the data quality analyst is a high performing role that supports the management of data in the canadian data library. this individual will work within a network of product owners, data scientists, data stewards, technologists and other data management professionals to ensure our second most important asset is of the best quality and fit for use. the data quality analyst should be tenacious, creative, curious, with an appetite for growth and innovative business leadership. as a data and analytics company, this role is critical to revenue generation and key to growth. they are responsible for the investigation, correction and prevention of data issues. the chief data office is a fast growing team critical to the bureau’s objectives of transforming into a data and analytics organization. it plays a critical function in building and supporting best-in-class data assets. data is our second most important asset after our people. as such, data quality is a key component of our overall business strategy, key differentiator, and critical to revenue generation. what you’ll do domain expertise: understand the life cycle of equifax data across all stages from ingestion to product delivery business transformation: run validation routines, comparing results between legacy and cloud systems data quality investigations: analyze and evaluate data quality issues, clarifying issues and recommending corrective action. quality monitoring: support and monitor automated threshold based reports that efficiently and reliably identify areas for further investigation and improvement. work with the data steward to support the resolution of the findings in a timely manner. data quality: work with the data steward and the data modernization team to establish continuous improvement: work with an evergreen roadmap of initiatives, data management, product and it to identify, define, and implement data quality processes and requirements. analyze data and provide data quality assurance for support teams. maintain documentation and share knowledge base. participate in process improvement. assist in development and implementation of new processes, procedures and tools to analyze data and insights. provide reporting to support multiple project scopes. what experience you need bachelor’s or advanced degree in a quantitative discipline such as computer science, engineering, economics, mathematics, statistics, or physics (essential) or business with combination of work experience 3+ years experience with data and business insights analysis which identify and drive ongoing excellence in data quality practices. intermediate to advanced knowledge of data analysis methods and the ability to analyze and resolve complex data related issues (sql, google big query, python, hadoop, etc.). experience with business and/or technical documentation and the assessment of existing processes and systems excellent communication skills, verbal and written. able to work independently"
+  }
+ },
+ "1002129026036_553059": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 553059,
+  "date": "2026-12-26T01:18:10+00:00",
+  "link": "https://t.me/revacancy_global/553059",
+  "text": "⬜️ Data Analyst - Vehicle Safety | IC\n▫️ General Motors | Automotive\n▫️ United States of America | Warren\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, databricks\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst - Vehicle Safety IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/general-motors-data-analyst-vehicle-safety-766256",
+   "title": "Data Analyst - Vehicle Safety",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job description at general motors, our product teams are redefining mobility. through a human-centered design process, we create vehicles and experiences that are designed not just to be seen, but to be felt. we’re turning today’s impossible into tomorrow’s standard —from breakthrough hardware and battery systems to intuitive design, intelligent software, and next-generation safety and entertainment features. every day, our products move millions of people as we aim to make driving safer, smarter, and more connected, shaping the future of transportation on a global scale. the role join general motors’ product safety data analytics team and help advance vehicle safety through data analytics, investigative problem-solving, programming and applied ai. in this role, you will analyze large volumes of structured and unstructured vehicle safety data to uncover meaningful patterns, identify emerging safety signals, and generate actionable insights that inform critical engineering and safety decisions. this role combines data analysis, programming, recurring safety data reporting, and detailed manual review and classification of safety-related narratives. as our organization advances its analytical and automation capabilities, you will have the opportunity to help shape the future of vehicle safety analytics through programming, advanced statistical methods, ai-assisted classification and workflow automation. what you’ll do (responsibilities) extract, prepare, validate, and analyze large volumes of structured and unstructured safety data from multiple internal and external sources. generate recurring and ad hoc analytical reports that support vehicle safety assessments and decision-making for safety engineers. conduct exploratory and investigative data analysis to identify meaningful patterns, relationships, and potential contributing factors across vehicle populations. interpret analytical results and develop objective, evidence-based conclusions, insights, and recommendations. ensure analytical results are accurate, reproducible, and unbiased, with appropriate consideration of data quality, assumptions, and limitations. perform detailed manual review, interpretation, and classification of customer complaints, field reports, property damage reports, warranty narratives, and other safety-related records using investigation-specific criteria. apply keyword strategies, boolean searches, ontology tools, and ai-assisted techniques to identify relevant records and reduce noise within large datasets. leverage python, sql, databricks notebooks, and modern analytical tools to query, manipulate, analyze, and validate data as well as develop reusable analytical scripts and workflows. apply and refine ai-assisted classification methods, prompts, and investigation-specific analytical criteria. use ground-truth verbatim datasets to evaluate the accuracy and reliability of ai-generated classifications, summaries, and analytical solutions. identify opportunities to auto"
+  }
+ },
+ "1002129026036_553065": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 553065,
+  "date": "2026-12-26T01:20:24+00:00",
+  "link": "https://t.me/revacancy_global/553065",
+  "text": "🟪 Senior Data Engineer | 6 year(s) | Senior | IC\n▫️ General Motors | Automotive\n▫️ 122.8k - 178.3k USD Annually\n▫️ United States of America | Austin, Warren\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, spark, kubernetes, kafka, azure, langchain, fastapi\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/general-motors-senior-data-engineer-766261",
    "title": "Senior Data Engineer",
    "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "welcome to the agentic commerce era at commerce, our mission is to empower businesses to innovate, grow, and thrive with our open, ai-driven commerce ecosystem. as the parent company of bigcommerce , feedonomics , and makeswift , we connect the tools and systems that power growth, enabling businesses to unlock the full potential of their data, deliver seamless and personalized experiences across every channel, and adapt swiftly to an ever-changing market. we believe in harnessing ai responsibly to unlock new possibilities, and we’re looking for individuals who use it intentionally to solve problems, accelerate outcomes, and expand what’s possible in their role. our purpose is to help businesses confidently solve complex commerce challenges so they can build smarter, adapt faster, and grow on their own terms. if you want to be part of a team of bold builders, sharp thinkers, and technical trailblazers who shape the future of commerce, this is the place for you. commerce, the company behind bigcommerce, feedonomics, and makeswift, is looking for an ai-first senior data engineer to join our enterprise data engineering team. you'll design, build, and operate the snowflake- and airflow-based pipelines that power reporting, analytics, ai, and data products across the business, and you'll do it with ai agents as everyday partners in how data gets built, tested, and monitored. the team is in the middle of a transformation. we're transforming into a modern elt stack and becoming agentic-first at the same time, in how we build and in what we build: governed data products that analysts and ai agents can both rely on. you'll be a hands-on engineer who has shipped production pipelines, has strong modeling instincts, and wants to set the standard for craft. you'll help make both shifts stick, mentoring other engineers and working directly with analytics, data science, product, and business stakeholders to deliver reliable, well-governed data. what you'll do: lead the transition from etl to elt and modernize existing pipelines and ingestion tooling, including validation and reconciliation of migrated data, and evaluate new data and ai tooling for adoption. make our data ready for ai consumers: build the semantic views, rich metadata, and mcp- or agent-friendly interfaces that let analysts and agents get accurate answers from governed data. design and build well-modeled, tested, and documented data layers on snowflake, from raw ingestion through curated, business-ready models. design, build, and maintain scalable batch and incremental data pipelines on snowflake, orchestrated with airflow. own the technical design of data models and pipelines from requirements through production support, including design documents and code review. champion strong modeling practices on the team: conventions, testing, and documentation that lives alongside the code, with descriptions, tests, and definitions required rather than optional. work ai-first: use agentic tools (e.g., cla"
-  },
-  "archived": true
- },
- "1002129026036_552277": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 552277,
-  "date": "2026-12-26T00:08:16+00:00",
-  "link": "https://t.me/revacancy_global/552277",
-  "text": "🟪 Data Engineer 4 | 4 year(s) | Middle | IC\n▫️ Capital One | Banking and Financial Services\n▫️ 179.4k - 204.7k USD Annually\n▫️ United States of America | Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, sql, databricks, snowflake\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 4 4 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-765422",
-   "title": "Data Engineer 4",
-   "mode": "",
    "remote": null,
    "only": [],
    "countries": [],
-   "text": "data engineer 4 do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at least 4 years of experience in application development (internship experience does not apply) at least 2 years of experience in distributed data at least 2 years of experience with sql at least 2 years of experience with one programming language (python, java, or scala) at least 2 years of experience in data pipeline design and development at least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational "
+   "text": "job description this role is categorized as hybrid. this means the successful candidate is expected to report to warren global technical center or austin technical center three times per week, at minimum [or other frequency dictated by the business if more than 3 days]. the role join our manufacturing vehicle, propulsion, and product quality engineering team, responsible for ideating, incubating, and delivering new data solutions for manufacturing vehicle, propulsion and quality for enterprise and our partners. as a senior ai data engineer, you will design, build, and optimize industrialized data assets, ai data products, and data platforms that support business intelligence, advanced analytics, machine learning, and generative ai use cases. you will own solutions from discovery through production, ensuring that data used for training, evaluation, retrieval, inference, and decisioning is trusted, scalable, secure, observable, and fit for purpose. in this role within the manufacturing vehicle, propulsion, and product quality engineering organization under the data organization, you will independently lead complex initiatives with multiple moving parts and drive delivery across teams. you will apply deep data engineering and software engineering expertise to solve novel problems, shape architecture and technology strategy, influence partners through data and clear recommendations, and deliver solutions with significant impact across the function. what you’ll do own the architecture, design, development, and production delivery of scalable data and ai engineering solutions across batch, streaming, and near-real-time workloads. assemble, curate, and transform large structured, semi-structured, and unstructured datasets for model training, validation, evaluation, feature generation, embedding generation, retrieval, and inference. design and implement robust source-system integrations from files, database extracts, apis, event streams, external suppliers, and supply-chain systems. build high-quality data pipelines and reusable data products with strong data contracts, schema management, lineage, metadata, quality checks, and observability. develop and operationalize feature, embedding, and vector-retrieval pipelines where appropriate for machine learning and generative ai applications. build ai-enabled data and application workflows using appropriate ai development frameworks and services, applying retrieval, evaluation, and workflow orchestration patterns where appropriate. establish repeatable mlops/llmops engineering patterns, including data and model versioning, experiment and evaluation workflows, ci/cd, deployment automation, monitoring, drift detection, and retraining triggers. design for functional and non-functional requirements, including performance, scalability, reliability, resiliency, security, privacy, cost, and sla/slo attainment. lead architecture discussions and technology evaluations; identify tradeoffs, propose alternative approache"
   }
  },
- "1002129026036_552304": {
+ "1002129026036_553079": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 552304,
-  "date": "2026-12-26T00:09:38+00:00",
-  "link": "https://t.me/revacancy_global/552304",
-  "text": "🟪 Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude) | 4 year(s) | Senior | IC\n▫️ Capital One | Banking and Financial Services\n▫️ 179.4k - 245.6k USD Annually\n▫️ United States of America | McLean, Cambridge, Richmond, New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, scala, aws, pyspark, snowflake, databricks, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "msg_id": 553079,
+  "date": "2026-12-26T01:21:39+00:00",
+  "link": "https://t.me/revacancy_global/553079",
+  "text": "🟪 Data Analyst - Payer Implementation | 5 year(s) | Senior | IC\n▫️ AdventHealth | Healthcare\n▫️ 66.2k - 123.2k USD Annually\n▫️ United States of America | Altamonte Springs\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: office365, sql, power_bi, tableau, sas\nTags: #purple #operations #dataanalyst\n\n👉 Contacts and Full Description",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude) 4 year(s) Senior IC",
+  "title": "Data Analyst - Payer Implementation 5 year(s) Senior IC",
   "archived": true,
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-python-scala-aws-pyspark-snowflake-databricks-claude-765417",
-   "title": "Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude)",
+   "url": "https://app.rvc.global/vacancy/view/adventhealth-data-analyst-payer-implementation-766282",
+   "title": "Data Analyst - Payer Implementation",
    "mode": "",
    "remote": null,
    "only": [],
    "countries": [],
-   "text": "data engineer 4 (python/scala/aws/pyspark/snowflake/databricks/claude) do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking lead data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. the team: risk tech builds the intelligent, ml powered foundation that helps capital one proactively prevent and detect issues before they impact customers, the business, or surrounding communities. partnering closely with product, methodology, and design, engineers iterate directly on real user feedback to streamline complex finance and risk workflows. the team operates in an ai first engineering environment with unrestricted access to leading tools like claude (with no token caps), gemini, copilot, and windsurf to accelerate daily development. engineers enjoy genuine work life balance with nearly all work happening during business hours and a lightweight monthly on call rotation. approachable senior vps know team members by name and actively prioritize recognition and career growth. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under "
+   "text": "our promise to you: joining adventhealth is about being part of something bigger. it’s about belonging to a community that believes in the wholeness of each person, and serves to uplift others in body, mind and spirit. adventhealth is a place where you can thrive professionally, and grow spiritually, by extending the healing ministry of christ. where you will be valued for who you are and the unique experiences you bring to our purpose-minded team. all while understanding that together we are even better. all the benefits and perks you need for you and your family: benefits from day one: medical, dental, vision insurance, life insurance, disability insurance paid time off from day one 403-b retirement plan 4 weeks 100% paid parental leave career development whole person well-being resources mental health resources and support pet benefits schedule: full time shift: day (united states of america) address: 893 hope way city: altamonte springs state: florida postal code: 32714 job description: support payer onboarding, implementation coordination, operational readiness activities, and cross-functional deployment support. responsible for leading enterprise-wide research activities through development and maintenance of reports, scorecards, and dashboard tools. this position supports research study protocols, reviews preparatory to research, and conducts feasibility cohort queries. additionally, this role analyzes qualitative and quantitative clinical, financial, and administrative data from multiple sources, synthesizing results into meaningful reports and presentations. in addition, this position develops and maintains a working knowledge of research regulations as they relate to data delivery guidelines. this role serves as an expert resource and trains research data analysts and end-users on core analytic and reporting systems. operational coordination role supporting payer implementations, deployment tracking, reporting, and cross-functional communication. coordinate payer implementation activities across operational teams develops and implements research protocols to ensure compliance support payer reporting and documentation workflows with regulatory requirements and study objectives. assist with operational readiness and issue escalation tracking coordinates and oversees all phases of clinical research studies, including planning, execution, and data collection. ensures timely turnaround of all documents to avoid delays in study initiation and progress. monitors the progress of pharmacy projects relative to established timelines and key milestones. identifies and communicates delays to principal investigators and research staff, and implements appropriate interventions. maintains all study regulatory documents and records according to fda and ohrp gcp/ich guidelines. performs other duties as assigned. knowledge, skills, and abilities: mastery of desktop applications, including ms office (word, powerpoint, excel) [required] strong written and v"
   }
  },
- "1002129026036_552310": {
+ "1002129026036_553139": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 552310,
-  "date": "2026-12-26T00:10:10+00:00",
-  "link": "https://t.me/revacancy_global/552310",
-  "text": "🟪 Data Engineer 5, Global Payment Network | 6 year(s) | Senior | IC\n▫️ Capital One | Banking and Financial Services\n▫️ 229.9k - 262.4k USD Annually\n▫️ United States of America | McLean\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, databricks, snowflake, sql, scala, java\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "msg_id": 553139,
+  "date": "2026-12-26T01:25:52+00:00",
+  "link": "https://t.me/revacancy_global/553139",
+  "text": "🟥 Data Engineer, Information Systems Specialist 5 (Salem) | 4 year(s) | Middle | IC\n▫️ State of Oregon | Government / Public Sector\n▫️ 5781 - 8783 USD Monthly\n▫️ United States of America | Salem\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, microsoft_sharepoint\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Data Engineer 5, Global Payment Network 6 year(s) Senior IC",
+  "title": "Data Engineer, Information Systems Specialist 5 (Salem) 4 year(s) Middle IC",
   "archived": true,
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-5-global-payment-network-765452",
-   "title": "Data Engineer 5, Global Payment Network",
+   "url": "https://app.rvc.global/vacancy/view/state-of-oregon-data-engineer-information-systems-specialist-5-salem-766340",
+   "title": "Data Engineer, Information Systems Specialist 5 (Salem)",
    "mode": "",
    "remote": null,
    "only": [],
    "countries": [],
-   "text": "data engineer 5, global payment network do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands serve as a force-multiplier for the team, balancing deep, hands-on technical contribution and innovation with mentoring and elevating the skills of peers and junior engineers lead and execute large-scale, transformative data initiatives from end to end, independently driving critical architectural decisions and evaluating platform choices, such as snowflake versus databricks, based on technical and business requirements this role is designated as a hybrid position. you are expected to adhere to capital one's hybrid policy regarding required on-site presence at your designated office location. basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at l"
+   "text": "initial posting date: 12/23/2026 application deadline: 01/10/2027 agency: department of corrections salary range: $5,781 - $8,783 position type: employee position title: data engineer, information systems specialist 5 (salem) job description: data engineer, information systems specialist 5 (salem) central distribution center – salem, oregon oregon department of corrections the oregon department of corrections is seeking a highly skilled data engineer (information systems specialist 5) to design and maintain enterprise data solutions that power analytics, reporting, and business operations across the agency. if you enjoy building modern data pipelines, solving complex technical problems, and working with cutting-edge data technologies, this is an opportunity to make a lasting impact while serving the state of oregon. *interviews for this recruitment will be conducted in person at the applicable work location. *this position requires on-site work during the first year, with the potential to transition to a hybrid schedule upon successful completion of the trial service period. * odoc does not offer visa sponsorship. within three days of hire, applicants will be required to complete an i-9 and confirm authorization to work in the united states. about the job – your role in this role, you'll design and develop modern data pipelines, integrations, and automated processing solutions that ensure reliable, secure, and timely access to information. your work will directly support business operations, analytics, reporting, and strategic initiatives that help doc fulfill its mission of promoting public safety and successful offender rehabilitation. this is an exciting opportunity for a technology professional who enjoys solving complex challenges, working with large-scale data platforms, and collaborating with diverse stakeholders to create innovative data solutions. this position is represented by american federation of state, county, and municipal employees (afscme). this position may be eligible for police & fire (p&f) benefits through public employees retirement system (pers), as defined by statute. minimum qualifications four (4) years of professional experience in the field of data management and engineering, including developing or supporting enterprise data solutions, integrating data from multiple systems, maintaining data platforms, implementing data quality standards, and providing data products that support operational, reporting, and strategic business needs. or an associate’s degree in computer science or information technology, or completion of a two (2) year accredited vocational training program in information technology and two (2) years of professional experience in the field of data management and engineering, including developing or supporting enterprise data solutions, integrating data from multiple systems, maintaining data platforms, implementing data quality standards, and providing data products that support operational, reporting,"
   }
  },
- "1002129026036_552312": {
+ "1002129026036_553145": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 552312,
-  "date": "2026-12-26T00:10:14+00:00",
-  "link": "https://t.me/revacancy_global/552312",
-  "text": "🟪 Data Engineer 4 | 4 year(s) | Senior | IC\n▫️ Capital One | Banking and Financial Services\n▫️ 179.4k - 204.7k USD Annually\n▫️ United States of America | Richmond\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, databricks, snowflake, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "msg_id": 553145,
+  "date": "2026-12-26T01:25:57+00:00",
+  "link": "https://t.me/revacancy_global/553145",
+  "text": "🟪 Senior ETL Architect (Information Systems Specialist 7) | 6 year(s) | Senior | IC\n▫️ State of Oregon | Government\n▫️ 6846 - 10344 USD Monthly\n▫️ United States of America | Salem\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Data Engineer 4 4 year(s) Senior IC",
+  "title": "Senior ETL Architect (Information Systems Specialist 7) 6 year(s) Senior IC",
   "archived": true,
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-765455",
-   "title": "Data Engineer 4",
+   "url": "https://app.rvc.global/vacancy/view/state-of-oregon-senior-etl-architect-information-systems-specialist-7-766342",
+   "title": "Senior ETL Architect (Information Systems Specialist 7)",
    "mode": "",
    "remote": null,
    "only": [],
    "countries": [],
-   "text": "data engineer 4 do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations this role is designated as a hybrid position. you are expected to adhere to capital one's hybrid policy regarding required on-site presence at your designated office location. basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at least 4 years of experience in application development (internship experience does not apply) at least 2 years of experience in distributed data at least 2 years of experience with sql at least 2 years of experience with one programming language (python, java, or scala) at least 2 years of experience in"
-  }
- },
- "1002129026036_552313": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 552313,
-  "date": "2026-12-26T00:10:14+00:00",
-  "link": "https://t.me/revacancy_global/552313",
-  "text": "🟪 Data Engineer 5 | 6 year(s) | Senior | IC\n▫️ Capital One | Financial services\n▫️ 187.4k - 297.3k USD Annually\n▫️ United States of America | McLean\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, sql, databricks, snowflake\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 5 6 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-5-765456",
-   "title": "Data Engineer 5",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "recruiting: va - mclean, united states of america, mclean, virginia data engineer 5 data engineer 5 positions offered by capital one services, llc (mclean, virginia). architect and enforce common data engineering design patterns to ensure code quality, maintainability and reusability across data platforms and pipelines. design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands. collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies. independently design, build, and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers. stay on top of tech trends, experiment with and learn new technologies, participate in internal and external technology communities, and mentor other members of the data community. collaborate with product managers and software engineering to deliver robust cloudfirst data solutions that drive powerful experiences to help millions of americans achieve financial empowerment. utilize programming languages such as python and spark, along with open-course relational and nosql databases and cloud-based data warehousing including databricks and snowflake. minimum requirements: requires a bachelor's or foreign equivalent degree in computer science, statistics, economics, operations research, analytics, mathematics, engineering, or a related quantitative field and 6 years of experience performing application development (internship experience does not apply). must have 4 years of experience working with the following: one of the following programming languages: python; java, or scala; data pipeline design and development; sql; and distributed data. must have 2 years of experience with the following: data modeling; and designing end-to-end data solutions using both relational and non-relational database systems. must pass company assessment. experience may be, but need not be, acquired concurrently. position reports to mclean, va office. telecommuting permitted in accordance with company policy, but must live within commuting distance of stated office. eligible for employee referral program. the minimum and maximum full-time annual salaries for this role are listed below, by location. please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount capital one is willing to pay at the time of this posting. salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked. mclean, virginia $187,400 - $297,300 for data engineer 5 candidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be r"
-  }
- },
- "1002129026036_552330": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 552330,
-  "date": "2026-12-26T00:11:23+00:00",
-  "link": "https://t.me/revacancy_global/552330",
-  "text": "🟪 Data Engineer 4 | 4 year(s) | Senior | IC\n▫️ Capital One | Banking/Financial Services\n▫️ 179.4k - 225.1k USD Annually\n▫️ United States of America | Riverwoods, McLean\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, spark, databricks, snowflake, scala, java\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 4 4 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-765470",
-   "title": "Data Engineer 4",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data engineer 4 the global payment network (gpn) technology organization, manages critical payments infrastructure to facilitate global transaction processing. a key area within the global payment network is data engineering, modeling and intelligence organization, which handles all aspects of gpn data. the data engineering pillar manages real-time data ingestion pipeline, streaming, storage and consumption of data via various consumption patterns. the org also focuses on data governance, and management of data for three existing tenants of gpn while also aiming to build the future of payment network. do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations this role is designated as a hybrid position. you are expected t"
-  }
- },
- "1002129026036_552338": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 552338,
-  "date": "2026-12-26T00:12:02+00:00",
-  "link": "https://t.me/revacancy_global/552338",
-  "text": "🟪 Data Engineer 4 | 4 year(s) | Middle | IC\n▫️ Capital One | Banking/Financial Services\n▫️ 179.4k - 225.1k USD Annually\n▫️ United States of America | McLean, Richmond, Plano, Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, sql, databricks, snowflake\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 4 4 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-765478",
-   "title": "Data Engineer 4",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data engineer 4 do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations this role is designated as a hybrid position. you are expected to adhere to capital one's hybrid policy regarding required on-site presence at your designated office location. basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at least 4 years of experience in application development (internship experience does not apply) at least 2 years of experience in distributed data at least 2 years of experience with sql at least 2 years of experience with one programming language (python, java, or scala) at least 2 years of exp"
-  }
- },
- "1002129026036_552340": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 552340,
-  "date": "2026-12-26T00:12:02+00:00",
-  "link": "https://t.me/revacancy_global/552340",
-  "text": "🟪 Data Engineer 5 | 6 year(s) | Senior | IC\n▫️ Capital One | Banking/Financial Services\n▫️ 209k - 262.4k USD Annually\n▫️ United States of America | McLean, Richmond, Plano, Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, spark, databricks, snowflake, scala, java\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 5 6 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-5-765480",
-   "title": "Data Engineer 5",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data engineer 5 do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lake house architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands serve as a force-multiplier for the team, balancing deep, hands-on technical contribution and innovation with mentoring and elevating the skills of peers and junior engineers lead and execute large-scale, transformative data initiatives from end to end, independently driving critical architectural decisions and evaluating platform choices, such as snowflake versus databricks, based on technical and business requirements this role is designated as a hybrid position. you are expected to adhere to capital one's hybrid policy regarding required on-site presence at your designated office location. basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at least 6 years of experie"
-  }
- },
- "1002129026036_552347": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 552347,
-  "date": "2026-12-26T00:12:38+00:00",
-  "link": "https://t.me/revacancy_global/552347",
-  "text": "🟪 Data Engineer 4 (Bank Tech) | 4 year(s) | Senior | IC\n▫️ Capital One | Banking/Financial services\n▫️ 197.3k - 245.6k USD Annually\n▫️ United States of America | McLean, New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, databricks, snowflake, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 4 (Bank Tech) 4 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-bank-tech-765487",
-   "title": "Data Engineer 4 (Bank Tech)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data engineer 4 (bank tech) do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations this role is designated as a hybrid position. you are expected to adhere to capital one's hybrid policy regarding required on-site presence at your designated office location. basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at least 4 years of experience in application development (internship experience does not apply) at least 2 years of experience in distributed data at least 2 years of experience with sql at least 2 years of experience with one programming language (python, java, or scala) at least 2 "
-  }
- },
- "1002129026036_552396": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 552396,
-  "date": "2026-12-26T00:16:19+00:00",
-  "link": "https://t.me/revacancy_global/552396",
-  "text": "🟪 Data Platform Engineer - Advanced | 8 year(s) | Senior | IC\n▫️ Independence Pet Group | Pet insurance and pet health services\n▫️ 138.6k - 190.6k USD Annually\n▫️ United States of America | Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: terraform, python, sql, spark, entra_id, git, databricks\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Platform Engineer - Advanced 8 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/independence-pet-group-data-platform-engineer-advanced-765538",
-   "title": "Data Platform Engineer - Advanced",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "established in 2021, independence pet holdings is a corporate holding company that manages a diverse and broad portfolio of modern pet health brands and services, including insurance, pet education, lost recovery services, and more throughout north america. we believe pet insurance is more than a financial product and build solutions to simplify the pet parenting journey and help improve the well-being of pets. as a leading authority in the pet category, we operate with a full stack of resources, capital, and services to support pet parents. our multi-brand and omni-channel approach include our own insurance carrier, insurance brands and partner brands. about the role: clarus is hiring a data platform engineer to build and run the infrastructure behind our data warehouse. you'll define that platform as code in terraform, build the pipelines that move and shape our data with python, sql and spark, and own who can access what through role-based access control and microsoft entra id groups. this role sits between data engineering and cloud infrastructure. you'll partner with analysts, data engineers and security to keep the platform reliable, secure and easy to use day to day responsibilites: design, build and maintain data warehouse infrastructure as code using terraform, including modules, state management and ci/cd for infrastructure changes. build and optimize batch and streaming data pipelines in python, sql and spark/pyspark. design and enforce role-based access control (rbac) across the data platform, mapping roles to microsoft entra id security groups. manage entra group lifecycle for data access in coordination with data governance lead: provisioning, membership, reviews and deprovisioning. automate environment setup and promotion across dev, test and production. monitor platform performance, cost and reliability, and resolve incidents. document platform standards and help data teams adopt them. must-have qualifications terraform: hands-on experience provisioning data warehouse infrastructure as code, including reusable modules, remote state and automated plan/apply workflows. python, sql and spark/pyspark: strong python for data processing and automation, advanced sql (performance tuning, complex transformations), and building distributed jobs in spark or pyspark. rbac and entra group management: experience designing role-based access models for data platforms and managing microsoft entra id (formerly azure ad) security groups to grant and audit access. 8+ years in data engineering, platform engineering or a related role. comfort with git, code review and ci/cd pipelines. nice to have databricks: experience with workspaces, clusters and jobs, delta lake, and unity catalog permissions, ideally managed through the databricks terraform provider. experience with azure data services (data lake storage, data factory, key vault). familiarity with data governance, lineage or cataloging practices. compensation: chicago/boston base pay range: $152,5"
-  }
- },
- "1002129026036_552423": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 552423,
-  "date": "2026-12-26T00:18:16+00:00",
-  "link": "https://t.me/revacancy_global/552423",
-  "text": "⬜️ Data Analyst\n▫️ Analytical Mechanics Associates | Aerospace\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, github\nTags: #grey #research_and_development #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/analytical-mechanics-associates-data-analyst-765559",
-   "title": "Data Analyst",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "job description: job description: ama seeks to hire a data analyst to provide scientific and technical support for preparation, development, review, and submission of nasa langley research center proposals for future sage solar occultation missions. this opportunity is for a temporary part-time, remote position expected to cover the period from january 11th through april 30th, 2027, working in coordination with the sage mission and proposal development teams as part of the research, science, and engineering services (rses) contract. key responsibilities: analyzing existing sage iv pathfinder sunlook test data to derive an exoatmospheric calibration. assisting in preparation of assigned technical proposal sections and coordinating contributions with the mission team. preparing a draft calibration plan for the proposed mission using existing calibration documentation, test reports, and team input. participating in technical coordination and proposal development meetings. developing technical summaries, figures, tables, and presentations supporting review preparation and readiness. editing and assembling assigned proposal materials, reports, and presentations for clarity and conformance with applicable solicitation instructions and approved publication standards. organizing and maintaining version-controlled analysis code, notebooks, supporting data, reports, and proposal drafts in approved repositories. participating in assigned training and developmental activities relevant to systems lifecycle processes and proposal support responsibilities. required qualifications: bs or senior level undergraduate majoring in planetary science, astrophysics, earth science or related fields. proficiency with remotely sensed dataset ingest, analysis, and presentation of related results. previous experience with nasa sage program observational data. experience with photon analysis related to instrument development and evaluation. experience collaborating with multidisciplinary teams. strong written and verbal communication skills. required skills : accountability and self-discipline to work in a virtual environment. ability to collaborate across multidisciplinary teams at varying levels. strong time management and organizational skills. experience with sage iv calibration and validation. expertise in development and application of python code to support satellite calibration efforts. experience using github for version control and project management. analytical mechanics associates (ama) is proud of our customer relationships, our diverse and dynamic work environment, and our employees' career satisfaction. ama is a small business with a wide reach; headquartered in hampton, va, ama has operations in greenbelt, md; huntsville, al; dallas and houston, tx; denver, co; mountain view, ca; and edwards air force base, ca. with over 60 years of experience, ama specializes in aerospace engineering, science, analytics, information technology, and visualization solutions. am"
-  },
-  "archived": true
- },
- "1002129026036_552489": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 552489,
-  "date": "2026-12-26T00:23:06+00:00",
-  "link": "https://t.me/revacancy_global/552489",
-  "text": "🟪 Sr. Principal, Data Engineer | 10 year(s) | Senior | IC\n▫️ CardWorks | Financial services\n▫️ 189.1k - 210.1k USD Annually\n▫️ United States of America | Wilmington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, aws, python, sql, airflow, git, unix/linux, bash\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr. Principal, Data Engineer 10 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cardworks-sr-principal-data-engineer-765638",
-   "title": "Sr. Principal, Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "become an everyday champion — and build a career where your impact fuels financial progress. what we do cardworks financial group is a diversified financial services platform building ethical solutions across credit, lending, and the full customer lifecycle. through our family of companies, cardworks financial group tackles the complex challenges that larger financial institutions leave behind. we’re embedded throughout the credit card ecosystem as a lender, servicer, and merchant acquirer. who we are merrick bank: the bank that builds cardworks servicing: one partner, total performance carson smithfield: resolution with respect with nearly 40 years of operating history, our track record is solid: disciplined in downturns and built to accelerate in recovery. the cardworks financial group companies take precise approach in complex markets, as a top three non-prime focused general purpose card issuer and a top fifteen u.s. merchant acquirer. our team tackles the industry’s most complex credit and payment challenges. and we believe that excellent work starts with a team that feels supported, respected, and empowered to grow. cardworks servicing, llc provides end-to end operational servicing functions for credit cards, secured cards, and installment loans. we service consumer and small business loans across the credit spectrum and offers backup servicing and due diligence services to capital providers and trustees. founded in 1997, merrick bank is an fdic®-insured financial institution headquartered in south jordan, utah, with over $10 billion in assets. a wholly owned subsidiary of cardworks financial group, merrick bank serves roughly five million cardmembers and more than 100,000 merchant customers, offering credit cards, recreational loans, deposit accounts, merchant services and bank sponsorships to consumers and businesses. carson smithfield, llc provides a variety of post-charge-off debt recovery services, including digital self-service, ivr, live agent, and external agency management. position summary: the sr. principal, data engineer is a senior individual contributor responsible for architecting, developing, and optimizing enterprise-scale cloud data platforms and data integration solutions. this role provides deep technical leadership across data engineering initiatives while driving innovation through modern cloud technologies, ai, and generative ai capabilities. the position focuses on delivering scalable, secure, and high-performing data solutions using snowflake, aws, python, and modern data engineering practices to support business growth and analytics initiatives. essential functions: design, develop, and support scalable enterprise data platforms leveraging snowflake and aws cloud services. build and optimize etl/elt pipelines for batch, micro-batch, and near real-time data processing. develop reusable data ingestion frameworks, engineering standards, and automation solutions. create and maintain python-based data processing, orches"
+   "text": "initial posting date: 12/09/2026 application deadline: 12/27/2026 agency: department of justice salary range: $6,846 - $10,344 position type: employee position title: senior etl architect (information systems specialist 7) job description: note: this position will receive a cost-of-living adjustment (cola) increase of 4%, which is not reflected in the salary listed in this posting. the effective date of the increase is january 1, 2027, for february 1, 2027, paychecks. the oregon department of justice (doj) , information services section, is hiring an senior etl architect ( information services specialist 7) . this senior technical role serves as doj's enterprise authority for extract, transform, and load (etl) architecture, data integration, and data engineering practices. the etl architect designs, governs, and modernizes the systems used to move, transform, validate, and integrate data supporting critical legal, operational, and analytical services statewide. this position ensures doj staff, partner agencies, and the public benefit from secure, reliable, and scalable data services by architecting and maintaining enterprise data pipelines, integration frameworks, and modernization strategies that support doj's mission-critical systems and statewide operations. this position is limited duration through june 30, 2027, with the possibility of extension based on agency needs. a rotational opportunity may be offered if the best candidate is internal to the state of oregon. manager approval is required prior to applying for a rotational opportunity. this role is a hybrid of remote work and in-office work. remote work is embraced to the fullest extent possible without interfering with business. there is an expectation of reporting to the salem office occasionally for scheduled team meetings. the finalist must reside in the state of oregon by the time of appointment. apply today! primary job duties (in part) etl architecture, standards & governance: design and establish enterprise etl architecture, governance standards, design patterns, and reusable frameworks. develop and maintain standards for data contracts, schema management, transformation logic, metadata, lineage, and migration strategies. create sustainable and scalable approaches that support doj modernization initiatives while maintaining compliance and operational integrity. pipeline design, development & data engineering: design, build, and maintain complex etl and elt pipelines across on-premises and cloud environments. develop transformation frameworks, reusable components, secure credential management practices, and modular architectures that support enterprise-scale data movement and integration. data quality, validation & reconciliation: lead the development of data quality frameworks, validation processes, profiling activities, lineage controls, and reconciliation procedures. implement monitoring and observability solutions that identify anomalies, improve data integrity, and ensure rel"
   }
  }
 }
