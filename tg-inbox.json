@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 102 дн."
+   "why": "висит 103 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 93 дн."
+   "why": "висит 94 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -5007,7 +5007,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139893983 | Грудинский Даниил | Data Manager / Clinical Data Manager / CDM / Аналитик данных (клинические исследования) | Астана | 1 000–1 500 $ | posted: 2026-11-26",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1001011903786_76433": {
   "chat": "Хабр Карьера",
@@ -17253,5 +17258,41 @@
    "text": "🚀 join struct4 as a data engineer! 🚀 who are we? struct4 is a dynamic technology company delivering advanced it solutions in the areas of data and event-driven systems. we support clients worldwide in building innovative products that shape the future of technology. if you want to grow your career in an environment where innovation meets business, join our team! about the project you will join a team working on a long-term project for a global client in the industrial data & ai sector. the project is built around an industrial dataops platform that integrates data from it and ot systems, such as erp, scada/plc, and historians, and then structures and contextualizes this data. the data is used to develop analytical applications, ml models, and ai-powered solutions. as a data engineer, you will be responsible for building and developing integrations, data pipelines, and data models. your responsibilities designing and building integrations and data pipelines. extracting, transforming, and integrating data from various sources. working with python, sql, and rest apis. creating and developing data models. writing production-grade code and ensuring high code quality. configuring and developing ci/cd processes. working with large datasets. collaborating with data scientists, solution architects, and project managers. working closely with client-side experts to integrate source systems. language requirements german – b2 or higher (required). english - b2 or higher (required). technologies python | sql | rest api | etl | data pipelines | ci/cd | git | apache spark | kubernetes | cloud | data modeling | data engineering what we offer up to 250 pln/h net + vat on a b2b contract, depending on experience. 100% remote work. a long-term project. the opportunity to work on cutting-edge industrial data & ai solutions. collaboration with an experienced technical team. recruitment process interview with struct4 (online). technical interview with the client (online). final decision and cooperation offer."
   },
   "archived": true
+ },
+ "w_ab28daf03885": {
+  "source": "web",
+  "title": "⚡ Remote Analytics Engineer at Solace. ✅ Apply here: https:// jobicy.com/jobs/171845-analyti cs-engineer-7",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117853033828564660",
+  "date": "2026-12-26T14:16:23+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117853033828564660 | @Remotely@mastodon.social | ⚡ Remote Analytics Engineer at Solace. ✅ Apply here: https:// jobicy.com/jobs/171845-analyti cs-engineer-7 | mastodon.world |  | posted: 2026-12-26",
+  "status": "new",
+  "fav": false
+ },
+ "w_db8e0697e367": {
+  "source": "web",
+  "title": "Analytics Engineer, Finance",
+  "company": "Rain",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/analytics-engineer-finance-at-rain-4489255880",
+  "date": "2026-12-25T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/analytics-engineer-finance-at-rain-4489255880 | Rain | Analytics Engineer, Finance | Удалённо · New York, NY |  | posted: 2026-12-25",
+  "status": "new",
+  "fav": false
  }
 }
