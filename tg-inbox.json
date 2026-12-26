@@ -16474,185 +16474,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_551474": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551474,
-  "date": "2026-12-25T02:42:56+00:00",
-  "link": "https://t.me/revacancy_global/551474",
-  "text": "🟥 Senior Application Software Engineer, Data & Analyitcs (f/m/d) | Senior | IC\n▫️ Isar Aerospace | Aerospace\n▫️ Germany | Vaterstetten\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: typescript, react, redux, mobx, cypress, playwright, storybook, gitlab\nTags: #red #it #reactjs\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Application Software Engineer, Data & Analyitcs (f/m/d) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/isar-aerospace-senior-application-software-engineer-data-analyitcs-f-m-d-764443",
-   "title": "Senior Application Software Engineer, Data & Analyitcs (f/m/d)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "mission brief our data platform consolidates structured and unstructured test, flight, and process data from across the company, so that engineering, analysis, and launch teams can make data-driven decisions from one place. as senior application software engineer on the data platform you own the application and frontend architecture and build the web applications that make that data usable: live monitoring of real-time data, exploration of time-series and frequency-domain measurements, and dashboards that hold up at high data rates. you set the direction of our design system, define how high-frequency data is rendered, and own the performance and maintainability of the platform. your role in our space mission: own the application and frontend architecture of the data platform, make trade-offs explicit, and record the reasoning. build and maintain complex web applications, including real-time monitoring with a range of visualisation types for test and launch campaigns. define how high-frequency data is rendered in the browser - strategy, downsampling, data budgets - and own our performance targets. lead the evolution of the component libraries other teams build on. co-design the apis and services behind the frontend with backend and data engineers. author technical and user documentation guide less experienced engineers through code review, pairing, and mentoring. qualification checklist degree in software engineering, computer science, data science, or comparable. strong typescript skills, with substantial experience owning production web applications, preferably react. demonstrated experience charting high-frequency scientific data and its rendering constraints. experience owning frontend architecture: state and module boundaries, component libraries, maintainability across teams. in-depth knowledge of implementing websockets, streaming technologies or similar technolgies with realtime high frequency data. microservice architecture and api design, co-designing apis with backend and data teams. automated testing (unit and functional), especially cypress or playwright; ci/cd, preferably gitlab. redux and mobx in large-state applications; styled-components or tailwind. storybook-driven component libraries and design-system governance knowledge in data platforms such as databricks, fabric, azure data factory, snowflake or similar. experience in working effectively and efficiently with ai-assisted or agentic coding. mentoring engineers and leading technical work without formal authority. bonus skills kafka or other streaming technology; infrastructure and cloud basics. experience with use cases for realtime telemetry interpretation, such as aerospace operations, racing or similar. benefits employee participation program: share in our success through our virtual company share program 30 days of vacation: enjoy the days off to relax and recharge company pension plan: secure your future with our company pension plan, featuring a 20% employer contributio"
-  }
- },
- "1002129026036_551477": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551477,
-  "date": "2026-12-25T02:42:57+00:00",
-  "link": "https://t.me/revacancy_global/551477",
-  "text": "⬜️ Application Software Engineer, Data & Analytics (f/m/d) | IC\n▫️ Isar Aerospace | Aerospace\n▫️ Germany | Parsdorf\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: typescript, react, cypress, playwright, gitlab, azure, databricks\nTags: #grey #it #reactjs\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Application Software Engineer, Data & Analytics (f/m/d) IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/isar-aerospace-application-software-engineer-data-analytics-f-m-d-764447",
-   "title": "Application Software Engineer, Data & Analytics (f/m/d)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "mission brief our data platform consolidates structured and unstructured test, flight, and process data from across the company, so that engineering, analysis, and launch teams can make data-driven decisions from one place. as application software engineer on the data platform you build the web applications that make that data visually accessible: live monitoring of real-time data, exploration of time-series and frequency-domain measurements, and dashboards that hold up at high data rates. you work on our design system, contribute to shared component libraries, and own the performance of the features you ship. your role in our space mission build and maintain complex web applications with a focus on application and frontend development. create applications for monitoring real-time data with a range of visualisation types. develop on top of our design system and contribute reusable components to our shared libraries. visualise high-frequency scientific data - time series and frequency-domain measurements - live in the browser. improve the performance and responsiveness of our applications, and measure the effect of your changes. contribute to architectural decisions through trade-off analysis, and help design the apis behind the frontend. author technical and user documentation for the features you own. review code and share your know-how, growing towards mentoring less experienced engineers. qualification checklist degree in software engineering, computer science, data science, or comparable. solid typescript skills, with hands-on experience building production web applications. practical experience with at least one major frontend framework, preferably react. experience charting large or high-frequency datasets (time series, frequency domain), including the rendering-performance constraints. working knowledge of microservice-based backends and api design; comfortable with rest and websocket apis. experience with automated testing (unit and functional), especially cypress or playwright. experience with ci/cd, preferably gitlab. experience in working effectively and efficiently with ai-assisted or agentic coding. familiarity with data platforms such as fabric, azure data factory, databricks, or snowflake. nice to have redux, mobx, styled-components, tailwind, or another css framework. storybook for component library development. restful and websocket-based applications built with java and spring, or services in c#/.net. kafka or other streaming technology; infrastructure, cloud, and networking basics. interest in aerospace engineering use cases. benefits employee participation program: share in our success through our virtual company share program 30 days of vacation: enjoy the days off to relax and recharge company pension plan: secure your future with our company pension plan, featuring a 20% employer contribution after the probation period subsidised lunch: stay energised with delicious, subsidised lunches every day rental clothing with laundry"
-  }
- },
- "1002129026036_551494": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551494,
-  "date": "2026-12-25T03:03:07+00:00",
-  "link": "https://t.me/revacancy_global/551494",
-  "text": "🟨 Data Analyst | 2 year(s) | Middle | IC\n▫️ Sensor Tower | Digital intelligence\n▫️ United Kingdom | London\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, r, tableau, grafana, apache_superset\nTags: #yellow #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst 2 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/sensor-tower-data-analyst-764465",
-   "title": "Data Analyst",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United Kingdom"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "text": "sensor tower’s digital intelligence platform provides unparalleled insight into market trends, advertising, competitor’s strategies, and consumer/user audience across mobile, web, and gaming. sensor tower’s insights are trusted by more than 2,500 enterprises worldwide across tech, retail/commerce, entertainment/media, gaming, consumer packaged goods and finance. about this role: we are seeking an outstanding data analyst interested in working in the hot space of mobile and digital analytics to join the data science organization at sensor tower. sensor tower is the gold standard for the mobile app market and first party data, leveraging a variety of data sources, machine learning algorithms, artificial intelligence, data science methodologies, and software engineering to create market estimates, market insights, and other kpi’s for mobile apps, websites and beyond. we need self-driven and motivated performers who can take full ownership of the tasks they work on to join our stellar team. as a data analyst at sensor tower, you will help analyze, monitor, and deliver comprehensive and high-quality app and web market data to professionals. you will be empowered to work independently with the support of team members spread across the world. you will also be the key contributor to the new and existing product data quality analysis and convert it into actionable insight for internal and external stakeholders. you will help build, maintain, and enhance the monitoring system with systematic and statistical measurements to ensure quality of the core intelligence data products. you will work closely with product managers, data scientists, and the engineering team to develop, sustain and improve our products and deliver estimates to customers with pride. what you will focus on: data profiling, data cleansing, data quality monitoring, and root cause analysis. taking full responsibility for core intelligence product data quality. deep understanding of the data structure and relationships in large, complex datasets. owning regular data monitoring activities. identifying and implementing improvements to monitoring and data quality control. developing high-quality automated and reusable monitoring and improvement solutions to secure ongoing data quality. working at the front lines to troubleshoot quickly and efficiently when issues arise. handle client queries and ad-hoc requests from external teams to keep trust in our data quality. perform in-depth analysis of new product quality and provide strong support to stakeholders such as product managers, data scientists, and engineers. understand the end-to-end data pipeline and the methodology and work together with data scientists and engineers to suggest improvements. developing quality indicators and diagnostic tests for implementation of machine learning models. identifying relationships within large and seemingly unrelated data. analyzing public data that could be used to complement current and future projects. "
-  },
-  "archived": true
- },
- "1002129026036_551504": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551504,
-  "date": "2026-12-25T03:49:39+00:00",
-  "link": "https://t.me/revacancy_global/551504",
-  "text": "🟥 Senior Analytics Engineer | Senior | IC\n▫️ Jaja | Consumer finance\n▫️ Europe | London\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, sql, dbt\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Analytics Engineer Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/jaja-senior-analytics-engineer-764479",
-   "title": "Senior Analytics Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium"
-   ],
-   "countries": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium",
-    "Bulgaria",
-    "Switzerland",
-    "Cyprus",
-    "Czech Republic",
-    "Germany",
-    "Denmark",
-    "Estonia",
-    "Spain",
-    "Finland",
-    "Faroe Islands",
-    "France",
-    "United Kingdom",
-    "Georgia",
-    "Guernsey",
-    "Gibraltar",
-    "Greece",
-    "Croatia",
-    "Hungary",
-    "Ireland",
-    "Isle of Man",
-    "Iceland",
-    "Italy",
-    "Jersey",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Latvia",
-    "Monaco",
-    "Montenegro",
-    "North Macedonia",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Sweden",
-    "Slovenia",
-    "Svalbard and Jan Mayen",
-    "Slovakia",
-    "San Marino",
-    "Ukraine",
-    "Holy See"
-   ],
-   "text": "🛡️ senior analytics engineer 🌍 remote 📂 it 🕒 full time do you enjoy building robust data models and transforming complex data into trusted, business-ready assets? are you passionate about advanced sql, snowflake, and modern data transformation tools such as coalesce or dbt? if you thrive in a fast-paced environment and enjoy working closely with product, engineering and business teams, we'd love to hear from you. who we are jaja is a uk‑based consumer finance business with a simple mission: to empower customers to buy, borrow and build using smart tech, strong data, and clear design. we launched our digital credit card in 2018 and we’re continuing to grow, with new products and experiences in the pipeline. our goal is to strip out unnecessary complexity and give people more control over their money — or as we put it, make simple. our values guide how we work: care deeply. adapt & thrive. challenge everything. go for it. own it. make it simple. we’re scaling quickly, and there’s a lot of exciting change happening across the business. about the role this role requires a strong technical background in data modelling, sql and modern transformation tooling, combined with the ability to work closely with both technical and business stakeholders. you will play a key role in designing, developing and maintaining scalable data models in snowflake, ensuring data assets are reliable, governed and fit for business use. the successful candidate will have advanced sql expertise, experience using data transformation tools such as coalesce and/or dbt, and a strong understanding of modelling both structured and unstructured data. you'll work closely with product, engineering, bi and analytics teams to deliver high-quality data solutions that support business decision making. the ideal candidate will bring a proactive and collaborative approach to data operations, with a passion for best practice, continuous improvement and learning new technologies. key responsibilities supporting the design and delivery of new data models in a modern technology stack using coalesce and/or dbt to build, maintain and optimise data transformations developing and enhancing structured and unstructured data models within snowflake writing, optimising and maintaining complex sql queries to support data pipelines and reporting requirements collaborating with stakeholders from different business areas to understand requirements and provide appropriate data solutions working closely with product and engineering teams to develop scalable and maintainable data assets upholding data governance and data quality standards supporting the bi and analytics teams with key data sources required for their deliveries contributing to data modelling best practice and continuous improvement initiatives essential advanced sql knowledge (including ctes and window functions) with experience writing performant queries, preferably in snowflake experience using data transformation tools such as coalesce and/o"
-  },
-  "archived": true
- },
- "1002129026036_551518": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551518,
-  "date": "2026-12-25T04:30:12+00:00",
-  "link": "https://t.me/revacancy_global/551518",
-  "text": "🟪 Senior/Staff Data Engineer | 6 year(s) | Senior | IC\n▫️ JustAI | Marketing technology\n▫️ 150k - 300k USD Annually\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, postgresql, clickhouse, aws\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior/Staff Data Engineer 6 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/justai-senior-staff-data-engineer-764497",
-   "title": "Senior/Staff Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: senior/staff data engineer location: san francisco, ca, us #### **about justai** justai is a full-stack agentic marketing platform. we help growth & marketing teams run hyper-personalized marketing using ai. justai learns what works for each person, gets better on its own, and shows exactly how much revenue it drove. brands like coursera, notion, experian and acorns rely on justai to reach their customers. our series a is backed by base10, peak xv and yc, and we’re based in san francisco’s financial district. #### **the role** you’ll own data end to end at justai. that means getting customer data into the platform, making it usable by marketers and agents, building models that improve what each person receives, and measuring how much incremental revenue those decisions drive. our larger customers have tens of millions of profiles each. this role combines hands-on data engineering with deep applied data science. you might trace an unexpected lift result back to an event-tracking issue, redesign the experiment, and ship the pipeline or model change yourself. you’ll also work directly with our agentic infrastructure so agents can use customer data to make decisions and we can measure the quality of their outputs. #### **what you’ll do** * **data engineering.** build and operate the pipelines that ingest customer profiles and events into postgres and clickhouse on aws. own integrations and two-way sync with tools like iterable, braze, klaviyo, [customer.io]( and customer warehouses, including data quality, backfills and replay. * **data science and experimentation.** frame ambiguous product and customer questions as testable hypotheses. design experiments and holdouts, investigate unexpected results, and quantify incremental impact on engagement, conversion and revenue. * **machine learning.** build features and training datasets, then train, ship and monitor models for personalization and decision-making. use offline evaluation and online experiments to determine when a heuristic, ranking model or contextual bandit works best. * **data analytics.** use sql to investigate customer behavior and campaign performance. build the data models and metric definitions behind segmentation, reporting and revenue measurement. * **agentic infrastructure.** work in the agent runtime to connect agents to customer context, features and model outputs. trace how agents use those inputs and build evaluations for ai-generated copy and journeys. * **technical leadership.** write design docs, review data and modeling decisions, and mentor engineers and interns. #### **hard requirements** * 6+ years of professional software engineering experience, not counting internships. * you have held a senior or higher title in software or data engineering. * you’re based in san francisco or willing to relocate. #### **you’ll also bring** * **deep applied data science experience.** you’ve designed experiments, analyzed noisy behavioral data, and made decisions under uncertainty"
-  }
- },
  "w_3ddc9fa33fbc": {
   "source": "web",
   "title": "Data Platform Engineer (Python)",
@@ -16689,51 +16510,6 @@
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117844890460231143 | @Remotely@mastodon.social | ⚡ Remote Senior Data Engineer at Socure. ✅ Apply here: https:// jobicy.com/jobs/171353-senior- data-engineer-16 | mastodon.world |  | posted: 2026-12-25",
   "status": "new",
   "fav": false
- },
- "1002129026036_551586": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551586,
-  "date": "2026-12-25T06:40:02+00:00",
-  "link": "https://t.me/revacancy_global/551586",
-  "text": "⬜️ Commercial Data Analyst - SQL - Advanced Analytics - Commercial/business Insights | IC\n▫️ Retail | Retail\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, r\nTags: #grey #operations #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Commercial Data Analyst - SQL - Advanced Analytics - Commercial/business Insights IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/retail-commercial-data-analyst-sql-advanced-analytics-commercial-business-insights-764575",
-   "title": "Commercial Data Analyst - SQL - Advanced Analytics - Commercial/business Insights",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "why join us? this is an exciting time to join argos. as we embark on a new chapter, you'll have the opportunity to shape the future of one of the uk's most recognisable retail brands. working in a fast-paced, customer-focused environment, you'll tackle meaningful challenges, collaborate with talented colleagues, and see the impact of your work on millions of customers. if you're looking for ownership, growth and the chance to make a real difference, argos is the place for you. a bit about the role: the argos analytics team is undergoing significant transformation, leveraging data to drive change. this analyst role in argos commercial analytics focuses on commercial strategy, including evaluating price campaigns and identifying key steps for pricing strategy development. we want you to have a point of view, combining commercial insight, curiosity, and an understanding of our business to provide recommendations and identify opportunities for improvement. as an analyst at argos, you'll play a key role in unlocking the value of our data to drive commercial success. working within a high-performing team of analysts and supported by analytics managers, you’ll help shape and deliver argos’s strategic ambitions through data-driven insight. deliver commercial value: focus on generating analytical insights that support our commercial business, helping inform pricing strategies and business decisions. apply analytical thinking in context: use your strong analytical foundation to understand how argos operates, recommending tailored approaches to data analysis that reflect our unique business model. collaborate with stakeholders: build and maintain strong relationships across the business, championing a collaborative approach to requirements gathering and analysis development. confidently challenge assumptions and contribute to strategic thinking. stay purpose-driven: work at pace while maintaining high standards of accuracy and professionalism. always stay connected to the “why” behind each project - ensuring your analysis is aligned with business goals and decision-making needs. communicate with impact: present findings with empathy and clarity, translating complex data into compelling stories that resonate with non-technical audiences and inspire action. live our values: embrace values of owning it, making it better, and being human—bringing curiosity, and accountability to everything you do. what you need to know and show: analytical mindset & problem solving: apply logical, creative thinking to complex commercial challenges. leverage novel data sources and predictive techniques to uncover opportunities. technical proficiency: skilled in sql and either r or python, with a numerate background with a solid grasp of statistical methods, including their practical applications and limitations. strategic pricing & analysis: conduct in-depth competitor pricing analysis and evaluate product trends to develop data-driven pricing strategies that enhance profitabili"
-  }
- },
- "w_5f61a7ea273e": {
-  "source": "web",
-  "title": "Risk Data Analyst [Integrated Risk Management]",
-  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api",
-  "date": "2026-12-25T06:52:28.175480+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api | Banco Plata, S.A., Institución de Banca Múltiple | Risk Data Analyst [Integrated Risk Management] | Worldwide |  | posted: 2026-12-25",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 54 дн."
-  },
-  "archived": true
  },
  "w_57771bca838c": {
   "source": "web",
@@ -16785,64 +16561,6 @@
   "source": "tg",
   "title": "Вакансия Старшего аналитика данных (антифрод) в компании «ДАР»"
  },
- "1002129026036_551641": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551641,
-  "date": "2026-12-25T07:45:56+00:00",
-  "link": "https://t.me/revacancy_global/551641",
-  "text": "🟩 Summer 2027 - Data Analyst  Internship | Junior | IC\n▫️ Summit Logo | Financial services\n▫️ United States of America | Cottage Grove\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #green #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Summer 2027 - Data Analyst Internship Junior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/summit-logo-summer-2027-data-analyst-internship-764647",
-   "title": "Summer 2027 - Data Analyst  Internship",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: summer 2027 - data analyst internship location: cottage grove-home office love working with data and uncovering insights? join summit credit union as a data analyst intern! you'll gain hands-on experience exploring data, developing innovative solutions, and collaborating with technology professionals on real-world projects. build your technical and analytical skills while discovering how data can make a meaningful difference in the lives of our members and communities."
-  },
-  "archived": true
- },
- "1002129026036_551720": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551720,
-  "date": "2026-12-25T08:37:07+00:00",
-  "link": "https://t.me/revacancy_global/551720",
-  "text": "🟪 DevOps/Data Engineer | 6 year(s) | Senior | IC\n▫️ Capital Technology Group | IT consulting and software services\n▫️ 110k - 130k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: aws, python, github, terraform, pytest, dbt\nTags: #purple #it #remote #devops\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "DevOps/Data Engineer 6 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/capital-technology-group-devops-data-engineer-764733",
-   "title": "DevOps/Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: devops/data engineer location: remote capital technology group provides expert consulting services software development, digital transformation, human-centered design, data analytics and visualization, and cybersecurity. our multidisciplinary teams use agile methodologies to rapidly and incrementally deliver value in close collaboration with our clients. for over a decade, we have been trusted by both federal and commercial clients to solve complex, mission-critical business challenges. the quality of our work has been recognized by our partners and peers through our inclusion in the digital services coalition, a group of forward- thinking firms recognized for excellence in delivering it services. client requirements: applicants must be us citizens and be able to obtain public trust clearance the ctg experience at capital technology group (ctg), our teams are passionate about modernizing how the federal government delivers software. we partner with federal agencies to build secure, scalable, and mission-driven solutions that make a meaningful impact on millions of people. recognized by the washington post as a top workplace in 2025 and 2026. ctg fosters a culture rooted in our core values. our values guide how we work together and support one another, creating an environment where employees feel trusted, empowered, and encouraged to grow both personally and professionally. about the role ctg is seeking a versatile engineer to build deployment and quality for a new data engineering team at a federal financial regulatory agency. you will automate the path from commit to production, build the tests that prove unstructured data pipelines and semantic-layer logic are correct, and use ai-assisted tools to move faster without losing rigor. you will get to build and maintain ci/cd pipelines and infrastructure as code for the team's aws services, including glue, emr, airflow, lambda, containers, opensearch and bedrock resources. build and maintain data pipelines and associated infrastructure writes automated tests for data pipelines: unit tests, data quality checks, schema and contract tests, and regression tests for semantic-layer business logic. builds evaluation checks for unstructured and ai outputs, such as extraction accuracy, chunking and metadata completeness, and retrieval quality for vector search. shortens deployment windows by automating test evidence and release steps that independent testers (iv&v) and change control review. sets up monitoring and alerting so failed jobs and data issues surface quickly. works inside the team as a builder; picks up engineering work when it is needed. who you are a strategic data engineer who enjoys designing complex systems and solving complex challenges strong in modern cloud-based solution design comfortable balancing business needs with technical constraints and long-term strategy a strong communicator collaborative, proactive, and comfortable navigating ambiguity qualifications bachelor's degree in"
-  },
-  "archived": true
- },
  "1002129026036_551728": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16863,52 +16581,6 @@
    "only": [],
    "countries": [],
    "text": "title: bi engineer - branding & ctv team location: paris about teads teads is a leading omnichannel advertising platform building the future of digital advertising where quality content, trusted publishers, ambitious brands, and human creativity can thrive. operating at true scale - processing 18 billion ad opportunities every single day - we connect global brands with a monthly reach of over 2.2 billion unique users. at teads, we believe your impact travels further . we are a borderless team of 1,700+ innovators across 30+ countries who favor outcome over tenure, value trusted autonomy, and use predictive ai to amplify human ingenuity rather than replace it. we move at pace, tackle genuinely complex problems, and foster a high-accountability culture that stays genuinely human. if you are looking for room to build and meaningful scope, you belong here. learn more at www.teads.com . about the opportunity & team this role sits within the branding & ctv product organization, reporting directly to the vp product, branding & ctv. following our recent scaling phases and the rapid growth of connected tv, this team drives our omnichannel advertising product strategy across all our markets. you will collaborate daily with product managers, engineering, product ops, sales, the central bi team, and publisher partnerships to solve complex market challenges, uncover revenue opportunities, and shape the future of the branding & ctv ecosystem at teads. about the role core mission: be the embedded analytics engineer of the branding & ctv product team: build the reliable, well-modeled data foundation on top of massive ad-serving and programmatic data, then turn it into insights and stories that guide roadmap decisions, campaign performance, and supply integrations. two sides of the job, one person: you build the pipelines and models (dbt, sql, git), and you present the results, from looker dashboards to executive presentations, to audiences that are not technical. team alignment: work closely with the vp product and senior leaders across product, sales, studio, publisher development, and tech to translate product and business questions into robust data models, kpi frameworks, and self-service bi. scope of ownership: end-to-end ownership of product analytics across ctv instream/native formats, omnichannel attribution, incrementality measurement, and supply-side monetization, from raw data to the decision it supports. impact metric: success in this role means identifying and improving the key metrics of the branding & ctv portfolio, with data-backed work that directly drives product adoption, yield optimization, and ctv revenue growth. how we work ownership: you see the gap and shape the solution end to end. pace: you act today, not tomorrow. curiosity & learning agility: the way we work is changing fast, and so does your job. you question the status quo, learn quickly, and, above all, turn what you learn into concrete action. curiosity matters to us when it leads "
-  }
- },
- "1002129026036_551729": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551729,
-  "date": "2026-12-25T08:39:39+00:00",
-  "link": "https://t.me/revacancy_global/551729",
-  "text": "🟥 BI Engineer - Branding & CTV Team | 5 year(s) | Senior | IC\n▫️ Teads | AdTech / digital advertising\n▫️ Slovenia | Ljubljana\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, git, looker, bigquery, snowflake\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "BI Engineer - Branding & CTV Team 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/teads-bi-engineer-branding-ctv-team-764742",
-   "title": "BI Engineer - Branding & CTV Team",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: bi engineer - branding & ctv team location: ljubljana about teads teads is a leading omnichannel advertising platform building the future of digital advertising where quality content, trusted publishers, ambitious brands, and human creativity can thrive. operating at true scale - processing 18 billion ad opportunities every single day - we connect global brands with a monthly reach of over 2.2 billion unique users. at teads, we believe your impact travels further . we are a borderless team of 1,700+ innovators across 30+ countries who favor outcome over tenure, value trusted autonomy, and use predictive ai to amplify human ingenuity rather than replace it. we move at pace, tackle genuinely complex problems, and foster a high-accountability culture that stays genuinely human. if you are looking for room to build and meaningful scope, you belong here. learn more at www.teads.com . about the opportunity & team this role sits within the branding & ctv product organization, reporting directly to the vp product, branding & ctv. following our recent scaling phases and the rapid growth of connected tv, this team drives our omnichannel advertising product strategy across all our markets. you will collaborate daily with product managers, engineering, product ops, sales, the central bi team, and publisher partnerships to solve complex market challenges, uncover revenue opportunities, and shape the future of the branding & ctv ecosystem at teads. about the role core mission: be the embedded analytics engineer of the branding & ctv product team: build the reliable, well-modeled data foundation on top of massive ad-serving and programmatic data, then turn it into insights and stories that guide roadmap decisions, campaign performance, and supply integrations. two sides of the job, one person: you build the pipelines and models (dbt, sql, git), and you present the results, from looker dashboards to executive presentations, to audiences that are not technical. team alignment: work closely with the vp product and senior leaders across product, sales, studio, publisher development, and tech to translate product and business questions into robust data models, kpi frameworks, and self-service bi. scope of ownership: end-to-end ownership of product analytics across ctv instream/native formats, omnichannel attribution, incrementality measurement, and supply-side monetization, from raw data to the decision it supports. impact metric: success in this role means identifying and improving the key metrics of the branding & ctv portfolio, with data-backed work that directly drives product adoption, yield optimization, and ctv revenue growth. how we work ownership: you see the gap and shape the solution end to end. pace: you act today, not tomorrow. curiosity & learning agility: the way we work is changing fast, and so does your job. you question the status quo, learn quickly, and, above all, turn what you learn into concrete action. curiosity matters to us when it le"
-  }
- },
- "1002129026036_551738": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551738,
-  "date": "2026-12-25T08:56:11+00:00",
-  "link": "https://t.me/revacancy_global/551738",
-  "text": "🟥 Director of Data Engineering | 3 year(s) | Senior | Lead\n▫️ CityOfNewYork | Government / Criminal Justice\n▫️ United States of America | Queens\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Director of Data Engineering 3 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cityofnewyork-director-of-data-engineering-764756",
-   "title": "Director of Data Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "the new york city department of correction (doc) is an integral part of the city’s evolving criminal justice system, participating in reform initiatives and strategies aimed to move the city towards a smaller jail system without compromising public safety. the doc is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers and people in our custody. importantly, safe jails enable doc to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. the doc operates facilities and court commands across the five boroughs with more than 9,500 diverse professionals and knowledgeable experts. the information technology division (itd) is seeking a director of data engineering to lead the strategy, architecture and delivery of doc's enterprise data platform as the agency becomes a modern digital agency. the ideal candidate is a hands-on technical leader who can modernize legacy data systems, build a high-performing team and set the standards that make doc's data trusted, secure and accessible. you will work with itd leadership, architects, application teams and business stakeholders across the agency to make sure doc's data strategy supports its operational needs and strategic vision. responsibilities include but are not limited to: - define and carry out doc's enterprise data strategy and roadmap, including how the agency modernizes legacy data systems and builds a unified data platform for operations, applications and analytics. - lead, mentor and grow a team of data engineers and database developers. set priorities, assign work, manage performance and build a culture of quality, accountability and continuous improvement. - oversee the design and delivery of data pipelines, integrations, migrations and reporting solutions from planning through production, making sure projects meet scope, schedule and quality goals. - set and enforce data governance, security, privacy and quality standards across the agency, including access control, auditing, data retention and documentation, in line with cjis and agency requirements. - work with itd leadership, enterprise architects, application teams and business stakeholders to turn agency priorities into data initiatives, and report progress, risks and results to executive leadership. - evaluate and recommend data technologies, tools and vendors. manage contracts, budgets and partnerships to make sure solutions are cost-effective, scalable and sustainable. computer systems manager - 1005d 1. a master's degree in computer science from an accredited college or university and three (3) years of progressively more responsible, full-time, satisfactory experience in information technology (it) including applications development, systems development, data communications and networking, database administration, data processing, or user services. at least eighteen (18) months of this experience must have been in an administrative, ma"
   }
  },
  "1001011903786_76638": {
@@ -16948,52 +16620,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_551813": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551813,
-  "date": "2026-12-25T11:02:44+00:00",
-  "link": "https://t.me/revacancy_global/551813",
-  "text": "🟥 Microsoft Fabric Data & BI Engineer | 5 year(s) | Senior | IC\n▫️ Skyline Group of Companies | Capital management and real estate investment\n▫️ from 110k CAD Annually\n▫️ Canada | Guelph\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: microsoft_fabric, sql, dax, power_bi, microsoft_purview, snowflake, salesforce\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Microsoft Fabric Data & BI Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/skyline-group-of-companies-microsoft-fabric-data-bi-engineer-764860",
-   "title": "Microsoft Fabric Data & BI Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we're growing! we’re looking for passionate, driven and energetic candidates to join our technology solutions team for the position of microsoft fabric data & bi engineer located at our office in guelph, ontario. compensation: starting at $110,000.00 annually plus bonus. we are looking for an innovative microsoft fabric data & bi engineer. as the successful candidate you will be the hands-on technical owner for skyline’s microsoft fabric environment. this role involves building, operating, and continuously improving enterprise data pipelines, fabric capacity management, and semantic models, with governance embedded throughout development. these capabilities deliver trusted, secure, and reliable analytics and reporting across skyline, supporting our shared goal of creating meaningful value and an exceptional experience for our customers, our people, and our communities. what you’ll be doing: build, run and continuously improve skyline’s microsoft fabric environment throughout the development, testing, and production lifecycle. this includes fabric capacity management across workspaces, and data storage and processing within onelake, in line with approved architecture and governance standards. build and maintain enterprise-grade, automated pipelines that integrate data from salesforce, snowflake, yardi and other approved source systems, with reliable scheduling, monitoring, alerting and failure recovery. develop and maintain data solutions following established medallion architecture principles, transforming raw data into trusted, governed and reusable semantic models ready for reporting, analytics and ai. leverage approved agentic ai tools to accelerate development lifecycles, improve engineering efficiency and maintain high standards of accuracy and quality. implement and maintain structured data governance through microsoft purview, embedding governance into new solutions as they are built. this includes data classification, sensitivity labeling, lineage, and cataloguing, in alignment with approved governance standards. support and enhance skyline’s power bi products through advanced semantic modelling, optimized dax measures and performance tuning, ensuring fast, reliable and secure reporting experiences. what you bring: deep hands-on expertise with microsoft fabric or complementarity cloud technologies. you bring strong sql skills, practical experience writing and validating code, and a solid understanding of data transformation principles, complemented by modern engineering and ai-assisted development tools. you’re passionate about data and bring advanced expertise in data modelling, semantic models and dax, with a focus on building accurate, efficient and reusable analytical solutions. you collaborate naturally with business stakeholders, application developers, vendors and governance partners to achieve shared outcomes. you can communicate complex concepts and turn that knowledge into clear internal documentation, standards and practices. m"
-  }
- },
- "1002129026036_551829": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551829,
-  "date": "2026-12-25T11:41:18+00:00",
-  "link": "https://t.me/revacancy_global/551829",
-  "text": "⬜️ DWH Developer | IC\n▫️ A1\n▫️ North Macedonia | Skopje\n\nOffice 🏢\nRequired languages: 🇬🇧 🇩🇪\n\nSkills: oracle\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "DWH Developer IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/a1-dwh-developer-764878",
-   "title": "DWH Developer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "what you do implementation and support the corporate data warehouse system developing ad-hoc report queries following the standard development process in the company database development - relational or dimensional data models what you offer knowledge of oracle pl/sql programming experience in informatica powercenter analytical skills and ability to translate user requirements into models and processes communicative, responsible personality, willing to study and advance in new technologies fluently in both spoken and written english nice to have knowledge of etl tools e.g. informatica powercenter, microsoft ssis, sap data services knowledge of reporting and analysis tools e.g. ms ssrs, sap bo, power bi, qlikview knowledge of teradata and/or ms azure experience in generic software development good command in both spoken and written german"
-  }
- },
  "1001011903786_76640": {
   "chat": "Хабр Карьера",
   "chat_id": -1001011903786,
@@ -17008,29 +16634,6 @@
   "fav": false,
   "source": "tg",
   "title": "Работа в СНГ и за рубежом."
- },
- "1002129026036_551874": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 551874,
-  "date": "2026-12-25T12:28:29+00:00",
-  "link": "https://t.me/revacancy_global/551874",
-  "text": "⬜️ Data Engineer (f/m/x) | IC\n▫️ Tourlane | Travel\n▫️ Germany | Berlin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, snowflake, dbt, dagster, aws, terraform\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer (f/m/x) IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/tourlane-data-engineer-f-m-x-764933",
-   "title": "Data Engineer (f/m/x)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "embrace the world: hop on your next adventure with us! welcome to tourlane! we're a tech company on a mission to provide the best experience in travel. we know that vacation time is precious. our goal is to help customers discover the world and create lasting memories. that’s why our ambition is to offer the best experience in travel by seamlessly planning and booking multi-stop trips - led by real experts, fully orchestrated, and worry-free from start to finish. 60 destinations around the world and counting - and with over 150,000 travelers in the dach region, france and the us, we’re on our way to becoming europe’s, and the world's, leading travel company. what is the role about? at tourlane, data engineers are part of the data team and own the data infrastructure used by analytics engineers, data analysts and data scientists. they build data integrations with external platforms and internal services, moving data into and out of the data warehouse using both external tools and pipelines built in-house. they also develop and maintain the platform the data science team relies on to run training pipelines and ml/llm services. beyond the data team, they work closely with engineering and product to define how data is generated, collected and shared across systems. within the data team, they set engineering standards and act as advisors, helping colleagues build reliable data products. as a data engineer, you will: develop and maintain data pipelines, both for ingesting data into the warehouse and for delivering it to downstream tools and services. develop and maintain the data platform, including the infrastructure for training, deploying and serving ml and llm models. build privacy and compliance into data pipelines, including consent handling, protection of personal data and deletion requests in line with gdpr. turn engineering standards into templates and tooling, and help colleagues across the data team apply them. partner with software engineers and product managers to adopt data contracts and integration patterns, so our systems produce data that’s reliable and ready to use. what will you need to be successful? a software engineering background: strong python knowledge and an eye for system design. solid sql and experience with a cloud data warehouse (we use snowflake) and relational databases. hands-on experience with a cloud platform (we use aws) and with containerised deployment. experience with infrastructure as code (we use terraform). experience running jobs and data pipelines on an orchestrator (we use dagster), including reverse etl. working knowledge of dbt and modern data modelling concepts. clear communication with engineers and non-engineers, and the ability to influence peers and take them along. nice to have experience supporting ml or llm-based services in production (model registry, inference pipelines, experiment tracking) data governance, access control and gdpr tooling hands-on experience beyond our current stack (for exampl"
-  }
  },
  "1001454051708_1064": {
   "chat": "Data Engineering Jobs",
@@ -17121,27 +16724,6 @@
   "source": "tg",
   "title": "ETL Developer"
  },
- "w_3abf2ec1621e": {
-  "source": "web",
-  "title": "Data Analyst в направление Cross-border",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/39733",
-  "date": "2026-12-25T17:56:11.168178+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39733 | Wildberries (RWB) | Data Analyst в направление Cross-border | Удалённо · Москва |  | posted: 2026-12-25",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_2836bc71a194": {
   "source": "web",
   "title": "Data Engineer",
@@ -17155,61 +16737,6 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/141105834 | Ozon | Data Engineer | Москва |  | posted: 2026-12-25",
-  "status": "new",
-  "fav": false
- },
- "w_55a30f8a28ff": {
-  "source": "web",
-  "title": "Data Quality Engineer в платформу данных",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "2ГИС",
-  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
-  "date": "2026-12-25T20:57:45.143409+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-25",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 70 дн."
-  },
-  "archived": true
- },
- "w_28c5e19813a3": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169529",
-  "date": "2026-12-25T16:27:18+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-25",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 60 дн."
-  },
-  "archived": true
- },
- "w_ffe1e79e21de": {
-  "source": "web",
-  "title": "Research Engineer - Data Infrastructure",
-  "company": "ElevenLabs",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/32081742",
-  "date": "2026-12-25T22:10:32.837000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32081742 | ElevenLabs | Research Engineer - Data Infrastructure | Удалённо · весь мир |  | posted: 2026-12-25",
-  "countries": [],
   "status": "new",
   "fav": false
  },
@@ -17227,34 +16754,373 @@
   "status": "new",
   "fav": false
  },
- "w_64cd4eea4d3e": {
+ "w_085e47c3470a": {
   "source": "web",
-  "title": "Инженер данных",
-  "company": "VK · Экосистемные сервисы",
-  "location": "Москва",
+  "title": "⚡ Remote Data Analyst at MKS2 Technologies. ✅ Apply here: https:// jobicy.com/jobs/171652-data-an alyst-6",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
   "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/55570/",
-  "date": "2026-12-25T22:58:44.893352+00:00",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117849462101804918",
+  "date": "2026-12-25T23:08:03+00:00",
   "tags": [
-   "ru-company"
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
   ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55570/ | VK · Экосистемные сервисы | Инженер данных | Москва |  | posted: 2026-12-25",
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117849462101804918 | @Remotely@mastodon.social | ⚡ Remote Data Analyst at MKS2 Technologies. ✅ Apply here: https:// jobicy.com/jobs/171652-data-an alyst-6 | mastodon.world |  | posted: 2026-12-25",
   "status": "new",
   "fav": false
  },
- "w_77637ef794f6": {
+ "w_5b7828b48561": {
   "source": "web",
-  "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
-  "company": "ClickHouse",
-  "location": "New York",
+  "title": "⚡ Remote Data Analyst/ Scrum Master at MKS2 Technologies. ✅ Apply here: https:// jobicy.com/jobs/171657-data-an alyst-scrum-master",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
   "comp": "",
-  "site": "ClickHouse",
-  "link": "https://jobs.ashbyhq.com/clickhouse/9b55104c-6579-4bd2-9589-afdfe2c2450c",
-  "date": "2026-11-23T20:21:30.381000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/clickhouse/9b55104c-6579-4bd2-9589-afdfe2c2450c | ClickHouse | Senior Software Engineer - Data Warehousing & Transformation Ecosystem | New York |  | posted: 2026-11-23",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117849419278953180",
+  "date": "2026-12-25T22:57:09+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117849419278953180 | @Remotely@mastodon.social | ⚡ Remote Data Analyst/ Scrum Master at MKS2 Technologies. ✅ Apply here: https:// jobicy.com/jobs/171657-data-an alyst-scrum-master | mastodon.world |  | posted: 2026-12-25",
   "status": "new",
   "fav": false
+ },
+ "w_a3b63f65ecf0": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Элит Софт",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1557639/analitik-dwh",
+  "date": "2026-12-25T23:59:14.474961+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1557639/analitik-dwh | Элит Софт | Аналитик DWH | Удалённо |  | posted: 2026-12-25",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_552137": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552137,
+  "date": "2026-12-25T23:56:08+00:00",
+  "link": "https://t.me/revacancy_global/552137",
+  "text": "🟪 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Commerce | E-commerce software\n▫️ 111k - 138k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, airflow, dbt, sql, python, fivetran\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 5 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/commerce-senior-data-engineer-765276",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "welcome to the agentic commerce era at commerce, our mission is to empower businesses to innovate, grow, and thrive with our open, ai-driven commerce ecosystem. as the parent company of bigcommerce , feedonomics , and makeswift , we connect the tools and systems that power growth, enabling businesses to unlock the full potential of their data, deliver seamless and personalized experiences across every channel, and adapt swiftly to an ever-changing market. we believe in harnessing ai responsibly to unlock new possibilities, and we’re looking for individuals who use it intentionally to solve problems, accelerate outcomes, and expand what’s possible in their role. our purpose is to help businesses confidently solve complex commerce challenges so they can build smarter, adapt faster, and grow on their own terms. if you want to be part of a team of bold builders, sharp thinkers, and technical trailblazers who shape the future of commerce, this is the place for you. commerce, the company behind bigcommerce, feedonomics, and makeswift, is looking for an ai-first senior data engineer to join our enterprise data engineering team. you'll design, build, and operate the snowflake- and airflow-based pipelines that power reporting, analytics, ai, and data products across the business, and you'll do it with ai agents as everyday partners in how data gets built, tested, and monitored. the team is in the middle of a transformation. we're transforming into a modern elt stack and becoming agentic-first at the same time, in how we build and in what we build: governed data products that analysts and ai agents can both rely on. you'll be a hands-on engineer who has shipped production pipelines, has strong modeling instincts, and wants to set the standard for craft. you'll help make both shifts stick, mentoring other engineers and working directly with analytics, data science, product, and business stakeholders to deliver reliable, well-governed data. what you'll do: lead the transition from etl to elt and modernize existing pipelines and ingestion tooling, including validation and reconciliation of migrated data, and evaluate new data and ai tooling for adoption. make our data ready for ai consumers: build the semantic views, rich metadata, and mcp- or agent-friendly interfaces that let analysts and agents get accurate answers from governed data. design and build well-modeled, tested, and documented data layers on snowflake, from raw ingestion through curated, business-ready models. design, build, and maintain scalable batch and incremental data pipelines on snowflake, orchestrated with airflow. own the technical design of data models and pipelines from requirements through production support, including design documents and code review. champion strong modeling practices on the team: conventions, testing, and documentation that lives alongside the code, with descriptions, tests, and definitions required rather than optional. work ai-first: use agentic tools (e.g., cla"
+  },
+  "archived": true
+ },
+ "1002129026036_552277": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552277,
+  "date": "2026-12-26T00:08:16+00:00",
+  "link": "https://t.me/revacancy_global/552277",
+  "text": "🟪 Data Engineer 4 | 4 year(s) | Middle | IC\n▫️ Capital One | Banking and Financial Services\n▫️ 179.4k - 204.7k USD Annually\n▫️ United States of America | Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, sql, databricks, snowflake\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 4 4 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-765422",
+   "title": "Data Engineer 4",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer 4 do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at least 4 years of experience in application development (internship experience does not apply) at least 2 years of experience in distributed data at least 2 years of experience with sql at least 2 years of experience with one programming language (python, java, or scala) at least 2 years of experience in data pipeline design and development at least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational "
+  }
+ },
+ "1002129026036_552304": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552304,
+  "date": "2026-12-26T00:09:38+00:00",
+  "link": "https://t.me/revacancy_global/552304",
+  "text": "🟪 Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude) | 4 year(s) | Senior | IC\n▫️ Capital One | Banking and Financial Services\n▫️ 179.4k - 245.6k USD Annually\n▫️ United States of America | McLean, Cambridge, Richmond, New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, scala, aws, pyspark, snowflake, databricks, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude) 4 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-python-scala-aws-pyspark-snowflake-databricks-claude-765417",
+   "title": "Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer 4 (python/scala/aws/pyspark/snowflake/databricks/claude) do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking lead data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. the team: risk tech builds the intelligent, ml powered foundation that helps capital one proactively prevent and detect issues before they impact customers, the business, or surrounding communities. partnering closely with product, methodology, and design, engineers iterate directly on real user feedback to streamline complex finance and risk workflows. the team operates in an ai first engineering environment with unrestricted access to leading tools like claude (with no token caps), gemini, copilot, and windsurf to accelerate daily development. engineers enjoy genuine work life balance with nearly all work happening during business hours and a lightweight monthly on call rotation. approachable senior vps know team members by name and actively prioritize recognition and career growth. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under "
+  }
+ },
+ "1002129026036_552310": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552310,
+  "date": "2026-12-26T00:10:10+00:00",
+  "link": "https://t.me/revacancy_global/552310",
+  "text": "🟪 Data Engineer 5, Global Payment Network | 6 year(s) | Senior | IC\n▫️ Capital One | Banking and Financial Services\n▫️ 229.9k - 262.4k USD Annually\n▫️ United States of America | McLean\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, databricks, snowflake, sql, scala, java\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 5, Global Payment Network 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-5-global-payment-network-765452",
+   "title": "Data Engineer 5, Global Payment Network",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer 5, global payment network do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands serve as a force-multiplier for the team, balancing deep, hands-on technical contribution and innovation with mentoring and elevating the skills of peers and junior engineers lead and execute large-scale, transformative data initiatives from end to end, independently driving critical architectural decisions and evaluating platform choices, such as snowflake versus databricks, based on technical and business requirements this role is designated as a hybrid position. you are expected to adhere to capital one's hybrid policy regarding required on-site presence at your designated office location. basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at l"
+  }
+ },
+ "1002129026036_552312": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552312,
+  "date": "2026-12-26T00:10:14+00:00",
+  "link": "https://t.me/revacancy_global/552312",
+  "text": "🟪 Data Engineer 4 | 4 year(s) | Senior | IC\n▫️ Capital One | Banking and Financial Services\n▫️ 179.4k - 204.7k USD Annually\n▫️ United States of America | Richmond\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, databricks, snowflake, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 4 4 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-765455",
+   "title": "Data Engineer 4",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer 4 do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations this role is designated as a hybrid position. you are expected to adhere to capital one's hybrid policy regarding required on-site presence at your designated office location. basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at least 4 years of experience in application development (internship experience does not apply) at least 2 years of experience in distributed data at least 2 years of experience with sql at least 2 years of experience with one programming language (python, java, or scala) at least 2 years of experience in"
+  }
+ },
+ "1002129026036_552313": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552313,
+  "date": "2026-12-26T00:10:14+00:00",
+  "link": "https://t.me/revacancy_global/552313",
+  "text": "🟪 Data Engineer 5 | 6 year(s) | Senior | IC\n▫️ Capital One | Financial services\n▫️ 187.4k - 297.3k USD Annually\n▫️ United States of America | McLean\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, sql, databricks, snowflake\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 5 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-5-765456",
+   "title": "Data Engineer 5",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "recruiting: va - mclean, united states of america, mclean, virginia data engineer 5 data engineer 5 positions offered by capital one services, llc (mclean, virginia). architect and enforce common data engineering design patterns to ensure code quality, maintainability and reusability across data platforms and pipelines. design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands. collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies. independently design, build, and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers. stay on top of tech trends, experiment with and learn new technologies, participate in internal and external technology communities, and mentor other members of the data community. collaborate with product managers and software engineering to deliver robust cloudfirst data solutions that drive powerful experiences to help millions of americans achieve financial empowerment. utilize programming languages such as python and spark, along with open-course relational and nosql databases and cloud-based data warehousing including databricks and snowflake. minimum requirements: requires a bachelor's or foreign equivalent degree in computer science, statistics, economics, operations research, analytics, mathematics, engineering, or a related quantitative field and 6 years of experience performing application development (internship experience does not apply). must have 4 years of experience working with the following: one of the following programming languages: python; java, or scala; data pipeline design and development; sql; and distributed data. must have 2 years of experience with the following: data modeling; and designing end-to-end data solutions using both relational and non-relational database systems. must pass company assessment. experience may be, but need not be, acquired concurrently. position reports to mclean, va office. telecommuting permitted in accordance with company policy, but must live within commuting distance of stated office. eligible for employee referral program. the minimum and maximum full-time annual salaries for this role are listed below, by location. please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount capital one is willing to pay at the time of this posting. salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked. mclean, virginia $187,400 - $297,300 for data engineer 5 candidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be r"
+  }
+ },
+ "1002129026036_552330": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552330,
+  "date": "2026-12-26T00:11:23+00:00",
+  "link": "https://t.me/revacancy_global/552330",
+  "text": "🟪 Data Engineer 4 | 4 year(s) | Senior | IC\n▫️ Capital One | Banking/Financial Services\n▫️ 179.4k - 225.1k USD Annually\n▫️ United States of America | Riverwoods, McLean\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, spark, databricks, snowflake, scala, java\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 4 4 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-765470",
+   "title": "Data Engineer 4",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer 4 the global payment network (gpn) technology organization, manages critical payments infrastructure to facilitate global transaction processing. a key area within the global payment network is data engineering, modeling and intelligence organization, which handles all aspects of gpn data. the data engineering pillar manages real-time data ingestion pipeline, streaming, storage and consumption of data via various consumption patterns. the org also focuses on data governance, and management of data for three existing tenants of gpn while also aiming to build the future of payment network. do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations this role is designated as a hybrid position. you are expected t"
+  }
+ },
+ "1002129026036_552338": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552338,
+  "date": "2026-12-26T00:12:02+00:00",
+  "link": "https://t.me/revacancy_global/552338",
+  "text": "🟪 Data Engineer 4 | 4 year(s) | Middle | IC\n▫️ Capital One | Banking/Financial Services\n▫️ 179.4k - 225.1k USD Annually\n▫️ United States of America | McLean, Richmond, Plano, Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, sql, databricks, snowflake\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 4 4 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-765478",
+   "title": "Data Engineer 4",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer 4 do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations this role is designated as a hybrid position. you are expected to adhere to capital one's hybrid policy regarding required on-site presence at your designated office location. basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at least 4 years of experience in application development (internship experience does not apply) at least 2 years of experience in distributed data at least 2 years of experience with sql at least 2 years of experience with one programming language (python, java, or scala) at least 2 years of exp"
+  }
+ },
+ "1002129026036_552340": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552340,
+  "date": "2026-12-26T00:12:02+00:00",
+  "link": "https://t.me/revacancy_global/552340",
+  "text": "🟪 Data Engineer 5 | 6 year(s) | Senior | IC\n▫️ Capital One | Banking/Financial Services\n▫️ 209k - 262.4k USD Annually\n▫️ United States of America | McLean, Richmond, Plano, Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, spark, databricks, snowflake, scala, java\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 5 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-5-765480",
+   "title": "Data Engineer 5",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer 5 do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lake house architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands serve as a force-multiplier for the team, balancing deep, hands-on technical contribution and innovation with mentoring and elevating the skills of peers and junior engineers lead and execute large-scale, transformative data initiatives from end to end, independently driving critical architectural decisions and evaluating platform choices, such as snowflake versus databricks, based on technical and business requirements this role is designated as a hybrid position. you are expected to adhere to capital one's hybrid policy regarding required on-site presence at your designated office location. basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at least 6 years of experie"
+  }
+ },
+ "1002129026036_552347": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552347,
+  "date": "2026-12-26T00:12:38+00:00",
+  "link": "https://t.me/revacancy_global/552347",
+  "text": "🟪 Data Engineer 4 (Bank Tech) | 4 year(s) | Senior | IC\n▫️ Capital One | Banking/Financial services\n▫️ 197.3k - 245.6k USD Annually\n▫️ United States of America | McLean, New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, spark, databricks, snowflake, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 4 (Bank Tech) 4 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capital-one-data-engineer-4-bank-tech-765487",
+   "title": "Data Engineer 4 (Bank Tech)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer 4 (bank tech) do you love building and pioneering in the technology space? do you enjoy solving complex business problems in a fast-paced, collaborative, inclusive and iterative delivery environment? at capital one, you'll be part of a big group of makers, breakers, doers and disruptors who solve real problems and meet real customer needs. we are seeking data engineers who are passionate about marrying data with emerging technologies. in this role, you’ll be at the forefront of driving a major transformation across capital one. what you’ll do: collaborate with and across agile teams to design, develop, test, implement, and support technical solutions in full-stack development tools and technologies influence a team of developers, data analysts and data scientists with deep experience in machine learning, distributed microservices, lakehouse architecture, and full-stack systems utilize programming languages such as python and spark, along with open-source relational and nosql databases, and cloud-based data warehousing platforms including databricks and snowflake share your passion for staying on top of trends in data, experimenting with and learning new technologies, participating in internal and external technology communities, and mentoring other members of the data community collaborate with product managers and software engineers to deliver robust cloud-first data solutions that drive powerful experiences to help millions of americans achieve financial empowerment independently design, build and deliver world-class cloud data solutions and applications with little or no support from supervisors or managers architect and enforce common data engineering design patterns to ensure code quality, maintainability, and reusability across data platforms and pipelines serve as an ambassador for the data engineering team, communicating technical concepts and data outcomes clearly to both internal and external stakeholders to drive alignment and shared understanding design and build data pipelines and platforms with a focus on scalability, resilience, and operational efficiency, ensuring robust performance under increasing data volume and business demands implement data security standards, including encryption at rest/transit and fine-grained access control, ensuring compliance with data privacy regulations this role is designated as a hybrid position. you are expected to adhere to capital one's hybrid policy regarding required on-site presence at your designated office location. basic qualifications: bachelor's degree or higher in computer science or a related quantitative field (statistics, economics, operations research, analytics, mathematics, engineering) at least 4 years of experience in application development (internship experience does not apply) at least 2 years of experience in distributed data at least 2 years of experience with sql at least 2 years of experience with one programming language (python, java, or scala) at least 2 "
+  }
+ },
+ "1002129026036_552396": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552396,
+  "date": "2026-12-26T00:16:19+00:00",
+  "link": "https://t.me/revacancy_global/552396",
+  "text": "🟪 Data Platform Engineer - Advanced | 8 year(s) | Senior | IC\n▫️ Independence Pet Group | Pet insurance and pet health services\n▫️ 138.6k - 190.6k USD Annually\n▫️ United States of America | Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: terraform, python, sql, spark, entra_id, git, databricks\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Platform Engineer - Advanced 8 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/independence-pet-group-data-platform-engineer-advanced-765538",
+   "title": "Data Platform Engineer - Advanced",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "established in 2021, independence pet holdings is a corporate holding company that manages a diverse and broad portfolio of modern pet health brands and services, including insurance, pet education, lost recovery services, and more throughout north america. we believe pet insurance is more than a financial product and build solutions to simplify the pet parenting journey and help improve the well-being of pets. as a leading authority in the pet category, we operate with a full stack of resources, capital, and services to support pet parents. our multi-brand and omni-channel approach include our own insurance carrier, insurance brands and partner brands. about the role: clarus is hiring a data platform engineer to build and run the infrastructure behind our data warehouse. you'll define that platform as code in terraform, build the pipelines that move and shape our data with python, sql and spark, and own who can access what through role-based access control and microsoft entra id groups. this role sits between data engineering and cloud infrastructure. you'll partner with analysts, data engineers and security to keep the platform reliable, secure and easy to use day to day responsibilites: design, build and maintain data warehouse infrastructure as code using terraform, including modules, state management and ci/cd for infrastructure changes. build and optimize batch and streaming data pipelines in python, sql and spark/pyspark. design and enforce role-based access control (rbac) across the data platform, mapping roles to microsoft entra id security groups. manage entra group lifecycle for data access in coordination with data governance lead: provisioning, membership, reviews and deprovisioning. automate environment setup and promotion across dev, test and production. monitor platform performance, cost and reliability, and resolve incidents. document platform standards and help data teams adopt them. must-have qualifications terraform: hands-on experience provisioning data warehouse infrastructure as code, including reusable modules, remote state and automated plan/apply workflows. python, sql and spark/pyspark: strong python for data processing and automation, advanced sql (performance tuning, complex transformations), and building distributed jobs in spark or pyspark. rbac and entra group management: experience designing role-based access models for data platforms and managing microsoft entra id (formerly azure ad) security groups to grant and audit access. 8+ years in data engineering, platform engineering or a related role. comfort with git, code review and ci/cd pipelines. nice to have databricks: experience with workspaces, clusters and jobs, delta lake, and unity catalog permissions, ideally managed through the databricks terraform provider. experience with azure data services (data lake storage, data factory, key vault). familiarity with data governance, lineage or cataloging practices. compensation: chicago/boston base pay range: $152,5"
+  }
+ },
+ "1002129026036_552423": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552423,
+  "date": "2026-12-26T00:18:16+00:00",
+  "link": "https://t.me/revacancy_global/552423",
+  "text": "⬜️ Data Analyst\n▫️ Analytical Mechanics Associates | Aerospace\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, github\nTags: #grey #research_and_development #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/analytical-mechanics-associates-data-analyst-765559",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "job description: job description: ama seeks to hire a data analyst to provide scientific and technical support for preparation, development, review, and submission of nasa langley research center proposals for future sage solar occultation missions. this opportunity is for a temporary part-time, remote position expected to cover the period from january 11th through april 30th, 2027, working in coordination with the sage mission and proposal development teams as part of the research, science, and engineering services (rses) contract. key responsibilities: analyzing existing sage iv pathfinder sunlook test data to derive an exoatmospheric calibration. assisting in preparation of assigned technical proposal sections and coordinating contributions with the mission team. preparing a draft calibration plan for the proposed mission using existing calibration documentation, test reports, and team input. participating in technical coordination and proposal development meetings. developing technical summaries, figures, tables, and presentations supporting review preparation and readiness. editing and assembling assigned proposal materials, reports, and presentations for clarity and conformance with applicable solicitation instructions and approved publication standards. organizing and maintaining version-controlled analysis code, notebooks, supporting data, reports, and proposal drafts in approved repositories. participating in assigned training and developmental activities relevant to systems lifecycle processes and proposal support responsibilities. required qualifications: bs or senior level undergraduate majoring in planetary science, astrophysics, earth science or related fields. proficiency with remotely sensed dataset ingest, analysis, and presentation of related results. previous experience with nasa sage program observational data. experience with photon analysis related to instrument development and evaluation. experience collaborating with multidisciplinary teams. strong written and verbal communication skills. required skills : accountability and self-discipline to work in a virtual environment. ability to collaborate across multidisciplinary teams at varying levels. strong time management and organizational skills. experience with sage iv calibration and validation. expertise in development and application of python code to support satellite calibration efforts. experience using github for version control and project management. analytical mechanics associates (ama) is proud of our customer relationships, our diverse and dynamic work environment, and our employees' career satisfaction. ama is a small business with a wide reach; headquartered in hampton, va, ama has operations in greenbelt, md; huntsville, al; dallas and houston, tx; denver, co; mountain view, ca; and edwards air force base, ca. with over 60 years of experience, ama specializes in aerospace engineering, science, analytics, information technology, and visualization solutions. am"
+  },
+  "archived": true
+ },
+ "1002129026036_552489": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 552489,
+  "date": "2026-12-26T00:23:06+00:00",
+  "link": "https://t.me/revacancy_global/552489",
+  "text": "🟪 Sr. Principal, Data Engineer | 10 year(s) | Senior | IC\n▫️ CardWorks | Financial services\n▫️ 189.1k - 210.1k USD Annually\n▫️ United States of America | Wilmington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, aws, python, sql, airflow, git, unix/linux, bash\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Sr. Principal, Data Engineer 10 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cardworks-sr-principal-data-engineer-765638",
+   "title": "Sr. Principal, Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "become an everyday champion — and build a career where your impact fuels financial progress. what we do cardworks financial group is a diversified financial services platform building ethical solutions across credit, lending, and the full customer lifecycle. through our family of companies, cardworks financial group tackles the complex challenges that larger financial institutions leave behind. we’re embedded throughout the credit card ecosystem as a lender, servicer, and merchant acquirer. who we are merrick bank: the bank that builds cardworks servicing: one partner, total performance carson smithfield: resolution with respect with nearly 40 years of operating history, our track record is solid: disciplined in downturns and built to accelerate in recovery. the cardworks financial group companies take precise approach in complex markets, as a top three non-prime focused general purpose card issuer and a top fifteen u.s. merchant acquirer. our team tackles the industry’s most complex credit and payment challenges. and we believe that excellent work starts with a team that feels supported, respected, and empowered to grow. cardworks servicing, llc provides end-to end operational servicing functions for credit cards, secured cards, and installment loans. we service consumer and small business loans across the credit spectrum and offers backup servicing and due diligence services to capital providers and trustees. founded in 1997, merrick bank is an fdic®-insured financial institution headquartered in south jordan, utah, with over $10 billion in assets. a wholly owned subsidiary of cardworks financial group, merrick bank serves roughly five million cardmembers and more than 100,000 merchant customers, offering credit cards, recreational loans, deposit accounts, merchant services and bank sponsorships to consumers and businesses. carson smithfield, llc provides a variety of post-charge-off debt recovery services, including digital self-service, ivr, live agent, and external agency management. position summary: the sr. principal, data engineer is a senior individual contributor responsible for architecting, developing, and optimizing enterprise-scale cloud data platforms and data integration solutions. this role provides deep technical leadership across data engineering initiatives while driving innovation through modern cloud technologies, ai, and generative ai capabilities. the position focuses on delivering scalable, secure, and high-performing data solutions using snowflake, aws, python, and modern data engineering practices to support business growth and analytics initiatives. essential functions: design, develop, and support scalable enterprise data platforms leveraging snowflake and aws cloud services. build and optimize etl/elt pipelines for batch, micro-batch, and near real-time data processing. develop reusable data ingestion frameworks, engineering standards, and automation solutions. create and maintain python-based data processing, orches"
+  }
  }
 }
