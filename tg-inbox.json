@@ -1948,7 +1948,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_4bba52a08409": {
@@ -4956,44 +4956,6 @@
   "fav": false,
   "source": "tg",
   "title": "Junior / Middle DevOps"
- },
- "w_0ab00b678f96": {
-  "source": "web",
-  "title": "Старший аналитик качества и сверки данных / Senior Data Quality Analyst",
-  "company": "FinFort",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139881814",
-  "date": "2026-11-26T13:27:01.981000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139881814 | FinFort | Старший аналитик качества и сверки данных / Senior Data Quality Analyst | Москва |  | posted: 2026-11-26",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_0c04616b3ae6": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "MY.GAMES",
-  "location": "Сербия",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139881544",
-  "date": "2026-11-26T13:20:38.921000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139881544 | MY.GAMES | Data Analyst | Сербия |  | posted: 2026-11-26",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_f58cf81d4783": {
   "source": "web",
@@ -17292,6 +17254,20 @@
   "date": "2026-12-25T00:00:00+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/analytics-engineer-finance-at-rain-4489255880 | Rain | Analytics Engineer, Finance | Удалённо · New York, NY |  | posted: 2026-12-25",
+  "status": "new",
+  "fav": false
+ },
+ "w_125f4581b5a6": {
+  "source": "web",
+  "title": "Middle Data Engineer",
+  "company": "NextChallenge",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/847723-middle-data-engineer/",
+  "date": "2026-12-26T17:10:43.615178+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/847723-middle-data-engineer/ | NextChallenge | Middle Data Engineer | Удалённо · |  | posted: 2026-12-26",
   "status": "new",
   "fav": false
  }
