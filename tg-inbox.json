@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_82d342147843": {
@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -4969,7 +4969,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139881814 | FinFort | Старший аналитик качества и сверки данных / Senior Data Quality Analyst | Москва |  | posted: 2026-11-26",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_0c04616b3ae6": {
   "source": "web",
@@ -4997,7 +5002,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139881347 | FinFort | Старший инженер данных / Senior Data Engineer | Москва |  | posted: 2026-11-26",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_f2845f7adeb0": {
   "source": "web",
@@ -16792,75 +16802,6 @@
   "source": "tg",
   "title": "Machine Learning Platform Engineer"
  },
- "1002129026036_554203": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554203,
-  "date": "2026-12-26T06:12:39+00:00",
-  "link": "https://t.me/revacancy_global/554203",
-  "text": "🟥 Senior Data Engineer, AI & Data Platform | 5 year(s) | Senior | IC\n▫️ Greystar | Real estate\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, spark, sql, python, dbt, azure, postgresql\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer, AI & Data Platform 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/greystar-senior-data-engineer-ai-data-platform-767488",
-   "title": "Senior Data Engineer, AI & Data Platform",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about greystar greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. headquartered in charleston, south carolina, greystar manages and operates over $350 billion of real estate in more than 260 markets globally with offices throughout north america, europe, south america, and the asia-pacific region. greystar is the largest operator of apartments in the united states, managing over one million units/beds globally. across its platforms, greystar has nearly $79 billion of assets under management, including over $34 billion of development assets and over $36.5 billion of regulatory assets under management. greystar was founded by bob faith in 1993 to become a provider of world-class service in the rental residential real estate business. to learn more, visit www.greystar.com . job description summary greystar's d2ai team is responsible for the platforms, processes, and practices that power ai across the organization. this role goes beyond traditional delivery: your decisions influence how data is transformed into intelligent, scalable solutions used by teams company-wide. we require ai fluency because this role sits at the intersection of data, technology, and business outcomes. that means understanding how ai systems are designed and operationalized, using ai-enabled tools in day-to-day work, and partnering effectively with engineering, analytics, and business teams to ensure ai solutions are reliable, responsible, and impactful. job description own initiatives end to end ● take assigned initiatives from raw ingestion through bronze, silver, and certified gold, staying with the work through deployment and handoff to operations. ● redeploy across projects as priorities shift, ramping quickly on unfamiliar source systems and business domains. ● default to doing it right; when speed is genuinely required, ship a usable solution with a documented path back to the governed, gold standard. build and scale ai-ready data infrastructure ● design, build, and maintain scalable and self-healing data pipelines that ingest, transform, and serve data from dozens of source systems (pms, crm, financial systems, iot, web/mobile analytics, and third-party providers). ● develop and operate our data marketplace (dmp) on databricks, ensuring data is governed, validated, maintains high data quality, and available for ai/ml workloads. ● build data models with real rigor: correct grain, natural and foreign keys, and referential integrity, so downstream ai tools (like mcp) and data catalog applications can navigate relationships reliably. ● build models optimized for both analytical queries and ai consumption, including feature stores, embedding pipelines, and real-time serving layers. ● implement data quality frameworks including automated testing, lineage tracking, anomaly detection, and regression testing for crit"
-  }
- },
- "1002129026036_554210": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554210,
-  "date": "2026-12-26T06:13:17+00:00",
-  "link": "https://t.me/revacancy_global/554210",
-  "text": "🟪 Data Engineer | 5 year(s) | Senior | IC\n▫️ HCSC | Health insurance\n▫️ 92.7k - 167.5k USD Annually\n▫️ United States of America | Chicago, Downers Grove, Richardson\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: teradata, hadoop\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/hcsc-data-engineer-767495",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "at hcsc, our employees are the cornerstone of our business and the foundation to our success. we empower employees with curated development plans that foster growth and promote rewarding, fulfilling careers. join hcsc and be part of a purpose-driven company that will invest in your professional development. job summary this position is responsible for acting as a concierge to the divisional analytics teams (dats). it will use its deep knowledge and understanding of business needs to help the dats define & execute a data strategy. it will coordinate the development & delivery of data assets and serve as a single point of contact for issues / escalations to business stakeholders. required job qualifications: bachelor degree and 5 years of data and analytics experience or 9 years of data and analytics experience experience in data processing environments experience connecting business requirements to data mining objectives and measuring business benefit knowledge of statistical modeling/predictive modeling/machine learning/data mining/optimization and big data concepts analytical and quantitative problem-solving skills experience with data warehouse development and data consumption knowledge of application development platforms / languages knowledge of devops / continuous deployment / integration process ability to understand market needs and to translate business vision into data asset development ability to execute strategic vision with tactical efficiency ability to manage demands from multiple stakeholders while optimizing resources preferred job qualifications: bachelor degree in computer science, mis or related field experience with teradata & hadoop experience with business intelligence tools healthcare data experience #li-nv1 #li-hybrid are you being referred to one of our roles? if so, ask your connection at hcsc about our employee referral process! pay transparency statement: at health care service corporation, you will be part of an organization committed to offering meaningful benefits to our employees to support their life outside of work. from health and wellness benefits, 401(k) savings plan, pension plan, paid time off, paid parental leave, disability insurance, supplemental life insurance, employee assistance program, paid holidays, tuition reimbursement, plus other incentives, we offer a robust total rewards package for employees. learn more about our benefit offerings by visiting . the compensation offered will vary depending on your job-related skills, education, knowledge, and experience. this role aligns with an annual incentive bonus plan subject to the terms and the conditions of the plan. flex employees are expected to be in the office a minimum of three days a week. management will have discretion to modify an employee's weekly schedule for exigent circumstances. hcsc employment statement: we are an equal opportunity employment employer dedicated to providing a welcoming environment where the unique differences of our emplo"
-  }
- },
- "1002129026036_554220": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554220,
-  "date": "2026-12-26T06:16:26+00:00",
-  "link": "https://t.me/revacancy_global/554220",
-  "text": "🟥 Product Master Data Analyst | 2 year(s) | Middle | IC\n▫️ TravisMathew | Apparel\n▫️ 66.2k - 99.2k USD Annually\n▫️ United States of America | Huntington Beach\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: excel, sap\nTags: #red #operations #data_analysis\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Product Master Data Analyst 2 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/travismathew-product-master-data-analyst-767505",
-   "title": "Product Master Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "travismathew is a premium apparel brand that exists because we seized an opportunity—and we’re inviting you to take yours. back in 2007, we saw there weren’t many companies whose clothing bridged the gap between performance and lifestyle, so we created our own. inspired by the sun, surf, and sand of southern california, we became a leading innovator in lifestyle performance apparel by making clothes for real life—plus working with premium wholesalers, building a leading e-commerce business, and opening retail stores around the world. we invite you to join team travismathew. the product master data analyst is responsible for ensuring the accuracy, completeness, and timely processing of product master data to support seasonal and special product launches. this role performs data validation and audits, identifies and resolves data discrepancies, and coordinates product setup activities across cross-functional teams to ensure established timelines and data governance standards are met. working closely with product, merchandising, product development, sourcing, finance, purchasing, and global master data, the position supports the accurate integration of product information into sap, enabling effective assortment planning, order management, purchasing, inventory management, and business reporting. roles and responsibilities product master data validation review and validate product master data in plm and related systems to ensure accuracy, completeness, and consistency with established business requirements. perform data audits for seasonal, smu, and capsule product setup requests before submission to global master data for sap integration. identify data discrepancies, missing information, and inconsistencies; coordinate corrections with appropriate functional data owners. monitor data quality issues through resolution and verify that corrections meet established data quality standards. support data integrity across product systems to enable accurate inventory management, purchasing, and business reporting. maintain documentation of data validation activities, discrepancies, and resolutions to support established quality and audit requirements. master data process coordination coordinate end-to-end product master data setup activities across product, merchandising, product development, sourcing, finance, purchasing, and global master data. track seasonal and special product setup requests against established service-level agreements (slas) and business deadlines. monitor outstanding deliverables, dependencies, and approvals to ensure product information is ready for timely sap integration. facilitate cross-functional communication to resolve setup delays, clarify data requirements, and address issues impacting product readiness. provide regular status updates on product setup progress, outstanding issues, and potential risks to established timelines. escalate unresolved issues or delays that could impact assortment planning, sales order processing, or"
-  }
- },
  "1002129026036_554245": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17205,5 +17146,34 @@
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-engineer-at-chg-healthcare-4498559794 | CHG Healthcare | Data Engineer | Удалённо · Midvale, UT |  | posted: 2026-12-26",
   "status": "new",
   "fav": false
+ },
+ "1002129026036_554442": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554442,
+  "date": "2026-12-26T11:04:10+00:00",
+  "link": "https://t.me/revacancy_global/554442",
+  "text": "🟪 Expert Data Engineer | 7 year(s) | Senior | IC\n▫️ UVM Health | Healthcare\n▫️ 52 - 78 USD Hourly\n▫️ United States of America | Burlington\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, spark, aws, sql, python, pyspark\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Expert Data Engineer 7 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/uvm-health-expert-data-engineer-767765",
+   "title": "Expert Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "building name: uvmmc - out of state remote worker location address: 111 colchester ave., burlington vermont regular department: ssco - data and analytics: data platform & engineering full time standard hours: 40 biweekly scheduled hours: 80 shift: day/eve-8-10hr primary shift: 8:45 am - 5:00 pm weekend needs: none salary range: min $52.34 mid $65.43 max $78.51 recruiter: chelsea therrien job summary the data engineer, vista designs, builds and supports the data pipelines and lakehouse tables behind vermont's statewide transfer and bed capacity program, on the uvm health databricks on aws data platform. this role is responsible for the reliable, timely delivery of hl7 adt feeds, transfer center extracts, census files and transport data from epic and partner hospital systems into a unified capacity and transfer model. that model drives the state's grant kpis and the dashboards clinicians and transfer coordinators use to place patients. the data engineer owns vista data quality, validation and feed monitoring from build through ongoing operations, and works closely with interface analysts, bi analysts, security and partner hospital it teams. about vista vista is vermont's statewide program for coordinating patient transfers between facilities and seeing where care capacity is available. uvm health operates it under contract with the state. when a patient needs a level of care their hospital can't provide, vista helps find an open bed at the right facility and get the patient there quickly. today that picture is assembled by phone calls and separate systems at each hospital. vista is building one shared, near real-time view of staffed, open and occupied beds by unit type, along with how long each step of a transfer takes. the program is designed to grow over time to include facilities across the state. the opportunity this is the founding data engineering role for vista. you will join the data & analytics data platform team and own the vista data pipelines from first feed to validated dashboard, on a databricks on aws lakehouse. a state grant funds the work. your impact faster placement for patients: your pipelines put current bed availability in front of the clinicians and transfer coordinators placing patients, so fewer calls go to facilities with no room and patients wait less for the care they need. visible delays: by capturing transfer timing, delay reasons and transport times, you give the state and hospital leaders the first reliable measure of where transfers stall and why. trusted numbers: you build and validate the data behind every grant kpi, so the program's results to the state are accurate and defensible. a model for the state: the patterns you set with early partner hospitals become the template for bringing additional health systems on board. a first for uvm health's lakehouse: vista is one of the first production workloads on uvm health's new cloud lakehouse, so your work shapes the standards other teams will follow. core responsibil"
+  },
+  "archived": true
  }
 }
