@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 106 дн."
+   "why": "висит 107 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 106 дн."
+   "why": "висит 107 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 106 дн."
+   "why": "висит 107 дн."
   }
  },
  "1002129026036_358300": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -17251,5 +17251,18 @@
   "pipeline_line": "- [ ] https://djinni.co/jobs/847723-middle-data-engineer/ | NextChallenge | Middle Data Engineer | Удалённо · |  | posted: 2026-12-26",
   "status": "new",
   "fav": false
+ },
+ "1001454051708_1067": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1067,
+  "date": "2026-12-26T19:21:00+00:00",
+  "link": "https://t.me/dataeng_jobs/1067",
+  "text": "Data and AI - Data Architect or Data Engineer (Senior Consultant/Manager)\nWavestone\n📍 Hybrid · London, England, United Kingdom\n🧰 Azure Data Factory · Synapse · Microsoft Fabric · Databricks\nWavestone is hiring a Data Architect or Data Engineer in London to design and deliver data platforms, pipelines, and governance solutions for regulated clients. The role combines technical ownership of data architecture and engineering workstreams with stakeholder engagement and business development support. Responsibilities include building ETL/ELT pipelines, cloud data platforms, and data…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data and AI - Data Architect or Data Engineer (Senior Consultant/Manager)"
  }
 }
