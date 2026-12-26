@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 95 дн."
+   "why": "висит 96 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -16820,81 +16820,6 @@
   "source": "tg",
   "title": "Machine Learning Platform Engineer"
  },
- "1002129026036_553689": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 553689,
-  "date": "2026-12-26T04:56:49+00:00",
-  "link": "https://t.me/revacancy_global/553689",
-  "text": "🟨 Data Engineer | 4 year(s) | Middle | IC\n▫️ Trafigura | Commodity trading\n▫️ Denmark | Copenhagen\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, kafka, aws, mlflow\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 4 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/trafigura-data-engineer-766931",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "main purpose lead the development of data-intensive and streaming applications that support intraday trading decisions in central west european power markets, and drive the development of machine learning operations (mlops) solutions for the team's internal machine learning models. turn fast-moving market and operational data into reliable, low-latency, production-grade systems, and be accountable for their quality, reliability and performance from data ingestion to model deployment. key responsibilities lead the design and development of data-intensive and streaming applications for the intraday power trading desk. build and maintain real-time data pipelines and extract, transform, load (etl) jobs covering market, fundamental and operational data. drive the development of mlops solutions to train, validate, deploy and monitor internal machine learning models in production. ensure data products and applications meet the latency, reliability and data quality that intraday trading requires. work directly with analysts and quants to translate trading needs into scalable technical solutions. set engineering standards for the team, covering code quality, testing, observability and documentation. evaluate and recommend new tools and architectural patterns for the intraday data platform. align with wider trafigura data and it teams on shared platforms, standards and roadmaps. required qualifications minimum 4 years’ experience in data engineering, delivering production systems. advanced python development skills, covering application development, data processing and automation hands-on experience with apache kafka for streaming data pipelines hands-on experience with amazon web services (aws) data and compute services hands-on experience designing and operating etl and elt pipelines at scale hands-on experience building mlops workflows (model training pipelines, deployment, versioning and monitoring) with mlflow, sagemaker, or similar tooling working knowledge of data quality, data lineage and data governance practices fluent english (c2), written and spoken preferred qualifications hands-on experience with apache flink for stateful stream processing hands-on experience with apache iceberg tables (schema evolution, partitioning, table maintenance) working knowledge of power markets, in particular intraday markets in central west europe working knowledge of continuous intraday trading mechanics (order book data, trade data, cross-border coupling) hands-on experience with databricks for data processing and machine learning workloads hands-on experience with infrastructure as code, for example terraform hands-on experience with containerisation, for example docker hands-on experience with continuous integration and continuous delivery (ci/cd) tooling, for example gitlab additional experience in other energy, commodity or trading environments attributes for success curiosity and initiative : explores and investigates solutions beyond the business-as-usual p"
-  }
- },
- "1002129026036_553694": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 553694,
-  "date": "2026-12-26T04:59:20+00:00",
-  "link": "https://t.me/revacancy_global/553694",
-  "text": "🟩 Data Analyst | 1 year(s) | Junior\n▫️ PSI CRO\n▫️ Estonia | Tallinn\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: tsql\nTags: #green #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst 1 year(s) Junior",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/psi-cro-data-analyst-766938",
-   "title": "Data Analyst",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Estonia"
-   ],
-   "countries": [
-    "Estonia"
-   ],
-   "text": "as a data analyst , you will turn data into clear, reliable insights that support informed decisions across the organization. you will collaborate with business and technical teams to understand data needs, ensure data quality, and deliver accurate analyses and visualizations. full-time permanent employment based in estonia you will: collect, prepare, and analyze data to support operational and strategic needs perform ad hoc data queries to address emerging questions validate datasets, reports, and dashboards to ensure accuracy, completeness, and alignment with psi standards develop data visualizations collaborate with internal and external stakeholders to resolve data-related issues work with department representatives to define requirements, identify data sources, and design metrics tracking bachelor's degree or an equivalent combination of education, training and experience that presents the required knowledge, skills and abilities minimum of one year of experience in data analysis (in data analyst or bi specialist capacity) full working proficiency in english experience as a database developer is a plus strong command of database query languages, with t‑sql as a minimum requirement experience in using visualization tools and ability to create clear and comprehensive data visualizations (experience with qlik is an advantage) stable, privately-owned company, organically growing since 1995 comfortable office facilities with easy commute, opportunities to work hybrid/remote in estonia intensive induction program, industry-related trainings for an optimal start and continuous development friendly and supportive atmosphere in a committed team international environment, with colleagues around the world opportunities to quickly see the results of your work attractive income package; performance-based bonus; corporate benefits"
-  },
-  "archived": true
- },
- "1002129026036_553771": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 553771,
-  "date": "2026-12-26T05:08:55+00:00",
-  "link": "https://t.me/revacancy_global/553771",
-  "text": "🟪 Sr. Data Platform Engineer | 7 year(s) | Senior | IC\n▫️ McKesson | Healthcare\n▫️ 133.7k - 222.9k USD Annually\n▫️ United States of America | Irving\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, terraform, python, microsoft_purview\nTags: #purple #it #sre\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr. Data Platform Engineer 7 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/mckesson-sr-data-platform-engineer-767019",
-   "title": "Sr. Data Platform Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "mckesson is an impact-driven, fortune 10 company that touches virtually every aspect of healthcare. we are known for delivering insights, products, and services that make quality care more accessible and affordable. here, we focus on the health, happiness, and well-being of you and those we serve – we care. what you do at mckesson matters. we foster a culture where you can grow, make an impact, and are empowered to bring new ideas. together, we thrive as we shape the future of health for patients, our communities, and our people. if you want to be part of tomorrow’s health today, we want to hear from you. job summary mckesson is seeking a hands-on senior data platform engineer to engineer, automate, secure, and operate scalable enterprise cloud data platforms that enable data engineering, analytics, and ai/ml workloads. this role focuses on the platforms and services that teams use to build and run solutions, rather than primarily developing data pipelines or machine learning models. you will work across azure databricks, supporting azure services to deliver standardized configurations, infrastructure automation, secure access, observability, and reliable production operations. partnering with platform architects, cybersecurity, infrastructure, and data and ai teams, you will improve platform availability, governance, developer experience, and cost efficiency in a highly regulated healthcare environment. what you’ll do engineer, deploy, configure, administer, and optimize cloud data platforms, including azure databricks, and associated azure infrastructure and services. own hands-on platform lifecycle activities, including provisioning, upgrades, patching, capacity planning, configuration management, and decommissioning. build reusable infrastructure as code modules, automated deployment pipelines, and standardized platform configurations using terraform and ci/cd practices. implement and maintain platform security controls, including identity and access management, role-based access control, network connectivity and isolation, encryption, secrets management, and audit logging. apply enterprise governance and compliance requirements; identify and remediate vulnerabilities, configuration drift, and policy exceptions in partnership with security and governance teams. build monitoring, logging, alerting, and observability capabilities; investigate production incidents, perform root cause analysis, and implement preventive improvements. improve availability, resilience, disaster recovery readiness, performance, and operational supportability of enterprise data platforms. analyze compute and storage consumption, optimize platform performance and resource utilization, and contribute to finops and cost-management practices. develop secure self-service capabilities and repeatable onboarding patterns that enable data and ai teams to use approved platform services efficiently. support platform modernization, migration, and transformation initiatives; colla"
-  }
- },
  "1002129026036_553783": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17176,5 +17101,96 @@
    "countries": [],
    "text": "travismathew is a premium apparel brand that exists because we seized an opportunity—and we’re inviting you to take yours. back in 2007, we saw there weren’t many companies whose clothing bridged the gap between performance and lifestyle, so we created our own. inspired by the sun, surf, and sand of southern california, we became a leading innovator in lifestyle performance apparel by making clothes for real life—plus working with premium wholesalers, building a leading e-commerce business, and opening retail stores around the world. we invite you to join team travismathew. the product master data analyst is responsible for ensuring the accuracy, completeness, and timely processing of product master data to support seasonal and special product launches. this role performs data validation and audits, identifies and resolves data discrepancies, and coordinates product setup activities across cross-functional teams to ensure established timelines and data governance standards are met. working closely with product, merchandising, product development, sourcing, finance, purchasing, and global master data, the position supports the accurate integration of product information into sap, enabling effective assortment planning, order management, purchasing, inventory management, and business reporting. roles and responsibilities product master data validation review and validate product master data in plm and related systems to ensure accuracy, completeness, and consistency with established business requirements. perform data audits for seasonal, smu, and capsule product setup requests before submission to global master data for sap integration. identify data discrepancies, missing information, and inconsistencies; coordinate corrections with appropriate functional data owners. monitor data quality issues through resolution and verify that corrections meet established data quality standards. support data integrity across product systems to enable accurate inventory management, purchasing, and business reporting. maintain documentation of data validation activities, discrepancies, and resolutions to support established quality and audit requirements. master data process coordination coordinate end-to-end product master data setup activities across product, merchandising, product development, sourcing, finance, purchasing, and global master data. track seasonal and special product setup requests against established service-level agreements (slas) and business deadlines. monitor outstanding deliverables, dependencies, and approvals to ensure product information is ready for timely sap integration. facilitate cross-functional communication to resolve setup delays, clarify data requirements, and address issues impacting product readiness. provide regular status updates on product setup progress, outstanding issues, and potential risks to established timelines. escalate unresolved issues or delays that could impact assortment planning, sales order processing, or"
   }
+ },
+ "1002129026036_554245": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554245,
+  "date": "2026-12-26T06:36:38+00:00",
+  "link": "https://t.me/revacancy_global/554245",
+  "text": "⬜️ ML Research Engineer, Data | IC\n▫️ Weave Robotics | Robotics\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, s3, spark, airflow, kubeflow\nTags: #grey #research_and_development #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "ML Research Engineer, Data IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/weave-robotics-ml-research-engineer-data-767531",
+   "title": "ML Research Engineer, Data",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: ml research engineer, data location: san francisco, ca ### **join us, and ship robots** weave was founded to build the robots we’d want to have in our own home. we believe the next generation of robotics will transform everyday life by enabling people to do more and to reclaim time to spend on what’s important. we also believe robots are in a sense like any other product: to matter, they have to ship. our robots are already operating in real homes and businesses, giving us the opportunity to rapidly improve from real-world experience. with a growing team, strong customer demand, and capital for expansion, we’re entering an exciting stage of growth—and we’re looking for people with exceptional talent and standards to help bring home robotics to millions of households. ### **the role** most robot learning research is graded on evals that don't survive contact with the field. ours is graded by robots doing useful work in real homes and businesses, every day. our fleet generates robot data at terabyte scale that’s ingested by training runs every week. our models are only as good as what we feed them, and you’ll architect and build the pipeline that drives their behavior. you'll turn raw fleet data (video, proprioception, actions, sensor streams) into the datasets our models train on, and follow that data into the training loop: sampling ratios, data mixes, and curricula are decisions you'll shape with the research team. the job is equal parts data engineering and data understanding: build the platform that processes millions of episodes and feeds them to training, and know the data well enough to say what correlates with good and bad model behavior. ### **responsibilities** - **know the data:** characterize coverage, redundancy, and drift: spectral analysis on time-series, distributional statistics, clustering over embeddings. - **find the needles:** dig bad data out of terabytes of episodes: bad trajectories, bad annotations, dropped frames, desynced streams, then automate the catch so it never gets through again. - **build the data lifecycle:** curation, preprocessing, annotation, augmentation, versioning, and the training-ingest formats and loaders that serve it at full throughput. - **use models as instruments:** embedding search to mine scenarios, model loss and disagreement as quality signals, vlm-assisted filtering and labeling. - **improve models through data:** partner with researchers on model failures, then build the datasets, processing steps and samplers that target specific capabilities and failure modes, and own the sampling and mixture decisions that go into each run. - build the eval datasets and benchmarks that measure performance across tasks, environments, embodiments, and model versions. ### **what you'll bring** - **data engineering at scale:** pipelines over terabytes, object stores (s3, gcs), distributed storage, and indexing. - **training ingest:** high-throughput formats and dataloaders. - **working ml experience:** y"
+  }
+ },
+ "1002129026036_554278": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554278,
+  "date": "2026-12-26T06:39:37+00:00",
+  "link": "https://t.me/revacancy_global/554278",
+  "text": "🟪 Senior Staff Data Engineer | 7 year(s) | Senior | IC\n▫️ BD | Medical technology\n▫️ 161.4k - 258.2k USD Annually\n▫️ United States of America | Irvine\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: redshift, sql, python, aws\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Staff Data Engineer 7 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/bd-senior-staff-data-engineer-767565",
+   "title": "Senior Staff Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "&#xa;&#xa; we are the people who give possibilities purpose bd is one of the largest global medical technology companies in the world. advancing the world of health™ is our purpose, and it’s no small feat. it takes the imagination and passion of all of us—from design and engineering to the manufacturing and marketing of our billions of medtech products per year—to look at the impossible and find transformative solutions that turn dreams into possibilities. &#xa;&#xa; job description position summary own the data foundation for bd connected care's ai work. you design and build the ingestion pipelines, schemas, and access patterns that make high-quality, well-modeled, governed data available to machine learning engineers, and you set the architecture and standards the rest of the team builds against. this is a hands-on role: you write pipeline code and tune queries, and you also make the architectural decisions that determine how the ai data platform evolves over the next several years. you own data quality as an outcome, not only pipeline uptime. you proactively identify gaps, drive decisions, and deliver with a genuine commitment to bd's mission to advance the world of health and improve patient outcomes. key responsibilities architecture and technical direction: own the data architecture for the team's ai workflows, including the warehouse, lake, and serving layers. set the technical direction and standards that engineers across the team build against, make long-term ai data platform decisions , and design for source diversity so a new device, emr, or supply chain source can be onboarded without redefining the model. ingestion and integration: propose, design, and implement ingestion from bd product, operational, and clinical-adjacent sources into the analytics and ml data layers, spanning device transactions, inventory, ordering, purchasing, and supply signals, in batch, streaming, and change-data-capture modes. data modeling: design relational and analytical schemas in the cloud data warehouse and the s3-based lake for forecasting, analytics, and feature stores. author and tune complex sql, build dimensional and event-based models, manage incremental loads, slowly changing dimensions, and late-arriving data, and deliver analytics-ready models for downstream consumers. reconciled histories: build continuous, reconciled records that align events across systems with different refresh cadences and timestamps, covering procurement, storage, distribution, dispense, administration, waste, and return. capture the observation time of each value alongside the value itself. data quality and contracts: own data quality as an outcome. negotiate and enforce data contracts with producing teams, establish automated validation across completeness, accuracy, consistency, and timeliness, apply confidence scoring to feeds that business and clinical claims depend on, and detect missing, stale, or implausible records upstream of the models. reliability and operatio"
+  }
+ },
+ "1002129026036_554284": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554284,
+  "date": "2026-12-26T06:40:38+00:00",
+  "link": "https://t.me/revacancy_global/554284",
+  "text": "⬜️ Software Engineer, Data, Databases and Storage (AI Task Creation) | IC\n▫️ G2i Inc. | Artificial Intelligence\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #grey #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer, Data, Databases and Storage (AI Task Creation) IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/g2i-inc-software-engineer-data-databases-and-storage-ai-task-creation-767575",
+   "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "remote | independent contractor | competitive pay per accepted task about the work g2i is looking for software engineers with real depth in data, databases and storage. that includes database engineers, storage engineers and data platform engineers. you'll build very hard, long-running coding tasks in your own field for a frontier ai research project, based on problems you know from experience. your field knowledge is what makes these tasks hard enough to test a frontier model. what you'll do design original coding tasks from your field build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an ai agent's attempt work through real build, test and refine cycles. a finished task takes an ai agent 4 to 8+ hours to run improve your tasks with feedback from reviewers and engineers who we're looking for hands-on experience in at least one of these: databases and storage engines, distributed data processing, data pipelines and workflows you write code as part of that work practical experience counts, with or without a degree clear written english nice to have a master's or phd, or published work experience working with ai coding agents experience building tasks or benchmarks for ai. if you have it, you may be able to skip training how it works apply with your resume. if your application moves forward, we'll email you a short questionnaire about your expertise. it isn't a coding test. our engineering team reviews it. if you pass, you'll complete an identity check and sign a contract. you'll join a training group. new groups start on an ongoing basis. training takes a few days for most people and up to a week for some. reviewers and engineers help you throughout. training time is unpaid. it ends with your first real task, which is paid once it's accepted and moves you into paid project work. pay is competitive and per accepted task, in us dollars, with no timesheets. the more tasks you get accepted, the more you earn. the work is fully remote and you set your own hours. we ask for at least 15 hours a week. passing the questionnaire doesn't guarantee a project. eligibility may vary depending on your location."
+  },
+  "archived": true
+ },
+ "1001292405242_8231": {
+  "chat": "Python Job | Вакансии | Стажировки",
+  "chat_id": -1001292405242,
+  "msg_id": 8231,
+  "date": "2026-12-26T07:10:03+00:00",
+  "link": "https://t.me/job_python/8231",
+  "text": "#senior #гибрид #офис\n\nЯндекс\nИнженер безопасности Яндекс Крауда и платформ данных\nФормат работы: гибрид или офис (Москва, Санкт-Петербург)\n\n☑️ Чем предстоит заниматься\n-Аудит архитектуры безопасности: Вы будете вместе с командами Яндекс Крауда и Yandex Platform Engineering выяснять, годятся ли текущие подходы, нужно ли их менять или требуется создать новые решения. Также вам предстоит проверять, насколько реализация соответствует архитектуре, искать уязвимости в коде и логике сервисов, написанных в том числе на Golang, Python, C/C++, Java. Среди задач — работа с watermark на данных, анализ безопасности новых фич Яндекс Заданий, обеспечение безопасного выполнения пользовательского кода в графовой системе и совместная с SOC разработка контролей для обнаружения компрометации сервисов\n-Консультирование по безопасности: Вам предстоит консультировать команды сервисов, которые почти каждый день сталкиваются с разными вопросами безопасности. Например, им нужно понимать, какие ИИ-агенты и модели можно использовать, как оценивать риски обмена данными с внешним партнёром по SFTP и какие есть альтернативы доступу через VPN\n-Разработка инструментов и автоматизаций: Нужно будет внедрять существующие инструменты в рабочие процессы команд, чтобы повышать безопасность. Также вам предстоит создавать новые инструменты — они помогут решать текущие и будущие проблемы. Среди задач — автоматизация работы с SAST/DAST, совершенствование внутренних процессов департамента информационной безопасности, разработка передовых решений в области workload identity и изоляции кода\n-Больше о безопасности в Яндексе — в канале Yandex for Security:\n\n☑️ Наши пожелания к кандидатам\n-Вели самостоятельно задачи безопасности: от выявления риска и выбора решения до внедрения и проверки результата\n-Понимаете механизмы безопасности Linux и контейнеров\n-Умеете анализировать архитектуру сервисов и распределённых систем, находить границы доверия и ошибки в аутентификации, авторизации и изоляции\n-Можете читать код, находить уязвимости в реализации и бизнес-логике, обсуждать исправления с разработчиками\n-Хотите и умеете автоматизировать работу, используя Golang или Python\n\nОткликнуться\n\nPython Job  в Telegram | в VK | в Max",
+  "tags": [
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Яндекс",
+  "archived": true
  }
 }
