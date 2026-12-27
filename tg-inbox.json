@@ -496,7 +496,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_f0cc4b56b0ab": {
@@ -5069,25 +5069,6 @@
   "fav": false,
   "source": "tg",
   "title": "Продуктовый аналитик в Xsolla"
- },
- "w_382c200fc762": {
-  "source": "web",
-  "title": "Аналитик данных (Data Analyst)",
-  "company": "Совков Артем Вадимович",
-  "location": "Тбилиси",
-  "comp": "от 2 000 $",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139943489",
-  "date": "2026-11-27T19:18:53.790000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139943489 | Совков Артем Вадимович | Аналитик данных (Data Analyst) | Тбилиси | от 2 000 $ | posted: 2026-11-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "1001143063102_40865": {
   "chat": "Finder.work: работа и вакансии",
@@ -16664,29 +16645,6 @@
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
  },
- "1002129026036_555791": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555791,
-  "date": "2026-12-27T10:42:17+00:00",
-  "link": "https://t.me/revacancy_global/555791",
-  "text": "🟥 Senior Data Engineer | 6 year(s) | Senior | IC\n▫️ HP | Computer hardware\n▫️ Spain | Bengaluru, Sant Cugat del Valles\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, sql, python, spark, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 6 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/hp-senior-data-engineer-769263",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "senior data engineer description - mission in the ai engines pillar of the commercial organization, our mission is to deliver impact by building machine learning products to optimize pricing and marketing investments and provide guidance to our sales organization. the products we are building are of high value to the company, with the ambition to affect the pricing decisions and marketing investments for all of hp products, globally and across all distribution channels, utilizing advanced analytics, machine learning and ai. to get there, we are looking for senior data engineer to implement best engineering practices and to turn data from a raw resource into structured, scalable, high-quality, and compliant fuel feeding our ai-powered products and solutions. what makes us stand out best in class technologies. diverse learning opportunities. super collaborative environment and international experience. world-scale impact. role duties co-own as part of a cross-functional team all stages of design and development for complex, secure and performant data systems and solutions, including design, analysis, coding, testing, and integration of structured/unstructured data. work with business stakeholders with diverse backgrounds and own team-level objectives. own operational excellence objectives targeting reliability, quality, and release cadence, while perfecting operational economies of scale through extreme automation. ensure compliance of data architecture, systems, and products with data policies (incl. privacy), architecture, security and quality guidelines and standards; and co-design and lead architecture evolution activities through innovation and adoption of new technologies. what we are looking for bachelor's or master's degree in computer science, information systems, engineering, or equivalent. 6+ years of experience in relevant roles. hands-on expertise with data engineering systems (databricks, sql engines), languages (python, sql) and frameworks (apache spark) to explore, mine, transform and cleanse data. solid foundations on the concepts and principles of how data-intensive systems work under the hood (e.g. consistency, sharding, horizontal scaling). experience with modern software lifecycle management tools, including version control (git), test plan pyramids and quality test automation frameworks, continuous integration and deployment processes and tools. experience in delivering software with agile project management tools and practices. experience in cross-functional collaboration and communication to non-technical audiences. move fast, can-do, and execution-biased attitude. nice to have: experience in data integration and infrastructure for agentic systems. disclaimer: this job description describes the general nature and level of work performed in this role. it is not intended to be an exhaustive list of all duties, skills, responsibilities, knowledge, etc. these may be subject to change and additional functions may be assigned as n"
-  }
- },
  "w_b68ee515675b": {
   "source": "web",
   "title": "Analytics Engineer",
@@ -16955,27 +16913,6 @@
    "countries": [],
    "text": "you are as unique as your background, experience and point of view. here, you’ll be encouraged, empowered and challenged to be your best self. you'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. your leaders will inspire and help you reach your potential and soar to new heights. every day, you'll have new and exciting opportunities to make life brighter for our clients - who are at the heart of everything we do. at sun life, we're driven by our purpose: helping our clients achieve lifetime financial security and live healthier lives. our values shape how we work: caring, authentic, bold, inspiring, and impactful. when you join sun life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our clients' lives. discover how you can make a difference in the lives of individuals, families and communities around the world. job description: role summary are you passionate about building scalable data solutions and transforming complex data into meaningful business insights? join sun life's canadian operations business analytics team as a data engineer , where you'll help modernize our data environment and support our transition to cloud-based analytics. reporting to the manager, operations business analytics, you'll design and develop snowflake data solutions, optimize data pipelines, and build reliable data models that enable business reporting and decision-making. what will you do? design, develop, and optimize scalable data solutions using snowflake, sql, and cloud-based data warehousing technologies , supporting the modernization of existing data infrastructure. develop and maintain robust etl/elt pipelines , data transformations, and production-ready datasets to support reporting, analytics, and business intelligence. design and implement dimensional data models, including fact and dimension tables, to integrate information from multiple data sources and improve data accessibility. support the migration of existing on-premises data structures, reporting solutions, and data workflows to snowflake, ensuring data quality, reliability, and performance. collaborate with data engineers, analysts, and business stakeholders to translate business requirements into technical solutions and enable reporting through tableau, power bi, and self-service analytics tools . lead technical delivery activities, including solution design, testing, documentation, performance optimization, and knowledge sharing, while supporting data governance and engineering best practices. what will you need to succeed? undergraduate degree in computer science, engineering, mathematics, or a related field, or equivalent practical experience. extensive professional experience in sql development, data engineering, data warehousing, and etl/elt processes , including designing and delivering production data solutions. at"
   }
- },
- "w_caba2b1ee755": {
-  "source": "web",
-  "title": "Data Analyst- REMOTE",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n5eeayevwv25",
-  "date": "2026-12-23T20:01:18.975000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5eeayevwv25 | @remote-work-app.bsky.social | Data Analyst- REMOTE | Bluesky |  | posted: 2026-12-23",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 83 дн."
-  },
-  "archived": true
  },
  "1002129026036_556145": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17248,6 +17185,63 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1470218/analitik-dwh-middle | Даталоад Ит | Аналитик DWH (middle) | Удалённо · от 140 000 до 140 000 руб. |  | posted: 2026-12-27",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_556258": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556258,
+  "date": "2026-12-27T17:39:14+00:00",
+  "link": "https://t.me/revacancy_global/556258",
+  "text": "🟪 Senior Software Engineer Data Processing Performance | 8 year(s) | Senior | IC\n▫️ NVIDIA | Semiconductors\n▫️ 187.5k - 442k USD Annually\n▫️ United States of America | New York\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, linux, sql\nTags: #purple #it #remote #python\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Software Engineer Data Processing Performance 8 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/nvidia-senior-software-engineer-data-processing-performance-769800",
+   "title": "Senior Software Engineer Data Processing Performance",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "nvidia has been transforming computer graphics, pc gaming, and accelerated computing for more than 25 years. it’s a unique legacy of innovation that’s fueled by great technology—and amazing people. today, we’re tapping into the unlimited potential of ai to define the next era of computing. an era in which our gpu acts as the brains of computers, robots, and self-driving cars that can understand the world. doing what’s never been done before takes vision, innovation, and the world’s best talent. as an nvidian, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. come join the team and see how you can make a lasting impact on the world. if an ai agent speeds up one query but slows down ten others, how would you catch it before the change ships? that’s one of the problems we’re solving on the cpu performance & optimizations team in nvidia’s analytics and data intelligence department. in your first six months, you’ll build a repeatable benchmarking and analysis pipeline for sql and dataframe workloads. it will support both cpu and gpu execution, starting with cpu engines on nvidia vera. you can work from home with occasional visits to new york city. what you’ll be doing: you’ll build a python harness on linux to run full benchmark suites across hardware configurations. when an agent proposes a faster join, your tools will verify that it returns the same rows and flag slower queries even when the suite average improves. we’ll use the results from continuous integration to guide the agent’s next experiment. on vera, you’ll work with engine developers to isolate cpu bottlenecks, prototype fixes, and measure end-to-end gains. you’ll also help integrate our just-in-time (jit) compilation and execution runtime for cpus and gpus with more data engines. together, we’ll evaluate gpu kernel fusion and build examples that developers can run outside nvidia. what we need to see: a bachelor’s degree in computer science, engineering, or a related field, or equivalent experience. 8+ years of software engineering experience in developer tools, test infrastructure, data systems, or performance analysis. strong python skills on linux and a record of leading tool development from design through adoption by other teams. ability to design controlled experiments, distinguish gains from normal variation, and use profiles or traces to diagnose performance issues. ways to stand out from the crowd: hands-on work with ai agents that run experiments or evaluate code changes. familiarity with sql engines, dataframe libraries, jit compilation, or gpu kernel fusion. experience profiling native code on arm cpus or optimizing data processing workloads in c++. widely considered to be one of the technology world’s most desirable employers, nvidia offers highly competitive salaries and a comprehensive benefits package. as you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/ your base salary wil"
+  },
+  "archived": true
+ },
+ "1002129026036_556279": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556279,
+  "date": "2026-12-27T17:42:00+00:00",
+  "link": "https://t.me/revacancy_global/556279",
+  "text": "🟪 Principal Software Engineer, Data Pipeline and Data Warehouse - Automotive | 15 year(s) | Senior | IC\n▫️ NVIDIA | Semiconductors\n▫️ 285k - 546k USD Annually\n▫️ United States of America | Santa Clara\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Principal Software Engineer, Data Pipeline and Data Warehouse - Automotive 15 year(s) Seni",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/nvidia-principal-software-engineer-data-pipeline-and-data-warehouse-automotive-769826",
+   "title": "Principal Software Engineer, Data Pipeline and Data Warehouse - Automotive",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "nvidia has been transforming computer graphics, pc gaming, and accelerated computing for more than 25 years. it’s a unique legacy of innovation that’s fueled by great technology—and amazing people. today, we’re tapping into the unlimited potential of ai to define the next era of computing. an era in which our gpu acts as the brains of computers, robots, and self-driving cars that can understand the world. doing what’s never been done before takes vision, innovation, and the world’s best talent. as an nvidian, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. come join the team and see how you can make a lasting impact on the world. step into a role where you can make a significant impact on the future of autonomous vehicles. as a principal software engineer, data pipeline and data warehouse - automotive at nvidia, you will be at the forefront of developing and optimizing our data infrastructure. this is your opportunity to work with hardworking individuals and pioneer innovative technologies to contribute to world-class solutions. what you’ll be doing: architect and optimize data pipeline structures, including preprocessing, post-processing, and etl pipelines for the data warehouse, ensuring flawless integration and performance. design and implement a version-based dataset management system to enable seamless dataset releases and empower user self-service capabilities. enhance data loader architecture to improve incremental data delivery to the gpu cloud, driving operational efficiency and streamlining processes. develop an intelligent data tiering management system to manage data asset lifecycles, built on top of existing data retention infrastructure, ensuring robust and scalable solutions. what we need to see: strong experience in cloud software architecture, data pipeline design, and implementation. proficiency in contemporary data technology stacks. excellent communication skills and a collaborative, team-oriented approach. bachelor’s degree or above in computer science or equivalent experience, with 15+ years of relevant industry experience. ways to stand out from the crowd: industry experience in autonomous driving data infrastructure and platforms. proven operational experience balancing cost-effectiveness, engineering excellence, and time-to-market considerations. demonstrated ability to successfully implement solutions in ambitious, high-stakes environments. a proven history of developing and implementing strategies that compete on a global scale. we believe that realizing self-driving cars will be a defining contribution of our generation. we have the funding and scale, but we need your help. nvidia offers highly competitive salaries and a comprehensive benefits package. we have some of the most brilliant and talented people in the world working for us and, due to unprecedented growth, our world-class engineering teams are growing fast. if you're a creative and autonomous engineer"
+  }
  }
 }
