@@ -1389,7 +1389,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_968039711731": {
@@ -1742,7 +1742,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_74e769697eac": {
@@ -1788,7 +1788,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_7b0d8976a3d8": {
@@ -16659,52 +16659,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_555970": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555970,
-  "date": "2026-12-27T13:40:06+00:00",
-  "link": "https://t.me/revacancy_global/555970",
-  "text": "🟪 Lead Data Engineer | Senior | Lead\n▫️ Lloyds Banking Group | Fintech\n▫️ 85.7k - 95.2k GBP Annually\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: bigquery, airflow, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Lead Data Engineer Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/lloyds-banking-group-lead-data-engineer-769469",
-   "title": "Lead Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "end date sunday 10 january 2027 salary range £85,734 - £95,260 we support flexible working – click here for more information on flexible working options flexible working options hybrid working job description summary . job description job title: lead data engineer salary: up to £93,390 (london) location: london hours: full-time (35 hours) working pattern: our work style is hybrid, which involves spending at least two days per week, or 40% of our time, at one of our office sites. colleagues with disabilities can be supported with workplace adjustments including hybrid working expectations in line with our flexibility works policy. what you’ll be doing… connected finance develops and delivers innovative propositions that help customers manage their financial lives more effectively. curve is a uk and eu fintech with a market leading payment wallet which is launching new products across several areas including the lloyds smart wallet. as lead data engineer, you will lead curve’s data engineering function and take ownership of the core data platform that underpins analytics, reporting and data-driven products across the business. you’ll lead and develop a team of three data engineers while remaining hands-on, owning data ingestion, reverse-etl and the bigquery and airflow platform. working closely with analytics, machine learning, engineering and central sre, you’ll ensure data is reliable, accessible and well governed, establish strong engineering practices and build scalable pipelines and platform capabilities that enable teams to use data effectively. why join us? if you think all banks are the same, you’re wrong. we’re a pioneering, fast-changing business that’s shaping finance as a force for good. if you’re after a role where you can have an impact and do the best work of your career, you’ve just found it what we’re looking for? data engineering leadership - proven experience leading and developing data engineers while remaining technically hands-on. strong hands-on data engineering experience, designing, building and operating reliable production data pipelines and data platforms. advanced sql skills and strong experience working with bigquery or comparable cloud data warehouse technologies. experience building and maintaining data ingestion pipelines across multiple internal and external data sources. hands-on experience with airflow or similar workflow orchestration technology, including operating production data workflows at scale. experience owning data platform reliability, performance, monitoring and engineering standards. strong understanding of data modelling, data quality, testing and governance practices. experience with reverse-etl patterns and enabling trusted data to flow from the data platform into operational systems. strong engineering judgement, with the ability to balance platform scalability, reliability, delivery speed and technical debt. excellent stakeholder management skills, with the ability to work effectively across dat"
-  }
- },
- "1002129026036_555973": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555973,
-  "date": "2026-12-27T13:40:07+00:00",
-  "link": "https://t.me/revacancy_global/555973",
-  "text": "🟪 BI Engineer | 5 year(s) | Senior | IC\n▫️ Lloyds Banking Group | Fintech\n▫️ 78.3k - 87k GBP Annually\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: looker, dbt, bigquery, git\nTags: #purple #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "BI Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/lloyds-banking-group-bi-engineer-769472",
-   "title": "BI Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "end date sunday 10 january 2027 salary range £78,372 - £87,080 we support flexible working – click here for more information on flexible working options flexible working options hybrid working job description summary . job description job title: senior bi engineer salary: up to £87,080 (london) location: london hours: full-time (35 hours) working pattern: our work style is hybrid, which involves spending at least two days per week, or 40% of our time, at one of our office sites. colleagues with disabilities can be supported with workplace adjustments including hybrid working expectations in line with our flexibility works policy. what you’ll be doing… connected finance develops and delivers innovative propositions that help customers manage their financial lives more effectively. curve is a uk and eu fintech with a market leading payment wallet which is launching new products across several areas including the lloyds smart wallet. as a bi engineer, you’ll join our central data team and play a key role in rebuilding our bi platform around true self-service. you’ll own the looker semantic layer and ensure our data models become high-quality, trusted data products that teams use every day, with usability, governance, maintainability and scalability at their core. sitting between our analysts and data and analytics engineers, you’ll translate business needs into clear technical specifications, own the kpi playbook and certification framework, and build automated testing, monitoring and alerting into the bi layer. you’ll also lead our work on text-to-analytics using tools such as looker agents, drive onboarding and adoption of self-service bi, and work closely with the head of bi to shape how curve uses data across the business. why join us? if you think all banks are the same, you’re wrong. we’re a pioneering, fast-changing business that’s shaping finance as a force for good. if you’re after a role where you can have an impact and do the best work of your career, you’ve just found it. what we’re looking for? 5+ years’ hands-on analytics or bi experience, with a track record of deep-dive analysis using sql and modern self-service tools. strong hands-on experience building and maintaining semantic layers, ideally using looker and lookml. proven data modelling experience, with a strong understanding of design patterns such as star schema and one big table, and their impact on bi performance. a clear understanding of grain, relationships and fan-outs, and how these contribute to a reliable bi source of truth. advanced experience with dbt or similar frameworks, applying software engineering practices such as ci/cd to the transformation layer. experience working with git, merge requests and peer review. ability to translate business requirements into clear technical specifications for engineers without losing the original business intent. experience with bigquery or a similar cloud data warehouse. strong understanding of data quality principles. a track re"
-  }
- },
  "1002129026036_555980": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17253,5 +17207,51 @@
    "text": "job description: about brown brown university is a leading research university distinct for its student-centered learning and deep sense of purpose. our students, faculty and staff are driven by the idea that their work will have an impact in the world. brown university offers a flexible work/life balance; summer hours, winter break and a comprehensive benefits package including time off, annual paid holidays; benefits offerings including health, dental, vision, tuition assistance, retirement, wellness, employee discounts and more. to learn about brown university’s benefits, visit the university human resources web page for further information. about the opportunity the senior research reporting & data analyst, under the direction of the rais director, leads the design, development, delivery, and maintenance of enterprise reporting and data analytics for brown’s research administration systems (huron, infoed, workday). working in close partnership with the division of research (dor), office of sponsored programs (osp), central it, and other campus units, this position translates complex research administration business questions into accurate, actionable reports, dashboards, and data insights. the analyst ensures data integrity across multiple systems, maintains reporting documentation and data dictionaries, and provides training and consultation to empower data-driven decision making across brown’s research enterprise. reporting, data analytics & dashboard development data integrity & validation user training, outreach, report enablement, & development reporting governance & cross-functional collaboration job qualifications education and experience bachelor's degree or equivalent combination of education and experience plus 5-7 years of related experience experience querying relational databases using sql and building reports or dashboards in enterprise bi/reporting tools (e.g., cognos/bi, tableau). experience working with complex erp systems and/or enterprise research systems (i.e coeus, infoed, workday, huron) preferred qualifications experience in research administration, sponsored programs, or enterprise data analysis supporting research administration is highly preferred job competencies ability to accurately document business processes and erp systems' information architecture. ability to be precise and attentive to detail is essential. demonstrated experience utilizing critical thinking skills to proactively solve or mitigate problems, including anticipating issues, identifying solutions and providing appropriate communication to impacted parties. ability to work with a wide range of individuals with varying sophistication and information needs with a partnership driven approach exceptional written and oral communication skills and the ability to facilitate group activities. ability to work in a fast-paced, deadline driven environment; e.g. multiple projects, with routine interruptions and changing priorities. additional information appli"
   },
   "archived": true
+ },
+ "1002129026036_556507": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556507,
+  "date": "2026-12-27T20:01:38+00:00",
+  "link": "https://t.me/revacancy_global/556507",
+  "text": "🟨 Data Analyst | 2 year(s) | Middle | IC\n▫️ Clarivate | Information services\n▫️ Serbia | Belgrade\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #yellow #operations #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/clarivate-data-analyst-770076",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we are looking for a data analyst who enjoys transforming data into actionable insights. you’ll support key business objectives through analysis and audits, while helping streamline and automate data processes. about you – experience, education, skills, and accomplishments 2 years of related experience (content acquisition, content ingestion, data operations, or related areas) proficiency in english proficiency in sql bachelor’s degree or equivalent work experience it would be great if you also had . . . good understanding of bibliographic/books content and metadata. knowledge of library concepts such as cataloguing and subject classification. knowledge of books metadata standards, including isbn, onix, marc, or similar formats. experience working with publisher metadata and content management systems. exposure to content automation and workflow optimization. what will you be doing in this role? analyze and prepare books metadata and content files for ingestion using established processes and documentation. identify and resolve metadata, ingestion, and data-quality issues. validate bibliographic metadata, contributor information, subject terms, formatted text, and other editorial information within content management systems. review publisher and data-provider files and websites to ensure content is complete and accurate. support customer queries and content corrections related to books metadata. develop knowledge of books publishers, aggregators, and data providers within the publishing marketplace. perform quality checks on newly added and updated books records. support ai, automation, and process-improvement initiatives to improve productivity and content quality. maintain process documentation and contribute to continuous improvement of books ingestion workflows. collaborate with global content, product, technology, and other relevant teams to resolve content-related issues. about the team as a member of the team, you will work collaboratively with the books provider relations, onboarding and cataloging group that curates our comprehensive books metadata repository, helping libraries, booksellers, publishers, and other information professionals discover titles in the vast books marketplace. benefits 25 days paid leave per annum private health insurance mental healthcare benefits paid lunch yearly bonus yearly merit plan my learning platform fit pass life insurance accident insurance company bicycles rentals, free of charge hours of work this is a permanent, full-time position, with core engagement hours within cet time zone. this is a hybrid position; you will be expected to work from our belgrade office a minimum of three days every other week. please note that only shortlisted candidates will be contacted. #li-hybrid at clarivate, we are committed to providing equal employment opportunities for all qualified persons with respect to hiring, compensation, promotion, training, and other terms, conditions, and privileges of employment. we compl"
+  }
+ },
+ "1002129026036_556534": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556534,
+  "date": "2026-12-27T20:09:04+00:00",
+  "link": "https://t.me/revacancy_global/556534",
+  "text": "🟥 Technical Lead Engineer - Data Visualization Platform | Senior | Lead\n▫️ Aptiv | Automotive\n▫️ Poland | Krakow\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: typescript, react, angularjs, python, electron, graphql, gitlab\nTags: #red #it #fullstack\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Technical Lead Engineer - Data Visualization Platform Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/aptiv-technical-lead-engineer-data-visualization-platform-770105",
+   "title": "Technical Lead Engineer - Data Visualization Platform",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "role summary we are looking for an experienced technical lead engineer to lead the development of a next-generation data visualization platform supporting multiple adas automotive programs. as part of a global engineering team, you will shape the technical direction of data analytics and visualization solutions used by automotive engineers for large-scale algorithm evaluation, data analysis, and system debugging. your work will directly contribute to faster and more effective development of advanced driver assistance systems. roles and responsibilities use your expertise to drive product innovation and influence key technical directions develop back-end, and front-end containing highly configurable visual elements, multiple video feeds, interactive layers on the video, 3d graphics optimize the application for speed and scalability build and release application in production environment utilizing gitlab ci/cd pipeline identify opportunities to expand our product, streamline processes, and leverage automation your background bsc or msc degree in electronics, computer science, or a related field very good knowledge of ts/react/angular/python knowledge of tauri and electron frameworks experience with websocket / graphql / protocol buffers familiarity with continuous integration and continuous deployment (ci/cd) outstanding written and spoken english skills (c1/c2 level) experience working with git, jira, confluence, or polarion nice to have: knowledge of the xviz protocol why join us? you grow at aptiv . aptiv's winning culture is global by design. we bring together diverse perspectives, cultures, and business contexts to solve our customers' toughest challenges. in this environment, every individual can grow, lead, and make an impact, regardless of background, because inclusion fuels how we innovate and win. you make an impact at aptiv. one of the strengths of humanity is our drive to progress, to improve, to achieve more tomorrow than we did yesterday. people need solutions they can trust when it matters most. at aptiv, you are building those solutions every day. you have support at aptiv. we ensure you have the resources and support you need to take care of your family, your physical health, and your mental health with a competitive benefits package your benefits at aptiv: private health care (signal iduna) and life insurance for you and your beloved ones well-being program that includes regular webinars, workshops, and networking events hybrid work (min. 47 days/yr of remote work, flexible working hours) employee pension plan paid by the employer (you get + 3,5% on each gross salary) access to sports groups and multisport card meet the next generation aptiv at aptiv, we deliver innovative solutions that people trust when it matters most. progress is never static. it is about reaching further, exploring new possibilities, and enabling mobility. aptiv empowers customers to create solutions people rely on—advancing safety and autonomy in automotive "
+  }
  }
 }
