@@ -211,7 +211,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_09a0b196053c": {
@@ -245,7 +245,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_38ab9cd54244": {
@@ -5246,7 +5246,12 @@
   "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/sogema-software-gmbh/technische-r-informatikerin-als-it-projektleiterin-business-analystin-100-a-berlin-221716 | Sogema Software GmbH | Technische/r InformatikerIn als IT ProjektleiterIn & Business AnalystIn 100% (a) | Berlin, Remote | posted: 2026-11-27",
   "tags": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1003810034743_1742": {
   "chat": "Аналитика Вакансии | Analytics Job",
@@ -16639,87 +16644,6 @@
   "source": "tg",
   "title": "Machine Learning Platform Engineer"
  },
- "1002129026036_554378": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554378,
-  "date": "2026-12-26T08:42:40+00:00",
-  "link": "https://t.me/revacancy_global/554378",
-  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | Lead\n▫️ Curamando | Consulting\n▫️ Europe | Amsterdam, Rotterdam\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, dbt, microsoft_fabric\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior Lead",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/curamando-senior-data-engineer-767676",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium"
-   ],
-   "countries": [
-    "Andorra",
-    "Albania",
-    "Austria",
-    "Bosnia and Herzegovina",
-    "Belgium",
-    "Bulgaria",
-    "Switzerland",
-    "Cyprus",
-    "Czech Republic",
-    "Germany",
-    "Denmark",
-    "Estonia",
-    "Spain",
-    "Finland",
-    "Faroe Islands",
-    "France",
-    "United Kingdom",
-    "Georgia",
-    "Guernsey",
-    "Gibraltar",
-    "Greece",
-    "Croatia",
-    "Hungary",
-    "Ireland",
-    "Isle of Man",
-    "Iceland",
-    "Italy",
-    "Jersey",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Latvia",
-    "Monaco",
-    "Montenegro",
-    "North Macedonia",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Sweden",
-    "Slovenia",
-    "Svalbard and Jan Mayen",
-    "Slovakia",
-    "San Marino",
-    "Ukraine",
-    "Holy See"
-   ],
-   "text": "are you an experienced data engineer or architect who knows a data foundation is more than a platform, and enjoys leading others to build one? about curamando curamando is a consultancy for ai, data and agentic commerce. we advise ambitious companies and help them build what the advice calls for, from data platforms and genai workflows to production-ready applications. we partner with clients like nvidia, polestar, heineken, rijksmuseum, meta, nike and hema. we're part of eidra, a collective of 1,500 consultants, designers and engineers. around 250 of them work in the netherlands, at companies such as q42, fabrique, essense and eidra consulting. our new data team curamando netherlands is growing step by step. so far we've built an ai engineering team of 15, and we've just founded our data team alongside it. together with our data lead, you'll build the team from the ground up as one of its founding members: how we work, how we work, which standards we set and what we take on first. it's a small team with the spirit of a startup, backed by a much larger group. we run projects together with sister companies such as curamando sweden and elaboratum. curamando sweden has a mature data team of 30+ experts in data engineering, analytics and machine learning. from day one, you'll be part of that community and learn from colleagues who build data and ai solutions for large brands. your role as senior data engineer our clients increasingly want ai-driven insights, custom apps and ai agents. those only work well with shared data models, a semantic layer and clear rules for what ai can access. you'll design and build the data foundations behind them. for us, that's more than a platform: it also means data models, governance, ownership and the teams around them. you start with the business: what does the client want to achieve, and which decisions depend on data? you work that out directly with their leadership, as an equal. then you design a foundation around their size, data maturity and goals. we're vendor agnostic and pick the stack that fits each client. sometimes that means advising a simpler solution than they had in mind. you'll lead your own part of each project, in different industries. you're an experienced data engineer or architect who enjoys leading others. as part of the founding team, you'll work alongside our data lead to shape how we build data foundations in the netherlands, from the standards we set to how we choose the right tools. as the team grows, you’ll lead its data engineers. example of a project the management and board of an industrial group needed financial figures they could rely on. the challenge: their finance data was spread across several erp systems and a consolidation tool, so the same figure could differ from one report to the next. we built one governed data foundation on microsoft fabric with dbt, and a semantic layer that feeds both their reporting app and an ai assistant. the hardest choice was how much of the existin"
-  },
-  "archived": true
- },
  "1001483488834_2895": {
   "chat": "Data jobs — вакансии по data science, анализу данных, аналитике, искусственному интеллекту",
   "chat_id": -1001483488834,
@@ -17220,5 +17144,44 @@
    "why": "висит 82 дн."
   },
   "archived": true
+ },
+ "1002129026036_554761": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554761,
+  "date": "2026-12-27T00:05:13+00:00",
+  "link": "https://t.me/revacancy_global/554761",
+  "text": "🟪 Senior Data Engineer (Online Data) | 6 year(s) | Senior | IC\n▫️ Zoom | Video communications software\n▫️ 98.9k - 228.7k USD Annually\n▫️ United States of America | San Jose, Seattle\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, databricks, spark, airflow, dbt, python, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (Online Data) 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/zoom-senior-data-engineer-online-data-768121",
+   "title": "Senior Data Engineer (Online Data)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "what you can expect in this role, you will design, build, and optimize the data pipelines and analytical solutions that power zoom’s online business, including billing, checkout, growth, and revenue analytics. working end to end, you will own the full data engineering lifecycle, from etl design and ingestion through data quality, performance tuning, and model delivery to stakeholders across data science, finance, and product. each day brings a mix of deep technical work and meaningful cross-functional collaboration, with opportunities to shape how the online business understands and acts on its data. this is a senior individual contributor role reporting into the data systems and online technology organization. this is a hybrid position that requires on-site presence three (3) days per week at our seattle, wa or san jose, ca office. remote arrangements are not available for this role. about the team the online data team is the analytical backbone of zoom’s online business, delivering the data infrastructure and insights that support billing, checkout, growth, and revenue operations. working alongside senior data engineers, machine learning engineers, and data visualization engineers within the data systems and online technology organization, our team ensures that decision-makers across product, finance, and data science have reliable, well-governed data to work from. we build systems and standards that keep zoom’s online business moving with confidence. responsibilities design and implement scalable etl workflows and data pipelines that transform raw data into structured, analytics-ready formats, with automated validation checks and monitoring to ensure ongoing quality and reliability. build analytical datasets from clickstream, user interaction, and product usage events to support web analytics, feature adoption analysis, and user journey insights. establish and maintain data governance practices, including data definitions, lineage, ownership documentation, and access controls for sensitive data, in collaboration with cross-functional stakeholders. implement automated data quality frameworks covering accuracy, completeness, consistency, and freshness, and establish alerting to identify and resolve data issues proactively. optimize pipeline performance and database efficiency through query tuning, indexing strategies, caching configurations, and model accuracy evaluation for large-scale structured and unstructured data. analyze complex datasets using statistical techniques and machine learning methods, build interactive visualizations, and run hypothesis testing to surface insights for technical and non-technical audiences. lead end-to-end development of data products from concept through deployment, integrating machine learning models into production and providing technical guidance to peers across data engineering and ml workflows. what we’re looking for data engineering expertise: 6+ years of hands-on experience designing and optimizing compl"
+  }
+ },
+ "w_a48d1b1c5ab7": {
+  "source": "web",
+  "title": "Senior Business Data Analyst - Finance",
+  "company": "Bybit (Азия, remote)",
+  "location": "Vienna, Austria",
+  "comp": "",
+  "site": "Bybit (Азия, remote)",
+  "link": "https://job-boards.eu.greenhouse.io/bybit/jobs/5086993101",
+  "date": "2026-12-23T12:15:18-05:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://job-boards.eu.greenhouse.io/bybit/jobs/5086993101 | Bybit (Азия, remote) | Senior Business Data Analyst - Finance | Vienna, Austria |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
  }
 }
