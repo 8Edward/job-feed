@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_82d342147843": {
@@ -1209,7 +1209,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_213481c5409b": {
@@ -5038,21 +5038,6 @@
    "countries": [],
    "text": "job description"
   }
- },
- "w_f0832b51a7b2": {
-  "source": "web",
-  "title": "Senior ML Engineer / Data Scientist",
-  "company": "unknown",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/30442914",
-  "date": "2026-11-27T09:40:29.499000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30442914 | unknown | Senior ML Engineer / Data Scientist | Удалённо · весь мир |  | posted: 2026-11-27",
-  "countries": [],
-  "status": "new",
-  "fav": false
  },
  "w_b4bbb0140615": {
   "source": "web",
@@ -16678,98 +16663,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_555228": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555228,
-  "date": "2026-12-27T05:13:48+00:00",
-  "link": "https://t.me/revacancy_global/555228",
-  "text": "🟪 Senior Product Analytics Engineer - Ads | 4 year(s) | Senior | IC\n▫️ Faire | Wholesale technology platform\n▫️ 196k - 269.5k USD Annually\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, airflow, docker, dbt\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Product Analytics Engineer - Ads 4 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/faire-senior-product-analytics-engineer-ads-768622",
-   "title": "Senior Product Analytics Engineer - Ads",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: senior product analytics engineer - ads location: san francisco, ca about faire faire is a technology wholesale platform built on the belief that the future is local. independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline. at faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe. picture your favorite boutique in town — we help them discover the best products from around the world to sell in their stores. with the right tools and insights, we believe that we can level the playing field so businesses can grow and local communities can thrive. we’re looking for smart, resourceful and passionate people to join us as we power the shop local movement. if you believe in community, come join ours. about this role ads is one of the fastest-growing and most strategically important parts of faire's business, and the ads data team — now three years old — is entering a period of hypergrowth. as a product analytical engineer, you will own the end-to-end ads data foundation and models. you will partner closely with cross-functional teams in product, engineering, ml applied sciences, and strategy & analytics (s&a) to support product launches and roadmaps by designing and building data capabilities that inform and drive insights. you will lead the path in using ai to boost productivity and transform how analytical engineering operates—leveraging ai to streamline data pipeline development and operations, improve data consumption workflows, and automate routine analytical tasks. in this role, you'll see a direct link between your work, company growth, and user satisfaction. join us and be part of a team that values data-driven innovation and excellence. what you’ll do the ideal candidate will possess a perfect blend of analytics and data engineering expertise, along with strong skills in developing and supporting large-scale, high-performance data storage and processing systems. they should have a proven track record of collaborating with key stakeholders to execute on company-wide data initiatives. lead the design, implementmentation, and optimization of end-to-end and scalable data pipelines and models for a domain defining the architecture, feature requirements, roadmap. collaborate with engineers, product managers, s&a, and ml applied scientists to translate business requirements into production-grade data systems and insights. build and maintain data infrastructure, pipelines, and models that ensure data quality, consistency, and accessibility for analytical workflows. redefine how we build, maintain, and scale data systems by embedding ai into our daily workflows. mentor team members on best practices for scalable data engineering and quantitative problem-solving. ensure and promote data quality standards for accurate and reliable insights. embrace emerging technologies"
-  }
- },
- "1002129026036_555231": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555231,
-  "date": "2026-12-27T05:16:53+00:00",
-  "link": "https://t.me/revacancy_global/555231",
-  "text": "🟩 Data Analyst | Analytics & Insights | 1 year(s) | Middle | IC\n▫️ Raymond James | Financial services\n▫️ United States of America | Saint Petersburg\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, excel, powerpoint, microsoft_word\nTags: #green #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst Analytics & Insights 1 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/raymond-james-data-analyst-analytics-insights-768625",
-   "title": "Data Analyst | Analytics & Insights",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description summary note: this position follows our hybrid-friendly schedule, so you get the best of both worlds – flexibility and collaboration. in office days are 3 days per week (including a monday or friday), in our st petersburg, fl corporate office. this role is not eligible for work visa sponsorship, either currently or in the future. job description as part of the it wealth management product management and technology utilization team, the data analyst partners with product managers, business leaders, and cross-functional delivery teams to translate business objectives into clear and functional data requirements. we are seeking a dynamic data analyst with a fresh perspective and a passion for tackling intricate business, data, and technical challenges. in this role, you will support pcg technology applications by analyzing technology usage data, identifying business needs, and delivering actionable insights to support business functions. responsibilities: develop a solid understanding of the business structure, internal and industry data sets, operational and technical design, and the strategic direction of the organization to craft solutions and pose pertinent questions. define use cases, identify trends, and create data models to bolster client engagement and acquisition strategies across digital marketing and various distribution channels. collaborate on executing data models through pilots, multiple testing methodologies, benchmarking, and continuous learning to support future data projects. craft 'data stories' and convey findings to our business partners, including senior management. effectively communicate various data research using data visualization, workflows, and storytelling techniques to make insights understandable and actionable. develop communications and methods for delivering actionable data insights with measurable results. advocate for a ‘data-driven’ culture and prioritize delivering value to the business by actively enhancing processes through collaboration with the team and business partners. establish robust partnerships within the organization, consulting with business partners and subject matter experts to comprehend business needs and integrate data and analytics effectively. performs other duties and responsibilities as assigned. qualifications / prior experience: minimum of one (1) to three (3) years of relevant experience in working with data analytics, reporting analytics, visualizing data, business intelligence, or related disciplines. experience working with qlik, tableau, powerbi, or thoughtspot are nice to have. microsoft office tools, including excel, powerpoint, word; familiarity with access is preferred. familiarity with etl tools. knowledge of: data management and experience supporting a multi-channel investment management distribution network and marketing footprint. business intelligence and data visualization, with a preference for qlik. construction of interactive views or complex dashboards"
-  }
- },
- "1002129026036_555244": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555244,
-  "date": "2026-12-27T05:18:05+00:00",
-  "link": "https://t.me/revacancy_global/555244",
-  "text": "🟥 Principal Data Engineer | 15 year(s) | Senior | IC\n▫️ Raymond James | Financial services\n▫️ United States of America | Saint Petersburg\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, oracle, spark, aws, redshift, iceberg, jenkins, kubernetes\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Principal Data Engineer 15 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/raymond-james-principal-data-engineer-768638",
-   "title": "Principal Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description summary we are seeking a highly experienced principal data engineer to provide technical leadership for mission-critical security/product master data platforms and other enterprise-scale data platforms that support the entire enterprise. this role requires deep data engineering expertise, strong database and platform engineering skills, hands-on experience with oracle, redshift, python, spark, glue, aws emr, and iceberg, and proficiency using ai to improve engineering productivity, solution quality, and delivery velocity. the candidate will be expected to lead modernization of enterprise data capabilities toward cloud data lakehouse and medallion architecture while maintaining operational stability, resiliency, performance, security, and enterprise availability. as a principal engineer, you will act as the technical authority for enterprise-wide platforms that manage and distribute critical security, product, and other high-value enterprise data used across business, operations, analytics, regulatory, and downstream application capabilities. the ideal candidate combines strong functional understanding of master data and enterprise data domains with hands-on engineering depth, ai-enabled engineering practices, and experience transitioning legacy or operational data platforms toward a modern cloud data lakehouse architecture using medallion patterns. job description please note: this role is not eligible for work visa sponsorship, either currently or in the future. this position follows a hybrid work model, with an expectation to be in the office 3 days per week at the st. petersburg, fl corporate office location. responsibilities: technical strategy & architecture master data platforms and other enterprise-scale data platforms, ensuring scalability, reliability, availability, performance, and enterprise-wide reuse. establish engineering standards, data architecture patterns, integration patterns define and drive the target-state architecture for enterprise security/product , and design principles for mission-critical master data and enterprise-scale data platforms. lead system design and modernization roadmaps for high-impact initiatives across security, product, master data, and other enterprise-scale data domains. engineering leadership provide technical leadership across multiple teams, not limited to a single project or squad. act as a trusted advisor to leadership on technology strategy, trade-offs, and long-term platform evolution. drive alignment across engineering, data, and platform teams to ensure consistency and reusability. solution design & development lead the design and development of enterprise-grade python applications and distributed systems. oversee architecture and implementation of data pipelines, apis, and large-scale data processing frameworks. ensure solutions are designed with high availability, fault tolerance, and observability. data & database engineering lead end-to-end engineering ownership for mission"
-  }
- },
- "1002129026036_555259": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555259,
-  "date": "2026-12-27T05:19:49+00:00",
-  "link": "https://t.me/revacancy_global/555259",
-  "text": "🟩 Working Student - Data Engineering, SQL Optimization & AI for Quality Analytics (m/f/d) | Junior | IC\n▫️ Samsung | Semiconductors\n▫️ Germany | Munich\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, mssql, power_bi, git\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Working Student - Data Engineering, SQL Optimization & AI for Quality Analytics (m/f/d) Ju",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/samsung-working-student-data-engineering-sql-optimization-ai-for-quality-analytics-m-f-d-768659",
-   "title": "Working Student - Data Engineering, SQL Optimization & AI for Quality Analytics (m/f/d)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "position summary 1-year contract are you a student passionate about data engineering and ai? do you want to see how data-driven insights directly impact quality and safety in the automotive industry? at system lsi (s. lsi), a division of samsung semiconductor europe, you’ll support the quality team by bridging the gap between raw customer feedback and actionable engineering intelligence. in this role, you will help us optimize how we analyse product performance, ensuring that our automotive semiconductor solutions meet the highest global standards. requirements for application • availability to work at least 2 days per week in our munich office • current university enrolment role and responsibilities as a part of our team, you will be responsible for the following tasks: optimize data infrastructure: maintain and evolve our costing and quality analytics platforms to ensure data integrity and high availability performance engineering: analyse and tune sql server queries, views, and stored procedures to increase scalability and execution efficiency build data pipelines: develop python-based etl pipelines to streamline the flow of data from diverse sources into our centralized database innovate with ai: explore and implement llm integrations, anomaly detection, and ai-assisted reporting to automate complex data analysis visualize insights: enhance power bi dashboards to provide management with clear, real-time decision-making tools collaborate & develop: use git for structured development workflows and work closely with quality managers to translate business needs into technical solutions skills and qualifications currently enrolled in a master’s degree in computer science, data science, data engineering, mathematics or a related field strong programming skills in python and a good knowledge of sql (preferably ms sql server), including data modelling and joins familiarity with database performance analysis, indexing, execution plans, and query tuning, or eagerness to apply and expand these technical skills in a professional setting a structured approach to problem-solving and the ability to translate complex requirements into practical technical solutions a structured, proactive, and independent working style, combined with curiosity and a willingness to learn proficiency in english nice to have experience with power bi, including data modelling, power query, and dax experience in ai/ml, large language models (llms), apis, and ai-assisted data analytics familiarity with git and structured software development practices be a part of innovation that makes a real difference in the lives of millions of people worldwide. what we offer samsung is a global leader in technology, opening new possibilities for people everywhere. in our center you will be part of a dynamic team, in an international work environment. being one of the best in the industry comes with hard work, but we also make it rewarding through: free breakfasts and subsidized lunches in our m"
-  }
- },
  "1002129026036_555272": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17230,5 +17123,117 @@
   "fav": false,
   "source": "tg",
   "title": "Свежие вакансии на Хабр Карьере."
+ },
+ "1002129026036_555725": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555725,
+  "date": "2026-12-27T09:48:22+00:00",
+  "link": "https://t.me/revacancy_global/555725",
+  "text": "🟪 Product Engineer - Data & Reporting Engineer | 4 year(s) | Middle | IC\n▫️ Allstate | Insurance\n▫️ 100k - 170.5k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: microsoft_fabric, power_bi, dax, powerquery, sql, azure\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Product Engineer - Data & Reporting Engineer 4 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/allstate-product-engineer-data-reporting-engineer-769181",
+   "title": "Product Engineer - Data & Reporting Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "at allstate, great things happen when our people work together to protect families and their belongings from life’s uncertainties. and for more than 90 years, our innovative drive has kept us a step ahead of our customers’ evolving needs. from advocating for seat belts, air bags and graduated driving laws, to being an industry leader in pricing sophistication, telematics, and, more recently, device and identity protection. job description we are looking for an experienced data & reporting engineer with strong hands-on expertise in microsoft fabric and power bi to build reliable data solutions, reporting capabilities, and analytics products. the ideal candidate should be comfortable working across the data lifecycle, from data ingestion and transformation through modeling, data quality, and business reporting. this role requires strong technical skills along with the ability to understand business requirements and translate them into scalable, maintainable data and reporting solutions. key responsibilities design, develop, and maintain data solutions using microsoft fabric , including lakehouse, data warehouse, data pipelines, dataflows, notebooks, and onelake . build and support power bi semantic models, reports, dashboards, kpis, and analytical solutions . develop efficient data models using appropriate star-schema / dimensional modeling approaches. write and optimize sql, dax, and power query (m) for data transformation, modeling, and reporting. build data ingestion and transformation processes to integrate data from apis, databases, files, cloud platforms, and enterprise applications . implement appropriate data-quality checks, reconciliation, validation, and monitoring to ensure trusted reporting. troubleshoot data pipeline, performance, refresh, semantic-model, and reporting issues. work with business and product stakeholders to understand reporting requirements and convert them into practical technical solutions. apply appropriate standards around security, access control, governance, documentation, and deployment of data and reporting solutions. participate in design discussions, code reviews, release activities, and production support. support modernization or migration of existing reporting and analytics workloads into the microsoft fabric / power bi ecosystem . collaborate with upstream and downstream teams where data is accessed through technologies such as dremio, scality, excel, apis, or other enterprise data platforms . required skills strong / hands-on experience microsoft fabric lakehouse onelake data factory / data pipelines dataflows fabric notebooks warehouse medallion architecture concepts power bi semantic modeling dax power query report and dashboard development row-level security performance optimization refresh and deployment concepts strong sql skills, including joins, ctes, window functions, aggregations, query optimization, and data validation. good understanding of data warehousing, dimensional modeling, etl/elt, data "
+  },
+  "archived": true
+ },
+ "w_3b53088b249e": {
+  "source": "web",
+  "title": "Analytics Engineer, Data Management",
+  "company": "@remoteitjobs.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteitjobs.bsky.social/post/3n3bs4mrajb22",
+  "date": "2026-11-27T08:41:02.773000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n3bs4mrajb22 | @remoteitjobs.bsky.social | Analytics Engineer, Data Management | Bluesky |  | posted: 2026-11-27",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_555753": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555753,
+  "date": "2026-12-27T10:21:35+00:00",
+  "link": "https://t.me/revacancy_global/555753",
+  "text": "🟥 Senior Data & Analytics Engineer | Senior | IC\n▫️ Zealand Pharma | Biotechnology\n▫️ Denmark | Søborg\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, sql, python, azure_devops, github\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data & Analytics Engineer Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/zealand-pharma-senior-data-analytics-engineer-769219",
+   "title": "Senior Data & Analytics Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "does it excite you to build data products for analytics and ai in a regulated pharma environment, using agentic coding to deliver faster, and do you have solid experience engineering data pipelines on databricks? if this sounds like you, and you are ready to take on a broad area of responsibilities, then you could be our new colleague. your new position as senior data & analytics engineer, you will own the technical side of data products on databricks for one or more business areas, working with architects, developers and product owners in those areas. the products serve analytics and ai use cases across the company, from research and development to commercial and enterprise functions. some of these under gxp requirements. we use agentic coding tools in daily delivery to move faster on development, testing, and documentation. we offer exciting responsibilities: technical ownership of data pipelines and data products on databricks throughout their lifecycle, from development to operation and change translation of business needs into secure, well-documented solutions, as technical sparring partner for one or more business areas data quality, lineage and observability of the data products in your area compliance of gxp-relevant data products with requirements for documentation, testing and change control, in collaboration with quality shared responsibility for the team's engineering standards, from coding practices and use of agentic coding tools to ci/cd and infrastructure-as-code your profile as a person, you work independently and take ownership of your deliveries. you care about quality and are comfortable with the structure and documentation that regulated work requires. it comes easy to you to collaborate and are used to turning business needs into robust technical solutions and can explain your designs to non-technical stakeholders several years of experience developing and operating production data pipelines and data products on databricks or a comparable platform using sql and python several years of experience with data modelling, etl/elt design and orchestration, including data quality checks and automated testing practical experience coding with agentic tools, such as claude code or similar, at work or in substantial projects of your own basic understanding of working with data in a regulated environment, preferably gxp practical experience releasing data products with ci/cd in azure devops or github and infrastructure-as-code, and running them in production, including handling incidents and changes basic understanding of microsoft fabric and power bi (an advantage, not a requirement) your new team you will join the data analytics & ai platforms team in digital, data & technology (dd&t), part of enterprise functions, and report to the director of data analytics & ai platforms. we are an experienced team of 7 combining data engineering, ai engineering, and product ownership. we provide zealand pharma's shared data and ai platforms and wor"
+  }
+ },
+ "1002129026036_555767": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555767,
+  "date": "2026-12-27T10:38:08+00:00",
+  "link": "https://t.me/revacancy_global/555767",
+  "text": "🟥 Data Visualization & Analytics Engineer - 100% (f/m/d) | 5 year(s) | Senior | IC\n▫️ Julius Baer | Banking / Wealth Management\n▫️ from 35k EUR Annually\n▫️ Spain | Madrid\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, tableau, power_bi, jira, confluence\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Visualization & Analytics Engineer - 100 (f/m/d) 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/julius-baer-data-visualization-analytics-engineer-100-f-m-d-769236",
+   "title": "Data Visualization & Analytics Engineer - 100% (f/m/d)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "at julius baer, we celebrate and value the individual qualities you bring, enabling you to be impactful, to be entrepreneurial, to be empowered, and to create value beyond wealth. let’s shape the future of wealth management together. we are seeking an experienced data visualization & analytics engineer to design, build and maintain dashboards and data visualizations for business teams across julius baer. you will turn business needs into robust, well-designed solutions and keep them running, enabling clear, data-driven decisions across the bank. as part of our information design service, you will work in a structured environment, supported by our technical and service lead in zurich. we build dashboards following software development practices, from requirements engineering to delivery and handover. you will contribute to concepts, mock-ups and the user experience, and take ownership of the delivery and maintenance of the solutions. in this role, a genuine passion for visualizing data well and a strong eye for detail will be essential. your challenge dashboard delivery: build dashboards and data visualizations with high attention to visual quality and accuracy data preparation: explore, clean and combine data from internal systems, with focus on stability, accuracy, and performance of data pipelines. implement data quality rules and automated checks concept, mock-ups & ux: contribute to concepts, mock-ups and the user experience, and bring in ideas on how data can be visualized more clearly delivery process: work with atlassian applications as key collaboration tool for effort estimation, progress tracking and solution documentation standards: contribute to our visualization guidelines, templates and reusable assets, which can be adopted across large sets of projects your profile 5+ years of hands-on experience building dashboards and data visualization solutions in a corporate environment strong python and sql skills for data preparation, analysis and automation solid understanding of data modeling, data transformation and data quality, with the ability to understand the business context proven experience building production dashboards in an enterprise bi tool such as tableau or power bi a genuine eye for visual design: chart choice, layout, color and typography, ideally with a portfolio or examples to show hands-on use of ai tools in daily work, for example for coding, data preparation, prototyping and documentation, with a strong interest in using ai to work faster and smarter experience with a structured delivery process: requirements, jira and confluence, testing, documentation and handover to operations nice to have: experience with dataiku dss and tableau is a strong advantage nice to have: experience in the banking industry personal and social passionate about visualizing data and making it easy to understand pragmatic and outcome oriented high standards for accuracy and visual quality, without losing sight of delivery able to work indepe"
+  }
+ },
+ "1002129026036_555791": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555791,
+  "date": "2026-12-27T10:42:17+00:00",
+  "link": "https://t.me/revacancy_global/555791",
+  "text": "🟥 Senior Data Engineer | 6 year(s) | Senior | IC\n▫️ HP | Computer hardware\n▫️ Spain | Bengaluru, Sant Cugat del Valles\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, sql, python, spark, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/hp-senior-data-engineer-769263",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "senior data engineer description - mission in the ai engines pillar of the commercial organization, our mission is to deliver impact by building machine learning products to optimize pricing and marketing investments and provide guidance to our sales organization. the products we are building are of high value to the company, with the ambition to affect the pricing decisions and marketing investments for all of hp products, globally and across all distribution channels, utilizing advanced analytics, machine learning and ai. to get there, we are looking for senior data engineer to implement best engineering practices and to turn data from a raw resource into structured, scalable, high-quality, and compliant fuel feeding our ai-powered products and solutions. what makes us stand out best in class technologies. diverse learning opportunities. super collaborative environment and international experience. world-scale impact. role duties co-own as part of a cross-functional team all stages of design and development for complex, secure and performant data systems and solutions, including design, analysis, coding, testing, and integration of structured/unstructured data. work with business stakeholders with diverse backgrounds and own team-level objectives. own operational excellence objectives targeting reliability, quality, and release cadence, while perfecting operational economies of scale through extreme automation. ensure compliance of data architecture, systems, and products with data policies (incl. privacy), architecture, security and quality guidelines and standards; and co-design and lead architecture evolution activities through innovation and adoption of new technologies. what we are looking for bachelor's or master's degree in computer science, information systems, engineering, or equivalent. 6+ years of experience in relevant roles. hands-on expertise with data engineering systems (databricks, sql engines), languages (python, sql) and frameworks (apache spark) to explore, mine, transform and cleanse data. solid foundations on the concepts and principles of how data-intensive systems work under the hood (e.g. consistency, sharding, horizontal scaling). experience with modern software lifecycle management tools, including version control (git), test plan pyramids and quality test automation frameworks, continuous integration and deployment processes and tools. experience in delivering software with agile project management tools and practices. experience in cross-functional collaboration and communication to non-technical audiences. move fast, can-do, and execution-biased attitude. nice to have: experience in data integration and infrastructure for agentic systems. disclaimer: this job description describes the general nature and level of work performed in this role. it is not intended to be an exhaustive list of all duties, skills, responsibilities, knowledge, etc. these may be subject to change and additional functions may be assigned as n"
+  }
  }
 }
