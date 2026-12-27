@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 103 дн."
+   "why": "висит 104 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 94 дн."
+   "why": "висит 95 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -11482,25 +11482,6 @@
   "status": "new",
   "fav": false
  },
- "w_a871aa3bb451": {
-  "source": "web",
-  "title": "Аналитик DWH (middle)",
-  "company": "Даталоад Ит",
-  "location": "Удалённо · от 140 000 до 140 000 руб.",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1470218/analitik-dwh-middle",
-  "date": "2026-12-16T16:30:36.509191+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1470218/analitik-dwh-middle | Даталоад Ит | Аналитик DWH (middle) | Удалённо · от 140 000 до 140 000 руб. |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_adeed726a8cc": {
   "source": "web",
   "title": "Системный аналитик DWH /BI",
@@ -17207,20 +17188,6 @@
   },
   "archived": true
  },
- "w_efccce6dfbbb": {
-  "source": "web",
-  "title": "BI-аналитик",
-  "company": "МКБ",
-  "location": "Москва (м. Деловой центр / м. Москва Сити / м. Тестовская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37330-bi-analitik",
-  "date": "2026-12-23T09:10:18.613109+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37330-bi-analitik | МКБ | BI-аналитик | Москва (м. Деловой центр / м. Москва Сити / м. Тестовская) |  | posted: 2026-12-23",
-  "status": "new",
-  "fav": false
- },
  "1002129026036_556047": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17243,5 +17210,50 @@
    "countries": [],
    "text": "you are as unique as your background, experience and point of view. here, you’ll be encouraged, empowered and challenged to be your best self. you'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. your leaders will inspire and help you reach your potential and soar to new heights. every day, you'll have new and exciting opportunities to make life brighter for our clients - who are at the heart of everything we do. at sun life, we're driven by our purpose: helping our clients achieve lifetime financial security and live healthier lives. our values shape how we work: caring, authentic, bold, inspiring, and impactful. when you join sun life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our clients' lives. discover how you can make a difference in the lives of individuals, families and communities around the world. job description: role summary are you passionate about building scalable data solutions and transforming complex data into meaningful business insights? join sun life's canadian operations business analytics team as a data engineer , where you'll help modernize our data environment and support our transition to cloud-based analytics. reporting to the manager, operations business analytics, you'll design and develop snowflake data solutions, optimize data pipelines, and build reliable data models that enable business reporting and decision-making. what will you do? design, develop, and optimize scalable data solutions using snowflake, sql, and cloud-based data warehousing technologies , supporting the modernization of existing data infrastructure. develop and maintain robust etl/elt pipelines , data transformations, and production-ready datasets to support reporting, analytics, and business intelligence. design and implement dimensional data models, including fact and dimension tables, to integrate information from multiple data sources and improve data accessibility. support the migration of existing on-premises data structures, reporting solutions, and data workflows to snowflake, ensuring data quality, reliability, and performance. collaborate with data engineers, analysts, and business stakeholders to translate business requirements into technical solutions and enable reporting through tableau, power bi, and self-service analytics tools . lead technical delivery activities, including solution design, testing, documentation, performance optimization, and knowledge sharing, while supporting data governance and engineering best practices. what will you need to succeed? undergraduate degree in computer science, engineering, mathematics, or a related field, or equivalent practical experience. extensive professional experience in sql development, data engineering, data warehousing, and etl/elt processes , including designing and delivering production data solutions. at"
   }
+ },
+ "w_caba2b1ee755": {
+  "source": "web",
+  "title": "Data Analyst- REMOTE",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n5eeayevwv25",
+  "date": "2026-12-23T20:01:18.975000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5eeayevwv25 | @remote-work-app.bsky.social | Data Analyst- REMOTE | Bluesky |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_556145": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556145,
+  "date": "2026-12-27T15:44:31+00:00",
+  "link": "https://t.me/revacancy_global/556145",
+  "text": "🟥 Senior Data Engineer | 7 year(s) | Senior | IC\n▫️ PDMI | Healthcare\n▫️ Poland\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: redshift, mssql, ssrs, tableau, aws, s3\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 7 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/pdmi-senior-data-engineer-769667",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Poland"
+   ],
+   "countries": [
+    "Poland"
+   ],
+   "text": "pdmi is looking to add a senior data engineer to our team! this position is responsible for designing, developing, optimizing, and supporting enterprise data integration, reporting, and analytics solutions. the senior data engineer plays a key role in modernizing the organization’s data ecosystem by transitioning legacy sql server and ssrs solutions to a scalable, cloud-based architecture centered on amazon redshift, aws data services, and tableau. this position develops scalable etl pipelines, data warehouse solutions, governed data products, and secure data delivery capabilities that enable reliable enterprise reporting, analytics, and self-service access to trusted business information. since 1984, pdmi has provided pharmacy data processing and other flexible, scalable solutions to help our clients meet their business objectives. we offer transparent, pass-through pharmacy processing and other services for private label pharmacy benefit managers (pbms), vertically integrated health plans and hospital systems. in addition to pharmacy benefit administrative services, we offer 340b administration, hospice and long-term care services. why join us: best employer: pdmi was voted best employer in ohio for the 5th consecutive year in 2025! meaningful work: contribute to improving healthcare quality and efficiency. collaborative environment: work with passionate professionals who share your drive. exciting challenges: every day brings new opportunities to excel. flexible work: fully remote opportunity with a company that cares. key responsibilities: design, develop, optimize, and support scalable etl pipelines and data integration solutions that enable enterprise reporting, analytics, and data delivery. develop and optimize complex sql queries, stored procedures, data transformations, and data models across amazon redshift and microsoft sql server environments. support the modernization of legacy sql server and ssrs reporting solutions by migrating data pipelines, reporting processes, and analytics capabilities to aws-based architectures. design and maintain cloud-based data warehouse solutions using amazon redshift and related aws services to support scalable, reliable, and high-performing data processing. develop governed data models, datasets, and data products that enable tableau reporting, enterprise analytics, and self-service access to trusted business information. build and enhance scalable data extract, file delivery, and reporting solutions that reduce manual processes and improve the reliability and efficiency of enterprise data delivery. analyze and optimize etl workflows, sql queries, data models, and warehouse performance for large-scale datasets and complex reporting workloads. partner with business and technical stakeholders to gather requirements, understand reporting and data needs, and translate business requirements into scalable technical solutions. implement and maintain appropriate data security, role-based access controls, and g"
+  },
+  "archived": true
  }
 }
