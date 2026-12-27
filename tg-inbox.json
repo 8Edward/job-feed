@@ -16813,75 +16813,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_554780": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554780,
-  "date": "2026-12-27T00:55:22+00:00",
-  "link": "https://t.me/revacancy_global/554780",
-  "text": "🟪 Data Engineer I (AWS, Databricks) | 6 year(s) | Middle | IC\n▫️ Travelers | Insurance\n▫️ 112k - 184.8k USD Annually\n▫️ United States of America | Atlanta, Hartford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, aws, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer I (AWS, Databricks) 6 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/travelers-data-engineer-i-aws-databricks-768141",
-   "title": "Data Engineer I (AWS, Databricks)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "who are we? taking care of our customers, our communities and each other. that’s the travelers promise. by honoring this commitment, we have maintained our reputation as one of the best property casualty insurers in the industry for over 170 years. join us to discover a culture that is rooted in innovation and thrives on collaboration. imagine loving what you do and where you do it. job category technology compensation overview the annual base salary range provided for this position is a nationwide market range and represents a broad range of salaries for this role across the country. the actual salary for this position will be determined by a number of factors, including the scope, complexity and location of the role; the skills, education, training, credentials and experience of the candidate; and other conditions of employment. as part of our comprehensive compensation and benefits program, employees are also eligible for performance-based cash incentive awards. salary range $112,000.00 - $184,800.00 target openings 1 what is the opportunity? travelers data engineering team constructs pipelines that contextualize and provide easy access to data by the entire enterprise. as a data engineer, you will play a key role in growing and transforming our analytics landscape. in addition to your strong analytical mind, you will bring your inquisitive attitude and ability to translate the stories found in data. you will leverage your ability to design, build and deploy data solutions that capture, explore, transform, and utilize data to support artificial intelligence, machine learning and business intelligence/insights. applicants must be authorized to work for any employer in the u.s. the company does not sponsor/support h-1b petitions, tn, or forms i-983/stem opt, for this role. what will you do? build and operationalize complex data solutions, correct problems, apply transformations, and recommend data cleansing/quality solutions. design data solutions. analyze sources to determine value and recommend data to include in analytical processes. incorporate core data management competencies including data governance, data security and data quality. collaborate within and across teams to support delivery and educate end users on data products/analytic environment. perform data and system analysis, assessment and resolution for defects and incidents of moderate complexity and correct as appropriate. test data movement, transformation code, and data components. perform other duties as assigned. what will our ideal candidate have? bachelor’s degree in stem related field or equivalent. six years of related experience. hands-on expertise with databricks and aws : you’ve built and shipped real solutions on these platforms and are comfortable working in the cloud. strong sql skills : you know how to turn complex data into clear, reliable answers. snowflake experience is a plus : bring your knowledge of modern data warehousing and help us push it further. curiosi"
-  }
- },
- "1002129026036_554782": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554782,
-  "date": "2026-12-27T00:55:22+00:00",
-  "link": "https://t.me/revacancy_global/554782",
-  "text": "🟪 Data Engineer I (AWS, Python, GenAI) | 6 year(s) | Middle | IC\n▫️ Travelers | Insurance\n▫️ 112k - 184.8k USD Annually\n▫️ United States of America | Hartford, St. Paul\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, python, sql, spark, git\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer I (AWS, Python, GenAI) 6 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/travelers-data-engineer-i-aws-python-genai-768143",
-   "title": "Data Engineer I (AWS, Python, GenAI)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "who are we? taking care of our customers, our communities and each other. that’s the travelers promise. by honoring this commitment, we have maintained our reputation as one of the best property casualty insurers in the industry for over 170 years. join us to discover a culture that is rooted in innovation and thrives on collaboration. imagine loving what you do and where you do it. job category data analytics, data science, technology compensation overview the annual base salary range provided for this position is a nationwide market range and represents a broad range of salaries for this role across the country. the actual salary for this position will be determined by a number of factors, including the scope, complexity and location of the role; the skills, education, training, credentials and experience of the candidate; and other conditions of employment. as part of our comprehensive compensation and benefits program, employees are also eligible for performance-based cash incentive awards. salary range $112,000.00 - $184,800.00 target openings 1 what is the opportunity? travelers data engineering team constructs pipelines that contextualize and provide easy access to data by the entire enterprise. as a data engineer, you will play a key role in growing and transforming our analytics landscape. in addition to your strong analytical mind, you will bring your inquisitive attitude and ability to translate the stories found in data. you will leverage your ability to design, build and deploy data solutions that capture, explore, transform, and utilize data to support artificial intelligence, machine learning and business intelligence/insights. applicants must be authorized to work for any employer in the u.s. the company does not sponsor/support h-1b petitions, tn, or forms i-983/stem opt, for this role. what will you do? build and operationalize complex data solutions, correct problems, apply transformations, and recommend data cleansing/quality solutions. design data solutions. analyze sources to determine value and recommend data to include in analytical processes. incorporate core data management competencies including data governance, data security and data quality. collaborate within and across teams to support delivery and educate end users on data products/analytic environment. perform data and system analysis, assessment and resolution for defects and incidents of moderate complexity and correct as appropriate. test data movement, transformation code, and data components. perform other duties as assigned. what will our ideal candidate have? bachelor’s degree in stem related field or equivalent. six years of related experience. data engineering and pipelines: data engineer, etl/elt, data pipelines, data transformation, data integration cloud and programming: cloud platforms (aws, azure, gcp), python, sql, spark data management: data governance, data security, data quality, data cleansing ai/ml and analytics: machine learning and ai data su"
-  }
- },
- "1002129026036_554783": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554783,
-  "date": "2026-12-27T00:55:27+00:00",
-  "link": "https://t.me/revacancy_global/554783",
-  "text": "🟪 Data Engineer I (Databricks , AWS , AI) | 6 year(s) | Senior | IC\n▫️ Travelers | Insurance\n▫️ 112k - 184.8k USD Annually\n▫️ United States of America | Hartford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, aws, databricks, terraform, claude, openai\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer I (Databricks , AWS , AI) 6 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/travelers-data-engineer-i-databricks-aws-ai-768144",
-   "title": "Data Engineer I (Databricks , AWS , AI)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "who are we? taking care of our customers, our communities and each other. that’s the travelers promise. by honoring this commitment, we have maintained our reputation as one of the best property casualty insurers in the industry for over 170 years. join us to discover a culture that is rooted in innovation and thrives on collaboration. imagine loving what you do and where you do it. job category data analytics, data science, technology compensation overview the annual base salary range provided for this position is a nationwide market range and represents a broad range of salaries for this role across the country. the actual salary for this position will be determined by a number of factors, including the scope, complexity and location of the role; the skills, education, training, credentials and experience of the candidate; and other conditions of employment. as part of our comprehensive compensation and benefits program, employees are also eligible for performance-based cash incentive awards. salary range $112,000.00 - $184,800.00 target openings 1 what is the opportunity? travelers data engineering team constructs pipelines that contextualize and provide easy access to data by the entire enterprise. as a data engineer, you will play a key role in growing and transforming our analytics landscape. in addition to your strong analytical mind, you will bring your inquisitive attitude and ability to translate the stories found in data. you will leverage your ability to design, build and deploy data solutions that capture, explore, transform, and utilize data to support artificial intelligence, machine learning and business intelligence/insights. applicants must be authorized to work for any employer in the u.s. the company does not sponsor/support h-1b petitions, tn, or forms i-983/stem opt, for this role. what will you do? build and operationalize complex data solutions, correct problems, apply transformations, and recommend data cleansing/quality solutions. design data solutions. analyze sources to determine value and recommend data to include in analytical processes. incorporate core data management competencies including data governance, data security and data quality. collaborate within and across teams to support delivery and educate end users on data products/analytic environment. perform data and system analysis, assessment and resolution for defects and incidents of moderate complexity and correct as appropriate. test data movement, transformation code, and data components. perform other duties as assigned. what will our ideal candidate have? bachelor’s degree in stem related field or equivalent. six years of related experience. leverage ai expertise : experience with claude , openai and aws bedrock to drive innovative projects. technical proficiency : skills in python, sql, aws, databricks, and more to develop robust ai applications hands on experience in databricks and complex data transformations terraform experience : terraform expertis"
-  }
- },
  "1002129026036_554784": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17157,6 +17088,68 @@
    "dataengineering"
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117855648332073862 | @Remotely@mastodon.social | ⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://… | mastodon.world |  | posted: 2026-12-27",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_554979": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 554979,
+  "date": "2026-12-27T02:50:22+00:00",
+  "link": "https://t.me/revacancy_global/554979",
+  "text": "🟪 Business & Data Analyst | 5 year(s) | Senior | IC\n▫️ Thomson Reuters | Information services\n▫️ 74.2k - 137.8k USD Annually\n▫️ Canada | Eagan, Frisco, Chicago, Toronto, Ann Arbor\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, snowflake, tableau, power_bi, excel, salesforce\nTags: #purple #operations #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Business & Data Analyst 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/thomson-reuters-business-data-analyst-768356",
+   "title": "Business & Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job description i n the role of scaled customer success analytics manager, you will own the measurement and analytics framework for scaled customer-success programs, connecting customer engagement, product adoption, retention, growth, and business outcomes. you will define standardized metrics and data sources, build dashboards and reporting tools, and use cohort, funnel, segmentation, attribution, and control-group analyses to measure the impact of onboarding, lifecycle campaigns, webinars, training, and other digital customer programs. key responsibilities own the outcome framework for scaled customer success, linking engagement, adoption, growth, and retention, and maintain a metric dictionary with definitions, sources, owners, and measurement periods. set and document the standard data source for each metric, drive resolution of data gaps between sources, and validate ai-assisted analyses against source data before they are shared. design and run control-group and matched-cohort analyses so every reported outcome includes a comparison baseline. produce monthly and quarterly performance tracking, reusable templates, dashboards, and interactive analysis artifacts that give leaders a consistent view across key metrics, connecting the data to business outcomes. develop attribution models that connect scaled strategies, such as lifecycle campaigns, onboarding, webinars, and training, nps, customer health, adoption, retention, lead conversion, and expansion. quantify the impact of scaled customer success programs. build segmentation, journey and funnel views, and program effectiveness analysis, including cohort and exception-based views that help leaders prioritize where to act. partner cross-functionally with customer success, revenue operations, data & analytics, marketing technology, product, and finance to source and deliver the data and insights critical to outcomes, document tables and joins across pendo, snowflake, tableau, salesforce, certinia, and treasure data, and manage projects end to end, including scope, timelines, risks, and stakeholder updates. validate ai-assisted analyses against source data before they are shared, and work with it and security on responsible ai use. plan and manage analytics projects, including scope, timelines, dependencies, resourcing, and risks, and keep stakeholders informed through regular status updates and dashboards. proactively identify new analyses that could improve customer outcomes. required qualifications 5–8+ years of experience in business analysis, product-led analytics, revenue operations, or business intelligence, ideally with a focus on customer success. experience with scaled, digital or product-led motions, such as tech-touch programs, lifecycle orchestration, and scaled engagement. strong analytical fluency, including kpi design, cohort and segmentation analysis, driver analysis, funnel thinking, and data quality awareness, with the ability to validate metric logic in a warehouse or bi con"
+  }
+ },
+ "1002129026036_555041": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555041,
+  "date": "2026-12-27T02:55:23+00:00",
+  "link": "https://t.me/revacancy_global/555041",
+  "text": "🟪 Lead Data Engineer | 8 year(s) | Senior | Lead\n▫️ Thomson Reuters | Information services and media\n▫️ 110k - 204.2k USD Annually\n▫️ Canada | Frisco, Toronto, Eagan\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, snowflake, sql, python, power_bi, tableau, alteryx, excel\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Lead Data Engineer 8 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/thomson-reuters-lead-data-engineer-768413",
+   "title": "Lead Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job description we are seeking a highly skilled and strategic lead data engineer to join our team. in this advanced individual contributor role, you will spearhead the development of sophisticated, insightful, and visually compelling reporting solutions using tools such as dbt, snowflake, claude.ai, sql, power bi, tableau, python, excel, and powerpoint. a critical component of this position involves pioneering the integration of advanced ai solutions into our reporting processes to significantly enhance data-driven decision-making for our stakeholders. strategic collaboration with diverse stakeholders is paramount to ensure our reporting solutions address complex business needs effectively. key responsibilities lead the architecture, development, design, and maintenance of complex, interactive, and dynamic data pipelines, frameworks and dashboards using dbt, sql, python, claude.ai, power bi, tableau, excel, and powerpoint. partner strategically with senior stakeholders to define complex reporting needs, deliver high-impact actionable insights, and drive data-informed strategies. champion and implement advanced ai and machine learning techniques to innovate reporting solutions and provide predictive and prescriptive insights. conduct in-depth analysis of large, complex datasets to uncover critical trends, patterns, and anomalies that directly inform strategic business decisions. establish and enforce best practices for data integrity, accuracy, and governance across all reporting solutions, and mentor team members on these standards. provide expert guidance, mentorship, and training to team members and stakeholders on advanced reporting tools, analytical methodologies, and emerging ai technologies. drive continuous improvement initiatives for reporting processes and tools, proactively research and implement cutting-edge industry trends and technologies, and contribute to the team's technical roadmap. articulate complex findings and strategic recommendations to executive-level stakeholders through compelling presentations and comprehensive reports. lead data projects from conception through deployment, ensuring alignment with business objectives and technical excellence. act as a subject matter expert and technical escalation point for data analysis and reporting within the team. required qualifications possess a bachelor’s degree in engineering, data science, computer science, statistics, business analytics, or a related field; a master’s degree is a strong plus. have 8+ years of progressive experience in data engineering or a similar role, with a proven track record of leading complex reporting and dashboard projects and delivering impactful business intelligence solutions. demonstrate expert proficiency in dbt, sql, alteryx, snowflake, power bi, tableau, python (for data analysis and scripting), excel (including advanced functions and modeling), and powerpoint. have extensive, hands-on experience designing, implementing, and operationalizing ai "
+  }
+ },
+ "w_1e3fd7a192f7": {
+  "source": "web",
+  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
+  "company": "@remoteornothing.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n5mlx3iw2r2m",
+  "date": "2026-12-27T02:40:14.540000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n5mlx3iw2r2m | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-12-27",
   "status": "new",
   "fav": false
  }
