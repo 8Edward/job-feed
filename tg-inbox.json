@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -16663,29 +16663,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_555272": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555272,
-  "date": "2026-12-27T05:20:35+00:00",
-  "link": "https://t.me/revacancy_global/555272",
-  "text": "🟥 Senior People Data Analyst (Onsite - Mississauga, Canada) | 2 year(s) | Senior | IC\n▫️ Samsung | Consumer Electronics\n▫️ 73k - 101k USD Annually\n▫️ Canada | Mississauga\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: tableau, sql, python, alteryx, excel, powerpoint, workday\nTags: #red #hr #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior People Data Analyst (Onsite - Mississauga, Canada) 2 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/samsung-senior-people-data-analyst-onsite-mississauga-canada-768670",
-   "title": "Senior People Data Analyst (Onsite - Mississauga, Canada)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "position summary at samsung electronics canada, we take pride in the creativity and diversity of our talented people – they are at the forefront of everything we do. their skillset and mindset drive our continued success. we want the best of the best at samsung to join our team, not just those who fit into our culture but those who will add to our culture and make samsung an even better place to work. did we catch your attention yet? if you want to work for one of the most recognized brands in the world and one of the top 100 employers in canada...and have a ton of fun…. then please keep reading! role and responsibilities our perks: fantastic employee discount on all samsung products competitive salary employer paid medical and dental coverage from day one group rrsp plan that helps you save for the future free on-site gym to get your sweat on subsidized cafeteria; including free starbucks coffee/latte machine tuition reimbursement to keep you learning/access of samsung u for 24/7 online learning employee referral program- we want great talent like you! virtual pet care-to ensure the well-being and health of your beloved furry companions! additional well being days for better work life-balance! position summary: this position will support the people analytics team and is responsible for providing key insights through the analysis of data. we are seeking a forward-thinking people analytics analyst to join the people team's hr strategy & analytics team in mississauga, canada. this role will go beyond traditional reporting and descriptive analytics — placing a strong emphasis on predictive and prescriptive analysis to anticipate workforce trends, identify risks, and recommend data-driven solutions before challenges arise. the ideal candidate is an innovator who embraces emerging technologies, including ai and ai-driven automation, to continuously evolve how the people analytics team operates and delivers value. this role will focus on leveraging data to drive strategic hr initiatives by analyzing workforce trends, employee performance metrics, and organizational effectiveness. the incumbent will collaborate with hr leaders to deliver actionable insights that enhance workforce planning, talent management, and employee engagement strategies. furthermore, these analyses help business leaders make informed decisions based on evidence in data across people and in competing amongst the external market. responsibilities lead the development and execution of predictive and prescriptive analytics models to forecast workforce trends, identify flight risks, anticipate talent gaps, and recommend proactive solutions — moving the team beyond descriptive reporting toward forward-looking, strategic insights leverage ai and ai agents to automate repetitive analytical processes, enhance the speed and accuracy of insights, and free up capacity for higher-order strategic analysis champion a culture of innovation and future thinking within the people analytics function "
-  }
- },
  "1002129026036_555287": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17153,20 +17130,6 @@
   },
   "archived": true
  },
- "w_3b53088b249e": {
-  "source": "web",
-  "title": "Analytics Engineer, Data Management",
-  "company": "@remoteitjobs.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remoteitjobs.bsky.social/post/3n3bs4mrajb22",
-  "date": "2026-11-27T08:41:02.773000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remoteitjobs.bsky.social/post/3n3bs4mrajb22 | @remoteitjobs.bsky.social | Analytics Engineer, Data Management | Bluesky |  | posted: 2026-11-27",
-  "status": "new",
-  "fav": false
- },
  "1002129026036_555753": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17234,6 +17197,43 @@
    "only": [],
    "countries": [],
    "text": "senior data engineer description - mission in the ai engines pillar of the commercial organization, our mission is to deliver impact by building machine learning products to optimize pricing and marketing investments and provide guidance to our sales organization. the products we are building are of high value to the company, with the ambition to affect the pricing decisions and marketing investments for all of hp products, globally and across all distribution channels, utilizing advanced analytics, machine learning and ai. to get there, we are looking for senior data engineer to implement best engineering practices and to turn data from a raw resource into structured, scalable, high-quality, and compliant fuel feeding our ai-powered products and solutions. what makes us stand out best in class technologies. diverse learning opportunities. super collaborative environment and international experience. world-scale impact. role duties co-own as part of a cross-functional team all stages of design and development for complex, secure and performant data systems and solutions, including design, analysis, coding, testing, and integration of structured/unstructured data. work with business stakeholders with diverse backgrounds and own team-level objectives. own operational excellence objectives targeting reliability, quality, and release cadence, while perfecting operational economies of scale through extreme automation. ensure compliance of data architecture, systems, and products with data policies (incl. privacy), architecture, security and quality guidelines and standards; and co-design and lead architecture evolution activities through innovation and adoption of new technologies. what we are looking for bachelor's or master's degree in computer science, information systems, engineering, or equivalent. 6+ years of experience in relevant roles. hands-on expertise with data engineering systems (databricks, sql engines), languages (python, sql) and frameworks (apache spark) to explore, mine, transform and cleanse data. solid foundations on the concepts and principles of how data-intensive systems work under the hood (e.g. consistency, sharding, horizontal scaling). experience with modern software lifecycle management tools, including version control (git), test plan pyramids and quality test automation frameworks, continuous integration and deployment processes and tools. experience in delivering software with agile project management tools and practices. experience in cross-functional collaboration and communication to non-technical audiences. move fast, can-do, and execution-biased attitude. nice to have: experience in data integration and infrastructure for agentic systems. disclaimer: this job description describes the general nature and level of work performed in this role. it is not intended to be an exhaustive list of all duties, skills, responsibilities, knowledge, etc. these may be subject to change and additional functions may be assigned as n"
+  }
+ },
+ "w_b68ee515675b": {
+  "source": "web",
+  "title": "Analytics Engineer",
+  "company": "Lovable",
+  "location": "Удалённо · Boston, MA",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/analytics-engineer-at-lovable-4481378535",
+  "date": "2026-12-27T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/analytics-engineer-at-lovable-4481378535 | Lovable | Analytics Engineer | Удалённо · Boston, MA |  | posted: 2026-12-27",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_555861": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555861,
+  "date": "2026-12-27T11:41:53+00:00",
+  "link": "https://t.me/revacancy_global/555861",
+  "text": "🟥 Analytics Engineer | 5 year(s) | Senior | IC\n▫️ Monex | Financial services\n▫️ 80k - 100k CAD Annually\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, dbt, sql, python, git, ci/cd, github, azure_devops\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Analytics Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/monex-analytics-engineer-769341",
+   "title": "Analytics Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "monex is a leading global financial solutions provider, offering a complete set of tools to support business growth and strategic financial operations. we specialize in fx risk management and international payments, helping corporate and institutional clients design tailored fx solutions to navigate currency volatility with confidence. our team of fx specialists implement well-considered currency strategies, offering dedicated support to help clients manage their payment needs, whether for goods, services, or direct investments. in 2025, monex facilitated $198 billion in fx turnover and managed $16.1 billion in assets. with offices across north america (canada, the us, and mexico), asia (singapore), and europe (the uk, spain, and the netherlands), we serve over 70,000 clients worldwide. by combining global reach with deep local market expertise, monex enhances businesses with a suite of financial solutions and fx market analysis to help optimize efficiency, mitigate currency risk, and protect margins in an increasingly complex financial landscape. role overview monex is building a global, governed enterprise data platform (medp) on snowflake to support growth, regulatory reporting, operational insight and advanced analytics across the group. the analytics engineer sits at the heart of this platform, turning raw and conformed data into trusted, well-modelled and documented data products that the business can rely on. working between data engineering and the business, the role applies software engineering best practice to analytics, building the curated (gold) layer, governed metrics and semantic models that power reporting, self-service bi and ai/ml use cases. this is an opportunity to help shape how a modern data platform is built from the ground up, and to directly influence how monex defines, measures and uses data across its entities. the role will be responsible for the design, build and ongoing maintenance of the analytics layer of the monex enterprise data platform, ensuring that data is modelled, tested and documented to a standard that supports business intelligence, regulatory and financial reporting, and future decision making. responsibilities data modelling & transformation design, build and maintain dbt models across the silver and gold layers, applying dimensional modelling (facts, dimensions, slowly changing dimensions) and consistent naming and layering conventions. develop performant, cost-efficient sql transformations in snowflake, using incremental models, snapshots and materialisation strategies appropriately. conform data from multiple source systems and entities (e.g., trading, payments, crm, finance) into a single, coherent view of the business. data products & semantic layer deliver curated, consumption-ready data products for priority domains, with clear ownership, documentation and agreed slas. build and maintain governed semantic models and metric definitions so that kpis are calculated once and used consistently across"
   }
  }
 }
