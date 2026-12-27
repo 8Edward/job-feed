@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 113 дн."
+   "why": "висит 114 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -5039,20 +5039,6 @@
    "text": "job description"
   }
  },
- "w_b4bbb0140615": {
-  "source": "web",
-  "title": "Аналитик данных сейлз и маркетинг",
-  "company": "Employcity",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139927130",
-  "date": "2026-11-27T14:35:48.071000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139927130 | Employcity | Аналитик данных сейлз и маркетинг | Москва |  | posted: 2026-11-27",
-  "status": "new",
-  "fav": false
- },
  "1003810034743_1738": {
   "chat": "Аналитика Вакансии | Analytics Job",
   "chat_id": -1003810034743,
@@ -5068,20 +5054,6 @@
   "fav": false,
   "source": "tg",
   "title": "Аналитик продукта в IT компанию в ИП Магер Анастасия Степановна"
- },
- "w_0ad7a8611778": {
-  "source": "web",
-  "title": "Аналитик DWH (middle)",
-  "company": "Даталоад Ит",
-  "location": "Воронеж",
-  "comp": "150 000–300 000 ₽",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139930579",
-  "date": "2026-11-27T15:49:35.077000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139930579 | Даталоад Ит | Аналитик DWH (middle) | Воронеж | 150 000–300 000 ₽ | posted: 2026-11-27",
-  "status": "new",
-  "fav": false
  },
  "1003810034743_1742": {
   "chat": "Аналитика Вакансии | Analytics Job",
@@ -11522,7 +11494,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1470218/analitik-dwh-middle | Даталоад Ит | Аналитик DWH (middle) | Удалённо · от 140 000 до 140 000 руб. |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_adeed726a8cc": {
   "source": "web",
@@ -16655,35 +16632,6 @@
    "text": "business unit tencent games was established in 2003. we are a leading global platform for game development, operations and publishing, and the largest online game community in china. tencent games has developed and operated over 140 games. we provide cross-platform interactive entertainment experience for more than 800 million users in over 200 countries and regions around the world. honor of kings, pubg mobile, and league of legends, are some of our most popular titles around the world. meanwhile, we actively promote the development of esports industry, work with global partners to build an open, collaborative and symbiotic industrial ecology, and create high-quality digital life experiences for players. what the role entails responsibilities 1. partner with video, image, audio, and other multimodal model teams to support their data production needs. build an industry-leading data production engine and continuously improve data scale, quality, and iteration efficiency to support multimodal generative model training. 2. build data-centric multimodal data processing pipelines, covering key components such as operator development, cross-modal retrieval, content understanding, and data quality filtering. 3. develop highly available, high-throughput data storage and serving frameworks, continuously optimizing multimodal data storage and retrieval efficiency. 4. under the guidance of a mentor, tackle core architectural challenges in one of the following areas: large-scale distributed computing and scheduling, massive-scale multimodal storage, or cross-modal retrieval. 5. help build fully automated and end-to-end traceable data pipelines, including job-level fault tolerance and self-healing, automated quality monitoring, data versioning and lineage, and data experiment attribution systems. 6. collaborate closely with algorithm teams to develop and maintain data solutions for cutting-edge models. continuously improve training data quality and scale, jointly define interfaces and standards for data operators and data services, and drive improvements in model performance. who we look for qualifications 1. bachelor's degree or above in computer science, software engineering, mathematics, electronic information engineering, automation, or a related field. 2. strong computer science fundamentals and proficiency in at least one of the following programming languages: java, c++, go, rust, or python. experience in backend system development is required. 3. strong learning agility, intellectual curiosity, self-motivation, and excellent communication and collaboration skills. 4. in-depth understanding of the architecture and scheduling mechanisms of at least one of the following frameworks: ray, spark, or flink. hands-on experience with large-scale data processing through coursework, academic projects, or internships. familiarity with kubernetes batch scheduling or gpu scheduling is a plus. 5. understanding of the core design principles of object storage, data la"
   }
  },
- "1002129026036_555467": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555467,
-  "date": "2026-12-27T06:35:18+00:00",
-  "link": "https://t.me/revacancy_global/555467",
-  "text": "🟪 Senior Data Engineer, Pipelines and Sources | 7 year(s) | Senior | IC\n▫️ American Red Cross | Humanitarian services\n▫️ 110k - 130k USD Annually\n▫️ United States of America | Washington, Raleigh\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, spark, pyspark, sql, python, git\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer, Pipelines and Sources 7 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/american-red-cross-senior-data-engineer-pipelines-and-sources-768890",
-   "title": "Senior Data Engineer, Pipelines and Sources",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "please use google chrome or mozilla firefox when accessing candidate home. by joining the american red cross you will touch millions of lives every year and experience the greatness of the human spirit at its best. are you ready to be part of the world's largest humanitarian network? join us—where your career is a force for good! job description: why choose us? joining the american red cross is like nothing else – it’s as much something you feel as something you do. you become a vital part of the world’s largest humanitarian network. joining a team of welcoming individuals who are exceptional, yet unassuming. diverse, yet uncompromising in unity. you grow your career within a movement that matters, where success is measured in people helped, communities made whole, and individuals equipped to never stop changing lives and situations for the better. when you choose to be a force for good, you’ll have mentors who empower your growth along a purposeful career path. you align your life’s work with an ongoing mission that’s bigger than all of us. as you care for others, you’re cared for with competitive compensation and benefits. you join a community that respects who you are away from work as much as what you do while at work. what you need to know about the job: the american red cross is building its ai and data platform on databricks (aws). this role owns how approved data sources become trusted, fresh and documented data for models, genie agents and ai applications. the engineer independently coordinates with data owners and delivers production-ready pipelines on a small senior team. the work location for this is usa remote. preference to be in the washington, dc or raleigh-durham, nc area for in person meetings. the selected candidate must work an east coast schedule. where your career is a force for good (key responsibilities): • new sources: own each approved database or storage source from data-owner authorization through tested gold tables. • production feeds: build and maintain bronze-to-gold pipelines as code with testing and ci/cd; document meaning, ownership, freshness targets and checks for every gold table. • legacy modernization: rebuild, consolidate or retire legacy pipelines rather than copying them unchanged. • data quality: investigate incorrect data, identify root causes and fix problems at the source. • standards: enforce consistent catalog and schema naming; keep notebooks limited to what each stage needs. • genai data: build searchable document sources with provenance and updates/deletions synchronized to the originals. • first-year outcomes: deliver standard new sources as tested gold tables in days; rebuild or retire legacy feeds; standardize catalogs; enable data scientists to use gold tables and improve reliability each quarter. • ways of working: own outcomes, pursue blockers across teams, propose fixes, document work, support colleagues and keep the red cross mission central. +++++++++++++++++++++++++++++++ note: qualifie"
-  },
-  "archived": true
- },
  "1002129026036_555474": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17131,7 +17079,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-12-27",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 37 дн."
+  },
+  "archived": true
  },
  "1002129026036_555967": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17223,6 +17176,72 @@
    "only": [],
    "countries": [],
    "text": "vantor is forging the new frontier of spatial intelligence, helping decision makers and operators navigate what’s happening now and shape what’s coming next. vantor is a place for problem solvers, changemakers, and go-getters—where people are working together to help our customers see the world differently, and in doing so, be seen differently. come be part of a mission, not just a job, where you can: shape your own future, build the next big thing, and change the world. to be eligible for this position, you must be a u.s. citizen. this position requires an active u.s. government security clearance, applicants who do not currently hold the required clearance will not be eligible for consideration. employment for cleared roles is contingent upon verification of clearance status.&#xa;&#xa; export control/itar: certain roles may be subject to u.s. export control laws, requiring u.s. person status as defined by 8 u.s.c. 1324b(a)(3). please review the job details below. this position requires an active u.s. government security clearance at the ts/sci level. vantor is seeking an elastic data engineer to help operate elasticsearch clusters on red hat openshift using elastic cloud on kubernetes (eck). you’ll work with the data ingest team to onboard data, validate that it’s indexed and searchable, and troubleshoot issues across clusters supporting internal teams and external users. you’ll handle routine operational work and partner with experienced engineers on upgrades, performance tuning, and more complex cluster changes. responsibilities: monitor cluster health, resource usage, and indexing performance. investigate issues such as failed writes, unavailable shards, and storage pressure. maintain eck deployment configurations and helm values in git. use argo cd to deploy changes to openshift and verify cluster health after rollouts. work with the data ingest team to onboard and update data feeds. validate index mappings, check document counts and freshness, and troubleshoot issues between the source pipeline and elasticsearch. help configure and validate index templates, ingest endpoints, and access for approved users and applications across internal and external clusters. support planned upgrades and routine maintenance. document deployment steps, troubleshooting procedures, and recurring fixes. work approximately 90% on-site in a sensitive compartmented information facility (scif). minimum qualifications: u.s. citizenship and a current or active ts/sci and ability to obtain a ci poly 4+ years of experience in data engineering, platform engineering, devsecops, software engineering, or a related technical field. hands-on experience supporting an elasticsearch deployment, including indexing and querying data, reviewing index mappings, and checking cluster health. experience troubleshooting a containerized workload on red hat openshift or kubernetes by reviewing logs, events, and resource status. experience contributing to a git-based application deployme"
+  }
+ },
+ "1002129026036_556011": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556011,
+  "date": "2026-12-27T13:55:38+00:00",
+  "link": "https://t.me/revacancy_global/556011",
+  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ FOTC | IT services and cloud consulting\n▫️ 4924 - 6267 EUR Monthly\n▫️ Poland | Wrocław, Poznań, Warsaw, Szczecin\n\nRemote 📡\nRequired languages: 🇬🇧 🇵🇱\n\nSkills: python, sql, airflow, bigquery, dbt\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 5 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/fotc-senior-data-engineer-769518",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Poland"
+   ],
+   "countries": [
+    "Poland"
+   ],
+   "text": "we’re fotc- a team of cloud enthusiasts helping companies get the most out of google cloud and google workspace. whether it's moving to the cloud, building smarter workplaces, using ai, or just making everyday work easier-we're here for it. we’ve been around for over 10 years, and in that time we’ve worked with more than 6,500 companies in 50+ countries. big names, small teams, startups, scaleups-you name it. from our offices in wrocław, warsaw and szczecin- or from wherever we’re working remotely-we help businesses grow with the right tech. we’re a google cloud premier partner, but more than that -we’re people who genuinely like solving problems, testing new ideas, and turning complex stuff into simple solutions. what we believe in we believe work should make sense — not just on paper, but in real life. that means innovation, partnership, responsibility, flexibility & adaptation, transparency, and a team you can count on. we support each other, share what we know, and celebrate wins (big and small). if you're someone who likes figuring things out, isn’t afraid to take initiative, and wants to work with tech that actually makes a difference-you might just find your place with us. because at fotc, it’s not just about cloud. it’s about people. tech stack languages python, sql processing apache beam on dataflow (flex templates, docker, artifact registry) orchestration cloud composer — handles everything; datasets, pools, dynamic dag generation streaming pub/sub warehouse bigquery, medallion architecture, end-to-end scd2 across the data model transformations dbt-core (staging/intermediate/marts, incremental, snapshots, unit tests, custom macros & materializations, slim ci via state:) data & libraries parquet (core format), pyarrow, polars sources oracle, ms sql server, gcs files, cloud functions as on-prem proxies infra & ci/cd terraform, azure devops, cloud build, secret manager, iam scale petabytes of data, hundreds of tables, multi-domain monorepo, dev/test/prod what you will do we’re looking for someone who enjoys owning the entire data lifecycle — from pulling raw data out of a source system all the way to the clean model powering the final dashboard. because we’re a small, tight-knit team, there’s no tossing tickets over the fence to \"another department\" (mostly because there isn't one!). instead, you get real ownership: our architecture is yours to shape, not just inherit and maintain. roughly 70% of your time will go into building brand-new things, with the remaining 30% dedicated to evolving what’s already running smoothly in production. here’s what’s on the roadmap: end-to-end ingestion pipelines: integrating new source systems and tables — taking them from initial configuration straight to the data warehouse. gold layer rebuild: migrating and redesigning our gold layer from dataform to dbt, built from the ground up. batch & streaming: building batch processing jobs in apache beam / dataflow, and helping us pioneer our streaming setup — it’"
+  },
+  "archived": true
+ },
+ "w_efccce6dfbbb": {
+  "source": "web",
+  "title": "BI-аналитик",
+  "company": "МКБ",
+  "location": "Москва (м. Деловой центр / м. Москва Сити / м. Тестовская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37330-bi-analitik",
+  "date": "2026-12-23T09:10:18.613109+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37330-bi-analitik | МКБ | BI-аналитик | Москва (м. Деловой центр / м. Москва Сити / м. Тестовская) |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_556047": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556047,
+  "date": "2026-12-27T14:31:21+00:00",
+  "link": "https://t.me/revacancy_global/556047",
+  "text": "🟥 Data Engineer | 2 year(s) | Middle | IC\n▫️ Sun Life | Insurance/Financial Services\n▫️ 85k - 128k CAD Annually\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, sql, tableau, power_bi\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/sun-life-data-engineer-769560",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "you are as unique as your background, experience and point of view. here, you’ll be encouraged, empowered and challenged to be your best self. you'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. your leaders will inspire and help you reach your potential and soar to new heights. every day, you'll have new and exciting opportunities to make life brighter for our clients - who are at the heart of everything we do. at sun life, we're driven by our purpose: helping our clients achieve lifetime financial security and live healthier lives. our values shape how we work: caring, authentic, bold, inspiring, and impactful. when you join sun life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our clients' lives. discover how you can make a difference in the lives of individuals, families and communities around the world. job description: role summary are you passionate about building scalable data solutions and transforming complex data into meaningful business insights? join sun life's canadian operations business analytics team as a data engineer , where you'll help modernize our data environment and support our transition to cloud-based analytics. reporting to the manager, operations business analytics, you'll design and develop snowflake data solutions, optimize data pipelines, and build reliable data models that enable business reporting and decision-making. what will you do? design, develop, and optimize scalable data solutions using snowflake, sql, and cloud-based data warehousing technologies , supporting the modernization of existing data infrastructure. develop and maintain robust etl/elt pipelines , data transformations, and production-ready datasets to support reporting, analytics, and business intelligence. design and implement dimensional data models, including fact and dimension tables, to integrate information from multiple data sources and improve data accessibility. support the migration of existing on-premises data structures, reporting solutions, and data workflows to snowflake, ensuring data quality, reliability, and performance. collaborate with data engineers, analysts, and business stakeholders to translate business requirements into technical solutions and enable reporting through tableau, power bi, and self-service analytics tools . lead technical delivery activities, including solution design, testing, documentation, performance optimization, and knowledge sharing, while supporting data governance and engineering best practices. what will you need to succeed? undergraduate degree in computer science, engineering, mathematics, or a related field, or equivalent practical experience. extensive professional experience in sql development, data engineering, data warehousing, and etl/elt processes , including designing and delivering production data solutions. at"
   }
  }
 }
