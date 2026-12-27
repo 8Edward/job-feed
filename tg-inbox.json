@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 94 дн."
+   "why": "висит 95 дн."
   }
  },
  "w_21438d9126b0": {
@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 99 дн."
+   "why": "висит 100 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "w_076b08a90289": {
@@ -5052,7 +5052,12 @@
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/30438473 | GAMEDEV (MOBILE GTA) | BACKEND DEVELOPER (NODE/TS) | Удалённо · весь мир |  | posted: 2026-11-27",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_ef0e8c1913b4": {
   "source": "web",
