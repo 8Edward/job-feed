@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_39d461b606b1": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -5067,7 +5067,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139928159 | UZUM TECHNOLOGIES. IT | Data Platform engineer | Москва |  | posted: 2026-11-27",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_59b34799a23a": {
   "source": "web",
@@ -5081,7 +5086,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139928625 | БАНК ИНТЕЗА | Разработчик DWH | Москва |  | posted: 2026-11-27",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1003810034743_1738": {
   "chat": "Аналитика Вакансии | Analytics Job",
@@ -16685,35 +16695,6 @@
    "text": "business unit tencent games was established in 2003. we are a leading global platform for game development, operations and publishing, and the largest online game community in china. tencent games has developed and operated over 140 games. we provide cross-platform interactive entertainment experience for more than 800 million users in over 200 countries and regions around the world. honor of kings, pubg mobile, and league of legends, are some of our most popular titles around the world. meanwhile, we actively promote the development of esports industry, work with global partners to build an open, collaborative and symbiotic industrial ecology, and create high-quality digital life experiences for players. what the role entails responsibilities 1. partner with video, image, audio, and other multimodal model teams to support their data production needs. build an industry-leading data production engine and continuously improve data scale, quality, and iteration efficiency to support multimodal generative model training. 2. build data-centric multimodal data processing pipelines, covering key components such as operator development, cross-modal retrieval, content understanding, and data quality filtering. 3. develop highly available, high-throughput data storage and serving frameworks, continuously optimizing multimodal data storage and retrieval efficiency. 4. under the guidance of a mentor, tackle core architectural challenges in one of the following areas: large-scale distributed computing and scheduling, massive-scale multimodal storage, or cross-modal retrieval. 5. help build fully automated and end-to-end traceable data pipelines, including job-level fault tolerance and self-healing, automated quality monitoring, data versioning and lineage, and data experiment attribution systems. 6. collaborate closely with algorithm teams to develop and maintain data solutions for cutting-edge models. continuously improve training data quality and scale, jointly define interfaces and standards for data operators and data services, and drive improvements in model performance. who we look for qualifications 1. bachelor's degree or above in computer science, software engineering, mathematics, electronic information engineering, automation, or a related field. 2. strong computer science fundamentals and proficiency in at least one of the following programming languages: java, c++, go, rust, or python. experience in backend system development is required. 3. strong learning agility, intellectual curiosity, self-motivation, and excellent communication and collaboration skills. 4. in-depth understanding of the architecture and scheduling mechanisms of at least one of the following frameworks: ray, spark, or flink. hands-on experience with large-scale data processing through coursework, academic projects, or internships. familiarity with kubernetes batch scheduling or gpu scheduling is a plus. 5. understanding of the core design principles of object storage, data la"
   }
  },
- "1002129026036_555329": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555329,
-  "date": "2026-12-27T05:45:53+00:00",
-  "link": "https://t.me/revacancy_global/555329",
-  "text": "🟪 Lead Health Data Analyst | 3 year(s) | Senior | Lead\n▫️ BCBSRI | Health insurance\n▫️ 102.3k - 163.7k USD Annually\n▫️ United States of America | Providence\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, snowflake, power_bi\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Lead Health Data Analyst 3 year(s) Senior Lead",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/bcbsri-lead-health-data-analyst-768741",
-   "title": "Lead Health Data Analyst",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "pay range: $102,300.00 - $163,700.00 at bcbsri, our greatest resource is our people. we come from varying backgrounds, different cultures, and unique experiences. we are hard-working, caring, and creative individuals who collaborate, support one another, and grow together. passion, empathy, and understanding are at the forefront of everything we do—not just for our members, but for our employees as well. we recognize that to do your best work, you have to be your best self. it’s why we offer flexible work arrangements that include remote and hybrid opportunities and paid time off. we provide tuition reimbursement and assist with student-loan repayment. we offer health, dental, and vision insurance as well as programs that support your mental health and well-being. we pay competitively, offer bonuses and investment plans, and are committed to growing and developing our employees. our culture is one of belonging. we strive to be transparent and accountable. we believe in equipping our associates with the knowledge and resources they need to be successful. no matter where you’re at in the organization, you’re an integral part of our team and your input, thoughts, and ideas are valued. join others who value a workplace for all. we appreciate and celebrate everything that makes us unique, from personal characteristics to past experiences. our different perspectives strengthen us as an organization and help us better serve all rhode islanders. we’re dedicated to serving rhode islanders. our focus extends beyond providing access to high-quality, affordable, and equitable care. to further improve the health and well-being of our fellow rhode islanders, we regularly roll up our sleeves and get to work (literally) in communities all across the state—building homes, working in food pantries, revitalizing community centers, and transforming outdoor spaces for children and adults. because we believe it is our collective responsibility to uplift our fellow rhode islanders when and where we can, our associates receive additional paid time to volunteer. why this job matters: independently lead the extraction and analysis of health care data for specific studies and corporate initiatives. lead data intensive projects and serve as a technical resource to department staff and management on technical issues; develop new analyses and reporting metrics to assist management with decision making. train and mentor less experienced staff. develop and improve automated processes to increase the efficiency and accuracy of work products. what you will do: develop and maintain analytical queries, views, and data transformations using sql and python to support operational and financial analytics use cases. design, build, and maintain dashboards and reports that communicate trends, performance metrics, and financial insights to business and finance stakeholders. partner with finance, accounting, budget and actuarial teams to support financial analysis. translate business and fi"
-  },
-  "archived": true
- },
  "1002129026036_555447": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17234,6 +17215,29 @@
    "only": [],
    "countries": [],
    "text": "monex is a leading global financial solutions provider, offering a complete set of tools to support business growth and strategic financial operations. we specialize in fx risk management and international payments, helping corporate and institutional clients design tailored fx solutions to navigate currency volatility with confidence. our team of fx specialists implement well-considered currency strategies, offering dedicated support to help clients manage their payment needs, whether for goods, services, or direct investments. in 2025, monex facilitated $198 billion in fx turnover and managed $16.1 billion in assets. with offices across north america (canada, the us, and mexico), asia (singapore), and europe (the uk, spain, and the netherlands), we serve over 70,000 clients worldwide. by combining global reach with deep local market expertise, monex enhances businesses with a suite of financial solutions and fx market analysis to help optimize efficiency, mitigate currency risk, and protect margins in an increasingly complex financial landscape. role overview monex is building a global, governed enterprise data platform (medp) on snowflake to support growth, regulatory reporting, operational insight and advanced analytics across the group. the analytics engineer sits at the heart of this platform, turning raw and conformed data into trusted, well-modelled and documented data products that the business can rely on. working between data engineering and the business, the role applies software engineering best practice to analytics, building the curated (gold) layer, governed metrics and semantic models that power reporting, self-service bi and ai/ml use cases. this is an opportunity to help shape how a modern data platform is built from the ground up, and to directly influence how monex defines, measures and uses data across its entities. the role will be responsible for the design, build and ongoing maintenance of the analytics layer of the monex enterprise data platform, ensuring that data is modelled, tested and documented to a standard that supports business intelligence, regulatory and financial reporting, and future decision making. responsibilities data modelling & transformation design, build and maintain dbt models across the silver and gold layers, applying dimensional modelling (facts, dimensions, slowly changing dimensions) and consistent naming and layering conventions. develop performant, cost-efficient sql transformations in snowflake, using incremental models, snapshots and materialisation strategies appropriately. conform data from multiple source systems and entities (e.g., trading, payments, crm, finance) into a single, coherent view of the business. data products & semantic layer deliver curated, consumption-ready data products for priority domains, with clear ownership, documentation and agreed slas. build and maintain governed semantic models and metric definitions so that kpis are calculated once and used consistently across"
+  }
+ },
+ "1002129026036_555888": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555888,
+  "date": "2026-12-27T12:05:59+00:00",
+  "link": "https://t.me/revacancy_global/555888",
+  "text": "🟥 Product Manager - Analytics & Data Platforms | 5 year(s) | Senior | IC\n▫️ Moneris | Payments/FinTech\n▫️ 100k - 130k CAD Annually\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, snowflake, dbt, redshift, bigquery, databricks, tableau, power_bi\nTags: #red #it #it_product_mgmt\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Product Manager - Analytics & Data Platforms 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/moneris-product-manager-analytics-data-platforms-769371",
+   "title": "Product Manager - Analytics & Data Platforms",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "your moneris career - the opportunity we are looking for a strategic and technically skilled data product manager to lead the development and evolution of moneris' internal analytics and data platforms. in this role, you will shape the vision, strategy, and roadmap for data products that enable analytics, support informed decision-making, and deliver measurable business value across the organization. you will oversee the end-to-end data lifecycle, including data ingestion, storage, transformation, processing, analytics, visualization, security, and governance. working closely with data engineering, analytics, platform engineering, and business stakeholders, you will prioritize and deliver scalable, secure, and accessible data solutions that accelerate time-to-insight and support advanced analytics and ai/ml capabilities. your focus will be on treating data as a product, ensuring moneris' internal data platforms evolve to meet business needs, improve operational efficiency, and enable teams to make better use of data. location: you will be based in our etobicoke office, balancing in-office collaboration with remote flexibility. reporting relationship : you will report to the vp, corporate data analytics. posting type: replacement. salary range: the expected base salary range for this role is $100,000 - $130,000. total compensation may also include variable or discretionary incentive components, including but not limited to bonuses and commissions. individual job offers are determined by various factors, including experience, education, skills, certifications, and other business needs. your moneris career - what you'll do define and execute the product vision, strategy, and 3- to 18-month roadmap for moneris' internal analytics and data platforms, aligning priorities with business objectives and user needs. lead the development and evolution of cloud-based data platforms, overseeing capabilities across data ingestion, storage, transformation, processing, analytics, and visualization. own the intake, evaluation, and prioritization of data and analytics requests, balancing business value, technical complexity, data availability, governance requirements, and delivery capacity. collaborate with data engineering, analytics, platform engineering, and business teams to translate requirements into actionable user stories, manage product backlogs, and deliver end-to-end data solutions. drive the adoption of data products and platform capabilities by establishing feedback loops with internal stakeholders, addressing user needs, and supporting product lifecycle management and migration. ensure data and analytics platforms and products meet requirements for security, privacy, compliance, governance, scalability, and performance. lead agile product delivery activities, including sprint planning, reviews, and retrospectives, to support continuous improvement and delivery of business value. define and monitor product performance through objectives and key results"
   }
  }
 }
