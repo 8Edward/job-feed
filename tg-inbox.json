@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 115 дн."
+   "why": "висит 116 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 81 дн."
+   "why": "висит 82 дн."
   }
  },
  "1002129026036_471221": {
@@ -5052,46 +5052,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139927130 | Employcity | Аналитик данных сейлз и маркетинг | Москва |  | posted: 2026-11-27",
   "status": "new",
   "fav": false
- },
- "w_3695d265bf21": {
-  "source": "web",
-  "title": "Data Platform engineer",
-  "company": "UZUM TECHNOLOGIES. IT",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139928159",
-  "date": "2026-11-27T14:52:44.544000+03:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139928159 | UZUM TECHNOLOGIES. IT | Data Platform engineer | Москва |  | posted: 2026-11-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_59b34799a23a": {
-  "source": "web",
-  "title": "Разработчик DWH",
-  "company": "БАНК ИНТЕЗА",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139928625",
-  "date": "2026-11-27T15:05:18.617000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139928625 | БАНК ИНТЕЗА | Разработчик DWH | Москва |  | posted: 2026-11-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "1003810034743_1738": {
   "chat": "Аналитика Вакансии | Analytics Job",
@@ -16695,133 +16655,6 @@
    "text": "business unit tencent games was established in 2003. we are a leading global platform for game development, operations and publishing, and the largest online game community in china. tencent games has developed and operated over 140 games. we provide cross-platform interactive entertainment experience for more than 800 million users in over 200 countries and regions around the world. honor of kings, pubg mobile, and league of legends, are some of our most popular titles around the world. meanwhile, we actively promote the development of esports industry, work with global partners to build an open, collaborative and symbiotic industrial ecology, and create high-quality digital life experiences for players. what the role entails responsibilities 1. partner with video, image, audio, and other multimodal model teams to support their data production needs. build an industry-leading data production engine and continuously improve data scale, quality, and iteration efficiency to support multimodal generative model training. 2. build data-centric multimodal data processing pipelines, covering key components such as operator development, cross-modal retrieval, content understanding, and data quality filtering. 3. develop highly available, high-throughput data storage and serving frameworks, continuously optimizing multimodal data storage and retrieval efficiency. 4. under the guidance of a mentor, tackle core architectural challenges in one of the following areas: large-scale distributed computing and scheduling, massive-scale multimodal storage, or cross-modal retrieval. 5. help build fully automated and end-to-end traceable data pipelines, including job-level fault tolerance and self-healing, automated quality monitoring, data versioning and lineage, and data experiment attribution systems. 6. collaborate closely with algorithm teams to develop and maintain data solutions for cutting-edge models. continuously improve training data quality and scale, jointly define interfaces and standards for data operators and data services, and drive improvements in model performance. who we look for qualifications 1. bachelor's degree or above in computer science, software engineering, mathematics, electronic information engineering, automation, or a related field. 2. strong computer science fundamentals and proficiency in at least one of the following programming languages: java, c++, go, rust, or python. experience in backend system development is required. 3. strong learning agility, intellectual curiosity, self-motivation, and excellent communication and collaboration skills. 4. in-depth understanding of the architecture and scheduling mechanisms of at least one of the following frameworks: ray, spark, or flink. hands-on experience with large-scale data processing through coursework, academic projects, or internships. familiarity with kubernetes batch scheduling or gpu scheduling is a plus. 5. understanding of the core design principles of object storage, data la"
   }
  },
- "1002129026036_555447": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555447,
-  "date": "2026-12-27T06:00:14+00:00",
-  "link": "https://t.me/revacancy_global/555447",
-  "text": "🟨 CW - Intermediate Data Quality Analyst VQI | 3 year(s) | Middle | IC\n▫️ University of Arkansas for Medical Sciences | Healthcare\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #yellow #operations #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "CW - Intermediate Data Quality Analyst VQI 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/university-of-arkansas-for-medical-sciences-cw-intermediate-data-quality-analyst-vqi-768866",
-   "title": "CW - Intermediate Data Quality Analyst VQI",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "closing date: 12/31/2026 type of position: job type: contractor work shift: institution name: university of arkansas for medical sciences the university of arkansas for medical sciences (uams) has a unique combination of education, research, and clinical programs that encourages and supports teamwork and diversity. we champion being a collaborative health care organization, focused on improving patient care and the lives of arkansans. the safety of our team members at the university of arkansas for medical sciences is our top priority. for this reason, successful applicants for this position must be fully vaccinated against covid-19 or have an approved medical or religious exemption on file with our student & employee health services dept. uams will adhere to all federal, state and local regulations and will obtain necessary proof of vaccination prior to employment to ensure compliance. below you will find the details for the position including any supplementary documentation and questions you should review before applying for the opening. to apply for the position, please click the apply link/button. the university of arkansas is an equal opportunity, affirmative action institution. the university does not discriminate in its education programs or activities (including in admission and employment) on the basis of age, race, color, national origin, disability, religion, marital or parental status, protected veteran status, military service, genetic information, or sex (including pregnancy, sexual orientation, and gender identity). federal law prohibits the university from discriminating on these bases. questions or concerns about the application of title ix, which prohibits discrimination on the basis of sex, may be sent to the university's title ix coordinator at this link and to the u.s. department of education office for civil rights. persons must have proof of legal authority to work in the united states on the first day of employment. all application information is subject to public disclosure under the arkansas freedom of information act. department: ice | cw susl administration - vqi summary of job duties: ensures the accuracy, completeness, and reliability of data within an organization. uses various tools and techniques to identify and resolve data quality issues, establish data quality standards, and develop processes to maintain data integrity. collaborates with cross-functional teams to improve data quality and provide insights to support decision-making processes. qualifications: minimum qualifications bachelors degree three (3) years of it job-specific experience or other relevant job experience qualification equivalencies: additional information: key responsibilities description assists project and grant investigators in executing evaluation deliverables in externally funded research projects. administers new and existing project/research databases and establishes quality control protocols. manages data collection from a number of "
-  }
- },
- "1002129026036_555449": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555449,
-  "date": "2026-12-27T06:00:15+00:00",
-  "link": "https://t.me/revacancy_global/555449",
-  "text": "🟨 CW - Intermediate Data Quality Analyst STS | 3 year(s) | Middle | IC\n▫️ University of Arkansas for Medical Sciences | Healthcare\n▫️ United States of America | Little Rock\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #yellow #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "CW - Intermediate Data Quality Analyst STS 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/university-of-arkansas-for-medical-sciences-cw-intermediate-data-quality-analyst-sts-768867",
-   "title": "CW - Intermediate Data Quality Analyst STS",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "closing date: 12/31/2026 type of position: job type: contractor work shift: institution name: university of arkansas for medical sciences the university of arkansas for medical sciences (uams) has a unique combination of education, research, and clinical programs that encourages and supports teamwork and diversity. we champion being a collaborative health care organization, focused on improving patient care and the lives of arkansans. the safety of our team members at the university of arkansas for medical sciences is our top priority. for this reason, successful applicants for this position must be fully vaccinated against covid-19 or have an approved medical or religious exemption on file with our student & employee health services dept. uams will adhere to all federal, state and local regulations and will obtain necessary proof of vaccination prior to employment to ensure compliance. below you will find the details for the position including any supplementary documentation and questions you should review before applying for the opening. to apply for the position, please click the apply link/button. the university of arkansas is an equal opportunity, affirmative action institution. the university does not discriminate in its education programs or activities (including in admission and employment) on the basis of age, race, color, national origin, disability, religion, marital or parental status, protected veteran status, military service, genetic information, or sex (including pregnancy, sexual orientation, and gender identity). federal law prohibits the university from discriminating on these bases. questions or concerns about the application of title ix, which prohibits discrimination on the basis of sex, may be sent to the university's title ix coordinator at this link and to the u.s. department of education office for civil rights. persons must have proof of legal authority to work in the united states on the first day of employment. all application information is subject to public disclosure under the arkansas freedom of information act. department: ice | cw cvsl administration ip nc - sts summary of job duties: ensures the accuracy, completeness, and reliability of data within an organization. uses various tools and techniques to identify and resolve data quality issues, establish data quality standards, and develop processes to maintain data integrity. collaborates with cross-functional teams to improve data quality and provide insights to support decision-making processes. qualifications: minimum qualifications bachelors degree three (3) years of it job-specific experience or other relevant job experience key responsibilities description assists project and grant investigators in executing evaluation deliverables in externally funded research projects. administers new and existing project/research databases and establishes quality control protocols. manages data collection from a number of sources and resolves any issues regarding data "
-  }
- },
- "1002129026036_555451": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555451,
-  "date": "2026-12-27T06:07:15+00:00",
-  "link": "https://t.me/revacancy_global/555451",
-  "text": "🟪 Senior Data Platform Engineer | 7 year(s) | Senior | IC\n▫️ Collin College | Higher education\n▫️ 96.8k - 118k USD Annually\n▫️ United States of America | Plano\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, databricks, sql, python\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Platform Engineer 7 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/collin-college-senior-data-platform-engineer-768873",
-   "title": "Senior Data Platform Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "primary location: 4800 preston park boulevard, plano, texas, 75093 we are searching for candidates that meet the required qualifications and experience and are able to perform the essential duties and responsibilities. job summary: responsible for developing, maintaining, and improving the college's enterprise data platform and associated technologies. exhibit proficiency and expertise in modern cloud data platforms, data engineering, and data management. serve as the primary technical subject matter expert for the platform, collaborating with institutional stakeholders to deliver scalable, secure, and reliable data solutions. act as a mentor for other departmental staff, providing technical guidance and developing internal data engineering capabilities. required qualifications: essential duties and responsibilities participate in the implementation, configuration, and ongoing development of the college's enterprise data platform, collaborating with implementation partners, departmental staff, and institutional stakeholders. design, develop, and maintain scalable data pipelines and integrations to facilitate the ingestion, transformation, and delivery of data from enterprise applications and other institutional and external data sources. develop and maintain data models, structures, and transformations that support the organization of data across raw, refined, and curated data layers. collaborate with the institutional research office (iro) to define data requirements, develop and validate curated data sets and endpoints, and support institutional reporting, analytics, and other data-driven initiatives. serve as a key custodian in the data governance program and partner with institutional data governance stakeholders to implement established policies and standards through technical capabilities supporting data quality, cataloging, lineage, classification, retention, and access management. administer and maintain the college's enterprise data platform, including platform configuration, environment management, resource utilization, system monitoring, and performance optimization. implement and maintain appropriate security and access controls in collaboration with information security and other technology services teams to ensure the protection and appropriate use of institutional data. monitor and optimize platform consumption and associated costs, identifying opportunities to improve operational efficiency and resource utilization. provide technical support and troubleshooting assistance for data pipelines, integrations, and platform functionality. investigate and resolve data processing, availability, and performance issues. establish and promote consistent data engineering practices, including development standards, source control, testing, deployment, and documentation. collaborate with erp application developers and other technical staff to develop and maintain data solutions. provide technical guidance, mentoring, and cross-training to expan"
-  }
- },
- "1002129026036_555452": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555452,
-  "date": "2026-12-27T06:07:45+00:00",
-  "link": "https://t.me/revacancy_global/555452",
-  "text": "🟪 Director of Data Engineering | 6 year(s) | Senior | Lead\n▫️ Grüns | Nutrition supplements\n▫️ 200k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: bigquery, sql, python, dbt, fivetran\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Director of Data Engineering 6 year(s) Senior Lead",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/gruns-director-of-data-engineering-768874",
-   "title": "Director of Data Engineering",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: director of data engineering location: remote we're so happy you're here! thank you for checking our job out and we hope to have the chance to meet you in our interview process! about the role every board number, retail report, and marketing decision at grüns runs through our data platform. as director of data engineering, you will own that platform and lead the team that builds it. we moved fast to get here, and now we're building the foundation for an enterprise-level data function: cleaner models, less tech debt, and numbers everyone trusts. this role is part of our remote hq! we have a fully remote, high-trust work environment - and also come together on a biannual basis for amazing off-sites where we can connect irl. in this role, you will: own the data roadmap and company data model, with a single source of truth for core business data refactor legacy jobs and tech debt so the platform scales with the business keep pipelines resilient so data stays available, accurate, and trusted across the company manage warehouse and infrastructure cost as data volume grows run our intake process and sprint cadence, prioritizing requests by business impact and staying flexible when priorities shift lead and coach a small team through code reviews, feedback, and clear growth paths, and get hands-on when the work needs it connect new enterprise systems, such as erp, into the warehouse make the team ai-native, using ai agents for development, incident investigation, and data quality we're looking for someone who: has 6-7+ years in data architecture or data engineering, including 2+ years leading teams has built and scaled cloud data platforms (bigquery or similar) is strong in sql, python, and dbt or a similar modeling framework has deep data modeling experience and starts from business concepts before tables has built data quality, governance, and monitoring practices that teams trust has run sprint-based intake and prioritization for a team serving many stakeholders is comfortable with elt tools like fivetran, orbitrail and enterprise systems (erp experience is a plus) comes from dtc or cpg (preferred) approach to the role: starts with the business question, then picks the simplest technology that answers it gets fundamentals right first: integrity, governance, observability treats a trust problem in the data as urgent prioritizes ruthlessly against their own time and everyone else's stays in the weeds when needed while leading the team coaches engineers to grow into senior contributors and managers uses ai agents daily and teaches the team to do the same compensation & benefits: at grüns, we're committed to providing a competitive total compensation package — grounded in market data that considers our size, stage, industry, and location. for this role, the base salary is $200,000 plus bonus + incentive compensation depending on experience, paired with a comprehensive benefits package designed to support the well-being and growth of our team. a bit"
-  },
-  "archived": true
- },
- "1002129026036_555455": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555455,
-  "date": "2026-12-27T06:15:16+00:00",
-  "link": "https://t.me/revacancy_global/555455",
-  "text": "🟥 Lead Analytics Engineer, Finance | 5 year(s) | Senior | Lead\n▫️ Atomic Industries, Inc. | Manufacturing technology\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, dbt, airflow, snowflake, bigquery, redshift\nTags: #red #finance #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Lead Analytics Engineer, Finance 5 year(s) Senior Lead",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/atomic-industries-inc-lead-analytics-engineer-finance-768877",
-   "title": "Lead Analytics Engineer, Finance",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: lead analytics engineer, finance location: remote about atomic atomic industries is reinventing how the world makes things. from cars and aerospace systems to medical devices and packaging, most physical goods begin life in a mold or are shaped by a manufacturing tool. producing these tools has always been slow, manual, and dependent on scarce expertise, taking weeks or months. we're changing that. at our detroit headquarters, we combine the industrial dna of america's manufacturing heartland with the speed, intelligence, and precision of silicon valley. our ai-driven platform tackles the hardest problems in geometry, process planning, and fabrication, collapsing production timelines from months to days and soon, minutes. we don't just build software; we run a fully operational factory where our technology produces production-grade tooling every week, enabling tight feedback loops and rapid iteration. backed by top-tier investors, we're restoring speed, flexibility, and capability to the american industrial base. our mission is to make manufacturing as agile and scalable as the digital world, and in doing so, rebuild the infrastructure of the physical economy. role overview we're hiring a lead analytics engineer, finance to build the data foundation of atomic's finance operating system. this is a hands-on role: you'll build the pipelines, data models, and ai tools yourself, with room to build a team as we grow. you'll connect the company's financial and operational data, from our accounting, spend, and planning systems to the production data captured on the factory floor, into one clean, trusted source of truth. on top of it, you'll build the reporting, ai tools, and automations that let a small finance team see the business clearly and move fast. the bar: every analysis, whether done by a person or an ai agent, starts from the same numbers. you'll partner with finance, accounting, operations, and engineering, and help bring finance into nucleus, atomic's internal platform. this is the founding data role on the finance team, reporting to the head of finance. it's built for someone who wants to define what a modern, ai-native finance function looks like inside a manufacturing tech company. key responsibilities build and own atomic's finance data infrastructure: connect our accounting, spend, and planning systems into one trusted source of truth that every report, model, and agent starts from. connect operational data to finance, turning production and equipment data such as machine time, cycle times, materials, and scrap into clear insight on cost, margin, and capacity. make accuracy non-negotiable. logic is tested and ties to the general ledger, with reconciliation checks and controls, so accounting and leadership trust every number. work with finance and accounting to define the common structure (entities, departments, accounts, jobs, cost allocation) once, so every report and tool inherits the same definitions. bring plan and actuals tog"
-  },
-  "archived": true
- },
  "1002129026036_555467": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17238,6 +17071,158 @@
    "only": [],
    "countries": [],
    "text": "your moneris career - the opportunity we are looking for a strategic and technically skilled data product manager to lead the development and evolution of moneris' internal analytics and data platforms. in this role, you will shape the vision, strategy, and roadmap for data products that enable analytics, support informed decision-making, and deliver measurable business value across the organization. you will oversee the end-to-end data lifecycle, including data ingestion, storage, transformation, processing, analytics, visualization, security, and governance. working closely with data engineering, analytics, platform engineering, and business stakeholders, you will prioritize and deliver scalable, secure, and accessible data solutions that accelerate time-to-insight and support advanced analytics and ai/ml capabilities. your focus will be on treating data as a product, ensuring moneris' internal data platforms evolve to meet business needs, improve operational efficiency, and enable teams to make better use of data. location: you will be based in our etobicoke office, balancing in-office collaboration with remote flexibility. reporting relationship : you will report to the vp, corporate data analytics. posting type: replacement. salary range: the expected base salary range for this role is $100,000 - $130,000. total compensation may also include variable or discretionary incentive components, including but not limited to bonuses and commissions. individual job offers are determined by various factors, including experience, education, skills, certifications, and other business needs. your moneris career - what you'll do define and execute the product vision, strategy, and 3- to 18-month roadmap for moneris' internal analytics and data platforms, aligning priorities with business objectives and user needs. lead the development and evolution of cloud-based data platforms, overseeing capabilities across data ingestion, storage, transformation, processing, analytics, and visualization. own the intake, evaluation, and prioritization of data and analytics requests, balancing business value, technical complexity, data availability, governance requirements, and delivery capacity. collaborate with data engineering, analytics, platform engineering, and business teams to translate requirements into actionable user stories, manage product backlogs, and deliver end-to-end data solutions. drive the adoption of data products and platform capabilities by establishing feedback loops with internal stakeholders, addressing user needs, and supporting product lifecycle management and migration. ensure data and analytics platforms and products meet requirements for security, privacy, compliance, governance, scalability, and performance. lead agile product delivery activities, including sprint planning, reviews, and retrospectives, to support continuous improvement and delivery of business value. define and monitor product performance through objectives and key results"
+  }
+ },
+ "1002129026036_555938": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555938,
+  "date": "2026-12-27T13:11:18+00:00",
+  "link": "https://t.me/revacancy_global/555938",
+  "text": "🟪 Senior Data Engineer | Senior | IC\n▫️ Rapid7 | Cybersecurity\n▫️ 130k - 175.9k USD Annually\n▫️ United States of America | Boston\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, fivetran, airflow, dbt, terraform, python, sql, tableau\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/rapid7-senior-data-engineer-769435",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about the team rapid7's data engineering team sits within business intelligence and serves as the central hub for enterprise data, building and operating the infrastructure that connects our business systems, powers our data warehouse, and delivers trusted data for reporting, analytics, and operational use cases. our stack includes snowflake, fivetran, apache airflow on aws mwaa, dbt, tableau, and aws services such as s3, ecs, and secrets manager. about the role as a senior data engineer, your primary responsibility will be to lead the technical direction and day-to-day engineering of rapid7's enterprise data infrastructure. specifically, your focus will be to: own and evolve our data infrastructure, administering snowflake, fivetran, and supporting aws services (mwaa, s3, ecs, secrets manager) and guiding decisions on platform architecture, performance, capacity, and cost build and maintain ingestion pipelines using fivetran and custom python applications on ecs, integrating apis and source systems with appropriate validation, error handling, retries, and recovery deliver outbound integrations and governed data access for ai applications and downstream systems such as workato and salesforce, partnering with data governance and security teams to apply access controls, protect sensitive information, and provide clear data definitions lead orchestration and infrastructure automation by developing airflow workflows on aws mwaa and extending terraform coverage to improve consistency and deployment safety advance engineering practices by improving ci/cd, testing, code review, and release processes, using agentic ai to streamline development while maintaining quality and security, and mentoring fellow engineers through reusable patterns manage access and security across snowflake and dbt, including role hierarchies, service accounts, credential management, access reviews, and offboarding, applying least-privilege principles improve observability and reliability by partnering with analytics engineering to monitor pipelines through hedwig (our custom observability tool) define pipeline priorities and slas, investigate incidents, and resolve recurring failures partner with analytics engineering and data governance on foundational data models and standards for naming, documentation, ownership, data quality, classification, retention, and access, translating business needs into durable, dependable data services the skills and qualities you'll bring include: bring strong experience building and operating production data platforms, with ownership of infrastructure and pipelines used across an organization apply advanced sql and python skills, including developing api integrations and maintainable production code, leveraging ai responsibility in your work bring hands-on experience administering snowflake, including access controls, performance tuning, and cost optimization draw on experience with aws services such as s3, ecs, secrets manager, iam, and mwaa or "
+  }
+ },
+ "1002129026036_555939": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555939,
+  "date": "2026-12-27T13:11:18+00:00",
+  "link": "https://t.me/revacancy_global/555939",
+  "text": "🟪 Senior Analytics Engineer | 4 year(s) | Senior | IC\n▫️ Rapid7 | Cybersecurity\n▫️ 119k - 161k USD Annually\n▫️ United States of America | Boston\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, snowflake, sql, tableau, salesforce, netsuite\nTags: #purple #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Analytics Engineer 4 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/rapid7-senior-analytics-engineer-769436",
+   "title": "Senior Analytics Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "rapid7 is looking for a senior analytics engineer to build the governed, version-controlled data models behind our go-to-market (gtm) reporting. you will improve the quality, consistency, and reliability of the data that sales, marketing, and finance rely on, and help the team adopt ai tooling in how analytics engineering gets done. about the team analytics engineers sit at the intersection of business teams, analytics, and data engineering. they turn business logic into governed, version-controlled data models on the enterprise data cloud. about the role as a senior analytics engineer, your primary responsibility will be to contribute to the data models that support our go-to-market reporting, and to serve as a point person for partner teams across marketing, channel, and the broader commercial organization. specifically, your focus will be to: contribute to the revenue operations data models from requirements through production support, across pipeline, go-to-market dimensions, marketing, customer success, and channel, while maintaining data quality work with finance to ensure consistent implementation and interpretation of shared metrics such as arr and retention explore and adopt ai-enabled approaches to analytics engineering, such as scaffolding, testing, documentation, code review, and root cause analysis, and contribute to reusable agentic workflows while applying the team's guardrails and evaluation practices apply the team's standards for dbt development, sql style, testing, documentation, lineage, and ci/cd, and participate in code review partner with data engineering and data governance on source requirements (salesforce, netsuite), pipeline changes, and data quality issues translate revenue operations and finance requirements into precise, version-controlled definitions, and communicate results and risks clearly to stakeholders build and support certified tableau data sources and dashboards, keeping business logic in dbt rather than in the bi layer support and onboard analysts and junior analytics engineers through pairing and code review the skills and qualities you'll bring include: bring 4+ years of experience in analytics engineering, data engineering, or business intelligence, including delivering production data models used by multiple teams bring strong hands-on production experience with dbt, including materialization strategy, testing, macros, documentation, and ci/cd, applying version control, automated testing, code review, and documentation to analytics work apply hands-on snowflake experience, including awareness of query performance and cost optimization write advanced sql and apply working knowledge of dimensional modeling use ai coding assistants in daily development with the judgment to validate their output, and ideally bring experience building or configuring ai agents or agentic workflows that connect to data systems and tools build dashboards and published data sources in tableau, with a clear view of the boundary"
+  }
+ },
+ "w_950f394f63e5": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "ТехноНИКОЛЬ",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1442887/data-engineer",
+  "date": "2026-12-27T13:25:02.793662+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-12-27",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_555967": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555967,
+  "date": "2026-12-27T13:39:36+00:00",
+  "link": "https://t.me/revacancy_global/555967",
+  "text": "🟥 Data Engineer | IC\n▫️ Lloyds Banking Group | Banking\n▫️ 53k - 58.9k GBP Annually\n▫️ United Kingdom | Watford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/lloyds-banking-group-data-engineer-769466",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "end date friday 08 january 2027 salary range £53,073 - £58,970 we support flexible working – click here for more information on flexible working options flexible working options hybrid working, job share job description summary . job description data engineer location(s): watford, croxley green business park salary: £53,073 - £58,970 hours: full time working pattern: hybrid our work style is hybrid, which involves spending at least two days per week, or 40% of your time, at one of our office sites. what you'll be doing help build the data solutions that keep britain moving. we're transforming the technology behind our transport platform, and data is central to making that happen. as a data engineer, you'll join our transport platform within consumer lending, helping to modernise how we use data to support better business decisions, improve services and deliver meaningful outcomes for customers. you'll work alongside engineers, a product owner and an engineering lead in a collaborative team, developing solutions using qlik cloud and modern data engineering practices. you'll have the opportunity to: build data solutions that make a difference. design, develop and maintain qlik cloud dashboards, reporting capabilities and data products that help colleagues access and use information effectively. make data more useful. develop robust data models that bring together information from different sources, accurately reflecting business rules and supporting analytical needs. connect systems and information. design and maintain secure, reliable data integrations, including inbound connections and outbound reporting to third parties. improve quality and performance. investigate data quality, reconciliation and connectivity issues, optimise qlik refresh processes and help maintain reliable services. keep improving how we work. collaborate with colleagues, contribute to solution reviews and identify opportunities to simplify processes, reuse existing solutions and introduce automation. you'll be part of a team that values shared knowledge, continuous improvement and practical problem-solving. it's an opportunity to apply your engineering skills while contributing to the transformation of a platform that supports customers across the uk. why join us grow your impact at the uk's biggest digital bank, and unlock skills, progress, and career growth to match. what we're looking for we're looking for someone who can apply their technical expertise to build reliable data solutions and work collaboratively to deliver meaningful outcomes. the essential capabilities for this role are: data engineering: experience designing, developing and maintaining data solutions using qlik cloud, including dashboards, reporting templates and data products that support self-service analytics. data modelling: ability to design and maintain analytical data models, understanding source information, business rules and dependencies to ensure data is represented accurately. data integration"
+  }
+ },
+ "1002129026036_555970": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555970,
+  "date": "2026-12-27T13:40:06+00:00",
+  "link": "https://t.me/revacancy_global/555970",
+  "text": "🟪 Lead Data Engineer | Senior | Lead\n▫️ Lloyds Banking Group | Fintech\n▫️ 85.7k - 95.2k GBP Annually\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: bigquery, airflow, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Lead Data Engineer Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/lloyds-banking-group-lead-data-engineer-769469",
+   "title": "Lead Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "end date sunday 10 january 2027 salary range £85,734 - £95,260 we support flexible working – click here for more information on flexible working options flexible working options hybrid working job description summary . job description job title: lead data engineer salary: up to £93,390 (london) location: london hours: full-time (35 hours) working pattern: our work style is hybrid, which involves spending at least two days per week, or 40% of our time, at one of our office sites. colleagues with disabilities can be supported with workplace adjustments including hybrid working expectations in line with our flexibility works policy. what you’ll be doing… connected finance develops and delivers innovative propositions that help customers manage their financial lives more effectively. curve is a uk and eu fintech with a market leading payment wallet which is launching new products across several areas including the lloyds smart wallet. as lead data engineer, you will lead curve’s data engineering function and take ownership of the core data platform that underpins analytics, reporting and data-driven products across the business. you’ll lead and develop a team of three data engineers while remaining hands-on, owning data ingestion, reverse-etl and the bigquery and airflow platform. working closely with analytics, machine learning, engineering and central sre, you’ll ensure data is reliable, accessible and well governed, establish strong engineering practices and build scalable pipelines and platform capabilities that enable teams to use data effectively. why join us? if you think all banks are the same, you’re wrong. we’re a pioneering, fast-changing business that’s shaping finance as a force for good. if you’re after a role where you can have an impact and do the best work of your career, you’ve just found it what we’re looking for? data engineering leadership - proven experience leading and developing data engineers while remaining technically hands-on. strong hands-on data engineering experience, designing, building and operating reliable production data pipelines and data platforms. advanced sql skills and strong experience working with bigquery or comparable cloud data warehouse technologies. experience building and maintaining data ingestion pipelines across multiple internal and external data sources. hands-on experience with airflow or similar workflow orchestration technology, including operating production data workflows at scale. experience owning data platform reliability, performance, monitoring and engineering standards. strong understanding of data modelling, data quality, testing and governance practices. experience with reverse-etl patterns and enabling trusted data to flow from the data platform into operational systems. strong engineering judgement, with the ability to balance platform scalability, reliability, delivery speed and technical debt. excellent stakeholder management skills, with the ability to work effectively across dat"
+  }
+ },
+ "1002129026036_555973": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555973,
+  "date": "2026-12-27T13:40:07+00:00",
+  "link": "https://t.me/revacancy_global/555973",
+  "text": "🟪 BI Engineer | 5 year(s) | Senior | IC\n▫️ Lloyds Banking Group | Fintech\n▫️ 78.3k - 87k GBP Annually\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: looker, dbt, bigquery, git\nTags: #purple #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "BI Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/lloyds-banking-group-bi-engineer-769472",
+   "title": "BI Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "end date sunday 10 january 2027 salary range £78,372 - £87,080 we support flexible working – click here for more information on flexible working options flexible working options hybrid working job description summary . job description job title: senior bi engineer salary: up to £87,080 (london) location: london hours: full-time (35 hours) working pattern: our work style is hybrid, which involves spending at least two days per week, or 40% of our time, at one of our office sites. colleagues with disabilities can be supported with workplace adjustments including hybrid working expectations in line with our flexibility works policy. what you’ll be doing… connected finance develops and delivers innovative propositions that help customers manage their financial lives more effectively. curve is a uk and eu fintech with a market leading payment wallet which is launching new products across several areas including the lloyds smart wallet. as a bi engineer, you’ll join our central data team and play a key role in rebuilding our bi platform around true self-service. you’ll own the looker semantic layer and ensure our data models become high-quality, trusted data products that teams use every day, with usability, governance, maintainability and scalability at their core. sitting between our analysts and data and analytics engineers, you’ll translate business needs into clear technical specifications, own the kpi playbook and certification framework, and build automated testing, monitoring and alerting into the bi layer. you’ll also lead our work on text-to-analytics using tools such as looker agents, drive onboarding and adoption of self-service bi, and work closely with the head of bi to shape how curve uses data across the business. why join us? if you think all banks are the same, you’re wrong. we’re a pioneering, fast-changing business that’s shaping finance as a force for good. if you’re after a role where you can have an impact and do the best work of your career, you’ve just found it. what we’re looking for? 5+ years’ hands-on analytics or bi experience, with a track record of deep-dive analysis using sql and modern self-service tools. strong hands-on experience building and maintaining semantic layers, ideally using looker and lookml. proven data modelling experience, with a strong understanding of design patterns such as star schema and one big table, and their impact on bi performance. a clear understanding of grain, relationships and fan-outs, and how these contribute to a reliable bi source of truth. advanced experience with dbt or similar frameworks, applying software engineering practices such as ci/cd to the transformation layer. experience working with git, merge requests and peer review. ability to translate business requirements into clear technical specifications for engineers without losing the original business intent. experience with bigquery or a similar cloud data warehouse. strong understanding of data quality principles. a track re"
+  }
+ },
+ "1002129026036_555980": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555980,
+  "date": "2026-12-27T13:40:45+00:00",
+  "link": "https://t.me/revacancy_global/555980",
+  "text": "🟪 Elastic Data Engineer (TS/SCI) | 4 year(s) | Middle | IC\n▫️ Vantor | Geospatial intelligence\n▫️ 115k - 155k USD Annually\n▫️ United States of America | Herndon\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: elastic, openshift, helm, git\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Elastic Data Engineer (TS/SCI) 4 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/vantor-elastic-data-engineer-ts-sci-769479",
+   "title": "Elastic Data Engineer (TS/SCI)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "vantor is forging the new frontier of spatial intelligence, helping decision makers and operators navigate what’s happening now and shape what’s coming next. vantor is a place for problem solvers, changemakers, and go-getters—where people are working together to help our customers see the world differently, and in doing so, be seen differently. come be part of a mission, not just a job, where you can: shape your own future, build the next big thing, and change the world. to be eligible for this position, you must be a u.s. citizen. this position requires an active u.s. government security clearance, applicants who do not currently hold the required clearance will not be eligible for consideration. employment for cleared roles is contingent upon verification of clearance status.&#xa;&#xa; export control/itar: certain roles may be subject to u.s. export control laws, requiring u.s. person status as defined by 8 u.s.c. 1324b(a)(3). please review the job details below. this position requires an active u.s. government security clearance at the ts/sci level. vantor is seeking an elastic data engineer to help operate elasticsearch clusters on red hat openshift using elastic cloud on kubernetes (eck). you’ll work with the data ingest team to onboard data, validate that it’s indexed and searchable, and troubleshoot issues across clusters supporting internal teams and external users. you’ll handle routine operational work and partner with experienced engineers on upgrades, performance tuning, and more complex cluster changes. responsibilities: monitor cluster health, resource usage, and indexing performance. investigate issues such as failed writes, unavailable shards, and storage pressure. maintain eck deployment configurations and helm values in git. use argo cd to deploy changes to openshift and verify cluster health after rollouts. work with the data ingest team to onboard and update data feeds. validate index mappings, check document counts and freshness, and troubleshoot issues between the source pipeline and elasticsearch. help configure and validate index templates, ingest endpoints, and access for approved users and applications across internal and external clusters. support planned upgrades and routine maintenance. document deployment steps, troubleshooting procedures, and recurring fixes. work approximately 90% on-site in a sensitive compartmented information facility (scif). minimum qualifications: u.s. citizenship and a current or active ts/sci and ability to obtain a ci poly 4+ years of experience in data engineering, platform engineering, devsecops, software engineering, or a related technical field. hands-on experience supporting an elasticsearch deployment, including indexing and querying data, reviewing index mappings, and checking cluster health. experience troubleshooting a containerized workload on red hat openshift or kubernetes by reviewing logs, events, and resource status. experience contributing to a git-based application deployme"
   }
  }
 }
