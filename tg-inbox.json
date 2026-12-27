@@ -975,7 +975,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_2488a2ab963c": {
@@ -1011,7 +1011,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_8456184ecd98": {
@@ -1047,7 +1047,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_b8e24b4bc5c6": {
@@ -1083,7 +1083,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_926accbe52d2": {
@@ -1130,7 +1130,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_fe72a8fe6731": {
@@ -16659,140 +16659,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_555861": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555861,
-  "date": "2026-12-27T11:41:53+00:00",
-  "link": "https://t.me/revacancy_global/555861",
-  "text": "🟥 Analytics Engineer | 5 year(s) | Senior | IC\n▫️ Monex | Financial services\n▫️ 80k - 100k CAD Annually\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, dbt, sql, python, git, ci/cd, github, azure_devops\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/monex-analytics-engineer-769341",
-   "title": "Analytics Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "monex is a leading global financial solutions provider, offering a complete set of tools to support business growth and strategic financial operations. we specialize in fx risk management and international payments, helping corporate and institutional clients design tailored fx solutions to navigate currency volatility with confidence. our team of fx specialists implement well-considered currency strategies, offering dedicated support to help clients manage their payment needs, whether for goods, services, or direct investments. in 2025, monex facilitated $198 billion in fx turnover and managed $16.1 billion in assets. with offices across north america (canada, the us, and mexico), asia (singapore), and europe (the uk, spain, and the netherlands), we serve over 70,000 clients worldwide. by combining global reach with deep local market expertise, monex enhances businesses with a suite of financial solutions and fx market analysis to help optimize efficiency, mitigate currency risk, and protect margins in an increasingly complex financial landscape. role overview monex is building a global, governed enterprise data platform (medp) on snowflake to support growth, regulatory reporting, operational insight and advanced analytics across the group. the analytics engineer sits at the heart of this platform, turning raw and conformed data into trusted, well-modelled and documented data products that the business can rely on. working between data engineering and the business, the role applies software engineering best practice to analytics, building the curated (gold) layer, governed metrics and semantic models that power reporting, self-service bi and ai/ml use cases. this is an opportunity to help shape how a modern data platform is built from the ground up, and to directly influence how monex defines, measures and uses data across its entities. the role will be responsible for the design, build and ongoing maintenance of the analytics layer of the monex enterprise data platform, ensuring that data is modelled, tested and documented to a standard that supports business intelligence, regulatory and financial reporting, and future decision making. responsibilities data modelling & transformation design, build and maintain dbt models across the silver and gold layers, applying dimensional modelling (facts, dimensions, slowly changing dimensions) and consistent naming and layering conventions. develop performant, cost-efficient sql transformations in snowflake, using incremental models, snapshots and materialisation strategies appropriately. conform data from multiple source systems and entities (e.g., trading, payments, crm, finance) into a single, coherent view of the business. data products & semantic layer deliver curated, consumption-ready data products for priority domains, with clear ownership, documentation and agreed slas. build and maintain governed semantic models and metric definitions so that kpis are calculated once and used consistently across"
-  }
- },
- "1002129026036_555888": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555888,
-  "date": "2026-12-27T12:05:59+00:00",
-  "link": "https://t.me/revacancy_global/555888",
-  "text": "🟥 Product Manager - Analytics & Data Platforms | 5 year(s) | Senior | IC\n▫️ Moneris | Payments/FinTech\n▫️ 100k - 130k CAD Annually\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, snowflake, dbt, redshift, bigquery, databricks, tableau, power_bi\nTags: #red #it #it_product_mgmt\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Product Manager - Analytics & Data Platforms 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/moneris-product-manager-analytics-data-platforms-769371",
-   "title": "Product Manager - Analytics & Data Platforms",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "your moneris career - the opportunity we are looking for a strategic and technically skilled data product manager to lead the development and evolution of moneris' internal analytics and data platforms. in this role, you will shape the vision, strategy, and roadmap for data products that enable analytics, support informed decision-making, and deliver measurable business value across the organization. you will oversee the end-to-end data lifecycle, including data ingestion, storage, transformation, processing, analytics, visualization, security, and governance. working closely with data engineering, analytics, platform engineering, and business stakeholders, you will prioritize and deliver scalable, secure, and accessible data solutions that accelerate time-to-insight and support advanced analytics and ai/ml capabilities. your focus will be on treating data as a product, ensuring moneris' internal data platforms evolve to meet business needs, improve operational efficiency, and enable teams to make better use of data. location: you will be based in our etobicoke office, balancing in-office collaboration with remote flexibility. reporting relationship : you will report to the vp, corporate data analytics. posting type: replacement. salary range: the expected base salary range for this role is $100,000 - $130,000. total compensation may also include variable or discretionary incentive components, including but not limited to bonuses and commissions. individual job offers are determined by various factors, including experience, education, skills, certifications, and other business needs. your moneris career - what you'll do define and execute the product vision, strategy, and 3- to 18-month roadmap for moneris' internal analytics and data platforms, aligning priorities with business objectives and user needs. lead the development and evolution of cloud-based data platforms, overseeing capabilities across data ingestion, storage, transformation, processing, analytics, and visualization. own the intake, evaluation, and prioritization of data and analytics requests, balancing business value, technical complexity, data availability, governance requirements, and delivery capacity. collaborate with data engineering, analytics, platform engineering, and business teams to translate requirements into actionable user stories, manage product backlogs, and deliver end-to-end data solutions. drive the adoption of data products and platform capabilities by establishing feedback loops with internal stakeholders, addressing user needs, and supporting product lifecycle management and migration. ensure data and analytics platforms and products meet requirements for security, privacy, compliance, governance, scalability, and performance. lead agile product delivery activities, including sprint planning, reviews, and retrospectives, to support continuous improvement and delivery of business value. define and monitor product performance through objectives and key results"
-  }
- },
- "1002129026036_555938": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555938,
-  "date": "2026-12-27T13:11:18+00:00",
-  "link": "https://t.me/revacancy_global/555938",
-  "text": "🟪 Senior Data Engineer | Senior | IC\n▫️ Rapid7 | Cybersecurity\n▫️ 130k - 175.9k USD Annually\n▫️ United States of America | Boston\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, fivetran, airflow, dbt, terraform, python, sql, tableau\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rapid7-senior-data-engineer-769435",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about the team rapid7's data engineering team sits within business intelligence and serves as the central hub for enterprise data, building and operating the infrastructure that connects our business systems, powers our data warehouse, and delivers trusted data for reporting, analytics, and operational use cases. our stack includes snowflake, fivetran, apache airflow on aws mwaa, dbt, tableau, and aws services such as s3, ecs, and secrets manager. about the role as a senior data engineer, your primary responsibility will be to lead the technical direction and day-to-day engineering of rapid7's enterprise data infrastructure. specifically, your focus will be to: own and evolve our data infrastructure, administering snowflake, fivetran, and supporting aws services (mwaa, s3, ecs, secrets manager) and guiding decisions on platform architecture, performance, capacity, and cost build and maintain ingestion pipelines using fivetran and custom python applications on ecs, integrating apis and source systems with appropriate validation, error handling, retries, and recovery deliver outbound integrations and governed data access for ai applications and downstream systems such as workato and salesforce, partnering with data governance and security teams to apply access controls, protect sensitive information, and provide clear data definitions lead orchestration and infrastructure automation by developing airflow workflows on aws mwaa and extending terraform coverage to improve consistency and deployment safety advance engineering practices by improving ci/cd, testing, code review, and release processes, using agentic ai to streamline development while maintaining quality and security, and mentoring fellow engineers through reusable patterns manage access and security across snowflake and dbt, including role hierarchies, service accounts, credential management, access reviews, and offboarding, applying least-privilege principles improve observability and reliability by partnering with analytics engineering to monitor pipelines through hedwig (our custom observability tool) define pipeline priorities and slas, investigate incidents, and resolve recurring failures partner with analytics engineering and data governance on foundational data models and standards for naming, documentation, ownership, data quality, classification, retention, and access, translating business needs into durable, dependable data services the skills and qualities you'll bring include: bring strong experience building and operating production data platforms, with ownership of infrastructure and pipelines used across an organization apply advanced sql and python skills, including developing api integrations and maintainable production code, leveraging ai responsibility in your work bring hands-on experience administering snowflake, including access controls, performance tuning, and cost optimization draw on experience with aws services such as s3, ecs, secrets manager, iam, and mwaa or "
-  }
- },
- "1002129026036_555939": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555939,
-  "date": "2026-12-27T13:11:18+00:00",
-  "link": "https://t.me/revacancy_global/555939",
-  "text": "🟪 Senior Analytics Engineer | 4 year(s) | Senior | IC\n▫️ Rapid7 | Cybersecurity\n▫️ 119k - 161k USD Annually\n▫️ United States of America | Boston\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, snowflake, sql, tableau, salesforce, netsuite\nTags: #purple #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Analytics Engineer 4 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rapid7-senior-analytics-engineer-769436",
-   "title": "Senior Analytics Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "rapid7 is looking for a senior analytics engineer to build the governed, version-controlled data models behind our go-to-market (gtm) reporting. you will improve the quality, consistency, and reliability of the data that sales, marketing, and finance rely on, and help the team adopt ai tooling in how analytics engineering gets done. about the team analytics engineers sit at the intersection of business teams, analytics, and data engineering. they turn business logic into governed, version-controlled data models on the enterprise data cloud. about the role as a senior analytics engineer, your primary responsibility will be to contribute to the data models that support our go-to-market reporting, and to serve as a point person for partner teams across marketing, channel, and the broader commercial organization. specifically, your focus will be to: contribute to the revenue operations data models from requirements through production support, across pipeline, go-to-market dimensions, marketing, customer success, and channel, while maintaining data quality work with finance to ensure consistent implementation and interpretation of shared metrics such as arr and retention explore and adopt ai-enabled approaches to analytics engineering, such as scaffolding, testing, documentation, code review, and root cause analysis, and contribute to reusable agentic workflows while applying the team's guardrails and evaluation practices apply the team's standards for dbt development, sql style, testing, documentation, lineage, and ci/cd, and participate in code review partner with data engineering and data governance on source requirements (salesforce, netsuite), pipeline changes, and data quality issues translate revenue operations and finance requirements into precise, version-controlled definitions, and communicate results and risks clearly to stakeholders build and support certified tableau data sources and dashboards, keeping business logic in dbt rather than in the bi layer support and onboard analysts and junior analytics engineers through pairing and code review the skills and qualities you'll bring include: bring 4+ years of experience in analytics engineering, data engineering, or business intelligence, including delivering production data models used by multiple teams bring strong hands-on production experience with dbt, including materialization strategy, testing, macros, documentation, and ci/cd, applying version control, automated testing, code review, and documentation to analytics work apply hands-on snowflake experience, including awareness of query performance and cost optimization write advanced sql and apply working knowledge of dimensional modeling use ai coding assistants in daily development with the judgment to validate their output, and ideally bring experience building or configuring ai agents or agentic workflows that connect to data systems and tools build dashboards and published data sources in tableau, with a clear view of the boundary"
-  }
- },
- "w_950f394f63e5": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "ТехноНИКОЛЬ",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1442887/data-engineer",
-  "date": "2026-12-27T13:25:02.793662+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2026-12-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 37 дн."
-  },
-  "archived": true
- },
- "1002129026036_555967": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555967,
-  "date": "2026-12-27T13:39:36+00:00",
-  "link": "https://t.me/revacancy_global/555967",
-  "text": "🟥 Data Engineer | IC\n▫️ Lloyds Banking Group | Banking\n▫️ 53k - 58.9k GBP Annually\n▫️ United Kingdom | Watford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/lloyds-banking-group-data-engineer-769466",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "end date friday 08 january 2027 salary range £53,073 - £58,970 we support flexible working – click here for more information on flexible working options flexible working options hybrid working, job share job description summary . job description data engineer location(s): watford, croxley green business park salary: £53,073 - £58,970 hours: full time working pattern: hybrid our work style is hybrid, which involves spending at least two days per week, or 40% of your time, at one of our office sites. what you'll be doing help build the data solutions that keep britain moving. we're transforming the technology behind our transport platform, and data is central to making that happen. as a data engineer, you'll join our transport platform within consumer lending, helping to modernise how we use data to support better business decisions, improve services and deliver meaningful outcomes for customers. you'll work alongside engineers, a product owner and an engineering lead in a collaborative team, developing solutions using qlik cloud and modern data engineering practices. you'll have the opportunity to: build data solutions that make a difference. design, develop and maintain qlik cloud dashboards, reporting capabilities and data products that help colleagues access and use information effectively. make data more useful. develop robust data models that bring together information from different sources, accurately reflecting business rules and supporting analytical needs. connect systems and information. design and maintain secure, reliable data integrations, including inbound connections and outbound reporting to third parties. improve quality and performance. investigate data quality, reconciliation and connectivity issues, optimise qlik refresh processes and help maintain reliable services. keep improving how we work. collaborate with colleagues, contribute to solution reviews and identify opportunities to simplify processes, reuse existing solutions and introduce automation. you'll be part of a team that values shared knowledge, continuous improvement and practical problem-solving. it's an opportunity to apply your engineering skills while contributing to the transformation of a platform that supports customers across the uk. why join us grow your impact at the uk's biggest digital bank, and unlock skills, progress, and career growth to match. what we're looking for we're looking for someone who can apply their technical expertise to build reliable data solutions and work collaboratively to deliver meaningful outcomes. the essential capabilities for this role are: data engineering: experience designing, developing and maintaining data solutions using qlik cloud, including dashboards, reporting templates and data products that support self-service analytics. data modelling: ability to design and maintain analytical data models, understanding source information, business rules and dependencies to ensure data is represented accurately. data integration"
-  }
- },
  "1002129026036_555970": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17243,5 +17109,149 @@
    "countries": [],
    "text": "nvidia has been transforming computer graphics, pc gaming, and accelerated computing for more than 25 years. it’s a unique legacy of innovation that’s fueled by great technology—and amazing people. today, we’re tapping into the unlimited potential of ai to define the next era of computing. an era in which our gpu acts as the brains of computers, robots, and self-driving cars that can understand the world. doing what’s never been done before takes vision, innovation, and the world’s best talent. as an nvidian, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. come join the team and see how you can make a lasting impact on the world. step into a role where you can make a significant impact on the future of autonomous vehicles. as a principal software engineer, data pipeline and data warehouse - automotive at nvidia, you will be at the forefront of developing and optimizing our data infrastructure. this is your opportunity to work with hardworking individuals and pioneer innovative technologies to contribute to world-class solutions. what you’ll be doing: architect and optimize data pipeline structures, including preprocessing, post-processing, and etl pipelines for the data warehouse, ensuring flawless integration and performance. design and implement a version-based dataset management system to enable seamless dataset releases and empower user self-service capabilities. enhance data loader architecture to improve incremental data delivery to the gpu cloud, driving operational efficiency and streamlining processes. develop an intelligent data tiering management system to manage data asset lifecycles, built on top of existing data retention infrastructure, ensuring robust and scalable solutions. what we need to see: strong experience in cloud software architecture, data pipeline design, and implementation. proficiency in contemporary data technology stacks. excellent communication skills and a collaborative, team-oriented approach. bachelor’s degree or above in computer science or equivalent experience, with 15+ years of relevant industry experience. ways to stand out from the crowd: industry experience in autonomous driving data infrastructure and platforms. proven operational experience balancing cost-effectiveness, engineering excellence, and time-to-market considerations. demonstrated ability to successfully implement solutions in ambitious, high-stakes environments. a proven history of developing and implementing strategies that compete on a global scale. we believe that realizing self-driving cars will be a defining contribution of our generation. we have the funding and scale, but we need your help. nvidia offers highly competitive salaries and a comprehensive benefits package. we have some of the most brilliant and talented people in the world working for us and, due to unprecedented growth, our world-class engineering teams are growing fast. if you're a creative and autonomous engineer"
   }
+ },
+ "1002129026036_556376": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556376,
+  "date": "2026-12-27T18:22:53+00:00",
+  "link": "https://t.me/revacancy_global/556376",
+  "text": "🟥 ( FRA) Senior Master Data Analyst | Senior | IC\n▫️ Michelin | Automotive services\n▫️ Romania | Voluntari\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sap\nTags: #red #operations #data_analysis\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "( FRA) Senior Master Data Analyst Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/michelin-fra-senior-master-data-analyst-769937",
+   "title": "( FRA) Senior Master Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "( fra) senior master data analyst euromaster is hiring! contract type: unlimited location: voluntari mission : guarantee the quality, reliability and update of the master data linked to fleet management master data streams activities assigned to ebs. point of contact for any queries concerning fleet management activities received by email, phone or other tools. guarantee the preparation and updating the documentation of all fleet management processes. usage of the existing procedures to perform the daily activities. strong understanding of the systems used, how the dates are working and how the data is exported to the other systems. contribute to data cleansing activities and maintain the accuracy of the database according to the business rules. strong collaboration and involvement in streamlining initiatives. coordination of a range of tasks in the area of functional stream. mentoring of experienced and junior persons in the stream. perform any task autonomously or in collaboration with the stream expert. identifies key issues and patterns from incomplete or inaccurate data. responsibilities: analyze, create and / or update master data for fleet management stream including all related activities and processes. use existing procedures to solve daily tasks, resolve specific situations and support the colleagues from the countries (headquarters, service centers etc.). write the sop (standard operating procedure) for the fleet management master data processes and update them in real time. share the knowledge within the team and collaborate with the other departments involved in the end-to-end process. understand the business context and the specificities of each country. respect the deadlines, consistency & accuracy of the data maintained for fleet management master data processes. ensure business continuity during planned/unplanned absence by providing training for back-up/new colleagues. actively participate to trainings and workshops. identify opportunities to improve the processes under their area of responsibility; actively participate in process improvement or efficiency projects. activities: fleet manangement create and set up a contract (sap and tyc); update a contract (sap and tyc); close a contract; update the technical advisers portfolio; key user tyrecheck report; fleet update (vehicle creation, exit and transfer); vehicle creation; vehicle update; vehicle valuation; etl flow checks; exports & reports (frequently or ad-hoc); interface errors management; is/it errors; training for new joiners. customers knowledge understanding of customer structure and hierarchy quality indicators (kpis): respect of all slas defined (number of slas not respected); reliability of the data load (number of errors); satisfaction surveys (implemented for country users). # li-dni what we’re offering: ● competitive salary + performance bonus ● christmas, easter & international women’s day bonuses ● life insurance coverage ● financial support for life-celebration"
+  }
+ },
+ "1002129026036_556377": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556377,
+  "date": "2026-12-27T18:22:53+00:00",
+  "link": "https://t.me/revacancy_global/556377",
+  "text": "🟥 ( FRA, ESM) Senior Master Data Analyst | Senior | IC\n▫️ Michelin | Automotive services\n▫️ Romania | Voluntari\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sap\nTags: #red #operations #data_analysis\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "( FRA, ESM) Senior Master Data Analyst Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/michelin-fra-esm-senior-master-data-analyst-769938",
+   "title": "( FRA, ESM) Senior Master Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "( fra, esm) senior master data analyst euromaster is hiring! contract type: unlimited location: voluntari mission : guarantee the quality, reliability and update of the master data linked to customers, organization & finance master data streams activities assigned to ebs. point of contact for any queries concerning customers, organization & finance activities received by email, phone or other tools. guarantee the preparation and updating the documentation of all customers, organization & finance processes. usage of the existing procedures to perform the daily activities. strong understanding of the systems used, how the dates are working and how the data is exported to the other systems. contribute to data cleansing activities and maintain the accuracy of the database according to the business rules. strong collaboration and involvement in streamlining initiatives. coordination of a range of tasks in the area of functional stream. mentoring of experienced and junior persons in the stream. perform any task autonomously or in collaboration with the stream expert. identifies key issues and patterns from incomplete or inacurate data. key expected achievements responsibilities: analyze, create and / or update master data for customers, organization & finance stream including all related activities and processes. use existing procedures to solve daily tasks, resolve specific situations and support the colleagues from the countries (headquarters, service centers etc.). write the sop (standard operating procedure) for the customers, organization & finance master data processes and update them in real time. share the knowledge within the team and collaborate with the other departments involved in the end-to-end process. understand the business context and the specificities of each country. respect the deadlines, consistency & accuracy of the data maintained for customers, organization & finance master data processes. ensure business continuity during planned/unplanned absence by providing training for back-up/new colleagues in order to replace him/her. actively participate to trainings and workshops. identify opportunities to improve the processes under their area of responsibility; actively participate in process improvement or efficiency projects. activities: customer management create an account manually or via ocod, google form, email, other tools; massive creation of accounts; update accounts (via ocod, email, google form, customer letters, other tools); massive updates of accounts; create/update contacts; inactivation of accounts (ad-hoc & yearly); reactivation of accounts; contacts management; block/unblock accounts; credit limit setup; exports & reports (frequently or ad-hoc); interface errors management; is/it errors; invoice requirements management; screen instructions management; training for new joiners. finance master data management of chart of accounts; cost center & profit center management; management of gl accounts & cost element group; "
+  }
+ },
+ "1002129026036_556378": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556378,
+  "date": "2026-12-27T18:22:53+00:00",
+  "link": "https://t.me/revacancy_global/556378",
+  "text": "🟥 (FRA) Senior Master Data Analyst | Senior | IC\n▫️ Michelin | Automotive services\n▫️ Romania | Voluntari\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sap\nTags: #red #operations #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "(FRA) Senior Master Data Analyst Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/michelin-fra-senior-master-data-analyst-769940",
+   "title": "(FRA) Senior Master Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "(fra) senior master data analyst euromaster is hiring! contract type: unlimited location: voluntari mission: guarantee the quality, reliability and update of the master data linked to customers, organization & finance master data streams activities assigned to ebs. point of contact for any queries concerning customers, organization & finance activities received by email, phone or other tools. guarantee the preparation and updating the documentation of all customers, organization & finance processes. usage of the existing procedures to perform the daily activities. strong understanding of the systems used, how the dates are working and how the data is exported to the other systems. contribute to data cleansing activities and maintain the accuracy of the database according to the business rules. strong collaboration and involvement in streamlining initiatives. coordination of a range of tasks in the area of functional stream. mentoring of experienced and junior persons in the stream. perform any task autonomously or in collaboration with the stream expert. identifies key issues and patterns from incomplete or inacurate data. responsibilities: analyze, create and / or update master data for customers, organization & finance stream including all related activities and processes. use existing procedures to solve daily tasks, resolve specific situations and support the colleagues from the countries (headquarters, service centers etc.). write the sop (standard operating procedure) for the customers, organization & finance master data processes and update them in real time. share the knowledge within the team and collaborate with the other departments involved in the end-to-end process. understand the business context and the specificities of each country. respect the deadlines, consistency & accuracy of the data maintained for customers, organization & finance master data processes. ensure business continuity during planned/unplanned absence by providing training for back-up/new colleagues in order to replace him/her. actively participate to trainings and workshops. identify opportunities to improve the processes under their area of responsibility; actively participate in process improvement or efficiency projects. activities: customer management create an account manually or via ocod, google form, email, other tools; massive creation of accounts; update accounts (via ocod, email, google form, customer letters, other tools); massive updates of accounts; create/update contacts; inactivation of accounts (ad-hoc & yearly); reactivation of accounts; contacts management; block/unblock accounts; credit limit setup; exports & reports (frequently or ad-hoc); interface errors management; is/it errors; invoice requirements management; screen instructions management; training for new joiners. finance master data management of chart of accounts; cost center & profit center management; management of gl accounts & cost element group; management of standard hierarchy;"
+  }
+ },
+ "1002129026036_556379": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556379,
+  "date": "2026-12-27T18:22:53+00:00",
+  "link": "https://t.me/revacancy_global/556379",
+  "text": "🟥 (ESP) Senior Master Data Analyst | Senior | IC\n▫️ Michelin | Automotive tire and maintenance services\n▫️ Romania | Voluntari\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #operations #data_analysis\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "(ESP) Senior Master Data Analyst Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/michelin-esp-senior-master-data-analyst-769941",
+   "title": "(ESP) Senior Master Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "(esp) senior master data analyst euromaster is hiring! contract type: unlimited location: voluntari mission : guarantee the quality, reliability and update of the master data linked to products, services & vendors master data streams activities assigned to ebs. point of contact for any queries concerning products, services & vendors activities received by email, phone or other tools. guarantee the preparation and updating the documentation of all products, services & vendors processes. usage of the existing procedures to perform the daily activities. strong understanding of the systems used, how the dates are working and how the data is exported to the other systems. contribute to data cleansing activities and maintain the accuracy of the database according to the business rules. strong collaboration and involvement in streamlining initiatives. coordination of a range of tasks in the area of functional stream. mentoring of experienced and junior persons in the stream. perform any task autonomously or in collaboration with the stream expert. identifies key issues and patterns from incomplete or inaccurate data. takes a broad perspective to problems and identifies new, less obvious solutions with focus on outcome. responsibilities: analyze, create and / or update master data for products, services & vendors stream including all related activities and processes. use existing procedures to solve daily tasks, resolve specific situations and support the colleagues from the countries (headquarters, service centers etc.). write the sop (standard operating procedure) for the products, services & vendors master data processes and update them in real time. share the knowledge within the team and collaborate with the other departments involved in the end-to-end process. understand the business context and the specificities of each country. respect the deadlines, consistency & accuracy of the data maintained for products, services & vendors master data processes. ensure business continuity during planned/unplanned absence by providing training for back-up/new colleagues. actively participate to trainings and workshops. identify opportunities to improve the processes under their area of responsibility; actively participate in process improvement or efficiency projects. activities: products and services management manually create an article (via email or other tools); massive creation of articles (via email or other tools); update an article (via email or other tools); massive updates of articles (via email or other tools); inactivation of an article (ad-hoc request & yearly); reactivation of an article; block/unblock articles; packages management (creation, update & inactivation); auto-prompts management (creation, update & inactivation); kb (key billing prices) analyses; create and update purchasing prices on articles; create and update selling prices on articles; exports & reports (frequently or ad-hoc); interface errors management; is/it errors; training fo"
+  }
+ },
+ "1002129026036_556388": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556388,
+  "date": "2026-12-27T18:25:29+00:00",
+  "link": "https://t.me/revacancy_global/556388",
+  "text": "🟥 Senior Data Engineer | 7 year(s) | Senior | IC\n▫️ Charter Manufacturing | Manufacturing\n▫️ United States of America | Mequon\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, snowflake, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 7 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/charter-manufacturing-senior-data-engineer-769950",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "charter manufacturing is a fourth-generation family-owned business where our will to grow drives us to do it better. join the team and become part of our family! position purpose/mission: the data engineer iii designs, develops, and maintains reliable data pipelines and reusable data models that support reporting, analytics, and ai at charter manufacturing. as a senior individual contributor, this role specializes in data integration, pipeline development, and reusable engineering frameworks. the role collaborates with the broader data & analytics team to develop analytical datasets and semantic models. minimum qualifications: bachelor’s degree in computer science, information systems, engineering, or a related field, or equivalent relevant experience. 7+ years of experience in data engineering, data integration, or data warehousing. hands-on experience building and operating production data solutions in a modern cloud platform. strong sql and query tuning skills, plus proficiency in python or a comparable language for pipeline development and automation. experience with etl or elt, workflow orchestration, incremental processing, and data modeling, including building source-aligned datasets. experience with git, peer review, automated testing, continuous integration and delivery (ci/cd), and production monitoring. ability to conduct design and code reviews, explain technical trade-offs to business and technical audiences, and mentor colleagues. preferred qualifications: manufacturing experience working with erp, mes, or ot systems and structured, semi-structured, or unstructured data. production experience with snowflake and experience integrating enterprise systems such as oracle e-business suite. experience developing reusable data engineering frameworks and modernizing existing data pipelines. experience with dimensional modeling, semantic models, and downstream analytics and reporting tools. major accountabilities: engineering patterns and source integration work with the data architect and other engineers to define and implement standards for ingestion, transformation, orchestration, and recovery. design, build, and maintain reusable frameworks that put those standards into practice. apply change data capture or streaming where needed. build, validate, and document source-aligned datasets. handle schema changes, incremental loads, and backfills. implement data contracts with source-system owners, including schema, freshness, and change notifications. deliver source integrations and manage the technical execution of legacy pipeline migrations, including reconciliation, cutover, and rollback. partner with plant teams on prioritized shop-floor integrations. engineering practices and production readiness partner with data architecture, platform engineering, and analytics engineering to implement and improve dataops and ci/cd capabilities. develop reusable processes for building, testing, and deploying data pipelines. work with delivery teams and"
+  }
+ },
+ "1002129026036_556411": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556411,
+  "date": "2026-12-27T18:45:05+00:00",
+  "link": "https://t.me/revacancy_global/556411",
+  "text": "🟥 Senior Research Reporting & Data Analyst | 5 year(s) | Senior | IC\n▫️ Brown University | Higher education\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, tableau, workday\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Research Reporting & Data Analyst 5 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/brown-university-senior-research-reporting-data-analyst-769975",
+   "title": "Senior Research Reporting & Data Analyst",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "job description: about brown brown university is a leading research university distinct for its student-centered learning and deep sense of purpose. our students, faculty and staff are driven by the idea that their work will have an impact in the world. brown university offers a flexible work/life balance; summer hours, winter break and a comprehensive benefits package including time off, annual paid holidays; benefits offerings including health, dental, vision, tuition assistance, retirement, wellness, employee discounts and more. to learn about brown university’s benefits, visit the university human resources web page for further information. about the opportunity the senior research reporting & data analyst, under the direction of the rais director, leads the design, development, delivery, and maintenance of enterprise reporting and data analytics for brown’s research administration systems (huron, infoed, workday). working in close partnership with the division of research (dor), office of sponsored programs (osp), central it, and other campus units, this position translates complex research administration business questions into accurate, actionable reports, dashboards, and data insights. the analyst ensures data integrity across multiple systems, maintains reporting documentation and data dictionaries, and provides training and consultation to empower data-driven decision making across brown’s research enterprise. reporting, data analytics & dashboard development data integrity & validation user training, outreach, report enablement, & development reporting governance & cross-functional collaboration job qualifications education and experience bachelor's degree or equivalent combination of education and experience plus 5-7 years of related experience experience querying relational databases using sql and building reports or dashboards in enterprise bi/reporting tools (e.g., cognos/bi, tableau). experience working with complex erp systems and/or enterprise research systems (i.e coeus, infoed, workday, huron) preferred qualifications experience in research administration, sponsored programs, or enterprise data analysis supporting research administration is highly preferred job competencies ability to accurately document business processes and erp systems' information architecture. ability to be precise and attentive to detail is essential. demonstrated experience utilizing critical thinking skills to proactively solve or mitigate problems, including anticipating issues, identifying solutions and providing appropriate communication to impacted parties. ability to work with a wide range of individuals with varying sophistication and information needs with a partnership driven approach exceptional written and oral communication skills and the ability to facilitate group activities. ability to work in a fast-paced, deadline driven environment; e.g. multiple projects, with routine interruptions and changing priorities. additional information appli"
+  },
+  "archived": true
  }
 }
