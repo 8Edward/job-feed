@@ -5039,40 +5039,6 @@
    "text": "job description"
   }
  },
- "w_9c7b76c79df0": {
-  "source": "web",
-  "title": "Старший аналитик качества и сверки данных / Senior Data Quality Analyst",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38238608",
-  "date": "2026-11-27T04:56:58.167656+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38238608 | Finder.work (удалёнка) | Старший аналитик качества и сверки данных / Senior Data Quality Analyst | Удалённо |  | posted: 2026-11-27",
-  "status": "new",
-  "fav": false
- },
- "w_171f3138573e": {
-  "source": "web",
-  "title": "DevOps-инженер платформы данных",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38241765",
-  "date": "2026-11-27T04:56:58.171653+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38241765 | Finder.work (удалёнка) | DevOps-инженер платформы данных | Удалённо |  | posted: 2026-11-27",
-  "status": "new",
-  "fav": false
- },
  "w_f89fe0244539": {
   "source": "web",
   "title": "Environmental Engineering - AI Data Trainer",
@@ -16827,81 +16793,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_554844": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554844,
-  "date": "2026-12-27T01:34:24+00:00",
-  "link": "https://t.me/revacancy_global/554844",
-  "text": "🟩 Junior Power BI Developer | 1 year(s) | Junior | IC\n▫️ NN Group | Insurance and financial services\n▫️ Czech Republic | Prague\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: power_bi, dax, power_platform\nTags: #green #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Junior Power BI Developer 1 year(s) Junior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/nn-group-junior-power-bi-developer-768209",
-   "title": "Junior Power BI Developer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Czech Republic"
-   ],
-   "countries": [
-    "Czech Republic"
-   ],
-   "text": "passionate about data? join us as a junior powerbi developer and bring insights to life with power bi! your role at nn as a junior power bi developer, you will help design, develop, and maintain power bi reports and analytical models that support management and business teams across nn group. working alongside experienced colleagues, you will transform data from various sources into clear, reliable, and actionable insights. you will collaborate closely with product owners, team leads, and functional analysts to understand business requirements and translate them into effective reporting solutions. you will also support existing power bi solutions, contribute to data quality, and continuously develop your technical expertise. please note that this is a fixed-term position until the end of 2027, with the possibility of extension. your responsibilities design, develop, and maintain interactive power bi reports and dashboards to support business decision-making. participate in the development and deployment of analytical models, particularly for financial reporting and other business functions. extract, transform, and integrate data from various sources, including databases, files, and spreadsheets. build and maintain data models using power bi, dax, and multidimensional data concepts. collaborate with product owners, team leads, and functional analysts to understand business needs and translate them into reporting solutions. provide operational support for existing and newly developed power bi reports. prepare and maintain technical documentation in line with team and business guidelines. continuously learn and contribute to improving reporting solutions, data quality, and development practices. your skills and experience 1–3 years of relevant experience. good understanding of data modelling, multidimensional datasets, olap, and dax. experience with power bi and creating data visualizations. basic understanding of microsoft power platform. knowledge of data integration, data quality, or data governance is an advantage. strong analytical thinking and a proactive approach to problem-solving. willingness to learn, develop technical skills, and work collaboratively. advanced english proficiency required for working in an international environment. not flawless, but we´ve got this for you to a large extent, we give you the flexibility to work where you feel most comfortable, whether in the office or from home. on top of that, we also contribute to your home office expenses every month. ​we value work-life balance, which is why we offer flexi vacation with unlimited days off. this gives you the freedom to take time off as needed, ensuring flexibility and well-being for both personal and family needs. on top of your base salary, you’ll enjoy an annual bonus and regular salary reviews, a monthly meal allowance, czk 20,000 per year in the cafeteria, the option to use a multisport card, and a contribution to supplementary pension savings. we believe that your"
-  },
-  "archived": true
- },
- "1002129026036_554891": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554891,
-  "date": "2026-12-27T01:43:34+00:00",
-  "link": "https://t.me/revacancy_global/554891",
-  "text": "🟪 Sr. Data Engineer | 5 year(s) | Senior | IC\n▫️ CDW | Information Technology\n▫️ 98k - 138.4k USD Annually\n▫️ United States of America | Vernon Hills\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, excel, power_bi\nTags: #purple #finance #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr. Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cdw-sr-data-engineer-768255",
-   "title": "Sr. Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are seeking a highly skilled and experienced sr. data engineer to join our enterprise business operations (ebo) team. as a sr. data engineer, you will play a critical role in collecting, analyzing, and presenting data to provide actionable insights that drive informed decision-making across the organization. your exceptional analytical and communication skills will play a vital role in ensuring accurate and prompt resolution, strengthening client relationships, and optimizing the overall financial health of our organization. what you’ll do: gather and compile data from various sources, including databases, software systems and external sources perform in-depth data analysis to identify trends, patterns and anomalies that can inform strategic decisions and/or process gaps and failures. engage in clear and professional communication with customers and stakeholders maintain comprehensive records of all dispute-related activities, communications, and resolutions generate regular reports on dispute trends, aging, and resolution status for management review continuously evaluate the dispute resolution process and identify opportunities for enhancement suggest and implement improvements to streamline workflows and enhance productivity ensure compliance with company policies, accounting standards, and regulatory requirements during the dispute resolution process adhere to internal controls and maintain a high level of data accuracy and integrity ensure data accuracy, completeness, and integrity by implementing data validation processes and collaborating with relevant teams to resolve data discrepancies. provide actionable recommendations based on data analysis to improve operational efficiency and performance identify opportunities to enhance data collection processes, reporting tools, and analytical methodologies collaborate with cross-functional teams to understand reporting requirements and present findings to stakeholders effectively provide mentorship and support to junior team members, sharing knowledge and best practices to improve the overall performance of the ebo team. gather, compile and provide accounting with the data and reports necessary for any close journal entries, account reconciliations or other analysis as requested gather, compile and provide internal and external auditors data necessary for their review what we expect of you: bachelor’s degree and 5 years of relevant order management, customer service, ar, credit, accounting or finance experience or 8 years of relevant order management, customer service ar, credit, accounting or finance experience proven experience in an accounts receivable, dispute resolution, or related financial role focused on data analytics and reporting, preferably with fortune 200 organization ability to work independently, manage multiple priorities, and meet deadlines detail-oriented mindset with excellent organizational and problem-solving abilities strong negotiation and communication skills, both wri"
-  }
- },
- "1002129026036_554913": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 554913,
-  "date": "2026-12-27T02:02:08+00:00",
-  "link": "https://t.me/revacancy_global/554913",
-  "text": "🟪 Data Platform & Solutions Manager | 5 year(s) | Senior | Lead\n▫️ Baker Tilly | Accounting and advisory services\n▫️ 100k - 182.4k USD Annually\n▫️ United States of America | Madison, Philadelphia, Milwaukee, Dallas, Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, pyspark, python, sql, azure, azure_devops, github\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Platform & Solutions Manager 5 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/baker-tilly-data-platform-solutions-manager-768279",
-   "title": "Data Platform & Solutions Manager",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "overview baker tilly is a leading advisory, tax and assurance firm, providing clients with a genuine coast-to-coast and global advantage in major regions of the u.s. and in many of the world’s leading financial centers – new york, london, san francisco, los angeles, chicago and boston. baker tilly advisory group, lp and baker tilly us, llp (baker tilly) provide professional services through an alternative practice structure in accordance with the aicpa code of professional conduct and applicable laws, regulations and professional standards. baker tilly us, llp is a licensed independent cpa firm that provides attest services to its clients. baker tilly advisory group, lp and its subsidiary entities provide tax and business advisory services to their clients. baker tilly advisory group, lp and its subsidiary entities are not licensed cpa firms. baker tilly advisory group, lp and baker tilly us, llp, trading as baker tilly, are independent members of baker tilly international, a worldwide network of independent accounting and business advisory firms in 141 territories, with 43,000 professionals and a combined worldwide revenue of $5.2 billion. visit bakertilly.com or join the conversation on linkedin, facebook and instagram. please discuss the work location status with your baker tilly talent acquisition professional to understand the requirements for an opportunity you are exploring. baker tilly is an equal opportunity/affirmative action employer. all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability or protected veteran status, gender identity, sexual orientation, or any other legally protected basis, in accordance with applicable federal, state or local law. any unsolicited resumes submitted through our website or to baker tilly advisory group, lp, employee e-mail accounts are considered property of baker tilly advisory group, lp, and are not subject to payment of agency fees. in order to be an authorized recruitment agency (\"search firm\") for baker tilly advisory group, lp, there must be a formal written agreement in place and the agency must be invited, by baker tilly's talent attraction team, to submit candidates for review via our applicant tracking system. job description: overview baker tilly is a leading advisory, tax and assurance firm, providing clients with a genuine coast-to-coast and global advantage in major regions of the u.s. and in many of the world’s leading financial centers – new york, london, san francisco, los angeles, chicago and boston. baker tilly advisory group, lp and baker tilly us, llp (baker tilly) provide professional services through an alternative practice structure in accordance with the aicpa code of professional conduct and applicable laws, regulations and professional standards. baker tilly us, llp is a licensed independent cpa firm that provides attest services to its clients. baker tilly advisory group, lp and its subsidiar"
-  }
- },
  "1002129026036_554914": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -16976,28 +16867,6 @@
    "countries": [],
    "text": "summary/job purpose the senior staff it product lead - digital applications, will lead a portfolio of digital products critical to exelixis's success and ambition to launch innovative medicines for patients. this role is pivotal in driving the strategy, development, and operational excellence of our digital application ecosystem, ensuring alignment with business objectives and a strong focus on user experience and value delivery. operating within a product-centric model, the senior staff it product lead will be responsible for defining product roadmaps, fostering cross-functional collaboration, and leading agile product teams to deliver innovative and impactful digital solutions that accelerate drug discovery, development, and commercialization. essential duties/responsibilities product strategy & roadmap (product-centric focus): own two or more digital products coupled with a thorough understanding and execution of the vision and strategy for those digital products within the digital applications job family (e.g., clinical trials applications, r&d informatics, commercial operations platforms). own two or more digital products and work with business owners and stakeholders to gather user needs and drive the development of product requirements and user stories. support other leads in market research and technology reviews to support product planning and identify potential areas for improvement. own and support the evaluation of product initiatives by helping assess business value, technical feasibility, and compliance considerations. own the architecture and design of one or two products and ensure digital solutions are aligned with enterprise design and security standards. product development & delivery (agile/product team support): own product development activities across one or more digital products through the lifecycle—from concept to launch and post-launch support—using agile practices (e.g., scrum, kanban). own the drafting of user stories and acceptance criteria across two or more digital products. own the collaboration with engineering, architecture, and qa teams to support the delivery of secure, scalable, and high-quality digital applications. own the coordination with vendors and service providers to support product delivery timelines and operational needs across two or more digital products. own the user experience improvements across one or more digital products by incorporating feedback from usability testing and end user research. stakeholder management & cross-functional collaboration: support communication between it and business teams by helping translate technical concepts into business-friendly language across two or more functional areas. build working relationships with stakeholders to support alignment on product goals and deliverables across two or more functional areas. actively contribute in team meetings and cross-functional discussions to stay aligned on priorities and progress. own the planning sessions and provide i"
   }
- },
- "w_9ec1b5ab45af": {
-  "source": "web",
-  "title": "⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://…",
-  "company": "@Remotely@mastodon.social",
-  "location": "mastodon.world",
-  "comp": "",
-  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
-  "link": "https://mastodon.social/@Remotely/117855648332073862",
-  "date": "2026-12-27T01:21:17+00:00",
-  "tags": [
-   "remote",
-   "hiring",
-   "dataanalyst",
-   "datajobs",
-   "remotejobs",
-   "remotework",
-   "dataengineering"
-  ],
-  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117855648332073862 | @Remotely@mastodon.social | ⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://… | mastodon.world |  | posted: 2026-12-27",
-  "status": "new",
-  "fav": false
  },
  "1002129026036_554979": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17134,6 +17003,143 @@
    "only": [],
    "countries": [],
    "text": "rf systems engineer (data link) join mbda’s data links team and redefine how missile systems communicate. we are growing our team to solve the challenges of advanced battlespace connectivity. we have a number of exciting opportunities open, including roles across the product lifecycle. from requirements and architecture to supplier management, you’ll own key stages of data link development, optimising communication between launch platforms, command nodes, and systems. if you thrive on innovation and high-stakes technology, we want you. salary : circa £52,000 - £66,000 depending on experience dynamic (hybrid) working : can vary between 3 to 5 days per week on-site depending on classification of work security clearance : british citizen or a dual uk national with british citizenship . restrictions and/or limitations relating to nationality and/or rights to work may apply. as a minimum and after offer stage, all successful candidates will need to undergo hmg basic personnel security standard checks (bpss) leading to a full security check (sc) for the role, which are managed by the mbda personnel security team. what we can offer you: company bonus : up to £2,500 (based on company performance and will vary year to year) pension : maximum total (employer and employee) contribution of up to 14% overtime: opportunity for paid overtime flexi leave: up to 15 additional days flexible working: we welcome applicants who are looking for flexible working arrangements enhanced parental leave: offers up to 26 weeks for maternity, adoption and shared parental leave -enhancements are available for paternity leave, neonatal leave and fertility testing and treatments facilities : fantastic site facilities including subsidised meals, free car parking and much more… healthcare cash plan: the healthcare cash plan benefit provides the option to claim cash back on everyday healthcare expenses such as optical, dental, health and wellbeing and more . the opportunities: we have opportunities for senior, principal and senior principal engineers. the roles include rf system design engineers, algorithm and modelling engineers, and signal processing engineers. these roles include aspects of the following: own and manage data link system requirements throughout the product lifecycle implementation of the data link architecture (functional and physical). this may cover the rf link, waveform, protocols, networking or security functions. support development of interface definitions between the missile, launch platform, command and control systems and ground support equipment. conduct system design trade studies on link performance: range, latency, resilience to jamming and while minimising size, weight, power and cost. develop and utilise models to asses data link performance collaborate with rf, digital, software and fpga teams to turn system requirements into design specifications. plan and support proving activities, from developing proving plans, carting out proving activities i"
+  }
+ },
+ "1002129026036_555228": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555228,
+  "date": "2026-12-27T05:13:48+00:00",
+  "link": "https://t.me/revacancy_global/555228",
+  "text": "🟪 Senior Product Analytics Engineer - Ads | 4 year(s) | Senior | IC\n▫️ Faire | Wholesale technology platform\n▫️ 196k - 269.5k USD Annually\n▫️ United States of America | San Francisco\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, airflow, docker, dbt\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Product Analytics Engineer - Ads 4 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/faire-senior-product-analytics-engineer-ads-768622",
+   "title": "Senior Product Analytics Engineer - Ads",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: senior product analytics engineer - ads location: san francisco, ca about faire faire is a technology wholesale platform built on the belief that the future is local. independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline. at faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe. picture your favorite boutique in town — we help them discover the best products from around the world to sell in their stores. with the right tools and insights, we believe that we can level the playing field so businesses can grow and local communities can thrive. we’re looking for smart, resourceful and passionate people to join us as we power the shop local movement. if you believe in community, come join ours. about this role ads is one of the fastest-growing and most strategically important parts of faire's business, and the ads data team — now three years old — is entering a period of hypergrowth. as a product analytical engineer, you will own the end-to-end ads data foundation and models. you will partner closely with cross-functional teams in product, engineering, ml applied sciences, and strategy & analytics (s&a) to support product launches and roadmaps by designing and building data capabilities that inform and drive insights. you will lead the path in using ai to boost productivity and transform how analytical engineering operates—leveraging ai to streamline data pipeline development and operations, improve data consumption workflows, and automate routine analytical tasks. in this role, you'll see a direct link between your work, company growth, and user satisfaction. join us and be part of a team that values data-driven innovation and excellence. what you’ll do the ideal candidate will possess a perfect blend of analytics and data engineering expertise, along with strong skills in developing and supporting large-scale, high-performance data storage and processing systems. they should have a proven track record of collaborating with key stakeholders to execute on company-wide data initiatives. lead the design, implementmentation, and optimization of end-to-end and scalable data pipelines and models for a domain defining the architecture, feature requirements, roadmap. collaborate with engineers, product managers, s&a, and ml applied scientists to translate business requirements into production-grade data systems and insights. build and maintain data infrastructure, pipelines, and models that ensure data quality, consistency, and accessibility for analytical workflows. redefine how we build, maintain, and scale data systems by embedding ai into our daily workflows. mentor team members on best practices for scalable data engineering and quantitative problem-solving. ensure and promote data quality standards for accurate and reliable insights. embrace emerging technologies"
+  }
+ },
+ "1002129026036_555231": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555231,
+  "date": "2026-12-27T05:16:53+00:00",
+  "link": "https://t.me/revacancy_global/555231",
+  "text": "🟩 Data Analyst | Analytics & Insights | 1 year(s) | Middle | IC\n▫️ Raymond James | Financial services\n▫️ United States of America | Saint Petersburg\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, excel, powerpoint, microsoft_word\nTags: #green #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst Analytics & Insights 1 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/raymond-james-data-analyst-analytics-insights-768625",
+   "title": "Data Analyst | Analytics & Insights",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job description summary note: this position follows our hybrid-friendly schedule, so you get the best of both worlds – flexibility and collaboration. in office days are 3 days per week (including a monday or friday), in our st petersburg, fl corporate office. this role is not eligible for work visa sponsorship, either currently or in the future. job description as part of the it wealth management product management and technology utilization team, the data analyst partners with product managers, business leaders, and cross-functional delivery teams to translate business objectives into clear and functional data requirements. we are seeking a dynamic data analyst with a fresh perspective and a passion for tackling intricate business, data, and technical challenges. in this role, you will support pcg technology applications by analyzing technology usage data, identifying business needs, and delivering actionable insights to support business functions. responsibilities: develop a solid understanding of the business structure, internal and industry data sets, operational and technical design, and the strategic direction of the organization to craft solutions and pose pertinent questions. define use cases, identify trends, and create data models to bolster client engagement and acquisition strategies across digital marketing and various distribution channels. collaborate on executing data models through pilots, multiple testing methodologies, benchmarking, and continuous learning to support future data projects. craft 'data stories' and convey findings to our business partners, including senior management. effectively communicate various data research using data visualization, workflows, and storytelling techniques to make insights understandable and actionable. develop communications and methods for delivering actionable data insights with measurable results. advocate for a ‘data-driven’ culture and prioritize delivering value to the business by actively enhancing processes through collaboration with the team and business partners. establish robust partnerships within the organization, consulting with business partners and subject matter experts to comprehend business needs and integrate data and analytics effectively. performs other duties and responsibilities as assigned. qualifications / prior experience: minimum of one (1) to three (3) years of relevant experience in working with data analytics, reporting analytics, visualizing data, business intelligence, or related disciplines. experience working with qlik, tableau, powerbi, or thoughtspot are nice to have. microsoft office tools, including excel, powerpoint, word; familiarity with access is preferred. familiarity with etl tools. knowledge of: data management and experience supporting a multi-channel investment management distribution network and marketing footprint. business intelligence and data visualization, with a preference for qlik. construction of interactive views or complex dashboards"
+  }
+ },
+ "1002129026036_555244": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555244,
+  "date": "2026-12-27T05:18:05+00:00",
+  "link": "https://t.me/revacancy_global/555244",
+  "text": "🟥 Principal Data Engineer | 15 year(s) | Senior | IC\n▫️ Raymond James | Financial services\n▫️ United States of America | Saint Petersburg\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, oracle, spark, aws, redshift, iceberg, jenkins, kubernetes\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Principal Data Engineer 15 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/raymond-james-principal-data-engineer-768638",
+   "title": "Principal Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job description summary we are seeking a highly experienced principal data engineer to provide technical leadership for mission-critical security/product master data platforms and other enterprise-scale data platforms that support the entire enterprise. this role requires deep data engineering expertise, strong database and platform engineering skills, hands-on experience with oracle, redshift, python, spark, glue, aws emr, and iceberg, and proficiency using ai to improve engineering productivity, solution quality, and delivery velocity. the candidate will be expected to lead modernization of enterprise data capabilities toward cloud data lakehouse and medallion architecture while maintaining operational stability, resiliency, performance, security, and enterprise availability. as a principal engineer, you will act as the technical authority for enterprise-wide platforms that manage and distribute critical security, product, and other high-value enterprise data used across business, operations, analytics, regulatory, and downstream application capabilities. the ideal candidate combines strong functional understanding of master data and enterprise data domains with hands-on engineering depth, ai-enabled engineering practices, and experience transitioning legacy or operational data platforms toward a modern cloud data lakehouse architecture using medallion patterns. job description please note: this role is not eligible for work visa sponsorship, either currently or in the future. this position follows a hybrid work model, with an expectation to be in the office 3 days per week at the st. petersburg, fl corporate office location. responsibilities: technical strategy & architecture master data platforms and other enterprise-scale data platforms, ensuring scalability, reliability, availability, performance, and enterprise-wide reuse. establish engineering standards, data architecture patterns, integration patterns define and drive the target-state architecture for enterprise security/product , and design principles for mission-critical master data and enterprise-scale data platforms. lead system design and modernization roadmaps for high-impact initiatives across security, product, master data, and other enterprise-scale data domains. engineering leadership provide technical leadership across multiple teams, not limited to a single project or squad. act as a trusted advisor to leadership on technology strategy, trade-offs, and long-term platform evolution. drive alignment across engineering, data, and platform teams to ensure consistency and reusability. solution design & development lead the design and development of enterprise-grade python applications and distributed systems. oversee architecture and implementation of data pipelines, apis, and large-scale data processing frameworks. ensure solutions are designed with high availability, fault tolerance, and observability. data & database engineering lead end-to-end engineering ownership for mission"
+  }
+ },
+ "1002129026036_555259": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555259,
+  "date": "2026-12-27T05:19:49+00:00",
+  "link": "https://t.me/revacancy_global/555259",
+  "text": "🟩 Working Student - Data Engineering, SQL Optimization & AI for Quality Analytics (m/f/d) | Junior | IC\n▫️ Samsung | Semiconductors\n▫️ Germany | Munich\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, mssql, power_bi, git\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Working Student - Data Engineering, SQL Optimization & AI for Quality Analytics (m/f/d) Ju",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/samsung-working-student-data-engineering-sql-optimization-ai-for-quality-analytics-m-f-d-768659",
+   "title": "Working Student - Data Engineering, SQL Optimization & AI for Quality Analytics (m/f/d)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "position summary 1-year contract are you a student passionate about data engineering and ai? do you want to see how data-driven insights directly impact quality and safety in the automotive industry? at system lsi (s. lsi), a division of samsung semiconductor europe, you’ll support the quality team by bridging the gap between raw customer feedback and actionable engineering intelligence. in this role, you will help us optimize how we analyse product performance, ensuring that our automotive semiconductor solutions meet the highest global standards. requirements for application • availability to work at least 2 days per week in our munich office • current university enrolment role and responsibilities as a part of our team, you will be responsible for the following tasks: optimize data infrastructure: maintain and evolve our costing and quality analytics platforms to ensure data integrity and high availability performance engineering: analyse and tune sql server queries, views, and stored procedures to increase scalability and execution efficiency build data pipelines: develop python-based etl pipelines to streamline the flow of data from diverse sources into our centralized database innovate with ai: explore and implement llm integrations, anomaly detection, and ai-assisted reporting to automate complex data analysis visualize insights: enhance power bi dashboards to provide management with clear, real-time decision-making tools collaborate & develop: use git for structured development workflows and work closely with quality managers to translate business needs into technical solutions skills and qualifications currently enrolled in a master’s degree in computer science, data science, data engineering, mathematics or a related field strong programming skills in python and a good knowledge of sql (preferably ms sql server), including data modelling and joins familiarity with database performance analysis, indexing, execution plans, and query tuning, or eagerness to apply and expand these technical skills in a professional setting a structured approach to problem-solving and the ability to translate complex requirements into practical technical solutions a structured, proactive, and independent working style, combined with curiosity and a willingness to learn proficiency in english nice to have experience with power bi, including data modelling, power query, and dax experience in ai/ml, large language models (llms), apis, and ai-assisted data analytics familiarity with git and structured software development practices be a part of innovation that makes a real difference in the lives of millions of people worldwide. what we offer samsung is a global leader in technology, opening new possibilities for people everywhere. in our center you will be part of a dynamic team, in an international work environment. being one of the best in the industry comes with hard work, but we also make it rewarding through: free breakfasts and subsidized lunches in our m"
+  }
+ },
+ "1002129026036_555272": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555272,
+  "date": "2026-12-27T05:20:35+00:00",
+  "link": "https://t.me/revacancy_global/555272",
+  "text": "🟥 Senior People Data Analyst (Onsite - Mississauga, Canada) | 2 year(s) | Senior | IC\n▫️ Samsung | Consumer Electronics\n▫️ 73k - 101k USD Annually\n▫️ Canada | Mississauga\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: tableau, sql, python, alteryx, excel, powerpoint, workday\nTags: #red #hr #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior People Data Analyst (Onsite - Mississauga, Canada) 2 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/samsung-senior-people-data-analyst-onsite-mississauga-canada-768670",
+   "title": "Senior People Data Analyst (Onsite - Mississauga, Canada)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "position summary at samsung electronics canada, we take pride in the creativity and diversity of our talented people – they are at the forefront of everything we do. their skillset and mindset drive our continued success. we want the best of the best at samsung to join our team, not just those who fit into our culture but those who will add to our culture and make samsung an even better place to work. did we catch your attention yet? if you want to work for one of the most recognized brands in the world and one of the top 100 employers in canada...and have a ton of fun…. then please keep reading! role and responsibilities our perks: fantastic employee discount on all samsung products competitive salary employer paid medical and dental coverage from day one group rrsp plan that helps you save for the future free on-site gym to get your sweat on subsidized cafeteria; including free starbucks coffee/latte machine tuition reimbursement to keep you learning/access of samsung u for 24/7 online learning employee referral program- we want great talent like you! virtual pet care-to ensure the well-being and health of your beloved furry companions! additional well being days for better work life-balance! position summary: this position will support the people analytics team and is responsible for providing key insights through the analysis of data. we are seeking a forward-thinking people analytics analyst to join the people team's hr strategy & analytics team in mississauga, canada. this role will go beyond traditional reporting and descriptive analytics — placing a strong emphasis on predictive and prescriptive analysis to anticipate workforce trends, identify risks, and recommend data-driven solutions before challenges arise. the ideal candidate is an innovator who embraces emerging technologies, including ai and ai-driven automation, to continuously evolve how the people analytics team operates and delivers value. this role will focus on leveraging data to drive strategic hr initiatives by analyzing workforce trends, employee performance metrics, and organizational effectiveness. the incumbent will collaborate with hr leaders to deliver actionable insights that enhance workforce planning, talent management, and employee engagement strategies. furthermore, these analyses help business leaders make informed decisions based on evidence in data across people and in competing amongst the external market. responsibilities lead the development and execution of predictive and prescriptive analytics models to forecast workforce trends, identify flight risks, anticipate talent gaps, and recommend proactive solutions — moving the team beyond descriptive reporting toward forward-looking, strategic insights leverage ai and ai agents to automate repetitive analytical processes, enhance the speed and accuracy of insights, and free up capacity for higher-order strategic analysis champion a culture of innovation and future thinking within the people analytics function "
+  }
+ },
+ "1002129026036_555287": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555287,
+  "date": "2026-12-27T05:29:11+00:00",
+  "link": "https://t.me/revacancy_global/555287",
+  "text": "🟪 Principal Multimodal Large Model Data Engineer | Senior | IC\n▫️ Tencent | Video games\n▫️ 168.5k - 316.8k USD Annually\n▫️ United States of America | Palo Alto\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: python, java, c++, golang, rust, spark, flink, kubernetes\nTags: #purple #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Principal Multimodal Large Model Data Engineer Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/tencent-principal-multimodal-large-model-data-engineer-768694",
+   "title": "Principal Multimodal Large Model Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "business unit tencent games was established in 2003. we are a leading global platform for game development, operations and publishing, and the largest online game community in china. tencent games has developed and operated over 140 games. we provide cross-platform interactive entertainment experience for more than 800 million users in over 200 countries and regions around the world. honor of kings, pubg mobile, and league of legends, are some of our most popular titles around the world. meanwhile, we actively promote the development of esports industry, work with global partners to build an open, collaborative and symbiotic industrial ecology, and create high-quality digital life experiences for players. what the role entails responsibilities 1. partner with video, image, audio, and other multimodal model teams to support their data production needs. build an industry-leading data production engine and continuously improve data scale, quality, and iteration efficiency to support multimodal generative model training. 2. build data-centric multimodal data processing pipelines, covering key components such as operator development, cross-modal retrieval, content understanding, and data quality filtering. 3. develop highly available, high-throughput data storage and serving frameworks, continuously optimizing multimodal data storage and retrieval efficiency. 4. under the guidance of a mentor, tackle core architectural challenges in one of the following areas: large-scale distributed computing and scheduling, massive-scale multimodal storage, or cross-modal retrieval. 5. help build fully automated and end-to-end traceable data pipelines, including job-level fault tolerance and self-healing, automated quality monitoring, data versioning and lineage, and data experiment attribution systems. 6. collaborate closely with algorithm teams to develop and maintain data solutions for cutting-edge models. continuously improve training data quality and scale, jointly define interfaces and standards for data operators and data services, and drive improvements in model performance. who we look for qualifications 1. bachelor's degree or above in computer science, software engineering, mathematics, electronic information engineering, automation, or a related field. 2. strong computer science fundamentals and proficiency in at least one of the following programming languages: java, c++, go, rust, or python. experience in backend system development is required. 3. strong learning agility, intellectual curiosity, self-motivation, and excellent communication and collaboration skills. 4. in-depth understanding of the architecture and scheduling mechanisms of at least one of the following frameworks: ray, spark, or flink. hands-on experience with large-scale data processing through coursework, academic projects, or internships. familiarity with kubernetes batch scheduling or gpu scheduling is a plus. 5. understanding of the core design principles of object storage, data la"
   }
  }
 }
