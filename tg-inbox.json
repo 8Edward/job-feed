@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 96 дн."
+   "why": "висит 97 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_983610b51830": {
@@ -9589,46 +9589,6 @@
   "source": "tg",
   "title": "Data Processing Engineer (BCI) Lin Gang Laboratory"
  },
- "w_7a71c7e6d21a": {
-  "source": "web",
-  "title": "Environmental Engineering - AI Data Trainer",
-  "company": "Alignerr",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/31377868",
-  "date": "2026-12-14T06:22:04.198000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31377868 | Alignerr | Environmental Engineering - AI Data Trainer | Удалённо · весь мир |  | posted: 2026-12-14",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "w_426fee2c01cf": {
-  "source": "web",
-  "title": "Environmental Engineering - AI Data Trainer",
-  "company": "Alignerr",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/31377866",
-  "date": "2026-12-14T06:22:03.268000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/31377866 | Alignerr | Environmental Engineering - AI Data Trainer | Удалённо · весь мир |  | posted: 2026-12-14",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_ad7fe82376b0": {
   "source": "web",
   "title": "Lead Data Engineer",
@@ -16789,35 +16749,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_555166": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555166,
-  "date": "2026-12-27T03:55:12+00:00",
-  "link": "https://t.me/revacancy_global/555166",
-  "text": "🟪 Senior Manager, Data Quality and Governance | 10 year(s) | Senior | Lead\n▫️ Biibhr | Biotechnology\n▫️ 140k - 187.2k USD Annually\n▫️ United States of America | Cambridge\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, sql, python\nTags: #purple #it #remote #data_analysis\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Manager, Data Quality and Governance 10 year(s) Senior Lead",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/biibhr-senior-manager-data-quality-and-governance-768555",
-   "title": "Senior Manager, Data Quality and Governance",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "about this role as senior manager, data quality and governance, you will lead the strategy, execution, and continuous improvement of data quality and master data management (mdm) across commercial and medical data initially focused on the immunology therapeutic area. this role requires deep domain expertise across patient, provider, payer, claims, and digital data. you will also partner closely with business leadership, enterprise it, legal, it data privacy, and the us data governance board to ensure trusted, governed, compliant, and business-ready data that enables analytics, ai, and informed decision-making what you'll do partner with commercial, medical & market access teams to support data quality and mdm define and enforce data quality rules, validation checks, and metrics profile datasets, identify anomalies, and partner with teams to remediate issues and fix root causes before they impact reporting, operations establish data governance policies, common business definitions, critical data elements, and lifecycle or access standards. define domain ownership, decision rights and escalation paths across business and technical teams partner with data engineers, analysts, and business owners to integrate mdm workflows, data cleansing, and governed data sharing into daily operations serve as it product owner for commercial data sets, managing the roadmap, backlog, priorities and measurable value delivery within safe agile. demonstrated ability to engage senior business stakeholders, translating complex data and technical concepts into clear priorities, decisions, and measurable outcomes. who you are you are a hands-on data engineer with deep life sciences knowledge and a strong data engineering foundation. you combine strategic product thinking with technical execution, lead with empathy and discipline, and are committed to making accurate, trusted and accessible data useful to business teams. required skills & experience bachelor’s degree in computer science, information systems or related field; 10+ years in data engineering/quality and mdm strong hands-on snowflake expertise: sql, python/snowpark, stored procedures, cortex, streams/tasks, dynamic tables, secure data sharing, performance and cost management. dimensional/star-schema modeling, semantic data products and familiarity with a data modelling tool deep understanding of specialty pharmacy, syndicated claims, hcp/hco/patient, veeva crm and network understanding of data quality and governance frameworks deep understanding of master data management concepts for hcp/hco, patient and payer proven leadership across onshore/offshore teams, stakeholder communication and healthcare privacy/compliance. brings a breadth of industry experience and working knowledge of data modeling best practices across domains – commercial, medical , market access proven track record building and scaling data quality programs - defining dq dimensions (completeness, accuracy, consistency, timeliness, uniqueness), e"
-  },
-  "archived": true
- },
  "1002129026036_555175": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17189,6 +17120,80 @@
     "United Kingdom"
    ],
    "text": "at m&g, our purpose is to give everyone real confidence to put their money to work. with a heritage dating back more than 175 years, we have a long history of innovation in savings and investments, combining asset management and insurance expertise to offer a wide range of solutions. our two distinct operating segments, asset management and life, work together to provide access to balanced, long-term investment and savings solutions. through telling it like it is, owning it now and moving it forward together with care and integrity; we are creating an exceptional place to work for exceptional talent. we will consider flexible working arrangements for any of our roles and offer workplace adjustments to ensure you have the support you need to succeed in your role. m&g depends on trusted, governed and resilient data products to support finance and actuarial reporting, reconciliation, analysis and operational decisions. the finance data platform (fads) delivers data capabilities within the enterprise data platform. this role ensures that individual initiatives translate business outcomes into practical, secure and supportable end-to-end solutions, using established platform patterns wherever possible. own the end-to-end architecture and design assurance for assigned finance data initiatives, from early shaping and options assessment through implementation and production transition. convert business and control requirements into clear logical and physical designs, make explicit trade-offs, and guide engineering teams so that delivered solutions are reliable, maintainable and aligned with enterprise standards. key work-level accountabilities exercise independent judgement across business outcomes, technical feasibility, delivery cost, risk and operational supportability. influence stakeholders and engineering teams across initiatives without relying on line-management authority. challenge unnecessary bespoke solutions and technical debt; make reuse and simplicity the default. provide hands-on design guidance and timely escalation of material architectural decisions. key accountabilities end-to-end solution architecture lead early technical shaping, solution options, dependencies and high-level estimates for finance data initiatives. produce and maintain logical and physical designs covering source integration, ingestion, transformation, storage, orchestration, data serving and downstream consumption. define interfaces, data flows, integration contracts, non-functional requirements, design decisions and implementation boundaries. translate finance and actuarial outcomes into measurable data-product requirements, acceptance criteria and operational expectations. design assurance and governance present designs through appropriate architecture and technical design governance; record decisions, risks, assumptions and exceptions. review detailed designs and implementation choices with engineering teams, assuring alignment to approved solution intent. escalat"
+  },
+  "archived": true
+ },
+ "1002129026036_555499": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555499,
+  "date": "2026-12-27T06:46:35+00:00",
+  "link": "https://t.me/revacancy_global/555499",
+  "text": "🟥 Data Analyst | 2 year(s) | Middle | IC\n▫️ Kreative Technologies\n▫️ 60k - 66.6k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, excel, power_bi, tableau\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst 2 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/kreative-technologies-data-analyst-768926",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "job posting id: kt_253_job position: data analyst ft/pt status: full-time location: remote education: bachelor's degree in information technology or a related field preferred; equivalent experience will be considered. overview: kreative technologies is looking for a data analyst to collect, analyze and report on data that supports client programs. you will turn raw data into clear findings, reports and visuals that help leaders make decisions. the ideal candidate is curious, accurate and good at explaining numbers in plain language. you should be comfortable working with large data sets and several data sources. duties/responsibilities: extracts, cleans and validates data from databases and other sources. analyzes data to find trends, issues and opportunities. builds reports, dashboards and visualizations for stakeholders. writes sql queries to support analysis and reporting. checks data quality and documents data definitions. presents findings and recommendations to technical and non-technical audiences. supports ad hoc data requests. performs other duties as assigned. minimum qualifications: 2+ years of data analysis experience. strong sql skills and experience with relational databases. proficient with excel and at least one reporting tool such as power bi, tableau or businessobjects. strong analytical and problem-solving skills. strong written and verbal communication skills. ability to work independently in a remote environment. continually required to use common office equipment including but not limited to computers, phones, scanners and printers. preferred qualifications: experience with python or r for data analysis. experience supporting federal government contracts. compensation: $60,016 – $66,685 per year kreative technologies is an equal opportunity employer and is committed to providing a workplace free from harassment and discrimination. we celebrate the unique differences of our employees because that is what drives curiosity, innovation, and the success of our business. kreative technologies does not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, gender identity or expression, age, marital status, veteran status, disability status, pregnancy, parental status, genetic information, political affiliation, or any other status protected by the laws or regulations in the locations where we operate. accommodations are available for applicants with disabilities."
+  },
+  "archived": true
+ },
+ "1001292405242_8233": {
+  "chat": "Python Job | Вакансии | Стажировки",
+  "chat_id": -1001292405242,
+  "msg_id": 8233,
+  "date": "2026-12-27T07:10:04+00:00",
+  "link": "https://t.me/job_python/8233",
+  "text": "#middle #200k #удаленка #гибрид #офис\n\nСт-Трейд\nАналитик данных / BI-аналитик (SQL, Python)\nот 180 000 ₽ за месяц, до вычета налогов\nОпыт работы: 1–3 года\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо или гибрид или офис\n\n☑️ Чем предстоит заниматься\n-Собирать, обрабатывать и анализировать данные компании\n-Проводить факторный анализ выручки и клиентской базы\n-Анализировать воронки продаж, активацию и реактивацию клиентов\n-Исследовать коммерческую эффективность тарифов и услуг\n-Разрабатывать и поддерживать аналитические отчёты и BI-дашборды\n-Анализировать KPI, выявлять закономерности, готовить прогнозы\n-Автоматизировать подготовку отчётности и аналитические процессы\n-Проводить ad-hoc анализ по запросам руководителей и бизнес-заказчиков\n-Формулировать выводы и предлагать решения для повышения эффективности бизнеса\n-Изучить источники данных и ключевые бизнес-процессы компании\n-Провести аудит текущей отчётности и аналитических инструментов\n-Разработать и актуализировать регулярные отчёты и BI-дашборды\n-Провести анализ ключевых бизнес-показателей и подготовить прогнозы\n-Выявить возможности автоматизации аналитики и улучшения качества данных\n-Подготовить предложения по повышению эффективности бизнес-процессов\n-🔥 Если Вы умеете превращать данные в понятные выводы и эффективные бизнес-решения-отправляйте отклик! Будем рады видеть Вас в команде Софтум\n\n☑️ Наши пожелания к кандидатам\n-Имеете практический опыт работы в аналитике данных, BI-аналитике или бизнес-аналитике\n-Уверенно владеете SQL\n-Имеете опыт работы с Python для обработки и анализа данных\n-Уверенно работаете с Excel и реляционными базами данных\n-Умеете работать с большими массивами данных: очищать, обрабатывать, структурировать и анализировать информацию\n-Имеете опыт построения аналитических отчётов и визуализации данных\n-Умеете интерпретировать результаты анализа, формулировать выводы и давать рекомендации бизнесу\n-Способны самостоятельно вести аналитические задачи и взаимодействовать с бизнес-заказчиками\n\n☑️ Будет плюсом\n-Знание Oracle Database, PostgreSQL\n-Опыт работы с Apache Airflow, Apache Superset\n-Понимание ETL-процессов и опыт построения витрин данных\n-Опыт работы с BI-инструментами и дашбордами\n-Знание методов прогнозирования, предиктивной аналитики и машинного обучения\n-Опыт анализа коммерческих показателей, выручки и клиентской базы\n\nКонтакты: hr@softum.ru\n\nPython Job  в Telegram | в VK | в Max",
+  "tags": [
+   "remote",
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Ст-Трейд"
+ },
+ "1002129026036_555535": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 555535,
+  "date": "2026-12-27T07:43:20+00:00",
+  "link": "https://t.me/revacancy_global/555535",
+  "text": "🟥 Data Engineer | 2 year(s) | Middle | IC\n▫️ Sunlife Financial | Insurance and financial services\n▫️ 85k - 128k CAD Annually\n▫️ Canada | Toronto\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, sql, tableau, power_bi\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 2 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/sunlife-financial-data-engineer-768972",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Canada"
+   ],
+   "countries": [
+    "Canada"
+   ],
+   "text": "you are as unique as your background, experience and point of view. here, you’ll be encouraged, empowered and challenged to be your best self. you'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. your leaders will inspire and help you reach your potential and soar to new heights. every day, you'll have new and exciting opportunities to make life brighter for our clients - who are at the heart of everything we do. at sun life, we're driven by our purpose: helping our clients achieve lifetime financial security and live healthier lives. our values shape how we work: caring, authentic, bold, inspiring, and impactful. when you join sun life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our clients' lives. discover how you can make a difference in the lives of individuals, families and communities around the world. job description: role summary are you passionate about building scalable data solutions and transforming complex data into meaningful business insights? join sun life's canadian operations business analytics team as a data engineer , where you'll help modernize our data environment and support our transition to cloud-based analytics. reporting to the manager, operations business analytics, you'll design and develop snowflake data solutions, optimize data pipelines, and build reliable data models that enable business reporting and decision-making. what will you do? design, develop, and optimize scalable data solutions using snowflake, sql, and cloud-based data warehousing technologies , supporting the modernization of existing data infrastructure. develop and maintain robust etl/elt pipelines , data transformations, and production-ready datasets to support reporting, analytics, and business intelligence. design and implement dimensional data models, including fact and dimension tables, to integrate information from multiple data sources and improve data accessibility. support the migration of existing on-premises data structures, reporting solutions, and data workflows to snowflake, ensuring data quality, reliability, and performance. collaborate with data engineers, analysts, and business stakeholders to translate business requirements into technical solutions and enable reporting through tableau, power bi, and self-service analytics tools . lead technical delivery activities, including solution design, testing, documentation, performance optimization, and knowledge sharing, while supporting data governance and engineering best practices. what will you need to succeed? undergraduate degree in computer science, engineering, mathematics, or a related field, or equivalent practical experience. extensive professional experience in sql development, data engineering, data warehousing, and etl/elt processes , including designing and delivering production data solutions. at"
   },
   "archived": true
  }
