@@ -16659,202 +16659,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_555980": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 555980,
-  "date": "2026-12-27T13:40:45+00:00",
-  "link": "https://t.me/revacancy_global/555980",
-  "text": "🟪 Elastic Data Engineer (TS/SCI) | 4 year(s) | Middle | IC\n▫️ Vantor | Geospatial intelligence\n▫️ 115k - 155k USD Annually\n▫️ United States of America | Herndon\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: elastic, openshift, helm, git\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Elastic Data Engineer (TS/SCI) 4 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/vantor-elastic-data-engineer-ts-sci-769479",
-   "title": "Elastic Data Engineer (TS/SCI)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "vantor is forging the new frontier of spatial intelligence, helping decision makers and operators navigate what’s happening now and shape what’s coming next. vantor is a place for problem solvers, changemakers, and go-getters—where people are working together to help our customers see the world differently, and in doing so, be seen differently. come be part of a mission, not just a job, where you can: shape your own future, build the next big thing, and change the world. to be eligible for this position, you must be a u.s. citizen. this position requires an active u.s. government security clearance, applicants who do not currently hold the required clearance will not be eligible for consideration. employment for cleared roles is contingent upon verification of clearance status.&#xa;&#xa; export control/itar: certain roles may be subject to u.s. export control laws, requiring u.s. person status as defined by 8 u.s.c. 1324b(a)(3). please review the job details below. this position requires an active u.s. government security clearance at the ts/sci level. vantor is seeking an elastic data engineer to help operate elasticsearch clusters on red hat openshift using elastic cloud on kubernetes (eck). you’ll work with the data ingest team to onboard data, validate that it’s indexed and searchable, and troubleshoot issues across clusters supporting internal teams and external users. you’ll handle routine operational work and partner with experienced engineers on upgrades, performance tuning, and more complex cluster changes. responsibilities: monitor cluster health, resource usage, and indexing performance. investigate issues such as failed writes, unavailable shards, and storage pressure. maintain eck deployment configurations and helm values in git. use argo cd to deploy changes to openshift and verify cluster health after rollouts. work with the data ingest team to onboard and update data feeds. validate index mappings, check document counts and freshness, and troubleshoot issues between the source pipeline and elasticsearch. help configure and validate index templates, ingest endpoints, and access for approved users and applications across internal and external clusters. support planned upgrades and routine maintenance. document deployment steps, troubleshooting procedures, and recurring fixes. work approximately 90% on-site in a sensitive compartmented information facility (scif). minimum qualifications: u.s. citizenship and a current or active ts/sci and ability to obtain a ci poly 4+ years of experience in data engineering, platform engineering, devsecops, software engineering, or a related technical field. hands-on experience supporting an elasticsearch deployment, including indexing and querying data, reviewing index mappings, and checking cluster health. experience troubleshooting a containerized workload on red hat openshift or kubernetes by reviewing logs, events, and resource status. experience contributing to a git-based application deployme"
-  }
- },
- "1002129026036_556011": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556011,
-  "date": "2026-12-27T13:55:38+00:00",
-  "link": "https://t.me/revacancy_global/556011",
-  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ FOTC | IT services and cloud consulting\n▫️ 4924 - 6267 EUR Monthly\n▫️ Poland | Wrocław, Poznań, Warsaw, Szczecin\n\nRemote 📡\nRequired languages: 🇬🇧 🇵🇱\n\nSkills: python, sql, airflow, bigquery, dbt\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/fotc-senior-data-engineer-769518",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Poland"
-   ],
-   "countries": [
-    "Poland"
-   ],
-   "text": "we’re fotc- a team of cloud enthusiasts helping companies get the most out of google cloud and google workspace. whether it's moving to the cloud, building smarter workplaces, using ai, or just making everyday work easier-we're here for it. we’ve been around for over 10 years, and in that time we’ve worked with more than 6,500 companies in 50+ countries. big names, small teams, startups, scaleups-you name it. from our offices in wrocław, warsaw and szczecin- or from wherever we’re working remotely-we help businesses grow with the right tech. we’re a google cloud premier partner, but more than that -we’re people who genuinely like solving problems, testing new ideas, and turning complex stuff into simple solutions. what we believe in we believe work should make sense — not just on paper, but in real life. that means innovation, partnership, responsibility, flexibility & adaptation, transparency, and a team you can count on. we support each other, share what we know, and celebrate wins (big and small). if you're someone who likes figuring things out, isn’t afraid to take initiative, and wants to work with tech that actually makes a difference-you might just find your place with us. because at fotc, it’s not just about cloud. it’s about people. tech stack languages python, sql processing apache beam on dataflow (flex templates, docker, artifact registry) orchestration cloud composer — handles everything; datasets, pools, dynamic dag generation streaming pub/sub warehouse bigquery, medallion architecture, end-to-end scd2 across the data model transformations dbt-core (staging/intermediate/marts, incremental, snapshots, unit tests, custom macros & materializations, slim ci via state:) data & libraries parquet (core format), pyarrow, polars sources oracle, ms sql server, gcs files, cloud functions as on-prem proxies infra & ci/cd terraform, azure devops, cloud build, secret manager, iam scale petabytes of data, hundreds of tables, multi-domain monorepo, dev/test/prod what you will do we’re looking for someone who enjoys owning the entire data lifecycle — from pulling raw data out of a source system all the way to the clean model powering the final dashboard. because we’re a small, tight-knit team, there’s no tossing tickets over the fence to \"another department\" (mostly because there isn't one!). instead, you get real ownership: our architecture is yours to shape, not just inherit and maintain. roughly 70% of your time will go into building brand-new things, with the remaining 30% dedicated to evolving what’s already running smoothly in production. here’s what’s on the roadmap: end-to-end ingestion pipelines: integrating new source systems and tables — taking them from initial configuration straight to the data warehouse. gold layer rebuild: migrating and redesigning our gold layer from dataform to dbt, built from the ground up. batch & streaming: building batch processing jobs in apache beam / dataflow, and helping us pioneer our streaming setup — it’"
-  },
-  "archived": true
- },
- "1002129026036_556047": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556047,
-  "date": "2026-12-27T14:31:21+00:00",
-  "link": "https://t.me/revacancy_global/556047",
-  "text": "🟥 Data Engineer | 2 year(s) | Middle | IC\n▫️ Sun Life | Insurance/Financial Services\n▫️ 85k - 128k CAD Annually\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, sql, tableau, power_bi\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 2 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/sun-life-data-engineer-769560",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "you are as unique as your background, experience and point of view. here, you’ll be encouraged, empowered and challenged to be your best self. you'll work with dynamic colleagues - experts in their fields - who are eager to share their knowledge with you. your leaders will inspire and help you reach your potential and soar to new heights. every day, you'll have new and exciting opportunities to make life brighter for our clients - who are at the heart of everything we do. at sun life, we're driven by our purpose: helping our clients achieve lifetime financial security and live healthier lives. our values shape how we work: caring, authentic, bold, inspiring, and impactful. when you join sun life, you'll work with passionate colleagues and empowering leaders who support your growth and celebrate your contributions, so you can make a meaningful difference in our clients' lives. discover how you can make a difference in the lives of individuals, families and communities around the world. job description: role summary are you passionate about building scalable data solutions and transforming complex data into meaningful business insights? join sun life's canadian operations business analytics team as a data engineer , where you'll help modernize our data environment and support our transition to cloud-based analytics. reporting to the manager, operations business analytics, you'll design and develop snowflake data solutions, optimize data pipelines, and build reliable data models that enable business reporting and decision-making. what will you do? design, develop, and optimize scalable data solutions using snowflake, sql, and cloud-based data warehousing technologies , supporting the modernization of existing data infrastructure. develop and maintain robust etl/elt pipelines , data transformations, and production-ready datasets to support reporting, analytics, and business intelligence. design and implement dimensional data models, including fact and dimension tables, to integrate information from multiple data sources and improve data accessibility. support the migration of existing on-premises data structures, reporting solutions, and data workflows to snowflake, ensuring data quality, reliability, and performance. collaborate with data engineers, analysts, and business stakeholders to translate business requirements into technical solutions and enable reporting through tableau, power bi, and self-service analytics tools . lead technical delivery activities, including solution design, testing, documentation, performance optimization, and knowledge sharing, while supporting data governance and engineering best practices. what will you need to succeed? undergraduate degree in computer science, engineering, mathematics, or a related field, or equivalent practical experience. extensive professional experience in sql development, data engineering, data warehousing, and etl/elt processes , including designing and delivering production data solutions. at"
-  }
- },
- "1002129026036_556145": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556145,
-  "date": "2026-12-27T15:44:31+00:00",
-  "link": "https://t.me/revacancy_global/556145",
-  "text": "🟥 Senior Data Engineer | 7 year(s) | Senior | IC\n▫️ PDMI | Healthcare\n▫️ Poland\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: redshift, mssql, ssrs, tableau, aws, s3\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 7 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/pdmi-senior-data-engineer-769667",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Poland"
-   ],
-   "countries": [
-    "Poland"
-   ],
-   "text": "pdmi is looking to add a senior data engineer to our team! this position is responsible for designing, developing, optimizing, and supporting enterprise data integration, reporting, and analytics solutions. the senior data engineer plays a key role in modernizing the organization’s data ecosystem by transitioning legacy sql server and ssrs solutions to a scalable, cloud-based architecture centered on amazon redshift, aws data services, and tableau. this position develops scalable etl pipelines, data warehouse solutions, governed data products, and secure data delivery capabilities that enable reliable enterprise reporting, analytics, and self-service access to trusted business information. since 1984, pdmi has provided pharmacy data processing and other flexible, scalable solutions to help our clients meet their business objectives. we offer transparent, pass-through pharmacy processing and other services for private label pharmacy benefit managers (pbms), vertically integrated health plans and hospital systems. in addition to pharmacy benefit administrative services, we offer 340b administration, hospice and long-term care services. why join us: best employer: pdmi was voted best employer in ohio for the 5th consecutive year in 2025! meaningful work: contribute to improving healthcare quality and efficiency. collaborative environment: work with passionate professionals who share your drive. exciting challenges: every day brings new opportunities to excel. flexible work: fully remote opportunity with a company that cares. key responsibilities: design, develop, optimize, and support scalable etl pipelines and data integration solutions that enable enterprise reporting, analytics, and data delivery. develop and optimize complex sql queries, stored procedures, data transformations, and data models across amazon redshift and microsoft sql server environments. support the modernization of legacy sql server and ssrs reporting solutions by migrating data pipelines, reporting processes, and analytics capabilities to aws-based architectures. design and maintain cloud-based data warehouse solutions using amazon redshift and related aws services to support scalable, reliable, and high-performing data processing. develop governed data models, datasets, and data products that enable tableau reporting, enterprise analytics, and self-service access to trusted business information. build and enhance scalable data extract, file delivery, and reporting solutions that reduce manual processes and improve the reliability and efficiency of enterprise data delivery. analyze and optimize etl workflows, sql queries, data models, and warehouse performance for large-scale datasets and complex reporting workloads. partner with business and technical stakeholders to gather requirements, understand reporting and data needs, and translate business requirements into scalable technical solutions. implement and maintain appropriate data security, role-based access controls, and g"
-  },
-  "archived": true
- },
- "1002129026036_556150": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556150,
-  "date": "2026-12-27T16:19:05+00:00",
-  "link": "https://t.me/revacancy_global/556150",
-  "text": "🟥 Senior Data Engineer | 3 year(s) | Senior | IC\n▫️ Rbc | Banking\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, snowflake\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 3 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rbc-senior-data-engineer-769675",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description what is the opportunity? we're seeking a data engineer to design, build, and support data pipelines that power regulatory, reporting, and analytics needs across our commercial lending data products. you will work closely with business smes, data architects, and data governance teams to turn business requirements into reliable, well-documented data solutions. what will you do? design, build, and maintain etl mappings and workflows in informatica intelligent cloud services (iics). develop and optimize sql queries, stored procedures, and reference tables for data transformation and validation. build and manage data loads into snowflake, including schema design and performance tuning. perform data analysis to profile source data, identify quality issues, and validate outputs against business rules. implement error handling, data quality checks, and audit logging in line with governance standards. document field mappings, filter logic, transformations, and test cases. partner with business and technical teams to troubleshoot issues and support production deployments. what do you need to succeed? must have: bachelor’s degree in a related field (e.g., computer science, business, engineering) or equivalent experience. 3–6 years’ experience in data engineering or etl development. hands-on experience with informatica etl tools – informatica or datastage or abinitio. strong database skills, including sql development and query optimization. solid data analysis skills and the ability to translate findings into clear insights. ability to communicate technical concepts to non-technical stakeholders. understanding of the financial services industry and data governance requirements. nice-to-have : hands-on experience with iics for etl design and development. experience with snowflake, including data loading and modelling. experience with python. commercial lending experience, including loan data and regulatory reporting (e.g., federal reserve or fhlb reporting). experience with source systems such as afs, acbs, or ibs. familiarity with devops practices and scheduling tools. what’s in it for you? we thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. we care about each other, reaching our potential, making a difference to our communities, and achieving success that is mutual. a comprehensive total rewards program including bonuses and flexible benefits, competitive compensation, commissions, and stock where applicable. leaders who support your development through coaching and managing opportunities. ability to make a difference and lasting impact. work in a dynamic, collaborative, progressive, and high-performing team. a world-class training program in financial services. opportunities to do challenging work. #tech pj #li-post job skills active learning, agile methodology, application integrations, detail-oriented, enterprise"
-  }
- },
- "1002129026036_556153": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556153,
-  "date": "2026-12-27T16:19:05+00:00",
-  "link": "https://t.me/revacancy_global/556153",
-  "text": "🟨 Data Engineer (Client, Finance & Payments Data Domain) | 3 year(s) | Middle | IC\n▫️ Rbc | Banking\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, mssql, snowflake, databricks, airflow, dagster, git\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer (Client, Finance & Payments Data Domain) 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rbc-data-engineer-client-finance-payments-data-domain-769678",
-   "title": "Data Engineer (Client, Finance & Payments Data Domain)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description what is the opportunity? the coo capital markets data strategy and execution group is seeking a data engineer in toronto to build and maintain governed, reliable data pipelines and data products that support enterprise operations, reporting, and analytics. you will work closely with analysts, business stakeholders, and engineering peers to turn raw data into trusted, actionable insights in a regulated banking environment, and you will have the opportunity to apply ai-assisted development tools to accelerate delivery while maintaining strong quality and governance standards. what will you do? design and develop modifications to data environments, models, and tools to meet reporting and data output requirements, ensuring alignment with business needs and established practices. process formal requests to modify datasets or code, using efficient querying techniques and data management processes to ensure timely and accurate reporting. collaborate with stakeholders to assess current and ideal processes, translating business needs into data architecture requirements and ensuring successful data asset design and development. maintain data architectures and production schedules that enable downstream analytics teams to generate insights, adhering to service standards and operational efficiency. execute data engineering tasks requiring moderate to advanced expertise and judgement to drive outcomes. make independent decisions, guided by experience and knowledge, to manage some ambiguity and deliver measurable productivity impact. generate ideas to enhance processes within your work area and resolve business, operational, and technical data engineering problems within your scope of responsibility. build and strengthen relationships with key stakeholders, including team members, managers, and clients, to achieve department goals and drive innovation. what do you need to succeed? must-have: 3+ years of hands-on experience in data engineering or a related field. strong expertise in etl development and data pipeline design. strong proficiency in python and sql. practical experience with sql server and snowflake/databricks. experience with git, ci/cd, and unix/linux shell scripting. familiarity with orchestration tools such as airflow, dagster, or cawa. ability to explain technical concepts to both technical and non-technical stakeholders. nice-to-have: experience with dbt, snowflake streams and tasks, or snowpark. experience with real-time data processing, including kafka, pub/sub, or cdc, and informatica cloud (iics). exposure to ai and machine learning, including llms, rag, or ai agent development. experience with big data tools such as spark, hadoop, or mongodb. experience with data observability and lineage tools. experience in financial services or another regulated industry. knowledge of information security concepts. cissp certification is a strong plus. what’s in it for you? we thrive on the challenge to be our best, progressive thinking"
-  }
- },
- "1002129026036_556163": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556163,
-  "date": "2026-12-27T16:19:51+00:00",
-  "link": "https://t.me/revacancy_global/556163",
-  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Rbc | Banking\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: dbt, snowflake, python, sql, airflow, dagster, git, ci/cd\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rbc-senior-data-engineer-769689",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description what is the opportunity? we are seeking a senior data engineer in toronto to build and operate trusted, governed data solutions on snowflake using dbt, python, and sql. this role owns the data engineering lifecycle from ingestion to production support, serves as the dbt subject-matter expert, and applies the ai-driven development lifecycle (aidlc) to accelerate delivery. the ideal candidate combines deep dbt and snowflake expertise with orchestration and unix skills in a regulated banking environment. what will you do? build and maintain scalable pipelines and transformations on snowflake using dbt, python, and sql. turn requirements and source-to-target specifications into staging, intermediate, and consumption layers. guide teams on dbt project structure, modeling patterns, testing, documentation, and code review. develop reusable macros, incremental models, and snapshots. implement dbt tests and controls, and resolve data issues at the root cause. maintain documentation, metadata, and lineage for governed, reusable data products. orchestrate and schedule pipelines using airflow, dagster, or cawa; monitor pipelines, resolve incidents, and maintain runbooks. manage code through git and ci/cd with controlled promotion across environments. apply aidlc: ai agents generate dbt code, tests, and documentation from ddl and source-to-target specs, with independent review and human-governed deployment. mentor engineers and partner with analysts, data scientists, and product owners. what do you need to succeed? must have: 5+ years of experience in data engineering or analytics engineering. hands-on experience building production dbt projects, including models, tests, macros, and documentation. proven ability to consult on dbt best practices and mentor engineers. strong python proficiency for data pipelines and automation. hands-on experience with orchestration tools such as airflow, dagster, or cawa. strong unix/linux and shell scripting skills. strong sql skills and practical snowflake experience. experience with git, ci/cd, and ai-assisted engineering (aidlc). nice-to-have: experience with real-time data processing, including pub/sub and cdc, and informatica cloud (iics). snowflake streams and tasks, masking policies, and snowpark. experience with data observability and lineage tools. experience in financial services or another regulated industry. what's in it for you? we thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. we care about each other, reaching our potential, making a difference to our communities, and achieving success that is mutual. a comprehensive total rewards program including bonuses and flexible benefits, competitive compensation, commissions, and stock where applicable leaders who support your development through coaching and managing opportunities ability to make a difference and lasting impa"
-  }
- },
- "1002129026036_556164": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556164,
-  "date": "2026-12-27T16:19:51+00:00",
-  "link": "https://t.me/revacancy_global/556164",
-  "text": "🟥 Senior Data Platform Engineer | 5 year(s) | Senior | IC\n▫️ Rbc | Banking\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, python, sql, terraform, langchain\nTags: #red #it #db_admin\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Platform Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rbc-senior-data-platform-engineer-769690",
-   "title": "Senior Data Platform Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description what is the opportunity? we are seeking a senior data platform engineer in toronto to administer and automate the enterprise data platform (snowflake and supporting cloud tools) and build data and ai applications on it. this role is accountable for platform availability, security, cost management and optimization, and risk and controls. the ideal candidate combines strong snowflake and cloud administration with python, sql, and ai & ml skills in a regulated banking environment. what will you do? administer snowflake and supporting cloud tools, ensuring high availability, monitoring, and l3 support; manage capacity, upgrades, disaster recovery, and platform slas. manage rbac, authentication, network policies, masking, and least-privilege access. secure cortex ai and ml capabilities with guardrails and audit logging. optimize compute, storage, and ai spend through resource monitors, warehouse right-sizing, and budgets. build dashboards and alerts for usage and cost visibility. implement and evidence controls: access reviews, separation of duties, change management, and audit logging. support audits and risk reviews and remediate findings. automate provisioning, access, and monitoring using python, sql, shell, terraform, and ci/cd. build data and ai apps with streamlit in snowflake, snowpark, native apps, and genai solutions. build python and real-time pub/sub applications outside snowflake. what do you need to succeed? must have: 5+ years of experience in data platform administration, data engineering, or application development. strong snowflake administration: rbac, warehouses, resource monitors, security, and cost management. experience administering cloud platforms (aws or azure) that support the data platform. experience with security, cost optimization, and risk and controls in a regulated environment. strong python, sql, and shell skills, with automation using infrastructure-as-code and ci/cd; strong unix/linux. hands-on ai & ml experience, including snowflake cortex ai and genai with rag, langchain, and langgraph. experience with snowpark, streamlit in snowflake, and snowflake native apps. experience building python applications outside snowflake. nice-to-have: experience with kafka or cloud pub/sub, and informatica cloud (iics). experience with vector databases, mlops, and cloud ai services. experience with finops and observability tools. experience in financial services or another regulated industry. what's in it for you? we thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. we care about each other, reaching our potential, making a difference to our communities, and achieving success that is mutual. a comprehensive total rewards program including bonuses and flexible benefits, competitive compensation, commissions, and stock where applicable leaders who support your development through coaching and"
-  }
- },
  "1002129026036_556166": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17253,5 +17057,192 @@
    "countries": [],
    "text": "role summary we are looking for an experienced technical lead engineer to lead the development of a next-generation data visualization platform supporting multiple adas automotive programs. as part of a global engineering team, you will shape the technical direction of data analytics and visualization solutions used by automotive engineers for large-scale algorithm evaluation, data analysis, and system debugging. your work will directly contribute to faster and more effective development of advanced driver assistance systems. roles and responsibilities use your expertise to drive product innovation and influence key technical directions develop back-end, and front-end containing highly configurable visual elements, multiple video feeds, interactive layers on the video, 3d graphics optimize the application for speed and scalability build and release application in production environment utilizing gitlab ci/cd pipeline identify opportunities to expand our product, streamline processes, and leverage automation your background bsc or msc degree in electronics, computer science, or a related field very good knowledge of ts/react/angular/python knowledge of tauri and electron frameworks experience with websocket / graphql / protocol buffers familiarity with continuous integration and continuous deployment (ci/cd) outstanding written and spoken english skills (c1/c2 level) experience working with git, jira, confluence, or polarion nice to have: knowledge of the xviz protocol why join us? you grow at aptiv . aptiv's winning culture is global by design. we bring together diverse perspectives, cultures, and business contexts to solve our customers' toughest challenges. in this environment, every individual can grow, lead, and make an impact, regardless of background, because inclusion fuels how we innovate and win. you make an impact at aptiv. one of the strengths of humanity is our drive to progress, to improve, to achieve more tomorrow than we did yesterday. people need solutions they can trust when it matters most. at aptiv, you are building those solutions every day. you have support at aptiv. we ensure you have the resources and support you need to take care of your family, your physical health, and your mental health with a competitive benefits package your benefits at aptiv: private health care (signal iduna) and life insurance for you and your beloved ones well-being program that includes regular webinars, workshops, and networking events hybrid work (min. 47 days/yr of remote work, flexible working hours) employee pension plan paid by the employer (you get + 3,5% on each gross salary) access to sports groups and multisport card meet the next generation aptiv at aptiv, we deliver innovative solutions that people trust when it matters most. progress is never static. it is about reaching further, exploring new possibilities, and enabling mobility. aptiv empowers customers to create solutions people rely on—advancing safety and autonomy in automotive "
   }
+ },
+ "1002129026036_556588": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556588,
+  "date": "2026-12-27T21:04:33+00:00",
+  "link": "https://t.me/revacancy_global/556588",
+  "text": "⬜️ Data Analyst | Middle | IC\n▫️ Cresilon, Inc. | Biotechnology and medical devices\n▫️ United States of America | Brooklyn\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: excel, sql, power_bi, tableau, powerpoint, microsoft_word, google_suite\nTags: #grey #operations #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cresilon-inc-data-analyst-770165",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data analyst about cresilon® cresilon® is a brooklyn-based biotechnology and medical device company that develops, manufactures, and markets hemostatic products, driven by a singular mission: to save lives. powered by proprietary plant-based hydrogel technology, cresilon's products are redefining the standard of care by stopping bleeding in seconds across diverse patients, procedures, and care settings. the company's current commercial portfolio includes traumagel® for human trauma and vetigel® for veterinary applications, with planned expansion into human surgical applications and beyond. position overview the data analyst will play an important role in collecting, organizing, analyzing, and interpreting business, operational, manufacturing, and quality-related data to support informed decision-making across cresilon. this individual will work closely with quality assurance, quality control, manufacturing, research & development, operations, and other departments to transform complex data into meaningful insights that support business performance, product quality, and operational efficiency. the successful candidate will be responsible for developing and maintaining reports, analyzing data trends, identifying patterns and discrepancies, preparing dashboards, and providing actionable recommendations to management and relevant stakeholders. this role requires a detail-oriented and analytical individual who is comfortable working with large datasets, maintaining data accuracy, developing reporting tools, and identifying opportunities for process improvement. the ideal candidate should have strong technical skills, excellent problem-solving abilities, and the ability to communicate complex findings in a clear and understandable manner. the data analyst will also support data integrity, documentation, reporting standards, and continuous improvement initiatives while ensuring that all data-related activities comply with applicable company policies, quality standards, and regulatory requirements. this position reports to the appropriate department manager and works collaboratively with cross-functional teams to support cresilon's strategic and operational objectives. responsibilities collect, organize, validate, and analyze data from multiple sources, including manufacturing, quality control, research and development, and business operations. develop, maintain, and update dashboards, spreadsheets, reports, and data visualization tools. analyze large datasets to identify trends, patterns, inconsistencies, and opportunities for improvement. prepare daily, weekly, monthly, and quarterly reports to support management and departmental decision-making. monitor key performance indicators (kpis) and provide regular updates on operational and business performance. collaborate with cross-functional teams to identify data requirements and develop appropriate reporting solutions. perform data cleaning, verification, reconciliation, and validation to ensure accurac"
+  }
+ },
+ "w_82791b4929bf": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Ruby Labs",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32107746",
+  "date": "2026-12-27T21:20:13.133000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32107746 | Ruby Labs | Data Analyst | Удалённо · весь мир |  | posted: 2026-12-27",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "1001913125963_5216": {
+  "chat": "Data Analyst Jobs",
+  "chat_id": -1001913125963,
+  "msg_id": 5216,
+  "date": "2026-12-27T21:29:02+00:00",
+  "link": "https://t.me/jobs_sql/5216",
+  "text": "Quest Global\nPosition: Data Engineer\nQualifications: Bachelor’s/ Master’s Degree\nExperience: Freshers/ Experienced\nLocation: Pune, India\n\n📌Apply Now: https://careers.quest-global.com/global/en/job/P-124450/Data-Engineer\n\n👉WhatsApp Channel: https://whatsapp.com/channel/0029VaI5CV93AzNUiZ5Tt226\n\n👉Telegram Link: https://t.me/addlist/4q2PYC0pH_VjZDk5\n\nLike for more job opportunities ❤️",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Quest Global",
+  "orig": {
+   "url": "https://careers.quest-global.com/global/en/job/P-124450/Data-Engineer",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "<strong>job requirements </strong><br><p>at quest global, it’s not just what we do but how and why we do it that makes us different. with over 25 years as an engineering services provider, we believe in the power of doing things differently to make the impossible possible. our people are driven by the desire to make the world a better place—to make a positive difference that contributes to a brighter future. we bring together technologies and industries, alongside the contributions of diverse individuals who are empowered by an intentional workplace culture, to solve problems better and faster.</p><p><strong>key responsibilities</strong></p><ul><li>design, develop, and maintain scalable cloud-native applications and platform services on aws.</li><li>build and support large-scale data processing solutions using apache spark and aws emr.</li><li>develop ai-powered applications using generative ai technologies, rag architectures, ai agents, and aws bedrock services.</li><li>create and maintain ci/cd pipelines to enable reliable and automated software deployments.</li><li>design, implement, and optimize nosql database solutions, preferably mongodb atlas.</li><li>collaborate with cross-functional teams to gather requirements, design solutions, and deliver high-quality software products.</li><li>perform code reviews and follow engineering best practices for coding, testing, performance, and security.</li><li>leverage genai tools and ai-assisted development practices to improve productivity and delivery outcomes.</li><li>design and develop ai-powered agents and automation solutions that provide measurable business value.</li><li>participate in agile ceremonies, sprint planning, estimation, and technical discussions.</li><li>continuously improve application performance, user experience, and engineering efficiency.</li><li>troubleshoot complex application, infrastructure, and data processing issues.</li><li>contribute to architectural discussions and technology strategy initiatives.</li></ul><p>we are known for our extraordinary people who make the impossible possible every day. questians are driven by hunger, humility, and aspiration. we believe that our company culture is the key to our ability to make a true difference in every industry we reach. our teams regularly invest time and dedicated effort into internal culture work, ensuring that all voices are heard.</p><p> we wholeheartedly believe in the diversity of thought that comes with fostering a culture rooted in respect, where everyone belongs, is valued, and feels inspired to share their ideas. we know embracing our unique differences makes us better, and that solving the worlds hardest engineering problems requires diverse ideas, perspectives, and backgrounds. we shine the brightest when we tap into the many dimensions that thrive across over 21,000 difference-makers in our workplace.</p><br><br><strong>work experience </strong><br><p><strong>must-have skills</strong></p><ul><li>thorough knowledg"
+  }
+ },
+ "1001913125963_5217": {
+  "chat": "Data Analyst Jobs",
+  "chat_id": -1001913125963,
+  "msg_id": 5217,
+  "date": "2026-12-27T21:29:02+00:00",
+  "link": "https://t.me/jobs_sql/5217",
+  "text": "Paytm\nPosition: Data Analyst\nQualifications: Bachelor’s Degree\nExperience: Experienced\nLocation: Bangalore, India\n\n📌Apply Now: https://jobs.lever.co/paytm/c6d3b167-4763-4710-921c-3c6c197742f8\n\n👉WhatsApp Channel: https://whatsapp.com/channel/0029VaI5CV93AzNUiZ5Tt226\n\n👉Telegram Link: https://t.me/addlist/4q2PYC0pH_VjZDk5\n\nLike for more job opportunities ❤️",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Paytm",
+  "orig": {
+   "url": "https://jobs.lever.co/paytm/c6d3b167-4763-4710-921c-3c6c197742f8",
+   "title": "Data Analyst- Finance",
+   "mode": "onsite",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about paytm paytm is india's leading mobile payments and financial services distribution company. as a pioneer of the mobile qr payments revolution in india, paytm builds technologies that help small businesses with payments and commerce. our mission is to serve half a billion indians and bring them into the mainstream economy through technology. about the role we are looking for a data analyst with prior experience in a finance team to analyze financial data, track payments performance, and automate daily reporting. you will work closely with the finance, fp&a, and product teams to drive data-backed financial decisions. key responsibilities dashboards & reporting: build and maintain power bi or tableau dashboards that track financial metrics such as revenue, margins, transaction volumes, and operating costs. data analysis: query large databases using sql to understand transaction trends, cost structures, and profitability. reconciliation & auditing: reconcile transaction data across banks, payment gateways, and accounting records to ensure accuracy. fp&a support: support the finance and fp&a teams with monthly closings, budgeting, variance analysis, and revenue forecasting. process automation: automate routine financial reports using sql and python to reduce manual excel work. what we're looking for experience: 2-4 years as a data analyst in a finance, payments, or fintech environment. technical skills: strong proficiency in sql and excel, plus experience with visualization or bi tools such as tableau or power bi. finance knowledge: solid understanding of financial basics, including profit and loss (p&l), payments and settlements, and unit economics. education: bachelor's degree in finance, data analytics, engineering, economics, or a related field."
+  },
+  "archived": true
+ },
+ "1002129026036_556615": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556615,
+  "date": "2026-12-27T21:33:13+00:00",
+  "link": "https://t.me/revacancy_global/556615",
+  "text": "🟥 Data analyst in ALM Data & Processing | 2 year(s) | Middle | IC\n▫️ Ing | Banking\n▫️ 7100 - 18000 PLN Monthly\n▫️ Poland | Warsaw\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data analyst in ALM Data & Processing 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ing-data-analyst-in-alm-data-processing-770205",
+   "title": "Data analyst in ALM Data & Processing",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "ing hubs poland is hiring! the expected salary for: - specialist position: 7 100 - 14 500 pln - senior specialist position: 9 600 - 18 000 pln the financial ranges specified in the announcement are adjusted and may differ from the range specified in the remuneration regulations. we are looking for you if you: understand and are interested in complex data and data structures, are a communicator and like to liaise with data teams, reporting teams, uat team and it teams, act as the link between stakeholders providing data requirements and developers needing technical specifications, are someone with a “can-do” mentality who excels in a collaborative environment. you are a problem solver, enjoy working in an international team and environment, are proactive and eager to learn, have strong analytical skills, have knowledge and interest in etl and data processes, have a minimum 2 years of experience working in business analysis, data analytics, or data science in the banking sector (preferably alm side), hands-on experience with sql is a must-have, are familiar with data management concepts such as data quality, data lineage, and data reconciliation, have some intuition of data requirements for alm software, risk, or financial reporting, have experience in requirement gathering for data feeds, are familiar with data models and structures. you'll get extra points for: experience in asset and liability management or any risk control / modelling function, alm risk knowledge, understanding a bank balance sheet, and being able to connect the dots between the data and the alm reporting outcome, familiarity with any alm software (i.e., qrm, fusion risk, onesumx, moody’s analytics), reporting skills, preferably in power bi, master’s degree in econometrics, mathematics, economics, it, or a similar quantitative study, experience in agile (scrum) methodologies. your responsibilities: working on both the business and it side of the alm processes and must be able to translate functional requirements from business analyst into technical solutions, understanding complex data and etl processes on the in-house data platform, supporting the transformation and loading of finance data flows into qrm, monitoring and maintaining the correctness of data flows, translating (internal) risk/finance data requests into understandable and actionable items and designs with the team, assisting in the development of data quality controls and new data solutions to end-users, supporting reporting teams in the development of data marts and reporting solutions in power bi. information about the squad: dynamic international team comprising around 90 alm specialists based in amsterdam (nl), warsaw (pl), and manila (ph). this position is specifically located in warsaw. alm project teams operate in agile teams that include market risk management, tech developers, alm data experts, alm business analysts, and qrm experts. ing bank is standardizing the implementation of interest rate risk, liqu"
+  }
+ },
+ "1002129026036_556635": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556635,
+  "date": "2026-12-27T21:35:31+00:00",
+  "link": "https://t.me/revacancy_global/556635",
+  "text": "🟪 Operations Training Center Data Analyst | 3 year(s) | Middle | IC\n▫️ Moog | Aerospace and Defense\n▫️ 90k - 115k USD Annually\n▫️ United States of America | Buffalo, East Aurora\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi, tableau, python, powershell, java\nTags: #purple #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Operations Training Center Data Analyst 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/moog-operations-training-center-data-analyst-770228",
+   "title": "Operations Training Center Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "moog is a performance culture that empowers people to achieve great things. our people enjoy solving interesting technical challenges in a culture where everyone trusts each other to do the right thing. for you, working with us can mean deeper job satisfaction, better rewards, and a great quality of life inside and outside of work. job title : operations training center data analyst reporting to: director, knowledge management work schedule: onsite – buffalo, ny moog’s operations training center is looking for a data analyst to join the them! as the data analyst, you will partner with the operations training center (otc), knowledge management (km), and business stakeholders to drive operational excellence through data analytics, process analysis, systems administration, and master data governance. you will be responsible for developing reporting and dashboard capabilities, analyzing and improving business processes, administering km systems, and establishing data standards that support as9100/iso9001 knowledge management requirements. to be successful, you must combine strong analytical, technical, and process improvement skills to provide actionable insights, support data-driven decision making, and enhance the effectiveness of training and knowledge management operations. we expect you to bring moog values to work each day, carrying a positive attitude in working with others to help them grow. this role requires an onsite work schedule, with five days in-office each week, at the operations training center in east aurora, ny. to qualify for the otc data analyst role, here is what we would expect you to bring to moog… typically, a bachelor’s degree in information technology, computer science, engineering, or a related field. three years’ experience or more in data analytics or process analyst roles, preferably in a manufacturing environment. strong experience with sql, database administration concepts, and data analytics tools, such as powerbi or tableau. scripting and automation experience using python, powershell, java, or similar technologies. data analysis and reporting using enterprise data warehouse and data lakehouse. experience translating business needs into technical solutions. excellent communication skills, with the demonstrated ability to work effectively with technical and non-technical stakeholders. proven ability to work independently and collaboratively across sites and functions. must live local to the buffalo, ny area, or willing to relocate, to work onsite. as the otc data analyst, you will… provide data analytics in support of technical training centers and knowledge management teams including, development of reporting capabilities data-driven workflows build, utilize, and maintain powerbi dashboards develop and deploy additional capabilities, including ai-driven solutions to improve business analytics provide process analyst support to evaluate current state processes, map workflows, and identify systems solutions to improve"
+  }
+ },
+ "1002129026036_556685": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556685,
+  "date": "2026-12-27T21:50:08+00:00",
+  "link": "https://t.me/revacancy_global/556685",
+  "text": "🟪 Senior Databricks Data Engineer | 5 year(s) | Senior | IC\n▫️ ICF | Advisory and technology services\n▫️ 108.4k - 184.4k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, sql, python, pyspark, git\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Databricks Data Engineer 5 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/icf-senior-databricks-data-engineer-770290",
+   "title": "Senior Databricks Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "icf is seeking an experienced senior databricks data engineer to support the data analytics and reporting team (dart) within the division of performance management and improvement (dpmi) of the children’s bureau (cb). the bureau is part of the administration on children, youth and families (acyf) within the administration for children and families (acf) at the u.s. department of health and human services (hhs). under the technical assistance on state, tribal, and federal child welfare information systems contract, the senior databricks data engineer designs, builds, and maintains databricks data pipelines that provide reliable data for child welfare analysis and reporting. this role will work with analysts, platform engineers, and security staff to translate data needs into tested, maintainable workflows. this role will implement access controls, improve the reliability of production pipelines, and document how data moves through the platform. what you’ll do design, build, orchestrate, and maintain databricks pipelines that ingest, validate, and transform data for child welfare reporting and analysis. use sql and python/pyspark to develop reusable transformations, investigate data discrepancies, and improve the performance of data processing jobs. monitor scheduled jobs, troubleshoot failures, and address their causes. document pipeline dependencies, operating procedures, and recovery steps. implement access controls and data governance using unity catalog or comparable tools. work with data owners and security staff to align permissions with approved access needs. use git and peer review to manage code changes. develop unit tests for spark and python code and add data quality checks to detect issues before they reach reporting datasets. automate databricks deployments using infrastructure as code or continuous integration and continuous delivery (ci/cd) pipelines. support federal security, privacy, and records-management activities by documenting relevant data flows and controls and providing evidence for reviews and control testing. required qualifications at least five years of hands-on experience using databricks, including building, orchestrating, and maintaining data pipelines. experience implementing access controls and data governance within databricks using unity catalog or comparable tools. proficiency in sql and python/pyspark for querying, transforming, and processing data. experience using git for version control and collaboration. experience developing unit tests for spark and python code. experience deploying databricks workloads through infrastructure as code or automated ci/cd pipelines. ability to obtain and maintain the federal suitability or public trust determination required by the contract. preferred qualifications experience conducting exploratory data analysis, data profiling, and descriptive statistics in databricks. experience supporting the attainment and maintenance of a federal authority to operate (ato), including i"
+  },
+  "archived": true
+ },
+ "1002129026036_556690": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556690,
+  "date": "2026-12-27T21:50:39+00:00",
+  "link": "https://t.me/revacancy_global/556690",
+  "text": "🟪 Senior Data Engineer - Remote (USA) | 7 year(s) | Senior | IC\n▫️ ICF | Consulting and technology services\n▫️ 98.6k - 167.6k USD Annually\n▫️ United States of America | Reston\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: spark, hive, airflow, databricks, python, java, sql\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer - Remote (USA) 7 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/icf-senior-data-engineer-remote-usa-770295",
+   "title": "Senior Data Engineer - Remote (USA)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "icf is a mission-driven company filled with people who care deeply about improving the lives of others and making the world a better place. our core values include embracing difference; we seek candidates who are passionate about building a culture that encourages, embraces, and hires dimensions of difference. our health engineering systems (hes) team works side by side with customers to articulate a vision for success, and then make it happen. we know success doesn't happen by accident. it takes the right team of people, working together on the right solutions for the customer. we are looking for a seasoned senior data engineer who will be a key driver to make this happen. responsibilities: design, develop, and maintain scalable data pipelines using spark, hive, and airflow develop and deploy data processing workflows on the databricks platform develop api services to facilitate data access and integration create interactive data visualizations and reports using aws quicksight builds required infrastructure for optimal extraction, transformation and loading of data from various data sources using aws and sql technologies monitor and optimize the performance of data infrastructure and processes develop data quality and validation jobs assembles large, complex sets of data that meet non-functional and functional business requirements write unit and integration tests for all data processing code work with devops engineers on ci, cd, and iac read specs and translate them into code and design documents perform code reviews and develop processes for improving code quality improve data availability and timeliness by implementing more frequent refreshes, tiered data storage, and optimizations of existing datasets maintain security and privacy for data at rest and while in transit other duties as assigned minimum qualifications: bachelor's degree 7+ years of hands-on software development experience 4+ years of experience building data pipelines using python, java, and cloud technologies, with hands-on experience leveraging spark and hive for large-scale data processing. candidate must be able to obtain and maintain a public trust clearance candidate must reside in the us, be authorized to work in the us, and work must be performed in the us must have lived in the us 3 full years out of the last 5 years preferred qualifications: experience building job workflows with the databricks platform strong understanding of aws products including s3, redshift, rds, emr, aws glue, aws glue databrew, jupyter notebooks, athena, quicksight, emr, and amazon sns familiar with work to build processes that support data transformation, workload management, data structures, dependency and metadata experienced in data governance process to ingest (batch, stream), curate, and share data with upstream and downstream data users. experienced in data pipeline builder and data wrangler who enjoys optimizing data systems and building them from the ground up. demonstrated understandi"
+  },
+  "archived": true
  }
 }
