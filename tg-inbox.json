@@ -211,7 +211,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_09a0b196053c": {
@@ -245,7 +245,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_38ab9cd54244": {
@@ -16659,52 +16659,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_556174": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556174,
-  "date": "2026-12-27T16:20:29+00:00",
-  "link": "https://t.me/revacancy_global/556174",
-  "text": "🟥 Principal ML/Data Engineer | Senior | IC\n▫️ Rbc | Banking\n▫️ Canada | Toronto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: terraform, databricks, aws, python, airflow, kubeflow, jenkins, github\nTags: #red #it #sre\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Principal ML/Data Engineer Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rbc-principal-ml-data-engineer-769700",
-   "title": "Principal ML/Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description what is the opportunity? we’re looking for a principal ml/data engineer who will bring focus and subject-matter expertise around designing and implementing machine learning infrastructure and automation tools (mlops and devops). this is a unique opportunity to grow in the world of machine learning infrastructure and work with a team of passionate individuals committed to the mission of bringing ml to enterprise. at rbc borealis, you’ll be joining a team that works directly with leading researchers in machine learning, has access to rich and massive datasets, and offers the computational resources to support ongoing development in areas such as reinforcement learning, unsupervised learning and computer vision. you can find out more about our research areas at rbcborealis.com . what will you do? designing, building, and optimizing machine learning deployment tools and automation systems that operate the business’s data and ml applications; designing, building, and optimizing cloud aws infrastructure using infrastructure as code (terraform) designing and implementing best practices and standards for data and machine learning pipelines across the organization. better understanding of databricks and create infrastructure as code using terraform modules collaborating with engineers, and machine learning researchers to automate code analysis, build, integration and deployment of ml applications. supporting applications and projects with infrastructure design decision, and monitoring solution. building highly scalable, resilient cloud and on-premise systems for hosting machine learning systems using state-of-the-art technologies. what do you need to succeed? must have strong and relevant experience designing and implementing distributed systems and machine learning systems; hands-on experience building and deploying hybrid environments on-prem and major cloud environments, such as aws and azure and building and deploying databricks in cloud. strong and relevant experience with programming languages such as python, bash, or javascript; previous experience with mlops orchestration tools such as airflow, kubeflow, dagster, flyte, or metaflow; working with building and maintaining devops pipeline such as jenkins, github actions; experience with building tools and applications to automate various infrastructure and devops tasks; nice to have knowledge of professional software engineering best practices for the full software development life cycle, including testing methods, coding standards, code reviews and source control management; implementing monitoring solutions to identify system bottlenecks and production issues; familiarity with machine learning frameworks such as pytorch, tensorflow and/or similar. what’s in it for you? we thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. we care about each other, reaching ou"
-  }
- },
- "1002129026036_556180": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556180,
-  "date": "2026-12-27T16:21:01+00:00",
-  "link": "https://t.me/revacancy_global/556180",
-  "text": "🟥 Sr. Data Engineer | 4 year(s) | Senior | IC\n▫️ Rbc | Banking\n▫️ 80k - 130k CAD Annually\n▫️ Canada | Mississauga\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, airflow, spark, kafka, mssql, azure, power_bi, docker\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr. Data Engineer 4 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rbc-sr-data-engineer-769706",
-   "title": "Sr. Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description what is the opportunity? are you interested in working as a senior data engineer on the rbc insurance (rbci) data engineering team at the royal bank of canada? rbci's data engineering team provides data assets across the rbci business organization. as a senior data engineer, you will help improve how the business accesses the datasets it needs for operational and reporting purposes. you will also use ai-assisted development and support ai-driven use cases with trusted, well-governed data. we want someone who thinks outside the box, digs into the details and is passionate about innovative approaches in data engineering. you will take ownership of your solutions and share what you learn with the team. if you value continuous learning and want to contribute to our initiatives, we want you on board. what will you do? this role takes an end-to-end system view of data and digital solutions within the rbci data & ai office. design, build and own real-time data pipelines (inbound and outbound) using container-based solutions build and enhance the portal and apis integrate data with cloud-based platforms and publish data through apis and the portal contribute to data curation requirements and support the data and digital needs of business and technology stakeholders help evaluate data access control across rbci systems, covering authentication, authorization and encryption practices, and contribute to the remediation strategy use ai-assisted development tools to speed up coding, testing, documentation and legacy code migration. review and validate all ai-generated output before it reaches production prepare and deliver governed, high-quality datasets and features that support analytics, machine learning and generative ai use cases, such as natural language data access apply enterprise security, privacy and responsible ai standards, including approved use of ai tools and the handling of sensitive data explore emerging ai capabilities and share practical findings with the team take ownership of delivery for your solutions, including testing, monitoring and production support participate in design discussions and code reviews, and follow engineering best practices support and mentor junior data engineers and developers in an agile team what do you need to succeed? must-have 4+ years of data engineering experience in enterprise environments data engineering: python, airflow, spark, kafka sql/database/visualization: microsoft sql server, azure sql, stored procedures, power bi cloud and containers: aws (snowflake), openshift, docker strong knowledge of algorithms and data structures hands-on experience with ai coding assistants (for example github copilot or similar), with the judgment to review, test and secure ai-generated code working understanding of how data quality, lineage and governance affect ai and machine learning outcomes track record of delivering and supporting data solutions in production, with guidance on complex problems ability"
-  }
- },
  "1002129026036_556182": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17250,5 +17204,42 @@
    "text": "title: data engineer location: remote, uk data engineer prolific prolific is not just another player in the ai space—we are the architects of the human data infrastructure that's reshaping the landscape of ai development. in a world where foundational ai technologies are increasingly commoditized, it's the quality and diversity of human-generated data that truly differentiates products and models. the role we're looking for a data engineer to help build scalable data solutions that serve teams across the business—from data scientists and analysts to ai engineers and product teams. you'll contribute to both the underlying platform and the way data is used in our products, working in a modern, cloud-native environment where privacy, security, and good data practices are part of how we build. what you’ll bring to the role technical expertise: 3+ years building and shipping production-grade data systems, with strong sql skills and proficiency in python or another object-oriented language (java, scala etc.) familiarity with cloud-native infrastructure—ideally some exposure to terraform, kubernetes, or similar iac and container orchestration tools. we don't expect deep expertise in all of these, but comfort working in this kind of environment matters. experience designing data apis or services that expose data to applications, or a strong interest in working across the analytical/operational boundary. a thoughtful approach to data quality, privacy, and security—you understand that how data is used is as important as how it's moved. strong collaboration skills and comfort working across teams with different priorities—engineers, data scientists, ai engineers, and product. a pragmatic, curious mindset—you enjoy keeping up with the field and know when to reach for a new tool versus when to stick with what works. pipeline management: hands-on experience with data pipeline tools (airflow, dbt) and strong ability to optimize for performance and reliability. quality focus: commitment to continuously improving product quality, security, and performance through rigorous testing and code reviews. documentation: meticulous approach to creating and maintaining architecture and systems documentation. problem-solving: exceptional analytical skills to troubleshoot complex data issues and implement effective solutions. independence: capability to ship medium features independently while contributing to the team's overall objectives. what you’ll be doing in the role build and maintain data pipelines that power analytics, ml workloads, and product-facing applications—from internal databases, saas sources, and streaming systems through to the teams and services that consume them. evolve our data platform alongside cloud platform engineers, using infrastructure-as-code (terraform) and kubernetes-based deployments (argo) to keep the platform scalable, reliable, and self-serve. system architecture: design and implement scalable data infrastructure that accommodates our grow"
   },
   "archived": true
+ },
+ "w_4500a785ffaf": {
+  "source": "web",
+  "title": "Senior Analytics Engineer - Marketing & Growth",
+  "company": "Pergolux",
+  "location": "Berlin / Global Team",
+  "comp": "",
+  "site": "Arbeitnow",
+  "link": "https://www.arbeitnow.com/jobs/companies/pergolux/senior-analytics-engineer-marketing-growth-berlin-380915",
+  "date": "2026-12-27T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/pergolux/senior-analytics-engineer-marketing-growth-berlin-380915 | Pergolux | Senior Analytics Engineer - Marketing & Growth | Berlin / Global Team | posted: 2026-12-27",
+  "tags": [],
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_556790": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556790,
+  "date": "2026-12-28T00:44:35+00:00",
+  "link": "https://t.me/revacancy_global/556790",
+  "text": "🟥 Senior Data Engineer - Digital Gym Replatforming | Senior | Lead\n▫️ Nuffield Health | Healthcare and fitness\n▫️ United Kingdom | London, Epsom\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, dbt, azure, mssql, terraform, newrelic, salesforce\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer - Digital Gym Replatforming Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/nuffield-health-senior-data-engineer-digital-gym-replatforming-770429",
+   "title": "Senior Data Engineer - Digital Gym Replatforming",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "senior data engineer - digital gym replatforming barbican & epsom, london | hybrid working (1 office day per week) | permanent | full-time competitive salary available, depending on experience 37.5 hours per week at nuffield health, everything we give our patients, members and customers starts with our people. your passion, your expertise and your drive to make a difference enable us to deliver exceptional connected healthcare and fitness experiences. we're looking for an experienced senior data engineer to play a pivotal role in re-platforming our fitness & wellbeing technology ecosystem. this is a high-impact, hands-on engineering role where you'll design, build and own the data foundations that connect our new membership platform, member app, digital coaching services and salesforce, making member data available, trusted and joined up across nuffield health. we're transforming the digital experience for members and employees across our fitness & wellbeing estate. our ambition is to deliver seamless, personalised member experiences, simplifying everything from joining and booking to payments and account management, while enabling more connected and automated operations behind the scenes. data sits at the centre of this: a single, trusted customer identity, consistent data flows between platforms, and the reporting and analytics that tell us whether members are achieving their goals. you'll be part of our data engineering team, which is responsible for making data available and trusted across the whole of nuffield health. the team operates a distributed leadership model: each senior data engineer owns a defined functional area and is accountable for the standards and resilience of that area, so that nothing depends on a single person. in this role you'll own the fitness & wellbeing data domain and act as the data engineering lead for the digital gym replatforming programme, with the lead data engineer retaining overall technical direction and the roadmap. you'll work closely with software engineers, cloud infrastructure engineers, technical leads, architects, product owners and third-party suppliers, using technologies including snowflake, dbt, azure data factory, talend, sql server, new relic and terraform. could you play a key role in that? as our senior data engineer, you'll: act as data engineering lead for the digital gym replatforming programme, owning the fitness & wellbeing data domain within the data platform and setting the standards, patterns and tooling the team follows within it. design, build and operate robust ingestion, integration and transformation solutions on snowflake, dbt and azure that bring data from the new membership management system, member app, digital coaching and engagement services, payments and salesforce into the enterprise data warehouse, in line with nuffield health's enterprise architecture and data engineering standards. lead the data design for a single, trusted customer identity across fitness & wellbeing,"
+  }
  }
 }
