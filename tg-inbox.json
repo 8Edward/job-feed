@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -17212,5 +17212,21 @@
    "countries": [],
    "text": "location: hengelo, netherlands about the team a sales & operations planning (s&op) department has been initiated whose mission is to bridge the gap between strategic and operational planning. the s&op department are part of the thales netherlands one naval (tn-naval) organization, principally based out of hengelo, the netherlands. about your future job the s&op digital and data manager leads a digital transformation plan and provides methodological support to stakeholders within the sales & operations planning (s&op) department. this role supports management in its operational challenges and data-driven transformation by proposing and implementing solutions that bring value to the company, customers, and employees. the candidate will create new ways to analyse data, highlight inaccuracies, and propose methods to streamline data mining in concert with the s&op architect. the role supports and develops the s&op planning capability across entire tnl-naval spectrum (engineering, non-engineering and industry), ensuring stronger planning performance, improved decision-making, and higher maturity of end-to-end planning. key responsibilities focusing on data across naval netherlands. to be able to steer the nl:-naval properly we need to base our decisions on data. key interfaces s&op/ planners (engineering, non-engineering and industry) supply chain / operations leadership commercial / sales planning finance and controlling it / analytics teams (for tool/data enablement when applicable) marketing / strategic planning thales naval mt segment managers experience you would be a good match for the s&op digital and data analyst role if you bring the following background, expertise, and skills: must-have education: master or bachelor level (hbo/wo), preferably in business administration, supply chain or project management, operations management, apics, logistics, and/or production. industry experience: 5-10 years of experience in an engineering, manufacturing, or technological organization in the defence and aerospace sector. data structuring & reporting: proven knowledge and execution of best practices in the structurization of data, data workflows, and data presentation/reporting. data analysis & process design: solid awareness of data analysis, transformation, and process design (with strong hands-on experience in s&op/ibp transformation and supply chain planning process design). analytical & problem-solving skills: strong analytical skills and a structured problem-solving approach, combined with a good balance of social, analytical, and conceptual skills. work style & mindset: structured, process-oriented, agile, and self-aware. communication & stakeholder engagement: excellent communicator with the ability to engage stakeholders at all levels of an organization. languages: fluency in english. adaptability: comfortable working in a volatile and challenging environment where the quality and format of source data, tooling, scenario creation, and reporting ar"
   }
+ },
+ "w_e62702eeaba0": {
+  "source": "web",
+  "title": "Data Engineer в команду SMT",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
+  "date": "2026-12-28T13:43:41.999917+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
  }
 }
