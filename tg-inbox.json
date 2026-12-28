@@ -496,7 +496,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_f0cc4b56b0ab": {
@@ -975,7 +975,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_2488a2ab963c": {
@@ -1011,7 +1011,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_8456184ecd98": {
@@ -1047,7 +1047,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_b8e24b4bc5c6": {
@@ -1083,7 +1083,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_926accbe52d2": {
@@ -1130,7 +1130,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_fe72a8fe6731": {
@@ -16780,104 +16780,6 @@
   "source": "tg",
   "title": "Продуктовый аналитик в Top Selection"
  },
- "1002129026036_557753": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557753,
-  "date": "2026-12-28T11:16:19+00:00",
-  "link": "https://t.me/revacancy_global/557753",
-  "text": "🟪 Staff Data Engineer – Data Governance | 7 year(s) | Senior | IC\n▫️ CVS Health | Healthcare\n▫️ 130.2k - 260.5k USD Annually\n▫️ United States of America | Hartford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, aws, bigquery, snowflake, mongodb, mssql, neo4j\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Data Engineer – Data Governance 7 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cvs-health-staff-data-engineer-data-governance-771520",
-   "title": "Staff Data Engineer – Data Governance",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we’re reimagining health care, making it more affordable, accessible, and connected. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger — helping to simplify health care one person, one family and one community at a time. position summary experience: 7–10+ years focus: data engineering | ai skills development | data governance automation | knowledge graphs | aws | technical mentorship role overview we are seeking an experienced, hands-on senior data engineer to design and implement ai-enabled data governance capabilities across 80+ medicare applications and enterprise data platforms. the ideal candidate will have strong expertise in python, sql, aws, data integration, metadata management, data quality, and ai-assisted engineering. the role involves building scalable, reusable governance solutions, developing ai-enabled technical skills and automation capabilities, and mentoring junior engineers. this is a hands-on technical position combining advanced data engineering, governance automation, and technical leadership. key responsibilities 1. data engineering & integration design and develop scalable data pipelines, apis, and automated workflows using python, sql, and aws. integrate data across aws, gcp/bigquery, snowflake, mongodb, sql server, and enterprise platforms. build reusable frameworks for data extraction, transformation, profiling, validation, and reconciliation. develop cross-application data integration solutions supporting enterprise governance requirements. 2. ai skills development & governance automation develop reusable ai-enabled skills and automation capabilities to support metadata discovery, classification, lineage, and data quality. leverage ai technologies to automate metadata enrichment, business glossary mapping, duplicate detection, and governance rule execution. build ai-assisted workflows that integrate with enterprise databases, apis, knowledge repositories, and governance platforms. validate ai-generated metadata, business relationships, and data quality recommendations. identify opportunities to improve engineering productivity and governance efficiency through ai-assisted solutions. 3. metadata, lineage & knowledge graphs automate technical metadata extraction from applications, databases, cloud platforms, and files. develop data lineage, business-to-technical mappings, and metadata relationships. build knowledge graphs using meshos, neo4j, amazon neptune, or comparable technologies. connect business domains, applications, datasets, data owners, business terms, and governance controls. 4. data quality engineering develop automated data profiling, validation, and monitoring solutions. implement data quality rules covering completeness, accuracy, consistency, uniqueness, and referential integrity. build reusable data quality frameworks across multip"
-  }
- },
- "1002129026036_557754": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557754,
-  "date": "2026-12-28T11:16:19+00:00",
-  "link": "https://t.me/revacancy_global/557754",
-  "text": "🟪 Staff Data Engineer – Data Governance | 7 year(s) | Senior | IC\n▫️ CVS Health | Healthcare\n▫️ 130.2k - 260.5k USD Annually\n▫️ United States of America | Hartford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, aws, snowflake, mongodb, mssql, neo4j, tableau\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Data Engineer – Data Governance 7 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cvs-health-staff-data-engineer-data-governance-771519",
-   "title": "Staff Data Engineer – Data Governance",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we’re reimagining health care, making it more affordable, accessible, and connected. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger — helping to simplify health care one person, one family and one community at a time. experience: 7–10+ years focus: data engineering | ai skills development | data governance automation | knowledge graphs | aws | technical mentorship role overview we are seeking an experienced, hands-on senior data engineer to design and implement ai-enabled data governance capabilities across 80+ applications and enterprise data platforms. the ideal candidate will have strong expertise in python, sql, aws, data integration, metadata management, data quality, and ai-assisted engineering. the role involves building scalable, reusable governance solutions, developing ai-enabled technical skills and automation capabilities, and mentoring junior engineers. this is a hands-on technical position combining advanced data engineering, governance automation, and technical leadership. key responsibilities 1. data engineering & integration design and develop scalable data pipelines, apis, and automated workflows using python, sql, and aws. integrate data across aws, gcp/bigquery, snowflake, mongodb, sql server, and enterprise platforms. build reusable frameworks for data extraction, transformation, profiling, validation, and reconciliation. develop cross-application data integration solutions supporting enterprise governance requirements. 2. ai skills development & governance automation develop reusable ai-enabled skills and automation capabilities to support metadata discovery, classification, lineage, and data quality. leverage ai technologies to automate metadata enrichment, business glossary mapping, duplicate detection, and governance rule execution. build ai-assisted workflows that integrate with enterprise databases, apis, knowledge repositories, and governance platforms. validate ai-generated metadata, business relationships, and data quality recommendations. identify opportunities to improve engineering productivity and governance efficiency through ai-assisted solutions. 3. metadata, lineage & knowledge graphs automate technical metadata extraction from applications, databases, cloud platforms, and files. develop data lineage, business-to-technical mappings, and metadata relationships. build knowledge graphs using meshos, neo4j, amazon neptune, or comparable technologies. connect business domains, applications, datasets, data owners, business terms, and governance controls. 4. data quality engineering develop automated data profiling, validation, and monitoring solutions. implement data quality rules covering completeness, accuracy, consistency, uniqueness, and referential integrity. build reusable data quality frameworks across multiple medicare applications. "
-  }
- },
- "1002129026036_557776": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557776,
-  "date": "2026-12-28T11:18:02+00:00",
-  "link": "https://t.me/revacancy_global/557776",
-  "text": "🟪 Senior Customer Engagement Manager, Enterprise Data Platform | 7 year(s) | Senior | Lead\n▫️ CVS Health | Healthcare\n▫️ 118.4k - 236.9k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #purple #customer_service #remote #sales\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Customer Engagement Manager, Enterprise Data Platform 7 year(s) Senior Lead",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cvs-health-senior-customer-engagement-manager-enterprise-data-platform-771545",
-   "title": "Senior Customer Engagement Manager, Enterprise Data Platform",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "we’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time. senior customer engagement manager, edp summary: as a senior customer engagement manager, you will be the primary engagement point for the enterprise data platform (edp) experience. your focus is understanding and improving how customers experience the platform, and you bring in product, engineering, and other partners when they are needed. you are the primary funnel for customers coming to the platform, helping them understand what the edp can do and prototyping quickly with them using ai tools, and you are a critical contributor to customer adoption and satisfaction. you drive every customer conversation, including those where product managers or other product colleagues join. you will turn what you hear from customers into insight that shapes product and product family priorities, and you will make sure any commitment to a customer is confirmed by the product manager before you communicate it. you will lead a team of other customer engagement managers, setting the standard for how the team engages customers and helping them grow. you will also oversee the edp relationship with aetna, the health benefits business of cvs health, serving as the primary engagement point for the aetna teams that use the platform. this is also a hands-on role: you will prototype and build product proofs of concept alongside customers, using ai coding tools and the dev kits associated with the platform. this role suits a relationship leader with proven technical experience and a hands-on builder who thrives in ambiguity and earns trust with customers and internal partners at every level and brings the right people together to deliver meaningful outcomes. responsibilities: personally own the edp relationship with aetna, the health benefits business of cvs health, serving as the primary engagement point for the aetna teams that use the platform and helping them understand what the platform can do. serve as the primary funnel for your assigned business areas, helping them understand what the platform can do and prototyping quickly with them using ai tools, and play a critical role in their adoption and satisfaction, proactively identifying risks and opportunities and driving action to address them. lead every customer conversation, deciding when to bring in product teams and which people are needed, and preparing them to contribute. manage customer needs, feedback, ideas, and escalations, capturing them in the team's idea-intake tool (such as jira product discovery) and directing requests to the responsible product manager and keeping "
-  },
-  "archived": true
- },
- "1002129026036_557785": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557785,
-  "date": "2026-12-28T11:19:11+00:00",
-  "link": "https://t.me/revacancy_global/557785",
-  "text": "🟪 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ CVS Health | Healthcare\n▫️ 50k - 125k EUR Annually\n▫️ Ireland | Galway\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, spark, kafka, s3, postgresql, mongodb, mssql, cloudwatch\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cvs-health-senior-data-engineer-771559",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time. position summary cvs health is seeking a senior data engineer to establish engineering standards and best practices across data engineering aspects of the product such as data streaming, data storage, data transformation, data archival, data provisioning, data modelling. the senior data engineer will mentor junior engineers across data engineering and provide support to build a high-performing engineering culture. key responsibilities design and implement cloud-native platform solutions supporting enterprise-scale claims data ingestion, transformation, storage, governance, and consumption provide hands-on technical expertise for data streaming and event-driven architectures using kafka, cdc, and cloud-native messaging patterns contribute to the design and optimization of data lake and transformation solutions using aws s3, aws glue, spark, and related services supporting raw, silver, and gold processing layers partner with product, architecture, security, infrastructure, and business stakeholders to translate business and data requirements into practical technical solutions drive and implement operational excellence across availability, resiliency, observability, performance, scalability, disaster recovery, and production support participate in architecture and design reviews and technical risk assessments for quality, compliance, security, maintainability, and enterprise standards required qualifications 5+ years of data engineering experience in enterprise data platform applications, cloud-native architecture, and agile development 3+ years with public cloud platforms such as aws, gcp, azure, designing and implementing cloud-native solutions 3+ years designing and supporting data streaming, processing, and transformation solutions using technologies such as apache kafka, aws glue, apache spark 3+ years working with relational and non-relational databases such as amazon aurora, postgresql, mongodb, cosmos db, and microsoft sql server, including scalable schemas, data models, and storage strategies 3+ years supporting production applications and working with observability technologies such as aws cloudwatch, grafana, splunk, new relic preferred qualifications enterprise-scale aws data platform experience with s3, glue, spark, aurora postgresql, mongodb, and related aws technologies hands-on experience with kafka, cdc, distributed systems, microservices, apis, and cloud-native architecture strong knowledge of devops, ci/cd, infrastructure as code, observability, reliability engineering, and production operations "
-  }
- },
  "1002129026036_557790": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17108,5 +17010,103 @@
   "fav": false,
   "source": "tg",
   "title": "Аналитик данных (специалист по отчётности) в Силовые машины"
+ },
+ "1002129026036_558004": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 558004,
+  "date": "2026-12-28T17:05:31+00:00",
+  "link": "https://t.me/revacancy_global/558004",
+  "text": "🟪 Data Engineer | 5 year(s) | Senior | IC\n▫️ Booz Allen | Consulting/Defense\n▫️ 77.5k - 176k USD Annually\n▫️ Belgium | Mons\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-771838",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need an experienced data engineer like you to help our clients find answers in their data to impact important missions—from fraud detection to cancer research to national intelligence. we are seeking a data engineer to support a multinational operational analysis mission focused on monitoring, assessing, and understanding complex activities across multiple domains, including maritime, infrastructure, airspace, cyber, influence, migration, and economic security. this role is responsible for building and maintaining the data infrastructure that enables analysts, planners, and decision-makers to operate effectively in a complex operational environment. you will design and manage data pipelines, api integrations, data models, dashboards, and analytical workflows that transform disparate information sources into a coherent, accessible, and actionable operational picture. the ideal candidate combines strong technical expertise with an understanding of operational analysis and mission-focused environments. you will work alongside analysts, data specialists, and government stakeholders to develop scalable solutions that enhance situational awareness, support assessments, and improve decision-making across multiple mission areas. join us. the world can’t wait. you have: 5+ years of experience in data engineering, including the development of data pipelines, api integrations, data modeling, and dashboard solutions experience supporting military, defense, intelligence, government, multinational, or large enterprise organizations experience developing etl and elt pipelines and data integration workflows experience designing and implementing data models for analytical or operational environments experience working with structured and unstructured data from multiple sources experience developing operational dashboards, visualizations, and reporting solutions experience working with sql and data transformation tools knowledge of modern data engineering principles, architecture, and best practices secret clearance hs diploma or ged nice if you have: experience supporting operational analysis related to maritime security, infrastructure resilience, airspace activities, cyber threats, influence operations, migration dynamics, or economic coercion experience with palantir foundry, mss, or comparable enterprise data and analytics platforms experience building and managing api integrations between operational, commercial, and open-source systems experience with cloud-based data environments, data lakes, and enterprise analytics architectures experience developing geospatial, network-analysis, or event-analysis data products experience supporting "
+  }
+ },
+ "1002129026036_558005": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 558005,
+  "date": "2026-12-28T17:05:31+00:00",
+  "link": "https://t.me/revacancy_global/558005",
+  "text": "🟪 Data Engineer | 5 year(s) | Senior | IC\n▫️ Booz Allen | Government and defense consulting\n▫️ 61.9k - 141k USD Annually\n▫️ Belgium | Mons\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-771839",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need a data professional like you to help our clients find answers in their data to impact important missions—from fraud detection to cancer research to national intelligence. we are seeking a data engineer to support a multinational operational analysis mission focused on monitoring, assessing, and understanding complex activities across multiple domains, including maritime, infrastructure, airspace, cyber, influence, migration, and economic security. this role is responsible for building and maintaining the data infrastructure that enables analysts, planners, and decision-makers to operate effectively in a complex operational environment. you will design and manage data pipelines, api integrations, data models, dashboards, and analytical workflows that transform disparate information sources into a coherent, accessible, and actionable operational picture. the ideal candidate combines strong technical expertise with an understanding of operational analysis and mission-focused environments. you will work alongside analysts, data specialists, and government stakeholders to develop scalable solutions that enhance situational awareness, support assessments, and improve decision-making across multiple mission areas. join us. the world can’t wait. you have: 5+ years of experience in data engineering, including the development of data pipelines, api integrations, data modeling, and dashboard solutions experience supporting military, defense, intelligence, government, multinational, or large enterprise organizations experience developing etl and elt pipelines and data integration workflows experience designing and implementing data models for analytical or operational environments experience working with structured and unstructured data from multiple sources experience developing operational dashboards, visualizations, and reporting solutions experience working with sql and data transformation tools knowledge of modern data engineering principles, architecture, and best practices secret clearance hs diploma or ged nice if you have: experience supporting operational analysis related to maritime security, infrastructure resilience, airspace activities, cyber threats, influence operations, migration dynamics, or economic coercion experience with palantir foundry, mss, or comparable enterprise data and analytics platforms experience building and managing api integrations between operational, commercial, and open-source systems experience with cloud-based data environments, data lakes, and enterprise analytics architectures experience developing geospatial, network-analysis, or event-analysis data products experience supporting operation"
+  }
+ },
+ "1002129026036_558029": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 558029,
+  "date": "2026-12-28T17:12:07+00:00",
+  "link": "https://t.me/revacancy_global/558029",
+  "text": "🟪 Data Engineer, Mid | 2 year(s) | Middle | IC\n▫️ Booz Allen | Government consulting\n▫️ 62k - 141k USD Annually\n▫️ United States of America | Alexandria\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer, Mid 2 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-mid-771862",
+   "title": "Data Engineer, Mid",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "data engineer, mid the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need a data professional like you to help our clients find answers in their data to impact important missions—from fraud detection to cancer research to national intelligence. as a data engineer at booz allen, you’ll use your skills and experience to help build advanced technology solutions and implement data engineering activities on some of the most mission-driven projects in the industry. you’ll develop and deploy the pipelines and platforms that organize and make disparate data meaningful. here, you’ll work with a multi-disciplinary team of analysts, data engineers, developers, and data consumers in a fast-paced, agile environment. you’ll sharpen your skills in analytical exploration and data examination while you support the assessment, design, developing, and maintenance of scalable platforms for your clients. work with us to use data for good. join us. the world can’t wait. you have: 2+ years of experience utilizing programming languages, including python experience using data manipulation and extract, transform, and load (etl) procedures experience leveraging apis to query systems experience developing data visualizations, dashboards, or lightweight web applications to communicate key insights experience communicating information in verbal or written formats to an audience with varying technical knowledge experience creating software for retrieving, parsing, and processing structured and unstructured data experience creating solutions within a collaborative, cross-functional team environment experience conducting root cause analysis and developing technical solutions to solve the challenge ts/sci clearance bachelor's degree nice if you have: ts/sci clearance with a polygraph bachelor's degree in mathematics, statistics, computer science, or data analytics clearance: applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; ts/sci clearance is required. compensation at booz allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in booz allen’s benefit programs. individuals that do not meet the threshold are only eligible for select offering"
+  },
+  "archived": true
+ },
+ "1002129026036_558030": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 558030,
+  "date": "2026-12-28T17:13:37+00:00",
+  "link": "https://t.me/revacancy_global/558030",
+  "text": "🟪 Data Engineer | 5 year(s) | Senior | IC\n▫️ Booz Allen | Government consulting\n▫️ 77.5k - 176k USD Annually\n▫️ Germany | Stuttgart\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, scala, java\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-771865",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data engineer the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need an experienced data engineer like you to help our clients find answers in their data to impact important missions—from fraud detection to cancer research to national intelligence. as a data engineer at booz allen, you’ll help build advanced technology solutions and implement data engineering activities on some of the most mission-driven projects in the industry. you’ll deploy and develop pipelines and platforms that organize and make disparate data meaningful. here, you’ll work with and guide a multi-disciplinary team of analysts, data engineers, developers, and data consumers in a fast-paced, agile environment. you’ll use your experience in analytical exploration and data examination while you manage the assessment, design, building, and maintenance of scalable platforms for your clients. work with us to use data for good. join us. the world can’t wait. you have: 5+ years of experience in application development 5+ years of experience designing, developing, operationalizing and maintaining complex data applications at enterprise scale 3+ years of experience creating software for retrieving, parsing and processing structured and unstructured data 3+ years of experience building scalable etl/elt workflows for reporting and analytics experience creating solutions within a collaborative, cross-functional team environment experience with python, sql, scala, or java secret clearance bachelor’s degree nice if you have: experience with palantir foundry experience with distributed data and computing tools, including databricks experience working on real-time data and streaming applications experience working with military operations experience with agile engineering practices ts/sci clearance clearance: applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; secret clearance is required. compensation at booz allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in booz allen’s benefit programs. individuals that do not meet the threshold are only eligible for select offerings, not inclusive of health benefits. we encourage you to learn more about our to"
+  }
  }
 }
