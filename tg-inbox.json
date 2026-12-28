@@ -52,7 +52,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   },
   "archived": true
  },
@@ -16696,116 +16696,6 @@
    "text": "<strong>job requirements </strong><br><p>at quest global, it’s not just what we do but how and why we do it that makes us different. with over 25 years as an engineering services provider, we believe in the power of doing things differently to make the impossible possible. our people are driven by the desire to make the world a better place—to make a positive difference that contributes to a brighter future. we bring together technologies and industries, alongside the contributions of diverse individuals who are empowered by an intentional workplace culture, to solve problems better and faster.</p><p><strong>key responsibilities</strong></p><ul><li>design, develop, and maintain scalable cloud-native applications and platform services on aws.</li><li>build and support large-scale data processing solutions using apache spark and aws emr.</li><li>develop ai-powered applications using generative ai technologies, rag architectures, ai agents, and aws bedrock services.</li><li>create and maintain ci/cd pipelines to enable reliable and automated software deployments.</li><li>design, implement, and optimize nosql database solutions, preferably mongodb atlas.</li><li>collaborate with cross-functional teams to gather requirements, design solutions, and deliver high-quality software products.</li><li>perform code reviews and follow engineering best practices for coding, testing, performance, and security.</li><li>leverage genai tools and ai-assisted development practices to improve productivity and delivery outcomes.</li><li>design and develop ai-powered agents and automation solutions that provide measurable business value.</li><li>participate in agile ceremonies, sprint planning, estimation, and technical discussions.</li><li>continuously improve application performance, user experience, and engineering efficiency.</li><li>troubleshoot complex application, infrastructure, and data processing issues.</li><li>contribute to architectural discussions and technology strategy initiatives.</li></ul><p>we are known for our extraordinary people who make the impossible possible every day. questians are driven by hunger, humility, and aspiration. we believe that our company culture is the key to our ability to make a true difference in every industry we reach. our teams regularly invest time and dedicated effort into internal culture work, ensuring that all voices are heard.</p><p> we wholeheartedly believe in the diversity of thought that comes with fostering a culture rooted in respect, where everyone belongs, is valued, and feels inspired to share their ideas. we know embracing our unique differences makes us better, and that solving the worlds hardest engineering problems requires diverse ideas, perspectives, and backgrounds. we shine the brightest when we tap into the many dimensions that thrive across over 21,000 difference-makers in our workplace.</p><br><br><strong>work experience </strong><br><p><strong>must-have skills</strong></p><ul><li>thorough knowledg"
   }
  },
- "1002129026036_556685": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556685,
-  "date": "2026-12-27T21:50:08+00:00",
-  "link": "https://t.me/revacancy_global/556685",
-  "text": "🟪 Senior Databricks Data Engineer | 5 year(s) | Senior | IC\n▫️ ICF | Advisory and technology services\n▫️ 108.4k - 184.4k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, sql, python, pyspark, git\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Databricks Data Engineer 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/icf-senior-databricks-data-engineer-770290",
-   "title": "Senior Databricks Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "icf is seeking an experienced senior databricks data engineer to support the data analytics and reporting team (dart) within the division of performance management and improvement (dpmi) of the children’s bureau (cb). the bureau is part of the administration on children, youth and families (acyf) within the administration for children and families (acf) at the u.s. department of health and human services (hhs). under the technical assistance on state, tribal, and federal child welfare information systems contract, the senior databricks data engineer designs, builds, and maintains databricks data pipelines that provide reliable data for child welfare analysis and reporting. this role will work with analysts, platform engineers, and security staff to translate data needs into tested, maintainable workflows. this role will implement access controls, improve the reliability of production pipelines, and document how data moves through the platform. what you’ll do design, build, orchestrate, and maintain databricks pipelines that ingest, validate, and transform data for child welfare reporting and analysis. use sql and python/pyspark to develop reusable transformations, investigate data discrepancies, and improve the performance of data processing jobs. monitor scheduled jobs, troubleshoot failures, and address their causes. document pipeline dependencies, operating procedures, and recovery steps. implement access controls and data governance using unity catalog or comparable tools. work with data owners and security staff to align permissions with approved access needs. use git and peer review to manage code changes. develop unit tests for spark and python code and add data quality checks to detect issues before they reach reporting datasets. automate databricks deployments using infrastructure as code or continuous integration and continuous delivery (ci/cd) pipelines. support federal security, privacy, and records-management activities by documenting relevant data flows and controls and providing evidence for reviews and control testing. required qualifications at least five years of hands-on experience using databricks, including building, orchestrating, and maintaining data pipelines. experience implementing access controls and data governance within databricks using unity catalog or comparable tools. proficiency in sql and python/pyspark for querying, transforming, and processing data. experience using git for version control and collaboration. experience developing unit tests for spark and python code. experience deploying databricks workloads through infrastructure as code or automated ci/cd pipelines. ability to obtain and maintain the federal suitability or public trust determination required by the contract. preferred qualifications experience conducting exploratory data analysis, data profiling, and descriptive statistics in databricks. experience supporting the attainment and maintenance of a federal authority to operate (ato), including i"
-  },
-  "archived": true
- },
- "1002129026036_556690": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556690,
-  "date": "2026-12-27T21:50:39+00:00",
-  "link": "https://t.me/revacancy_global/556690",
-  "text": "🟪 Senior Data Engineer - Remote (USA) | 7 year(s) | Senior | IC\n▫️ ICF | Consulting and technology services\n▫️ 98.6k - 167.6k USD Annually\n▫️ United States of America | Reston\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: spark, hive, airflow, databricks, python, java, sql\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer - Remote (USA) 7 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/icf-senior-data-engineer-remote-usa-770295",
-   "title": "Senior Data Engineer - Remote (USA)",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "icf is a mission-driven company filled with people who care deeply about improving the lives of others and making the world a better place. our core values include embracing difference; we seek candidates who are passionate about building a culture that encourages, embraces, and hires dimensions of difference. our health engineering systems (hes) team works side by side with customers to articulate a vision for success, and then make it happen. we know success doesn't happen by accident. it takes the right team of people, working together on the right solutions for the customer. we are looking for a seasoned senior data engineer who will be a key driver to make this happen. responsibilities: design, develop, and maintain scalable data pipelines using spark, hive, and airflow develop and deploy data processing workflows on the databricks platform develop api services to facilitate data access and integration create interactive data visualizations and reports using aws quicksight builds required infrastructure for optimal extraction, transformation and loading of data from various data sources using aws and sql technologies monitor and optimize the performance of data infrastructure and processes develop data quality and validation jobs assembles large, complex sets of data that meet non-functional and functional business requirements write unit and integration tests for all data processing code work with devops engineers on ci, cd, and iac read specs and translate them into code and design documents perform code reviews and develop processes for improving code quality improve data availability and timeliness by implementing more frequent refreshes, tiered data storage, and optimizations of existing datasets maintain security and privacy for data at rest and while in transit other duties as assigned minimum qualifications: bachelor's degree 7+ years of hands-on software development experience 4+ years of experience building data pipelines using python, java, and cloud technologies, with hands-on experience leveraging spark and hive for large-scale data processing. candidate must be able to obtain and maintain a public trust clearance candidate must reside in the us, be authorized to work in the us, and work must be performed in the us must have lived in the us 3 full years out of the last 5 years preferred qualifications: experience building job workflows with the databricks platform strong understanding of aws products including s3, redshift, rds, emr, aws glue, aws glue databrew, jupyter notebooks, athena, quicksight, emr, and amazon sns familiar with work to build processes that support data transformation, workload management, data structures, dependency and metadata experienced in data governance process to ingest (batch, stream), curate, and share data with upstream and downstream data users. experienced in data pipeline builder and data wrangler who enjoys optimizing data systems and building them from the ground up. demonstrated understandi"
-  },
-  "archived": true
- },
- "1002129026036_556742": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556742,
-  "date": "2026-12-27T23:22:14+00:00",
-  "link": "https://t.me/revacancy_global/556742",
-  "text": "🟥 Senior Power BI Developer / Senior Data Analytics Specialist | 5 year(s) | Senior | IC\n▫️ ICON | Clinical Research\n▫️ United Kingdom | Reading, Dublin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, dax, powerquery, sql\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Power BI Developer / Senior Data Analytics Specialist 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/icon-senior-power-bi-developer-senior-data-analytics-specialist-770354",
-   "title": "Senior Power BI Developer / Senior Data Analytics Specialist",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "senior power bi developer at icon strategic solutions, you will work in a sponsor-dedicated model, supported by icon’s global expertise. as the world’s largest fsp organisation, with over 90 sponsor partnerships, we offer stability, career development and a collaborative environment where your work contributes to the development of treatments that benefit patients worldwide. as a senior power bi developer / senior data analytics specialist at icon, you will develop and implement programming solutions that enhance the analysis of clinical trial data. we are seeking an experienced senior power bi developer to design, develop and deliver high-quality business intelligence and analytics solutions that support data-driven decision-making across clinical and operational functions. the successful candidate will bring strong technical expertise in power bi, sql and data modelling, alongside the ability to work independently, engage with stakeholders and translate complex business requirements into effective reporting and analytics solutions. what you will do: you will take responsibility for clinical data science deliverables, applying your skills to ensure quality and efficiency. key responsibilities include: design, develop and maintain advanced power bi dashboards, reports and interactive visualisations to support business and operational needs. develop and optimise complex data models using dax, power query, sql and etl processes, ensuring data accuracy and performance. manage end-to-end power bi solutions, from requirements gathering and development to testing, deployment and ongoing support. collaborate with stakeholders to translate business requirements into scalable reporting solutions and actionable insights. ensure data quality, governance, security and compliance while providing technical guidance and driving continuous improvement. required qualifications and experience 5+ years of experience in business intelligence, data analytics or a related field, with substantial hands-on power bi development expertise. advanced proficiency in power bi, dax, power query (m), sql and data modelling, including performance optimisation. strong experience in etl processes, relational databases, dimensional modelling and data integration. proven ability to manage the full power bi development lifecycle, including requirements gathering, testing, deployment and maintenance. excellent analytical, problem-solving, communication and stakeholder management skills, with the ability to work independently. preferred qualifications and experience experience within cro, pharmaceutical, clinical research or other regulated environments, including familiarity with clinical or operational data. knowledge of microsoft fabric, azure data factory, azure sql, power bi service administration, deployment pipelines and python. experience with data governance, validation, regulatory compliance and mentoring junior developers. employment with icon is contingent upon having the l"
-  }
- },
- "1002129026036_556754": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556754,
-  "date": "2026-12-27T23:38:16+00:00",
-  "link": "https://t.me/revacancy_global/556754",
-  "text": "🟨 Data Engineer | 3 year(s) | Middle | IC\n▫️ Prolific | Artificial Intelligence\n▫️ United Kingdom\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, airflow, dbt, terraform, kubernetes, scala\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 3 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/prolific-data-engineer-770369",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United Kingdom"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "text": "title: data engineer location: remote, uk data engineer prolific prolific is not just another player in the ai space—we are the architects of the human data infrastructure that's reshaping the landscape of ai development. in a world where foundational ai technologies are increasingly commoditized, it's the quality and diversity of human-generated data that truly differentiates products and models. the role we're looking for a data engineer to help build scalable data solutions that serve teams across the business—from data scientists and analysts to ai engineers and product teams. you'll contribute to both the underlying platform and the way data is used in our products, working in a modern, cloud-native environment where privacy, security, and good data practices are part of how we build. what you’ll bring to the role technical expertise: 3+ years building and shipping production-grade data systems, with strong sql skills and proficiency in python or another object-oriented language (java, scala etc.) familiarity with cloud-native infrastructure—ideally some exposure to terraform, kubernetes, or similar iac and container orchestration tools. we don't expect deep expertise in all of these, but comfort working in this kind of environment matters. experience designing data apis or services that expose data to applications, or a strong interest in working across the analytical/operational boundary. a thoughtful approach to data quality, privacy, and security—you understand that how data is used is as important as how it's moved. strong collaboration skills and comfort working across teams with different priorities—engineers, data scientists, ai engineers, and product. a pragmatic, curious mindset—you enjoy keeping up with the field and know when to reach for a new tool versus when to stick with what works. pipeline management: hands-on experience with data pipeline tools (airflow, dbt) and strong ability to optimize for performance and reliability. quality focus: commitment to continuously improving product quality, security, and performance through rigorous testing and code reviews. documentation: meticulous approach to creating and maintaining architecture and systems documentation. problem-solving: exceptional analytical skills to troubleshoot complex data issues and implement effective solutions. independence: capability to ship medium features independently while contributing to the team's overall objectives. what you’ll be doing in the role build and maintain data pipelines that power analytics, ml workloads, and product-facing applications—from internal databases, saas sources, and streaming systems through to the teams and services that consume them. evolve our data platform alongside cloud platform engineers, using infrastructure-as-code (terraform) and kubernetes-based deployments (argo) to keep the platform scalable, reliable, and self-serve. system architecture: design and implement scalable data infrastructure that accommodates our grow"
-  },
-  "archived": true
- },
  "w_4500a785ffaf": {
   "source": "web",
   "title": "Senior Analytics Engineer - Marketing & Growth",
@@ -16980,25 +16870,6 @@
    "countries": [],
    "text": "work location: mount laurel, new jersey, united states of america hours: 40 pay details: $123,680 - $200,200 usd td is committed to providing fair and equitable compensation opportunities to all colleagues. growth opportunities and skill development are defining features of the colleague experience at td. our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. the base pay actually offered may vary based upon the candidate's skills and experience, job-related knowledge, geographic location, and other specific business and organizational needs. as a candidate, you are encouraged to ask compensation related questions and have an open dialogue with your recruiter who can provide you more specific details for this role. line of business: technology solutions job description: the data engineering & platform enablement role is responsible for designing, building, and operating the enterprise technology reference data platform that serves as the foundation for technology governance, reporting, analytics, metrics, and decision-making. reporting to the head of technology data management, this role leads the onboarding, integration, transformation, and delivery of technology data from infrastructure, cyber, cloud, ai, and enterprise systems into a databricks-based data fabric. the role is accountable for establishing scalable data ingestion patterns, integration frameworks, platform engineering standards, and operational controls that ensure technology data is accurate, accessible, reliable, secure, and consumable. this position plays a critical leadership role in enabling enterprise-wide data products, dashboards, kpis, risk reporting, and operational insights through modern data engineering and platform capabilities. data platform strategy & enablement lead the design, implementation, and evolution of the databricks-based technology reference data platform. develop platform standards, engineering patterns, and operating procedures that support enterprise scalability and sustainability. establish a modern data ecosystem capable of supporting governance, reporting, analytics, and ai-driven use cases. drive platform modernization initiatives that improve performance, automation, resilience, and user experience. data ingestion & system onboarding lead onboarding of technology systems of record into the enterprise data platform. design and implement scalable integration patterns including apis, event-driven architectures, data streaming, and zero-copy data sharing. establish standards for source system connectivity, transformation, validation, and data movement. partner with source system owners to ensure data is delivered accurately, securely, and efficiently. data engineering & transformation design, build, and manage data pipelines that transform disparate source data into standardized enterprise data assets. develop reusable ingestion and transformation f"
   }
- },
- "w_01f3cef18a29": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Haystack",
-  "location": "Удалённо · New York, NY",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4505535610",
-  "date": "2026-12-28T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4505535610 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 60 дн."
-  },
-  "archived": true
  },
  "w_c1270f268e16": {
   "source": "web",
@@ -17219,6 +17090,101 @@
    "only": [],
    "countries": [],
    "text": "salary range: $0.00 - $0.00 band level 5 job description summary the location for this role is maroussi. job description the associate director, analytics engineer designs, builds and operates reusable, ai-ready analytics and data capabilities that power the agentic factory and novaos. working within the greece dsai center of excellence, the role transforms trusted enterprise data into governed, discoverable and high-performance analytical products, features and services that ai agents, data scientists, product teams and business users can reliably consume. the role connects data engineering with agentic analytics, enabling secure natural-language access to data, repeatable analytical workflows and faster delivery of us commercial use cases. it is a hands-on senior engineering role, accountable for technical quality and production readiness of assigned capabilities rather than ownership of the overall analytics strategy or enterprise data platform. major accountabilities analytics-ready data products: design, develop and maintain curated analytical datasets, transformation pipelines, feature engineering workflows and reusable data services for commercial ai and analytics use cases. establish clear contracts for schema, freshness, lineage and quality. agentic analytics enablement: build governed analytical interfaces for ai agents, including semantic-aware query services, natural-language-to-sql patterns, validated tools/apis, structured outputs and guardrails against incorrect or unauthorized queries. implement evaluation and human-review mechanisms for consequential outputs. reliable pipelines and automation: engineer scalable batch and, where appropriate, near-real-time data pipelines with automated testing, orchestration, observability, anomaly detection and recovery. improve performance, maintainability and cost efficiency. production engineering and mlops integration: partner with ai foundations and applied ai teams to make datasets, features and analytics services usable in model development, inference, evaluation and production monitoring. apply ci/cd, infrastructure-as-code where appropriate, versioning and release practices. interoperability and reuse: work with semantic & knowledge engineering to align data products with shared definitions, entities, ontologies and metadata. integrate with the data core, agentic factory services and existing enterprise platforms without duplicating enterprise data ownership. security, privacy and responsible ai: implement role-based access, least privilege, auditability, data minimization and approved handling of sensitive healthcare/commercial data. follow applicable novartis privacy, information security, data governance and responsible ai requirements. cross-functional delivery: collaborate with forward deployed engineers, ai architects, product owners, data platform teams and us/india/greece colleagues to translate business needs into production-ready analytics capabilities. document apis, design de"
+  }
+ },
+ "1001321264581_3488": {
+  "chat": "Data Science Jobs",
+  "chat_id": -1001321264581,
+  "msg_id": 3488,
+  "date": "2026-12-28T06:04:30+00:00",
+  "link": "https://t.me/datasciencejobs/3488",
+  "text": "#вакансия #dataengineer #quality #senior #remote\n\nSenior Data Quality Engineer / Инженер по качеству данных\n\nЗарплата: 320 000–450 000 ₽ на руки\nФормат: полностью удалённый\nГрафик: 5/2, гибкое начало рабочего дня\nОпыт: от 3 лет\n\nО компании\nМы разрабатываем корпоративную платформу управления данными для крупных международных заказчиков. Наш продукт обеспечивает согласованность информационных потоков между независимыми бизнес-системами.\nВ связи с расширением команды ищем самостоятельного специалиста с развитым аналитическим мышлением, которому интересны нетривиальные задачи на стыке разработки, аналитики и бизнес-процессов.\n\nЗадачи\n- Мониторинг согласованности данных между 14 независимыми информационными системами.\n- Ручная верификация результатов автоматизированной верификации.\n- Ретроспективная актуализация исторических данных в соответствии с текущими бизнес-требованиями.\n- Анализ отклонений между ожидаемым, фактическим и согласованным поведением системы.\n- Поддержание целостности документации при асинхронном обновлении требований различными подразделениями.\n- Сопровождение инцидентов, не имеющих устойчивых сценариев воспроизведения.\n- Восстановление контекста архитектурных решений на основании истории изменений.\n- Ежедневная сверка результатов предыдущих сверок с актуальными контрольными значениями.\n\nОсобенности проекта\nВ компании применяется распределённая модель принятия решений. Каждое подразделение самостоятельно определяет критерии корректности данных в рамках своей зоны ответственности.\nЕдиный эталон данных не предусмотрен архитектурой продукта.\nТребования могут актуализироваться непосредственно в процессе приёмки. Ранее принятые задачи подлежат повторной оценке при изменении методологии.\nДля обеспечения объективности часть контрольных критериев становится доступна специалисту после завершения отчётного периода.\n\nЧто мы ожидаем\n- Уверенное знание Python и SQL.\n- Опыт работы с legacy-системами.\n- Способность длительно сохранять концентрацию при выполнении однотипных операций.\n- Комфортную работу в условиях неполной и изменяющейся информации.\n- Умение самостоятельно определять приоритеты при наличии нескольких равнозначных источников требований.\n\nКонтакт: @kvikk_ruskinkot",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Quality Engineer / Инженер по качеству данных"
+ },
+ "1002129026036_557392": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557392,
+  "date": "2026-12-28T06:29:06+00:00",
+  "link": "https://t.me/revacancy_global/557392",
+  "text": "🟪 Senior Principal Data Engineer | 12 year(s) | Senior | IC\n▫️ Yahoo | Internet\n▫️ 150.3k - 327k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, aws, gcp\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Principal Data Engineer 12 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/yahoo-senior-principal-data-engineer-771078",
+   "title": "Senior Principal Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "yahoo serves as a trusted guide for hundreds of millions of people globally, helping them achieve their goals online through our portfolio of iconic products. for advertisers, yahoo advertising offers omnichannel solutions and powerful data to engage with our brands and deliver results. a little about us you will architect the data platform behind a new ai-powered workplace product, including the access model and retention rules that determine who can reach each kind of data and how long it is kept. you'll join a small, agile founding engineering team that's scaling quickly, as technical lead for the enterprise data platform team, where your architectural decisions and contributions will have an immediate and meaningful impact on the product and its users. a lot about you you bring an ai-first engineering mindset, leveraging ai-assisted development tools to accelerate delivery while ensuring the data platforms you design are secure, resilient, and compliant at scale. you thrive in fast-moving, evolving environments and embrace ai as a means to enhance how data systems are built, tested, and validated. you have experience architecting multi-tenant data platforms with strict data isolation between tenants and between people within each tenant, implementing granular access controls and retention rules at the storage and platform levels, and setting the technical direction and engineering standards for a founding team. responsibilities: define and own the multi-year data architecture and technical strategy for a flagship workplace ai product operating on personal and enterprise data, partnering closely with product, design, and yahoo platform teams. architect and scale the data platform and the ingestion, storage, and serving layers powering the llm product, enforcing granular access controls and data isolation across tenants and between people within each tenant. define the retention and deletion policy for each class of data, and build it into the platform so data is archived or removed on schedule. establish production data infrastructure, pipelines, iam policies, and ci/cd on aws or google cloud, balancing rapid iteration with enterprise reliability. champion ai-augmented engineering workflows across the founding team, using ai coding assistants (such as cursor, copilot, or gemini) to accelerate development while establishing rigorous validation standards for ai-generated code, data pipelines, and data quality. make security and privacy foundational to every design: ead the data platform's part of the end-to-end data flow review, embed access and retention controls directly into the data layer, and drive alignment across yahoo security, privacy, and legal stakeholders. set and elevate engineering excellence across the enterprise data platform team, leading architecture reviews, code reviews, automated testing, data observability, and technical mentorship as the team scales. partner with the product lead and the back-end lead to translate product "
+  }
+ },
+ "1002129026036_557419": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557419,
+  "date": "2026-12-28T06:57:23+00:00",
+  "link": "https://t.me/revacancy_global/557419",
+  "text": "🟨 Azure & Databricks Data Engineer (m/f) | 3 year(s) | Middle | IC\n▫️ Pwc | Consulting\n▫️ from 2500 EUR Monthly\n▫️ Slovakia | Bratislava, Košice\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, pyspark, azure, microsoft_fabric, python, sql\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Azure & Databricks Data Engineer (m/f) 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/pwc-azure-databricks-data-engineer-m-f-771107",
+   "title": "Azure & Databricks Data Engineer (m/f)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job description & summary join pwc’s advisory team as an azure & databricks data engineer (m/f) and help build modern data platforms for clients across the financial services sector. our slovak team works closely with pwc germany as a nearshore consulting team supporting transformation projects in banking, insurance, and other financial services areas . at the same time, you will also be connected to the broader czech technology consulting team , giving you the opportunity to collaborate across countries and work in a wider regional setup. we are looking for an engineer with strong hands-on experience in azure data services and databricks , who is comfortable building production-grade pipelines and working in cross-functional delivery teams. at pwc, ai proficiency is a core capability for modern technology teams, helping deliver faster, higher-quality, and more innovative solutions. we use ai across software development, architecture, data, cloud, automation, and analytics, with tools such as github copilot, cursor, claude code, and our own chatpwc. through collaborations with leaders like microsoft and openai, we bring state-of-the-art ai into everyday work. we expect candidates to actively use ai tools responsibly to improve productivity, strengthen solution quality, and deliver scalable, high-impact outcomes. the role: in this role, you will design, build, and optimize data pipelines and lakehouse solutions on azure and databricks , supporting analytics, ai, and reporting use cases in enterprise environments. the work includes hands-on engineering across ingestion, transformation, orchestration, quality, and deployment, with a strong focus on scalable etl / elt , medallion architecture , and modern cloud data platform design. you may work on both new platform builds and legacy modernization initiatives, including migrations from older data environments into databricks-based lakehouse solutions. the role combines technical depth with delivery collaboration across architects, engineers, and client stakeholders. what you will do: design, develop, and maintain end-to-end data pipelines across structured, semi-structured, and unstructured data sources design and implement medallion (bronze–silver–gold) lakehouse architectures develop and optimize scalable etl / elt processes using databricks , including pyspark , spark sql , and delta lake build ingestion, transformation, and orchestration frameworks using azure data factory , synapse , microsoft fabric , and databricks workflows automate ingestion using tools such as databricks autoloader , including support for schema evolution and incremental loading support legacy-to-cloud migrations from older platforms into modern databricks lakehouse environments implement data quality, validation, reconciliation, lineage, and governance practices support ci/cd and devops automation for reliable and repeatable deployment processes work with architects and delivery teams to design secure, scalable, and compli"
+  }
+ },
+ "1002129026036_557443": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557443,
+  "date": "2026-12-28T07:04:08+00:00",
+  "link": "https://t.me/revacancy_global/557443",
+  "text": "🟥 Data Engineer-Data Platforms-Databricks | 5 year(s) | Middle | IC\n▫️ IBM | Information Technology and Consulting\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, cloud_services\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Data Platforms-Databricks 5 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1002129026036_557445": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557445,
+  "date": "2026-12-28T07:04:09+00:00",
+  "link": "https://t.me/revacancy_global/557445",
+  "text": "🟥 Data Engineer-Data Platforms-AWS | 11 year(s) | Senior | IC\n▫️ IBM | IT Consulting\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, redshift, dynamodb, airflow\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Data Platforms-AWS 11 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "none": true
   }
  }
 }
