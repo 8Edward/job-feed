@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 97 дн."
+   "why": "висит 98 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_983610b51830": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "w_076b08a90289": {
@@ -17186,5 +17186,61 @@
   "orig": {
    "none": true
   }
+ },
+ "w_a1318de62050": {
+  "source": "web",
+  "title": "Data Analyst Sr - E3",
+  "company": "Lockheed Martin",
+  "location": "Удалённо · Lexington, KY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504775212",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504775212 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Lexington, KY |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_7ad7dd97dfaf": {
+  "source": "web",
+  "title": "Data Analyst Sr - E3",
+  "company": "Lockheed Martin",
+  "location": "Удалённо · Fort Worth, TX",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504776024",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504776024 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Fort Worth, TX |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_3d18cde106a2": {
+  "source": "web",
+  "title": "Data Analyst Sr - E3",
+  "company": "Lockheed Martin",
+  "location": "Удалённо · Lexington, KY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504766634",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504766634 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Lexington, KY |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_a1b73e000ac2": {
+  "source": "web",
+  "title": "Data Analyst Sr - E3",
+  "company": "Lockheed Martin",
+  "location": "Удалённо · Fort Worth, TX",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504771331",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504771331 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Fort Worth, TX |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
  }
 }
