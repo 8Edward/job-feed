@@ -16841,112 +16841,6 @@
   "source": "tg",
   "title": "Кандидат подался на 5 вакансий одной компании: Backend, Fullstack, DevOps, Data Engineer и"
  },
- "w_cc7fc1ea38b5": {
-  "source": "web",
-  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
-  "company": "ООО МТС Веб Сервисы",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/722771772289581355",
-  "date": "2026-12-28T20:53:27.650187+00:00",
-  "tags": [
-   "contract",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 59 дн."
-  },
-  "archived": true
- },
- "w_c465fab30a07": {
-  "source": "web",
-  "title": "PHP-разработчик Bitrix24",
-  "company": "ПАО МГТС",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/624857696176182816",
-  "date": "2026-12-28T20:53:27.651793+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 85 дн."
-  },
-  "archived": true
- },
- "w_df77986062f9": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо ·",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40550",
-  "date": "2026-12-28T20:53:27.652542+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40550 | Wildberries (RWB) | Data Engineer | Удалённо · |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 85 дн."
-  },
-  "archived": true
- },
- "w_2b4fbe2daabc": {
-  "source": "web",
-  "title": "SOC Engineer ETL",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо ·",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40361",
-  "date": "2026-12-28T20:53:27.652778+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 62 дн."
-  },
-  "archived": true
- },
- "w_580e173d0091": {
-  "source": "web",
-  "title": "Data Engineer/Такси",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40730",
-  "date": "2026-12-28T20:53:27.653045+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 75 дн."
-  },
-  "archived": true
- },
  "w_3e1d7045d6d9": {
   "source": "web",
   "title": "Data Engineer/Такси",
@@ -17108,7 +17002,12 @@
   ],
   "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377 | Lamoda | Аналитик данных в закупки | Москва |  | posted: 2026-10-26",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 63 дн."
+  },
+  "archived": true
  },
  "w_720d72b699fb": {
   "source": "web",
@@ -17122,7 +17021,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 85 дн."
+  },
+  "archived": true
  },
  "w_80d04fbf583e": {
   "source": "web",
@@ -17136,7 +17040,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37560-senior-devops-engineer | Data Driven Lab | Senior DevOps Engineer | Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 82 дн."
+  },
+  "archived": true
  },
  "w_e7201517c347": {
   "source": "web",
@@ -17151,6 +17060,62 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank | Ozon Банк | Старший инженер данных, Ozon Банк | Удалённо · Москва |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 85 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_558330": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 558330,
+  "date": "2026-12-28T22:37:25+00:00",
+  "link": "https://t.me/revacancy_global/558330",
+  "text": "🟪 Staff Platform Engineer - Data Processing | 8 year(s) | Senior | IC\n▫️ Obsidian Security | Cybersecurity\n▫️ 231k - 261k USD Annually\n▫️ United States of America | Palo Alto\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: golang, kafka, kubernetes, helm, terraform, s3, prometheus, grafana\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Platform Engineer - Data Processing 8 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/obsidian-security-staff-platform-engineer-data-processing-772254",
+   "title": "Staff Platform Engineer - Data Processing",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: staff platform engineer - data processing location: palo alto, california, usa obsidian security secures the ai-first enterprise, protecting the saas and non-human identity layer modern businesses run on — from salesforce and snowflake to the ai agents now deployed inside them. the obsidian platform gives security teams unified visibility into every human and machine identity, app, and integration across their saas estate, detects identity-based and supply chain attacks in real time, enforces least-privilege access, and provides the runtime context to govern what ai agents can access and do inside critical business systems. trusted by fortune 1000 and global 2000 enterprises including t-mobile, workday, snowflake, and s&p global, obsidian ranked no. 95 on the 2025 deloitte technology fast 500™, growing nearly 1,000% from 2021 to 2024, and was named to forbes' america's best startup employers list for 2026. headquartered in palo alto, california, obsidian raised $85 million in series d financing in august 2026, led by crescent cove advisors with participation from greylock, menlo ventures, norwest venture partners, ivp, wing, and gv, bringing its valuation to $1.1 billion. obsidian has also been great place to work® certified™ for five consecutive years, a recognition based on feedback from its own employees. our data platform team runs the data layer behind the obsidian product: every activity event, entity and identity-graph edge our customers search, investigate and alert on. we are moving that layer onto a real-time analytical (olap) database, so that customers get fast queries across billions of events while we keep costs predictable. we are looking for a staff platform engineer to set the technical direction for this platform, and to build and run it. you will own how data streams from kafka into the analytical store, how it is partitioned, retained and archived per customer, and how product services query it. you will run the database itself on kubernetes, and make it fast, reliable and cheap at scale. you will be the senior technical voice on data processing across engineering. what you’ll do own the architecture and multi-year roadmap of the data processing platform, and write the design docs that set its direction. design, build and operate our multi-tenant real-time analytical database platform on kubernetes: cluster topology, resource isolation between tenants, upgrades and capacity planning. build and own high-throughput streaming ingestion in go, from kafka into the analytical store, with strong delivery guarantees, backfill and replay. design table schemas, partitioning, bucketing and indexing for large-scale event and graph data, so queries stay fast as data grows. own the data lifecycle: per-customer retention, partition management, and archiving to object storage for restore and recovery. protect customer data by design: strict tenant isolation, encryption, access controls and audit trails that meet our security and compli"
+  }
+ },
+ "w_ff65a0d7eee1": {
+  "source": "web",
+  "title": "Аналитик данных (SQL, DWH , OLAP)",
+  "company": "Группа компаний АГРОЭКО",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1557910/analitik-dannyx-sql-dwh-olap",
+  "date": "2026-12-28T22:54:33.572049+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1557910/analitik-dannyx-sql-dwh-olap | Группа компаний АГРОЭКО | Аналитик данных (SQL, DWH , OLAP) | Удалённо |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_91b4cacd51b8": {
+  "source": "web",
+  "title": "Сервис-менеджер IT проекта проекта/ аналитик данных",
+  "company": "Почтовые финансы",
+  "location": "Удалённо · от 262 500 до 262 500 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1557937/servis-menedzher-it-proekta-proekta-analitik-dannyx",
+  "date": "2026-12-28T22:54:33.572496+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1557937/servis-menedzher-it-proekta-proekta-analitik-dannyx | Почтовые финансы | Сервис-менеджер IT проекта проекта/ аналитик данных | Удалённо · от 262 500 до 262 500 руб. |  | posted: 2026-12-28",
   "status": "new",
   "fav": false
  }
