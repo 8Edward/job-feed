@@ -16659,52 +16659,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_556182": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556182,
-  "date": "2026-12-27T16:21:06+00:00",
-  "link": "https://t.me/revacancy_global/556182",
-  "text": "🟪 Director, AI Data Engineering | 10 year(s) | Senior | Lead\n▫️ Rbc | Insurance\n▫️ 145k - 195k CAD Annually\n▫️ Canada | Mississauga\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, snowflake, bigquery, redshift, airflow, dbt, tableau\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Director, AI Data Engineering 10 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rbc-director-ai-data-engineering-769708",
-   "title": "Director, AI Data Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description what is the opportunity? rbc insurance, through its operating entities, provides a wide range of travel, life, health, home, auto, wealth and insurance products and solutions. also, it offers creditor and business reinsurance services to both individual and group clients. we are one of the largest insurance companies within a canadian bank and among the fastest growing insurance organizations in the country. rbc insurance employs more than 3,200 employees around the globe, and is the brand name for the insurance operating entities of royal bank of canada. what will you do? 1. production-ready data pipeline development design, build, and deploy enterprise-grade data pipelines that operate reliably in production environments implement comprehensive testing, monitoring, and alerting systems to ensure 24/7 data availability take end-to-end ownership of data solutions from conception through production deployment and ongoing maintenance establish robust ci/cd practices for data engineering workflows 2. cloud data architecture & migration lead cloud data migration initiatives, transitioning legacy systems to modern cloud platforms architect scalable, secure, and cost-effective cloud-based data infrastructure optimize data storage, processing, and retrieval performance across distributed systems implement disaster recovery and business continuity plans for critical data assets 3. advanced data engineering & transformation build and maintain sophisticated etl/elt pipelines processing high-volume structured and unstructured data develop optimized sql queries, stored procedures, and automation scripts for complex data transformations ensure data quality, lineage, and governance standards throughout all data processes collaborate with cross-functional teams to implement scalable data models and architectures 4. api development & integration design and develop high-performance restful apis and graphql endpoints for data access and integration build secure, scalable api gateways that enable seamless data consumption across enterprise applications implement api versioning, documentation, and monitoring strategies for production environments integrate with third-party apis and microservices to create comprehensive data ecosystems 5. analytics enablement & bi integration engineer data solutions that power real-time and batch analytics across the organization optimize data structures and pipelines for seamless integration with tableau and other bi platforms enable self-service analytics capabilities through well-designed data marts and apis support advanced analytics and machine learning initiatives through feature engineering 6. performance engineering & innovation proactively identify and resolve performance bottlenecks in production data systems implement comprehensive observability solutions including logging, monitoring, and alerting drive continuous improvement initiatives to enhance system reliability and efficiency research and implement e"
-  }
- },
- "1002129026036_556183": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556183,
-  "date": "2026-12-27T16:21:06+00:00",
-  "link": "https://t.me/revacancy_global/556183",
-  "text": "🟪 Lead Data Engineer | 6 year(s) | Senior | Lead\n▫️ Rbc | Insurance\n▫️ 110k - 160k CAD Annually\n▫️ Canada | Mississauga\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, airflow, dbt, snowflake, tableau, power_bi, aws\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Lead Data Engineer 6 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/rbc-lead-data-engineer-769709",
-   "title": "Lead Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description what is the opportunity? rbc insurance, through its operating entities, provides a wide range of travel, life, health, home, auto, wealth and insurance products and solutions. it also offers creditor and business reinsurance services to individual and group clients. we are one of the largest insurance companies within a canadian bank and among the fastest growing insurance organizations in the country. rbc insurance employs more than 3,200 employees around the globe and is the brand name for the insurance operating entities of royal bank of canada. what will you do? lead data engineering delivery and set technical direction as a senior individual contributor build, test, deploy and support reliable production data pipelines, with monitoring and alerting for 24/7 availability own assigned solutions from development through production and ongoing support build and maintain etl/elt pipelines and optimized sql for high-volume structured and unstructured data contribute to legacy cloud migration and design scalable, secure, cost-effective data solutions with senior engineers and architects develop restful and graphql apis, and integrate with third-party apis and microservices structure data for real-time and batch analytics, tableau and other bi tools, and ml/ai feature engineering apply data quality, lineage, governance and disaster recovery standards, and resolve performance bottlenecks use ai-assisted tools to accelerate development, validating all output before production collaborate with data scientists, analysts and business stakeholders, and mentor team members what do you need to succeed? must-have 6+ years of data engineering experience in enterprise environments, including delivering and supporting production solutions strong sql and python skills hands-on experience with aws, azure or google cloud data services, and with snowflake, bigquery, redshift or similar warehouses experience with airflow, dbt, talend or similar tools, plus version control, ci/cd, containerization and infrastructure as code experience structuring data for tableau, power bi or similar bi platforms hands-on experience with ai coding assistants (e.g., github copilot), with the judgment to review and secure generated code strong troubleshooting skills with distributed systems, and the ability to explain technical concepts to any audience ability to work independently and take accountability for delivery nice to have people management experience actuarial or insurance industry knowledge experience applying generative ai to data engineering tasks other programming skills what's in it for you? a total rewards program that includes flexible benefits, work/life balance and career development programs and investment and retirement savings plans competitive pay and high-earning potential all the tools, training, and team support you need to grow your business and career flexible work/life balance options sophisticated rbci software tools to boost your productivi"
-  }
- },
  "w_a871aa3bb451": {
   "source": "web",
   "title": "Аналитик DWH (middle)",
@@ -17240,6 +17194,52 @@
    "only": [],
    "countries": [],
    "text": "senior data engineer - digital gym replatforming barbican & epsom, london | hybrid working (1 office day per week) | permanent | full-time competitive salary available, depending on experience 37.5 hours per week at nuffield health, everything we give our patients, members and customers starts with our people. your passion, your expertise and your drive to make a difference enable us to deliver exceptional connected healthcare and fitness experiences. we're looking for an experienced senior data engineer to play a pivotal role in re-platforming our fitness & wellbeing technology ecosystem. this is a high-impact, hands-on engineering role where you'll design, build and own the data foundations that connect our new membership platform, member app, digital coaching services and salesforce, making member data available, trusted and joined up across nuffield health. we're transforming the digital experience for members and employees across our fitness & wellbeing estate. our ambition is to deliver seamless, personalised member experiences, simplifying everything from joining and booking to payments and account management, while enabling more connected and automated operations behind the scenes. data sits at the centre of this: a single, trusted customer identity, consistent data flows between platforms, and the reporting and analytics that tell us whether members are achieving their goals. you'll be part of our data engineering team, which is responsible for making data available and trusted across the whole of nuffield health. the team operates a distributed leadership model: each senior data engineer owns a defined functional area and is accountable for the standards and resilience of that area, so that nothing depends on a single person. in this role you'll own the fitness & wellbeing data domain and act as the data engineering lead for the digital gym replatforming programme, with the lead data engineer retaining overall technical direction and the roadmap. you'll work closely with software engineers, cloud infrastructure engineers, technical leads, architects, product owners and third-party suppliers, using technologies including snowflake, dbt, azure data factory, talend, sql server, new relic and terraform. could you play a key role in that? as our senior data engineer, you'll: act as data engineering lead for the digital gym replatforming programme, owning the fitness & wellbeing data domain within the data platform and setting the standards, patterns and tooling the team follows within it. design, build and operate robust ingestion, integration and transformation solutions on snowflake, dbt and azure that bring data from the new membership management system, member app, digital coaching and engagement services, payments and salesforce into the enterprise data warehouse, in line with nuffield health's enterprise architecture and data engineering standards. lead the data design for a single, trusted customer identity across fitness & wellbeing,"
+  }
+ },
+ "1002129026036_556860": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556860,
+  "date": "2026-12-28T01:50:28+00:00",
+  "link": "https://t.me/revacancy_global/556860",
+  "text": "🟪 Data Engineer - Growth Initiatives | 15 year(s) | Senior | Lead\n▫️ Leidos | Defense and government technology\n▫️ 158.6k - 286.7k USD Annually\n▫️ United States of America | Reston\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, snowflake, databricks, restapi\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer - Growth Initiatives 15 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/leidos-data-engineer-growth-initiatives-770506",
+   "title": "Data Engineer - Growth Initiatives",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "leidos is building an automation and ai-first growth engine to modernize how we find, pursue, and win work. as a data engineer , you will discover → show → pilot → transition ai and automations on live bids. you embed with growth teams, apply our ai and automation in context, and return lessons learned to the broader growth team to improve us all. you own the data growth runs on and connect it to the rest of leidos: pipeline and opportunity records, government and commercial market feeds, award and contract data, internal data from every function and program, and the knowledge store behind our ai. you set the data architecture, build the pipelines that load it, the checks that keep it clean, and the models that make it usable for reporting and ai, and you lead the engineers who maintain it. primary responsibilities set the data architecture and standards for growth: sources, models, taxonomies, lineage and access. build and run pipelines that load opportunity, award and market data from government sources (e.g., sam.gov, fpds, usaspending) and commercial providers by api, several times a day. connect internal data from every leidos function and program (finance and bookings, contracts, program performance and customer feedback, staffing and skills, past performance, proposal libraries and customer engagements) to growth's records and to external feeds, through apis and governed data sharing with each data owner. build the shared keys and entity matching that tie it all together (opportunity, contract, program, customer account, agency and company identifiers such as uei and cage), so one question can be answered across systems. monitor feed health and access-key expirations so loads never stop silently; detect gaps and backfill without duplicates. work with systems operations, which owns the crm system of record and its data quality, on shared identifiers, entity matching and architecture standards, so external and internal data join cleanly. model data in the enterprise data warehouse (e.g., snowflake) for reporting, dashboards and ai retrieval. maintain taxonomies (agencies, customers, competitors, capabilities) and metadata standards for the growth knowledge store. align the capture knowledge bases, bd wiki, bd document vault and growth knowledge store on one common knowledge architecture. make pipeline, submit, award, win-rate and adoption metrics reconcile across every report that uses them. embed with priority pursuits to supply data for competitive analysis, price-to-win and past performance. apply data governance, access controls and sensitivity labels, including for cui; mentor data engineers and analysts. basic qualifications master's degree in computer science, data science, engineering or a related field from an accredited college/university and 15+ years of experience. bachelor's degree and additional years of experience will be considered. expert sql and pytho n ; extensive experience building and running etl/elt pipelines in produc"
+  }
+ },
+ "1002129026036_556929": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 556929,
+  "date": "2026-12-28T01:55:22+00:00",
+  "link": "https://t.me/revacancy_global/556929",
+  "text": "🟪 Data Engineer | IC\n▫️ Leidos | Defense and Intelligence Technology\n▫️ 89.7k - 162.1k USD Annually\n▫️ United States of America | Gaithersburg, Alexandria, St. Louis, Chantilly, Tucson, Englewood\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, linux, git\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/leidos-data-engineer-770578",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "join leidos and help shape the future of geospatial intelligence! we are seeking talented data engineers at multiple experience levels to support the maru program and our intelligence community customer. whether your expertise is in data engineering, database development, distributed analytics, or cloud-native data architectures, you'll have the opportunity to develop mission-critical capabilities that directly support national security. on the maru program, you'll collaborate with software engineers, architects, data scientists, devsecops engineers, and mission stakeholders to design, develop, and deliver secure, scalable data platforms supporting large-scale operational and analytical workloads in a fast-paced agile environment. this role is open to candidates across a range of experience levels. the scope of the position and corresponding compensation will be aligned with the selected candidate’s background and expertise. for the right candidate, additional incentives such as a sign-on bonus and/or pto sign-on bonus may be considered, subject to experience, program requirements, and approval. location although the core team is located in gaithersburg, md, qualified candidates may also be based in alexandria, va; st louis, mo; englewood, co; tucson, az; or chantilly, va. clearance level required active top secret/sci clearance with the ability to successfully pass a polygraph examination. primary responsibilities design, develop, test, and maintain scalable data pipelines supporting data ingestion, transformation, and analytical processing. develop and optimize database queries, schemas, and data models using relational and nosql database technologies. design and implement modern data lakehouse and hybrid analytical architectures supporting batch, streaming, and incremental data processing. implement data quality, governance, metadata management, and storage optimization strategies. integrate data platforms with cloud infrastructure, enterprise applications, and business intelligence capabilities. develop and deploy secure, containerized data services using modern ci/cd practices. monitor, troubleshoot, and optimize data platforms to ensure reliability, performance, and scalability. participate in agile development activities, technical design discussions, and peer code reviews. for senior-level candidates, provide technical leadership, architectural guidance, and mentoring. required qualifications u.s. citizenship is required per contract. active ts/sci clearance with the ability to successfully pass a polygraph examination. bachelor's degree in computer science, software engineering, information technology, data science, or a related technical discipline, with relevant professional experience appropriate to the position level. professional experience developing or maintaining enterprise data platforms, databases, or data processing pipelines. strong hands-on experience with python and sql. experience developing data ingestion, transformation,"
   }
  }
 }
