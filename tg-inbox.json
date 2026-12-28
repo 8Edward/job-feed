@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_82d342147843": {
@@ -16710,52 +16710,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_557131": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557131,
-  "date": "2026-12-28T04:28:16+00:00",
-  "link": "https://t.me/revacancy_global/557131",
-  "text": "🟪 Director of Data Engineering | 10 year(s) | Senior | Lead\n▫️ Mimecast | Cybersecurity\n▫️ 168k - 252k USD Annually\n▫️ United States of America | Lexington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, dbt, sql, git, airflow, fivetran, python, github\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Director of Data Engineering 10 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/mimecast-director-of-data-engineering-770795",
-   "title": "Director of Data Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "director, data engineering director, data engineering - hybrid role based in lexington, ma (open to candidates anywhere in the us) about mimecast the work people build is worth protecting, and it's harder to protect than it used to be. ai agents now move at machine speed with human-level access, and a small slip-up can become a very public one. we disrupt cybercriminal activity before that happens. we think fast, go big, and always demand more of ourselves. we work hard, deliver, and repeat. we grow with real determination and put success well within reach. we push each other to be better and expect to be pushed back, in a community built on respect, where everyone is counted. work protected. overview as director, data engineering, you'll lead the team that builds and runs the data platform behind mimecast's reporting, analytics and ai. finance, sales, customer success, marketing and product all rely on that platform for the numbers they run the business on, from arr and pipeline to churn and product usage. this is a leadership role with real technical depth. you'll own the data engineering roadmap, grow a team of engineers and managers across regions, and set the standards for how data is ingested, modelled, tested and governed. our stack is snowflake, dbt, github and tableau, with source data from salesforce and other business systems. what you'll do own the data engineering strategy and roadmap, and prioritize it by business impact with finance, go-to-market, customer experience and product leaders. lead, coach and grow a distributed team of data engineers including hiring and developing managers. run the enterprise data platform on snowflake: ingestion, orchestration, dbt transformation, access control and cost. deliver trusted, well-modeled data for company metrics such as arr, bookings, pipeline, churn and retention, working with analytics leaders on one source of truth. set engineering standards for sql, dbt, testing, code review, ci/cd and version control, and stay close enough to the work to review architecture and unblock the team. bring a keen eye for automation: find the manual, repetitive work in pipelines, testing, deployment and reporting, and automate it so the team spends its time on higher-value problems. put reliability on a measured footing with data quality monitoring, freshness and availability slas, incident response and root-cause reviews. lead data governance with security, legal and it: cataloging, lineage, privacy and compliance with regulations such as gdpr. build the data foundation for ai, including governed datasets and semantic models that ai assistants and agents can query safely. embed ai tools in how the team builds, tests and documents data products, and set guidelines for responsible use. manage platform spend, vendor relationships and budget, and report on cost and efficiency to senior leadership. what you'll bring 10+ years in data engineering or analytics engineering, including 5+ years leading teams and ex"
-  }
- },
- "1002129026036_557150": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557150,
-  "date": "2026-12-28T04:30:26+00:00",
-  "link": "https://t.me/revacancy_global/557150",
-  "text": "🟪 Data Engineering & Platform Enablement Practice Lead (US) | 10 year(s) | Senior | Lead\n▫️ TD Bank | Financial services\n▫️ 123.6k - 200.2k USD Annually\n▫️ United States of America | Mount Laurel, Fort Lauderdale\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineering & Platform Enablement Practice Lead (US) 10 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/td-bank-data-engineering-platform-enablement-practice-lead-us-770815",
-   "title": "Data Engineering & Platform Enablement Practice Lead (US)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "work location: mount laurel, new jersey, united states of america hours: 40 pay details: $123,680 - $200,200 usd td is committed to providing fair and equitable compensation opportunities to all colleagues. growth opportunities and skill development are defining features of the colleague experience at td. our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. the base pay actually offered may vary based upon the candidate's skills and experience, job-related knowledge, geographic location, and other specific business and organizational needs. as a candidate, you are encouraged to ask compensation related questions and have an open dialogue with your recruiter who can provide you more specific details for this role. line of business: technology solutions job description: the data engineering & platform enablement role is responsible for designing, building, and operating the enterprise technology reference data platform that serves as the foundation for technology governance, reporting, analytics, metrics, and decision-making. reporting to the head of technology data management, this role leads the onboarding, integration, transformation, and delivery of technology data from infrastructure, cyber, cloud, ai, and enterprise systems into a databricks-based data fabric. the role is accountable for establishing scalable data ingestion patterns, integration frameworks, platform engineering standards, and operational controls that ensure technology data is accurate, accessible, reliable, secure, and consumable. this position plays a critical leadership role in enabling enterprise-wide data products, dashboards, kpis, risk reporting, and operational insights through modern data engineering and platform capabilities. data platform strategy & enablement lead the design, implementation, and evolution of the databricks-based technology reference data platform. develop platform standards, engineering patterns, and operating procedures that support enterprise scalability and sustainability. establish a modern data ecosystem capable of supporting governance, reporting, analytics, and ai-driven use cases. drive platform modernization initiatives that improve performance, automation, resilience, and user experience. data ingestion & system onboarding lead onboarding of technology systems of record into the enterprise data platform. design and implement scalable integration patterns including apis, event-driven architectures, data streaming, and zero-copy data sharing. establish standards for source system connectivity, transformation, validation, and data movement. partner with source system owners to ensure data is delivered accurately, securely, and efficiently. data engineering & transformation design, build, and manage data pipelines that transform disparate source data into standardized enterprise data assets. develop reusable ingestion and transformation f"
-  }
- },
  "w_c1270f268e16": {
   "source": "web",
   "title": "Data Analytics Engineer",
@@ -17072,63 +17026,6 @@
    "none": true
   }
  },
- "w_7ad7dd97dfaf": {
-  "source": "web",
-  "title": "Data Analyst Sr - E3",
-  "company": "Lockheed Martin",
-  "location": "Удалённо · Fort Worth, TX",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504776024",
-  "date": "2026-12-28T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504776024 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Fort Worth, TX |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 65 дн."
-  },
-  "archived": true
- },
- "w_3d18cde106a2": {
-  "source": "web",
-  "title": "Data Analyst Sr - E3",
-  "company": "Lockheed Martin",
-  "location": "Удалённо · Lexington, KY",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504766634",
-  "date": "2026-12-28T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504766634 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Lexington, KY |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 65 дн."
-  },
-  "archived": true
- },
- "w_a1b73e000ac2": {
-  "source": "web",
-  "title": "Data Analyst Sr - E3",
-  "company": "Lockheed Martin",
-  "location": "Удалённо · Fort Worth, TX",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504771331",
-  "date": "2026-12-28T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504771331 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Fort Worth, TX |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 65 дн."
-  },
-  "archived": true
- },
  "1002129026036_557480": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17217,5 +17114,109 @@
   "fav": false,
   "source": "tg",
   "title": "We are looking for a Senior Database Administrator (MongoDB, SQL Server, AWS)"
+ },
+ "1001011903786_76652": {
+  "chat": "Хабр Карьера",
+  "chat_id": -1001011903786,
+  "msg_id": 76652,
+  "date": "2026-12-28T10:14:11+00:00",
+  "link": "https://t.me/habr_career/76652",
+  "text": "Вакансии для аналитиков.\n\nБизнес-аналитик (Кампейн менеджер) в Globus. Москва.\n\nПродуктовый аналитик в RWB. Москва.\n\nData analyst в Top Selection. Можно удаленно. 265 000 — 280 000 ₽.\n\nСистемный аналитик (вклады, накопительные счета) в Лигу Цифровой Экономики. Москва.\n\nАналитик AI/ML в группу Rubytech. Москва.\n\nБольше вакансий\n\n#analytics",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Вакансии для аналитиков."
+ },
+ "1002129026036_557656": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557656,
+  "date": "2026-12-28T10:16:53+00:00",
+  "link": "https://t.me/revacancy_global/557656",
+  "text": "🟪 Staff Data Engineer, Core Migrations | 8 year(s) | Senior | IC\n▫️ Machinify | Healthcare technology\n▫️ 230k - 260k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, spark, airflow, aws\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Data Engineer, Core Migrations 8 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/machinify-staff-data-engineer-core-migrations-771402",
+   "title": "Staff Data Engineer, Core Migrations",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "title: staff data engineer, core migrations location: remote - us machinify is a leading healthcare intelligence company with expertise across the payment continuum, delivering unmatched value, transparency, and efficiency to health plan clients across the country. deployed by over 85 health plans, including many of the top 20, and representing more than 270 million lives, machinify brings together a fully configurable and content-rich, ai-powered platform along with best-in-class expertise. we’re constantly reimagining what’s possible in our industry, creating disruptively simple, powerfully clear ways to maximize financial outcomes and drive down healthcare costs. as a staff data engineer on the migrations team , you are the end-to-end technical and operational owner of client migrations. you will drive the full lifecycle, from deep-dive legacy analysis to production deployment, while orchestrating collaboration across operations, client success, product, data science and platform engineering. you don't just implement; you own the outcome. this is a high-trust, high-autonomy role for someone who can think like an architect, execute like a senior engineer, and coordinate like a program manager — all on the same project. you'll own the problem space from discovery to go-live, making the defining architectural decisions and writing the code that brings them to life. what you’ll do lead discovery & technical due diligence — get to the bottom of poorly documented legacy systems (etl, stored procedures, reporting layers, file feeds), reconstruct the business logic, and capture it in the lineage maps, mapping specs, and risk analyses everyone builds from. reverse-engineer complex legacy systems using agents— you will be responsible for reverse-engineering complex, undocumented legacy systems (ssis packages, stored procedures) where business logic is embedded, not documented. you must be able to reconstruct the intent of these systems to build modern, stable equivalents. drive ambiguity to resolution — spot the unknowns early, own the open questions, and pull answers from clients, smes, and operations instead of waiting to be unblocked. architect & build the migration pipelines — turn intricate legacy logic into production-grade airflow dags and spark jobs on the machinify platform, edge cases, payer-specific carve-outs, and business-rule exceptions included, owning the full flow from ingestion through reconciliation to steady-state handoff. make and document the hard architectural calls — own the decisions that matter (pipeline design, partitioning strategy, validation approach) and leave a clear trail of the reasoning so others can learn from and build on it. prove correctness at scale — build automated reconciliation frameworks that confirm, with confidence, that migrated output matches the source down to the row. own the program end to end — be the single technical owner from kickoff through go-live and hypercare: scope, sequence, and track the wor"
+  },
+  "archived": true
+ },
+ "w_c6a6a6728cb9": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "CMC Telecom",
+  "location": "Удалённо · Hanoi Capital Region",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://vn.linkedin.com/jobs/view/data-analyst-at-cmc-telecom-4505571367",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://vn.linkedin.com/jobs/view/data-analyst-at-cmc-telecom-4505571367 | CMC Telecom | Data Analyst | Удалённо · Hanoi Capital Region |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_557691": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557691,
+  "date": "2026-12-28T10:42:40+00:00",
+  "link": "https://t.me/revacancy_global/557691",
+  "text": "🟨 Internal Data Engineer (m/w/d) | 3 year(s) | Middle | IC\n▫️ Eorbit-Gmbh | Hospitality technology\n▫️ Germany | Leipzig\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, python, databricks, git\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Internal Data Engineer (m/w/d) 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/eorbit-gmbh-internal-data-engineer-m-w-d-771450",
+   "title": "Internal Data Engineer (m/w/d)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "pipelines: you connect our source systems — crm (pipedrive), product databases, finance systems, third-party apis, hotel systems (opera, sihot, delphi). ingestion, scheduling, error handling. modelling: you build the transformation layer (dbt or equivalent): properly versioned, tested, documented. staging → core → marts. metrics layer: one definition per metric. you permanently end the “but my spreadsheet says 4.2” conversation. data quality: tests, freshness checks, alerting. you notice a broken pipeline before the cfo does. enablement: you build models so that business teams can work self-service in the bi tool. you are not a dashboard butler. reporting support: you provide the reliable data foundation for c-level and investor reporting — finance handles interpretation. 3+ years as an analytics engineer, data engineer or bi engineer with a strong modelling focus. expert-level sql. not “i can do joins” — window functions, incrementality, performance. experience with dbt — or a convincing explanation of how you solved it differently. python for ingestion and automation. experience with databricks, which our data platform runs on. if you come from snowflake or bigquery and pick things up quickly, you are just as welcome. git, code review, tests, ci. your data models are software, not a hobby project. you talk to business teams and translate “can you pull me a report” into a data model. nice to have: you have moved crm data (pipedrive, hubspot, salesforce) into a warehouse before — including the joy of historically grown custom fields. experience with orchestration (airflow, dagster, prefect). bi tooling: metabase, looker, power bi. gdpr awareness when handling personal data — not a side note for us. we are the technology company rethinking group and event sales in hospitality. what runs today through inboxes, spreadsheets and phone calls, our platform rocket turns into one continuous, ai-supported process — from the first enquiry to the signed contract. european hotel groups already run their group sales on it. what that means for you: you work with ai, not despite it. people who join us give feedback that shapes product decisions — and sooner or later come to understand why one prompt works better than another. and because we are growing fast, a lot here is still taking shape. sometimes the honest answer is “we’re still building that.” that is exactly where the opportunity lies: you will find open space rather than finished structures, and what you build here will carry your signature. what we offer work with real ai technology at international level — not as a pilot project, but as our business model. genuine room to shape things. your ideas do not land in a suggestion box; they land in the next iteration. a short path to the management team. decisions take days, not committee rounds. growth you are part of. we are building the company’s next chapter — with roles, responsibility and prospects that did not exist a year ago. leipzig as your primar"
+  }
+ },
+ "1002129026036_557692": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557692,
+  "date": "2026-12-28T10:42:40+00:00",
+  "link": "https://t.me/revacancy_global/557692",
+  "text": "🟥 Senior Data Engineer (all genders) | 5 year(s) | Senior | IC\n▫️ Eorbit-Gmbh | Hospitality technology\n▫️ Germany | Leipzig, München\n\nOffice 🏢\nRequired languages: 🇬🇧 🇩🇪\n\nSkills: databricks, spark\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (all genders) 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/eorbit-gmbh-senior-data-engineer-all-genders-771451",
+   "title": "Senior Data Engineer (all genders)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "where the data engineer builds pipelines, you own the platform. rocket’s data layer has to scale from a handful of european hotel groups to enterprise chains across two continents — multi-tenant, reliable, cost-efficient, and fast enough to serve both real-time product features and ml workloads. you will set the architecture, the standards, and the roadmap for our databricks lakehouse, and raise the bar for everyone working on data at mice desk. data platform architecture. own the design of our lakehouse (medallion architecture on databricks): tenancy model, storage layout, orchestration, streaming vs. batch strategy, cost management, and the evolution path as customer volume grows 10x. scalable multi-tenant ingestion. design the ingestion framework that makes onboarding a new hotel group a configuration task, not an engineering project — across wildly heterogeneous pms/crm sources and both eu and us data residency requirements. ml and product data serving. build the interfaces between the data platform and its consumers: feature pipelines for our ml models, low-latency serving for in-product analytics, and the contracts that keep both stable. standards and mentorship. define engineering standards for the data team — testing, ci/cd for pipelines, documentation, data contracts — and mentor data engineers toward them. what success looks like: 3 months: you’ve audited the current platform, set the target architecture, and shipped the first structural improvement. 12 months: the platform onboards new enterprise customers in days, serves ml and product reliably, and the data team operates at a visibly higher standard. 5+ years in data engineering, including architecture ownership of a production data platform deep, hands-on databricks and spark expertise proven design of multi-tenant or large-scale data systems strong software engineering practice: testing, ci/cd, infrastructure-as-code for data experience mentoring engineers or leading data workstreams strong english (b2–c1), german (b2) nice to have, not required: lakehouse/medallion architecture at scale streaming architectures (kafka, delta live tables, structured streaming) ml platform / feature store experience eu data residency / gdpr-aware architecture experience b2b saas background we are the technology company rethinking group and event sales in hospitality. what runs today through inboxes, spreadsheets and phone calls, our platform rocket turns into one continuous, ai-supported process — from the first enquiry to the signed contract. european hotel groups already run their group sales on it. what that means for you: you work with ai, not despite it. people who join us give feedback that shapes product decisions — and sooner or later come to understand why one prompt works better than another. and because we are growing fast, a lot here is still taking shape. sometimes the honest answer is “we’re still building that.” that is exactly where the opportunity lies: you will find open space rathe"
+  }
  }
 }
