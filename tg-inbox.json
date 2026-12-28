@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -16724,167 +16724,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_557202": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557202,
-  "date": "2026-12-28T05:07:13+00:00",
-  "link": "https://t.me/revacancy_global/557202",
-  "text": "🟥 Finance Data Analyst | 5 year(s) | Senior | IC\n▫️ Q2 | Financial technology\n▫️ United States of America | Austin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: netsuite, snowflake, sql, excel, office365\nTags: #red #finance #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Finance Data Analyst 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/q2-finance-data-analyst-770871",
-   "title": "Finance Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "as passionate about our people as we are about our mission. why join q2? q2 is a leading provider of digital banking and lending solutions to banks, credit unions, alternative finance companies, and fintechs in the u.s. and internationally. our mission is simple: build strong and diverse communities through innovative financial technology—and we do that by empowering our people to help create success for our customers. what makes q2 special? being as passionate about our people as we are about our mission. we celebrate our employees in many ways through our year-round q2 changemakers awards program and global moments of recognition and connection. we invest in the growth and development of our team members through ongoing learning opportunities, internal mobility, and meaningful leadership relationships. we also know that nothing builds trust and collaboration like having fun and giving back together. from company-wide volunteer days to events like our q2 homecoming week—featuring learning, community service, and culture-building experiences—we create opportunities to connect, grow, and make an impact. summary accounting and finance at q2 operate on enterprise data that lives across a complex, multi-system landscape: netsuite data with integrations across salesforce, anaplan, and snowflake. this role exists to operationalize the accounting data layers in snowflake and netsuite, and the mcp connections to them, through ai workflow infrastructure to build accessible reports and insights for the revenue and expense accounting teams. this is a builder role, joining enterprise system data with ai and reporting layers to support the accounting team in creating insightful analysis and improved reporting processes. the right candidate has done this work before: translating messy, distributed enterprise data into trusted outputs, and standing up agentic workflow patterns that hold up under real business conditions. while focused on accounting data and workflows, this role sits between accounting and fp&a, reporting to the manager, finance data & intelligence within the fp&a technology enablement organization. the role also serves as steward of accounting data, representing accounting to it and technical teams. it partners closely with data/architecture, enterprise solutions, and ai enablement functions across q2. responsibilities accounting representation in technical work collaborate with stakeholders to define business data requirements for reporting and workflow needs. build and maintain reports, dashboards, and self-service analytics for revenue and expense accounting, covering both recurring needs and ad hoc requests. assist with netsuite release testing of existing and new system functions, as applicable. support troubleshooting of system incidents affecting the close, forecast, or reporting cycles. represent accounting in uat, data validation, and process testing for system changes, integrations, and new reports, and sign off on behalf of accountin"
-  }
- },
- "1002129026036_557208": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557208,
-  "date": "2026-12-28T05:07:44+00:00",
-  "link": "https://t.me/revacancy_global/557208",
-  "text": "🟥 Data Engineer | 5 year(s) | Senior | IC\n▫️ Q2 | Financial technology\n▫️ United States of America | Cary\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, spark, airflow, snowflake, databricks\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/q2-data-engineer-770877",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "as passionate about our people as we are about our mission. why join q2? q2 is a leading provider of digital banking and lending solutions to banks, credit unions, alternative finance companies, and fintechs in the u.s. and internationally. our mission is simple: build strong and diverse communities through innovative financial technology—and we do that by empowering our people to help create success for our customers. what makes q2 special? being as passionate about our people as we are about our mission. we celebrate our employees in many ways through our year-round q2 changemakers awards program and global moments of recognition and connection. we invest in the growth and development of our team members through ongoing learning opportunities, internal mobility, and meaningful leadership relationships. we also know that nothing builds trust and collaboration like having fun and giving back together. from company-wide volunteer days to events like our q2 homecoming week—featuring learning, community service, and culture-building experiences—we create opportunities to connect, grow, and make an impact. summary we are looking for a data engineer to help power q2 relationship insights , a product that brings credit, deposits, and treasury management together so commercial bankers can understand the value of a client relationship and make informed pricing decisions. ( q2.com ) the ideal candidate has experience designing and maintaining reliable data pipelines using python, spark, airflow, sql, and cloud platforms such as databricks and snowflake. they will work with streaming and event driven data, test and deploy data services, monitor production workflows, and collaborate with product and analytics teams to deliver accurate, timely data that supports relationship insights. responsibilities design, build, and maintain batch and streaming data pipelines for analytics and reporting develop and test data processing jobs using python, sql, and spark orchestrate, monitor, and troubleshoot workflows in airflow ingest application events and other source data into cloud data platforms, including snowflake and databricks define and maintain dataset schemas, transformations, tables, and views improve data quality, reliability, performance, and security build automated tests and support ci/cd deployments across environments collaborate with application engineers, analysts, and stakeholders to turn data requirements into dependable datasets investigate production failures and support backfills and data recovery when needed experience and knowledge bachelor’s degree in computer science, data engineering, information technology, or a related field, or equivalent practical experience typically 5+ years of experience building and operating production data pipelines strong python and sql skills, with experience developing and testing spark jobs experience with workflow orchestration tools such as airflow experience with cloud data platforms such as snowflake and d"
-  }
- },
- "1002129026036_557224": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557224,
-  "date": "2026-12-28T05:20:16+00:00",
-  "link": "https://t.me/revacancy_global/557224",
-  "text": "🟥 Associate Director, Analytics Engineer | 6 year(s) | Senior | IC\n▫️ Novartis | Life Sciences\n▫️ Greece | Maroussi\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Associate Director, Analytics Engineer 6 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/novartis-associate-director-analytics-engineer-770894",
-   "title": "Associate Director, Analytics Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "salary range: $0.00 - $0.00 job description summary the location for this role is maroussi. job description the associate director, analytics engineer designs, builds and operates reusable, ai-ready analytics and data capabilities that power the agentic factory and novaos. working within the greece dsai center of excellence, the role transforms trusted enterprise data into governed, discoverable and high-performance analytical products, features and services that ai agents, data scientists, product teams and business users can reliably consume. the role connects data engineering with agentic analytics, enabling secure natural-language access to data, repeatable analytical workflows and faster delivery of us commercial use cases. it is a hands-on senior engineering role, accountable for technical quality and production readiness of assigned capabilities rather than ownership of the overall analytics strategy or enterprise data platform. major accountabilities analytics-ready data products: design, develop and maintain curated analytical datasets, transformation pipelines, feature engineering workflows and reusable data services for commercial ai and analytics use cases. establish clear contracts for schema, freshness, lineage and quality. agentic analytics enablement: build governed analytical interfaces for ai agents, including semantic-aware query services, natural-language-to-sql patterns, validated tools/apis, structured outputs and guardrails against incorrect or unauthorized queries. implement evaluation and human-review mechanisms for consequential outputs. reliable pipelines and automation: engineer scalable batch and, where appropriate, near-real-time data pipelines with automated testing, orchestration, observability, anomaly detection and recovery. improve performance, maintainability and cost efficiency. production engineering and mlops integration: partner with ai foundations and applied ai teams to make datasets, features and analytics services usable in model development, inference, evaluation and production monitoring. apply ci/cd, infrastructure-as-code where appropriate, versioning and release practices. interoperability and reuse: work with semantic & knowledge engineering to align data products with shared definitions, entities, ontologies and metadata. integrate with the data core, agentic factory services and existing enterprise platforms without duplicating enterprise data ownership. security, privacy and responsible ai: implement role-based access, least privilege, auditability, data minimization and approved handling of sensitive healthcare/commercial data. follow applicable novartis privacy, information security, data governance and responsible ai requirements. cross-functional delivery: collaborate with forward deployed engineers, ai architects, product owners, data platform teams and us/india/greece colleagues to translate business needs into production-ready analytics capabilities. document apis, design decisions, runb"
-  }
- },
- "1002129026036_557229": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557229,
-  "date": "2026-12-28T05:20:47+00:00",
-  "link": "https://t.me/revacancy_global/557229",
-  "text": "🟪 Director, Analytics Engineering | 10 year(s) | Senior | Lead\n▫️ Novartis | Pharmaceuticals\n▫️ 79.6k - 147.9k EUR Annually\n▫️ Greece | Maroussi\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, pyspark, databricks, snowflake, bigquery, airflow, dbt\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Director, Analytics Engineering 10 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/novartis-director-analytics-engineering-770899",
-   "title": "Director, Analytics Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "salary range: €79,660.00 - €147,940.00 job description summary the location for this role is maroussi. job description novartis has an exciting opportunity for a director, analytics engineering. this role is responsible for building next-generation, ai-powered automated data pipelines and scalable data repositories that enable enterprise data science and analytics at scale. by leveraging advanced ai technologies, modern data engineering tools, and feature engineering platforms, this director creates self-service, analytics-ready datasets and enterprise feature stores that empower both expert data scientists and citizen data scientists to rapidly develop, deploy, and scale models. key responsibilities design and implement intelligent, self-healing data pipelines that leverage ai/ml for automated data quality monitoring, anomaly detection, and remediation. build and maintain centralized feature stores that enable feature reusability across multiple models and use cases. create curated data repositories optimized for data science/ai workflows, including training datasets, evaluation datasets, and production serving layers. develop automated feature engineering pipelines that transform raw data into analytics-ready features with lineage tracking. partner with enterprise it to optimize analytics platform architecture for high-performance data science workloads. build automated pipelines that integrate diverse data sources including sales, crm, patient claims, real-world evidence, and unstructured data. create self-service data access layers that empower data scientists and analysts to query and extract data independently. establish slas for data availability, freshness, and quality; implement monitoring and observability solutions. education (minimum/desirable): bachelor's degree in related field is required; or an advanced degree in computer science, data engineering, or related field; languages: fluent english, other languages desirable essential requirements 10+ years of experience in data engineering, ml/ai engineering, or analytics infrastructure. 5+ years leading teams building enterprise-scale data platforms and feature stores. expert knowledge of feature store technologies (feast, tecton, sagemaker feature store, databricks feature store). deep expertise in modern data platforms optimized for ml workloads (databricks, auto ml, snowflake, bigquery). strong proficiency in python, sql, spark/pyspark for large-scale data processing. experience with data orchestration tools (airflow, prefect, dbt) and ci/cd for data pipelines. understanding of data governance, privacy (hipaa, gdpr), and compliance in life sciences. preferred qualities proven track record of implementing ai/ml-powered automation in data engineering workflows. strategic thinker who can balance innovation (cutting-edge ai tools) with reliability (production stability). builder mindset with ability to create scalable, self-service capabilities that reduce dependency on data engineering"
-  }
- },
- "1002129026036_557232": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557232,
-  "date": "2026-12-28T05:21:24+00:00",
-  "link": "https://t.me/revacancy_global/557232",
-  "text": "🟪 Data Platforms Capability Manager, Governance Enablement | 8 year(s) | Senior\n▫️ Novartis | Pharmaceuticals\n▫️ 122.5k - 227.5k CHF Annually\n▫️ Switzerland | Basel\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #purple #it #it_product_mgmt\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Platforms Capability Manager, Governance Enablement 8 year(s) Senior",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/novartis-data-platforms-capability-manager-governance-enablement-770902",
-   "title": "Data Platforms Capability Manager, Governance Enablement",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "salary range: chf122,500.00 - chf227,500.00 job description summary do you enjoy turning complex governance needs into practical platform capabilities that scientists can trust? in this role, you will shape how biomedical research data is governed across the data42 data platforms. you will gather requirements, build roadmaps and bring together data & digital, digital and it teams, data governance and information security and compliance. your work will make data easier to find, safer to use and ready for compliance, audit and artificial intelligence. location: basel, switzerland #li-hybrid this role is based in basel, switzerland. novartis is unable to offer relocation support for this role: please only apply if this location is accessible for you. job description responsibilities: gather, document and prioritise the governance requirements that the data42 data platforms must meet, working with the data governance, data42, software and workflows and information security and compliance (isc) teams so that governance works consistently everywhere. translate governance policies, processes and use cases into clear platform requirements covering lineage, provenance, the data catalog, metadata, ownership, stewardship, access control, data classification, data protection, consent, usage restrictions and audit reporting. define capability statements, user journeys, acceptance criteria and measurable outcomes that apply in the same way across the cdip, palantir foundry, the br nextgen data platform and the on-premises weka storage. make sure governance requirements cover multi-modal scientific data, including structured, unstructured, experimental, imaging, omics and instrument-generated data, and support ai-ready data and the traceability of data used by artificial intelligence models and agentic workflows. extend governance to the on-premises weka storage used for high-volume scientific data, covering access control, classification, auditing, lineage and cataloguing, so that on-premises and cloud data are governed alike and stay traceable as they move between them. define and maintain the governance enablement roadmap and deliverables for each data42 data platform, keeping them aligned with data governance priorities and the biomedical research data strategy. identify, track and manage dependencies with data & digital, digital and it and other partners, making ownership, sequencing and hand-offs explicit and raising risks and conflicts early, while prioritising capabilities by compliance need, risk, scientific value, ai-readiness, delivery effort and cross-team dependencies. capture the requirements for integrating the platforms with atlas, the system used by the br data governance team, and architect the atlas system so that ownership, classifications, policies and lineage flow reliably between atlas and the various data platforms. coordinate platform requirements and track readiness for biomedical research governance initiatives, such as data in-licens"
-  }
- },
- "1002129026036_557243": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557243,
-  "date": "2026-12-28T05:30:03+00:00",
-  "link": "https://t.me/revacancy_global/557243",
-  "text": "🟨 Loyalty Data Analyst Assistant Manager | 3 year(s) | Middle | IC\n▫️ DFI Retail Group | Retail\n▫️ Singapore\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, excel, power_bi, tableau, looker\nTags: #yellow #marketing #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Loyalty Data Analyst Assistant Manager 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/dfi-retail-group-loyalty-data-analyst-assistant-manager-770914",
-   "title": "Loyalty Data Analyst Assistant Manager",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job purpose: translate customer, transactional and marketing data into actionable insights that drive commercial growth, customer engagement and loyalty programme optimisation for guardian singapore. establish the analytical and measurement framework for guardian's loyalty programme, supporting data-driven decision-making across customer acquisition, retention, personalisation, programme economics and commercial opportunities. main duties and responsibilities: programme performance & customer analytics develop and maintain loyalty performance dashboards, kpi frameworks and management reports. monitor member recruitment, activation, retention, sales penetration, purchase frequency and average transaction value. conduct customer segmentation, cohort analysis, rfm analysis and customer lifetime value (clv) assessments. analyse customer purchase behaviour, category preferences, channel engagement and retention patterns to identify growth opportunities and at-risk customers. evaluate campaign effectiveness through control groups, test-and-learn methodologies, sales uplift, incrementality and roi measurement. collaborate with crm, marketing and commercial teams to translate customer insights into targeted campaigns, personalised journeys and actionable business recommendations. programme economics, commercial optimisation & data monetisation monitor programme costs, reward utilisation, points liability and budget performance in collaboration with finance. support financial modelling, scenario analysis and business case development for loyalty initiatives. assess the commercial effectiveness of programme mechanics, rewards, promotional strategies and marketing investments. identify opportunities to improve programme profitability, customer lifetime value and incremental contribution. develop customer and category insights to support commercial teams, supplier partnerships and supplier-funded campaigns. identify and develop data monetisation opportunities through commercially valuable, aggregated customer insights, in accordance with data privacy and governance requirements. data enablement, governance & programme transformation define business reporting, analytics and customer data requirements for guardian’s loyalty technology ecosystem. collaborate with internal departments to ensure data availability, accuracy, integrity and consistency and monitor customer behaviour and commercial performance support customer and transactional data validation, reconciliation and reporting. establish and maintain consistent kpi definitions, reporting methodologies, segmentation frameworks and baseline performance metrics. support data validation, reporting continuity and enhanced analytical capabilities during migration to the new tech stack ecosystem. requirements: 3 - 5 years of relevant experience in customer analytics, marketing analytics, crm analytics or commercial insights. strong proficiency in sql, excel and business intelligence tools such as power bi, tabl"
-  }
- },
- "1002129026036_557258": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557258,
-  "date": "2026-12-28T05:32:37+00:00",
-  "link": "https://t.me/revacancy_global/557258",
-  "text": "🟥 Senior Data Engineer | Senior | IC\n▫️ Smithers | Materials testing and analytics\n▫️ United States of America | Fairlawn\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/smithers-senior-data-engineer-770935",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: senior data engineer location: smithers headquarters senior data engineer location: fairlawn, oh (hybrid) smithers is seeking a senior data engineer to build and maintain the data pipelines and platforms that power analytics, reporting, and ai across the organization. this role will turn data from enterprise and divisional systems into trusted, well-modeled, and accessible information."
-  }
- },
  "1002129026036_557308": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17217,6 +17056,165 @@
    "only": [],
    "countries": [],
    "text": "where the data engineer builds pipelines, you own the platform. rocket’s data layer has to scale from a handful of european hotel groups to enterprise chains across two continents — multi-tenant, reliable, cost-efficient, and fast enough to serve both real-time product features and ml workloads. you will set the architecture, the standards, and the roadmap for our databricks lakehouse, and raise the bar for everyone working on data at mice desk. data platform architecture. own the design of our lakehouse (medallion architecture on databricks): tenancy model, storage layout, orchestration, streaming vs. batch strategy, cost management, and the evolution path as customer volume grows 10x. scalable multi-tenant ingestion. design the ingestion framework that makes onboarding a new hotel group a configuration task, not an engineering project — across wildly heterogeneous pms/crm sources and both eu and us data residency requirements. ml and product data serving. build the interfaces between the data platform and its consumers: feature pipelines for our ml models, low-latency serving for in-product analytics, and the contracts that keep both stable. standards and mentorship. define engineering standards for the data team — testing, ci/cd for pipelines, documentation, data contracts — and mentor data engineers toward them. what success looks like: 3 months: you’ve audited the current platform, set the target architecture, and shipped the first structural improvement. 12 months: the platform onboards new enterprise customers in days, serves ml and product reliably, and the data team operates at a visibly higher standard. 5+ years in data engineering, including architecture ownership of a production data platform deep, hands-on databricks and spark expertise proven design of multi-tenant or large-scale data systems strong software engineering practice: testing, ci/cd, infrastructure-as-code for data experience mentoring engineers or leading data workstreams strong english (b2–c1), german (b2) nice to have, not required: lakehouse/medallion architecture at scale streaming architectures (kafka, delta live tables, structured streaming) ml platform / feature store experience eu data residency / gdpr-aware architecture experience b2b saas background we are the technology company rethinking group and event sales in hospitality. what runs today through inboxes, spreadsheets and phone calls, our platform rocket turns into one continuous, ai-supported process — from the first enquiry to the signed contract. european hotel groups already run their group sales on it. what that means for you: you work with ai, not despite it. people who join us give feedback that shapes product decisions — and sooner or later come to understand why one prompt works better than another. and because we are growing fast, a lot here is still taking shape. sometimes the honest answer is “we’re still building that.” that is exactly where the opportunity lies: you will find open space rathe"
+  }
+ },
+ "1003810034743_1945": {
+  "chat": "Аналитика Вакансии | Analytics Job",
+  "chat_id": -1003810034743,
+  "msg_id": 1945,
+  "date": "2026-12-28T11:13:01+00:00",
+  "link": "https://t.me/analytics_vacancies/1945",
+  "text": "#senior #product #remote\n\nПродуктовый аналитик в Top Selection\n\n➡️ Необходимые скиллы:\n\n— Продуктовые метрики, воронки, когорты и A/B-тесты\n— SQL с оконными функциями и CTE\n— Python для анализа данных, pandas или Polars, NumPy и SciPy\n— Git, Apache Airflow и работа с AI-агентами\n\n➡️ Будет плюсом:\n\n— Опыт в ритейле или e-commerce\n— Знание причинно-следственного анализа или uplift-моделирования\n\n➡️ Условия:\n\n— Формат работы: удаленный\n— Вилка: 250 000–270 000 ₽ \n\n➡️ Отклик:\n\nСсылка на вакансию",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Продуктовый аналитик в Top Selection"
+ },
+ "1002129026036_557743": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557743,
+  "date": "2026-12-28T11:15:39+00:00",
+  "link": "https://t.me/revacancy_global/557743",
+  "text": "🟪 Sr. Data Engineer - Data Governance/Analyst | 5 year(s) | Senior | IC\n▫️ CVS Health | Healthcare\n▫️ 101.9k - 203.9k USD Annually\n▫️ United States of America | Hartford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, aws, tableau, github, bigquery, mongodb, mssql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Sr. Data Engineer - Data Governance/Analyst 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cvs-health-sr-data-engineer-data-governance-analyst-771509",
+   "title": "Sr. Data Engineer - Data Governance/Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we’re reimagining health care, making it more affordable, accessible, and connected. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger — helping to simplify health care one person, one family and one community at a time. position summary experience: 5+ years focus: ai skills development, data engineering, metadata, knowledge graphs & data quality seeking technically strong data governance analysts/data engineers to implement ai-enabled governance capabilities across 80+ applications. candidates should have hands-on experience with sql, python, aws, data integration, and governance automation, along with practical exposure to claude ai skills, agents, and graph databases. we are seeking highly technical, hands-on data governance engineers to help establish and scale an ai-powered data governance ecosystem across 80+ medicare applications spanning multiple cloud platforms, databases, and enterprise systems. the ideal candidate combines strong data engineering and cloud architecture experience with practical expertise in agentic ai, knowledge graphs, metadata management, data lineage, data quality, and enterprise data governance. this role requires someone who can independently design, build, and deploy ai agents and reusable skills that automate governance activities while establishing business and technical context across complex data environments. this is a hands-on engineering role, not a traditional policy-focused data governance position. key responsibilities 1. agentic automation build reusable claude skills and agentic workflows to automate: metadata discovery, extraction, and enrichment. business glossary creation and management. automated data lineage discovery. data quality rule generation, execution, and monitoring. data classification, tagging, and sensitive-data identification. duplicate identification across files, records, and datasets. data profiling and anomaly detection. develop multi-agent orchestration capabilities to coordinate governance activities across applications. integrate ai agents with enterprise data governance platforms, apis, databases, and cloud services. implement appropriate validation, human approvals, security controls, and monitoring for ai-generated governance outputs. 2. knowledge graph and context graph engineering this is one of the most critical responsibilities. design and implement enterprise knowledge graphs using graph technologies such as meshos or comparable graph database platforms. build context graphs connecting: business domains and subdomains. business processes and capabilities. business terms and definitions. applications and data platforms. databases, tables, columns, and files. data owners and data stewards. data quality rules and controls. data classifications and sensitivity tags. upstream and downstream data lineage."
+  }
+ },
+ "1002129026036_557753": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557753,
+  "date": "2026-12-28T11:16:19+00:00",
+  "link": "https://t.me/revacancy_global/557753",
+  "text": "🟪 Staff Data Engineer – Data Governance | 7 year(s) | Senior | IC\n▫️ CVS Health | Healthcare\n▫️ 130.2k - 260.5k USD Annually\n▫️ United States of America | Hartford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, aws, bigquery, snowflake, mongodb, mssql, neo4j\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Data Engineer – Data Governance 7 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cvs-health-staff-data-engineer-data-governance-771520",
+   "title": "Staff Data Engineer – Data Governance",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we’re reimagining health care, making it more affordable, accessible, and connected. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger — helping to simplify health care one person, one family and one community at a time. position summary experience: 7–10+ years focus: data engineering | ai skills development | data governance automation | knowledge graphs | aws | technical mentorship role overview we are seeking an experienced, hands-on senior data engineer to design and implement ai-enabled data governance capabilities across 80+ medicare applications and enterprise data platforms. the ideal candidate will have strong expertise in python, sql, aws, data integration, metadata management, data quality, and ai-assisted engineering. the role involves building scalable, reusable governance solutions, developing ai-enabled technical skills and automation capabilities, and mentoring junior engineers. this is a hands-on technical position combining advanced data engineering, governance automation, and technical leadership. key responsibilities 1. data engineering & integration design and develop scalable data pipelines, apis, and automated workflows using python, sql, and aws. integrate data across aws, gcp/bigquery, snowflake, mongodb, sql server, and enterprise platforms. build reusable frameworks for data extraction, transformation, profiling, validation, and reconciliation. develop cross-application data integration solutions supporting enterprise governance requirements. 2. ai skills development & governance automation develop reusable ai-enabled skills and automation capabilities to support metadata discovery, classification, lineage, and data quality. leverage ai technologies to automate metadata enrichment, business glossary mapping, duplicate detection, and governance rule execution. build ai-assisted workflows that integrate with enterprise databases, apis, knowledge repositories, and governance platforms. validate ai-generated metadata, business relationships, and data quality recommendations. identify opportunities to improve engineering productivity and governance efficiency through ai-assisted solutions. 3. metadata, lineage & knowledge graphs automate technical metadata extraction from applications, databases, cloud platforms, and files. develop data lineage, business-to-technical mappings, and metadata relationships. build knowledge graphs using meshos, neo4j, amazon neptune, or comparable technologies. connect business domains, applications, datasets, data owners, business terms, and governance controls. 4. data quality engineering develop automated data profiling, validation, and monitoring solutions. implement data quality rules covering completeness, accuracy, consistency, uniqueness, and referential integrity. build reusable data quality frameworks across multip"
+  }
+ },
+ "1002129026036_557754": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557754,
+  "date": "2026-12-28T11:16:19+00:00",
+  "link": "https://t.me/revacancy_global/557754",
+  "text": "🟪 Staff Data Engineer – Data Governance | 7 year(s) | Senior | IC\n▫️ CVS Health | Healthcare\n▫️ 130.2k - 260.5k USD Annually\n▫️ United States of America | Hartford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, aws, snowflake, mongodb, mssql, neo4j, tableau\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Data Engineer – Data Governance 7 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cvs-health-staff-data-engineer-data-governance-771519",
+   "title": "Staff Data Engineer – Data Governance",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we’re reimagining health care, making it more affordable, accessible, and connected. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger — helping to simplify health care one person, one family and one community at a time. experience: 7–10+ years focus: data engineering | ai skills development | data governance automation | knowledge graphs | aws | technical mentorship role overview we are seeking an experienced, hands-on senior data engineer to design and implement ai-enabled data governance capabilities across 80+ applications and enterprise data platforms. the ideal candidate will have strong expertise in python, sql, aws, data integration, metadata management, data quality, and ai-assisted engineering. the role involves building scalable, reusable governance solutions, developing ai-enabled technical skills and automation capabilities, and mentoring junior engineers. this is a hands-on technical position combining advanced data engineering, governance automation, and technical leadership. key responsibilities 1. data engineering & integration design and develop scalable data pipelines, apis, and automated workflows using python, sql, and aws. integrate data across aws, gcp/bigquery, snowflake, mongodb, sql server, and enterprise platforms. build reusable frameworks for data extraction, transformation, profiling, validation, and reconciliation. develop cross-application data integration solutions supporting enterprise governance requirements. 2. ai skills development & governance automation develop reusable ai-enabled skills and automation capabilities to support metadata discovery, classification, lineage, and data quality. leverage ai technologies to automate metadata enrichment, business glossary mapping, duplicate detection, and governance rule execution. build ai-assisted workflows that integrate with enterprise databases, apis, knowledge repositories, and governance platforms. validate ai-generated metadata, business relationships, and data quality recommendations. identify opportunities to improve engineering productivity and governance efficiency through ai-assisted solutions. 3. metadata, lineage & knowledge graphs automate technical metadata extraction from applications, databases, cloud platforms, and files. develop data lineage, business-to-technical mappings, and metadata relationships. build knowledge graphs using meshos, neo4j, amazon neptune, or comparable technologies. connect business domains, applications, datasets, data owners, business terms, and governance controls. 4. data quality engineering develop automated data profiling, validation, and monitoring solutions. implement data quality rules covering completeness, accuracy, consistency, uniqueness, and referential integrity. build reusable data quality frameworks across multiple medicare applications. "
+  }
+ },
+ "1002129026036_557776": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557776,
+  "date": "2026-12-28T11:18:02+00:00",
+  "link": "https://t.me/revacancy_global/557776",
+  "text": "🟪 Senior Customer Engagement Manager, Enterprise Data Platform | 7 year(s) | Senior | Lead\n▫️ CVS Health | Healthcare\n▫️ 118.4k - 236.9k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #purple #customer_service #remote #sales\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Customer Engagement Manager, Enterprise Data Platform 7 year(s) Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cvs-health-senior-customer-engagement-manager-enterprise-data-platform-771545",
+   "title": "Senior Customer Engagement Manager, Enterprise Data Platform",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "we’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time. senior customer engagement manager, edp summary: as a senior customer engagement manager, you will be the primary engagement point for the enterprise data platform (edp) experience. your focus is understanding and improving how customers experience the platform, and you bring in product, engineering, and other partners when they are needed. you are the primary funnel for customers coming to the platform, helping them understand what the edp can do and prototyping quickly with them using ai tools, and you are a critical contributor to customer adoption and satisfaction. you drive every customer conversation, including those where product managers or other product colleagues join. you will turn what you hear from customers into insight that shapes product and product family priorities, and you will make sure any commitment to a customer is confirmed by the product manager before you communicate it. you will lead a team of other customer engagement managers, setting the standard for how the team engages customers and helping them grow. you will also oversee the edp relationship with aetna, the health benefits business of cvs health, serving as the primary engagement point for the aetna teams that use the platform. this is also a hands-on role: you will prototype and build product proofs of concept alongside customers, using ai coding tools and the dev kits associated with the platform. this role suits a relationship leader with proven technical experience and a hands-on builder who thrives in ambiguity and earns trust with customers and internal partners at every level and brings the right people together to deliver meaningful outcomes. responsibilities: personally own the edp relationship with aetna, the health benefits business of cvs health, serving as the primary engagement point for the aetna teams that use the platform and helping them understand what the platform can do. serve as the primary funnel for your assigned business areas, helping them understand what the platform can do and prototyping quickly with them using ai tools, and play a critical role in their adoption and satisfaction, proactively identifying risks and opportunities and driving action to address them. lead every customer conversation, deciding when to bring in product teams and which people are needed, and preparing them to contribute. manage customer needs, feedback, ideas, and escalations, capturing them in the team's idea-intake tool (such as jira product discovery) and directing requests to the responsible product manager and keeping "
+  },
+  "archived": true
+ },
+ "1002129026036_557785": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557785,
+  "date": "2026-12-28T11:19:11+00:00",
+  "link": "https://t.me/revacancy_global/557785",
+  "text": "🟪 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ CVS Health | Healthcare\n▫️ 50k - 125k EUR Annually\n▫️ Ireland | Galway\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, spark, kafka, s3, postgresql, mongodb, mssql, cloudwatch\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cvs-health-senior-data-engineer-771559",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time. position summary cvs health is seeking a senior data engineer to establish engineering standards and best practices across data engineering aspects of the product such as data streaming, data storage, data transformation, data archival, data provisioning, data modelling. the senior data engineer will mentor junior engineers across data engineering and provide support to build a high-performing engineering culture. key responsibilities design and implement cloud-native platform solutions supporting enterprise-scale claims data ingestion, transformation, storage, governance, and consumption provide hands-on technical expertise for data streaming and event-driven architectures using kafka, cdc, and cloud-native messaging patterns contribute to the design and optimization of data lake and transformation solutions using aws s3, aws glue, spark, and related services supporting raw, silver, and gold processing layers partner with product, architecture, security, infrastructure, and business stakeholders to translate business and data requirements into practical technical solutions drive and implement operational excellence across availability, resiliency, observability, performance, scalability, disaster recovery, and production support participate in architecture and design reviews and technical risk assessments for quality, compliance, security, maintainability, and enterprise standards required qualifications 5+ years of data engineering experience in enterprise data platform applications, cloud-native architecture, and agile development 3+ years with public cloud platforms such as aws, gcp, azure, designing and implementing cloud-native solutions 3+ years designing and supporting data streaming, processing, and transformation solutions using technologies such as apache kafka, aws glue, apache spark 3+ years working with relational and non-relational databases such as amazon aurora, postgresql, mongodb, cosmos db, and microsoft sql server, including scalable schemas, data models, and storage strategies 3+ years supporting production applications and working with observability technologies such as aws cloudwatch, grafana, splunk, new relic preferred qualifications enterprise-scale aws data platform experience with s3, glue, spark, aurora postgresql, mongodb, and related aws technologies hands-on experience with kafka, cdc, distributed systems, microservices, apis, and cloud-native architecture strong knowledge of devops, ci/cd, infrastructure as code, observability, reliability engineering, and production operations "
+  }
+ },
+ "1002129026036_557790": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557790,
+  "date": "2026-12-28T11:19:19+00:00",
+  "link": "https://t.me/revacancy_global/557790",
+  "text": "🟪 Senior Manager, Data Engineering & AI | 8 year(s) | Senior | Lead\n▫️ CVS Health | Healthcare\n▫️ 118.4k - 284.2k USD Annually\n▫️ United States of America | Irving, Wellesley\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql\nTags: #purple #it #se_management\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Manager, Data Engineering & AI 8 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cvs-health-senior-manager-data-engineering-ai-771561",
+   "title": "Senior Manager, Data Engineering & AI",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time. a brief overview leads and actively contributes to a team that builds the systems and ai-enabled platforms used to process, store, and serve data across the enterprise. this is a player coach role: roughly 50% of the time is spent hands-on in design, code, and architecture, with the remainder devoted to people leadership, cross-functional partnership, and strategy. the senior manager owns the growth, performance, and delivery of the team, partners closely with product, data science, and business teams, and turns emerging ideas into production-grade solutions. position summary the senior manager, data engineering & ai is both a people leader and a technical leader who leads from the front. this person manages a team of data and software engineers (employees and contractors), owns their development, performance, and delivery, and stays close to the work by committing approximately 50% of their time to hands on engineering, including prototyping, building core components, setting patterns, and solving the hardest technical problems alongside the team. the role sits at the intersection of engineering, product, data science, and the business. the senior manager works with product managers to shape roadmaps, with data scientists to move models from experiment to production, and with business stakeholders to ensure data and ai investments deliver measurable outcomes. the ideal candidate combines deep full stack and data engineering expertise, strong software engineering fundamentals, and first principles thinking with a genuine commitment to building people and relationships. experience in healthcare and contact center analytics engineering is highly valued. what you will do people management & team leadership manages a team of software engineers and data engineers, including hiring, onboarding, goal setting, performance management, career development, and retention. provides regular coaching, feedback, and recognition, and addresses performance concerns directly and constructively. mentors engineers, identifies skill gaps, and provides training and growth opportunities to strengthen team capabilities. leads a blended team of employees and contractors, ensuring clear expectations, accountability, and a cohesive team culture. plans team capacity and priorities, balancing delivery commitments, technical debt, and individual growth. models a growth mindset, encouraging experimentation, learning, and continuous improvement. hands-on engineering & technical leadership dedicates approximately 50% of time to hands-on work, in"
   }
  }
 }
