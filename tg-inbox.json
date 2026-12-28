@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 104 дн."
+   "why": "висит 105 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 95 дн."
+   "why": "висит 96 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 114 дн."
+   "why": "висит 115 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -16739,116 +16739,6 @@
   "source": "tg",
   "title": "Senior Data Quality Engineer / Инженер по качеству данных"
  },
- "1002129026036_557443": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557443,
-  "date": "2026-12-28T07:04:08+00:00",
-  "link": "https://t.me/revacancy_global/557443",
-  "text": "🟥 Data Engineer-Data Platforms-Databricks | 5 year(s) | Middle | IC\n▫️ IBM | Information Technology and Consulting\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, cloud_services\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer-Data Platforms-Databricks 5 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "none": true
-  }
- },
- "1002129026036_557445": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557445,
-  "date": "2026-12-28T07:04:09+00:00",
-  "link": "https://t.me/revacancy_global/557445",
-  "text": "🟥 Data Engineer-Data Platforms-AWS | 11 year(s) | Senior | IC\n▫️ IBM | IT Consulting\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, redshift, dynamodb, airflow\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer-Data Platforms-AWS 11 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "none": true
-  }
- },
- "1002129026036_557480": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557480,
-  "date": "2026-12-28T08:07:31+00:00",
-  "link": "https://t.me/revacancy_global/557480",
-  "text": "🟥 Senior Data Engineer -  Verve for Advertisers (VFA)(contract) | Senior | IC\n▫️ Verve | Advertising technology\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, scala, java, golang, kubernetes, aws, gcp, spark\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "contract",
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer - Verve for Advertisers (VFA)(contract) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/verve-senior-data-engineer-verve-for-advertisers-vfa-contract-771194",
-   "title": "Senior Data Engineer -  Verve for Advertisers (VFA)(contract)",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Canada",
-    "Montenegro",
-    "United States",
-    "United Kingdom",
-    "Germany"
-   ],
-   "countries": [
-    "Canada",
-    "Montenegro",
-    "United States",
-    "United Kingdom",
-    "Germany",
-    "France",
-    "Spain",
-    "Italy",
-    "Netherlands",
-    "Ireland",
-    "Portugal",
-    "Poland",
-    "Sweden",
-    "Finland",
-    "Denmark",
-    "Norway",
-    "Belgium",
-    "Austria",
-    "Switzerland",
-    "Czech Republic",
-    "Estonia",
-    "Latvia",
-    "Lithuania",
-    "Greece",
-    "Romania",
-    "Bulgaria",
-    "Hungary",
-    "Croatia",
-    "Slovenia",
-    "Slovakia",
-    "Cyprus",
-    "Malta",
-    "Iceland",
-    "Luxembourg",
-    "Ukraine",
-    "Georgia",
-    "United Arab Emirates",
-    "Saudi Arabia",
-    "Israel",
-    "South Africa",
-    "Egypt",
-    "Kenya",
-    "Nigeria"
-   ],
-   "text": "title: senior data engineer - verve for advertisers (vfa)(contract) location: worldwide - remote who we are verve has created a more efficient and privacy-focused way to buy and monetize advertising. verve is an ecosystem of demand and supply technologies fusing data, media, and technology together to deliver results and growth to both advertisers and publishers–no matter the screen or location, no matter who, what, or where a customer is. with offices across the globe and with an eye on servicing forward-thinking advertising customers, verve’s solutions are trusted by more than 90 of the united states’ top 100 advertisers, 4,000 publishers globally, and the world’s top demand-side platforms. learn more at verve.com . who we are verve has created a more efficient and privacy-focused way to buy and monetize advertising. verve is an ecosystem of demand and supply technologies fusing data, media, and technology together to deliver results and growth to both advertisers and publishers–no matter the screen or location, no matter who, what, or where a customer is. with 30 offices across the globe and with an eye on servicing forward-thinking advertising customers, verve’s solutions are trusted by more than 90 of the united states’ top 100 advertisers, 4,000 publishers globally, and the world’s top demand-side platforms. learn more at www.verve.com . captify, part of verve, enables brands to understand, activate and measure real-time intent across the entire consumer journey, thanks to its proprietary search intent dataset. leveraging over 15 years of machine learning expertise, captify’s ai technology ingests over one billion daily search events from open-web publishers and llms, transforming search signals into actionable audiences. captify’s exclusive, first-party search intent data fuels pre-campaign strategy and audience development, multi-channel activation across quality and brand-safe inventory, and unique measurement and insights for the world’s biggest brands. tech stack python, scala, java, go, kubernetes, karpenter, aws, gcp, spark/pyspark, flink, databricks, postgres, redis, aerospike, kafka, prometheus, grafana, elasticsearch, kibana, nginx, typescript/node.js, terraform, argocd statistics/ml/ai knowledge is a plus what you will do produce quality code and raise the bar for team performance design and develop scalable, maintainable, and secure software architecture for backend systems, including apis, microservices, and data storage solutions ensure performance, scalability, and security, while continuously optimising and updating architecture to incorporate new technologies and best practices collaborate with cross-functional teams of software, data and ml engineers communicate regularly with product managers and business stakeholders such as ad traders what you will bring experience delivering products across backend, data, and ml stacks experience building high-performance distributed systems enthusiasm for solving interesting problems "
-  },
-  "archived": true
- },
  "1001166934710_2822": {
   "chat": "IT Outstaff Projects",
   "chat_id": -1001166934710,
@@ -16877,35 +16767,6 @@
   "source": "tg",
   "title": "Вакансии для аналитиков."
  },
- "1002129026036_557656": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557656,
-  "date": "2026-12-28T10:16:53+00:00",
-  "link": "https://t.me/revacancy_global/557656",
-  "text": "🟪 Staff Data Engineer, Core Migrations | 8 year(s) | Senior | IC\n▫️ Machinify | Healthcare technology\n▫️ 230k - 260k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, spark, airflow, aws\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Data Engineer, Core Migrations 8 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/machinify-staff-data-engineer-core-migrations-771402",
-   "title": "Staff Data Engineer, Core Migrations",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: staff data engineer, core migrations location: remote - us machinify is a leading healthcare intelligence company with expertise across the payment continuum, delivering unmatched value, transparency, and efficiency to health plan clients across the country. deployed by over 85 health plans, including many of the top 20, and representing more than 270 million lives, machinify brings together a fully configurable and content-rich, ai-powered platform along with best-in-class expertise. we’re constantly reimagining what’s possible in our industry, creating disruptively simple, powerfully clear ways to maximize financial outcomes and drive down healthcare costs. as a staff data engineer on the migrations team , you are the end-to-end technical and operational owner of client migrations. you will drive the full lifecycle, from deep-dive legacy analysis to production deployment, while orchestrating collaboration across operations, client success, product, data science and platform engineering. you don't just implement; you own the outcome. this is a high-trust, high-autonomy role for someone who can think like an architect, execute like a senior engineer, and coordinate like a program manager — all on the same project. you'll own the problem space from discovery to go-live, making the defining architectural decisions and writing the code that brings them to life. what you’ll do lead discovery & technical due diligence — get to the bottom of poorly documented legacy systems (etl, stored procedures, reporting layers, file feeds), reconstruct the business logic, and capture it in the lineage maps, mapping specs, and risk analyses everyone builds from. reverse-engineer complex legacy systems using agents— you will be responsible for reverse-engineering complex, undocumented legacy systems (ssis packages, stored procedures) where business logic is embedded, not documented. you must be able to reconstruct the intent of these systems to build modern, stable equivalents. drive ambiguity to resolution — spot the unknowns early, own the open questions, and pull answers from clients, smes, and operations instead of waiting to be unblocked. architect & build the migration pipelines — turn intricate legacy logic into production-grade airflow dags and spark jobs on the machinify platform, edge cases, payer-specific carve-outs, and business-rule exceptions included, owning the full flow from ingestion through reconciliation to steady-state handoff. make and document the hard architectural calls — own the decisions that matter (pipeline design, partitioning strategy, validation approach) and leave a clear trail of the reasoning so others can learn from and build on it. prove correctness at scale — build automated reconciliation frameworks that confirm, with confidence, that migrated output matches the source down to the row. own the program end to end — be the single technical owner from kickoff through go-live and hypercare: scope, sequence, and track the wor"
-  },
-  "archived": true
- },
  "w_c6a6a6728cb9": {
   "source": "web",
   "title": "Data Analyst",
@@ -16919,29 +16780,6 @@
   "pipeline_line": "- [ ] https://vn.linkedin.com/jobs/view/data-analyst-at-cmc-telecom-4505571367 | CMC Telecom | Data Analyst | Удалённо · Hanoi Capital Region |  | posted: 2026-12-28",
   "status": "new",
   "fav": false
- },
- "1002129026036_557691": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557691,
-  "date": "2026-12-28T10:42:40+00:00",
-  "link": "https://t.me/revacancy_global/557691",
-  "text": "🟨 Internal Data Engineer (m/w/d) | 3 year(s) | Middle | IC\n▫️ Eorbit-Gmbh | Hospitality technology\n▫️ Germany | Leipzig\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, dbt, python, databricks, git\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Internal Data Engineer (m/w/d) 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/eorbit-gmbh-internal-data-engineer-m-w-d-771450",
-   "title": "Internal Data Engineer (m/w/d)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "pipelines: you connect our source systems — crm (pipedrive), product databases, finance systems, third-party apis, hotel systems (opera, sihot, delphi). ingestion, scheduling, error handling. modelling: you build the transformation layer (dbt or equivalent): properly versioned, tested, documented. staging → core → marts. metrics layer: one definition per metric. you permanently end the “but my spreadsheet says 4.2” conversation. data quality: tests, freshness checks, alerting. you notice a broken pipeline before the cfo does. enablement: you build models so that business teams can work self-service in the bi tool. you are not a dashboard butler. reporting support: you provide the reliable data foundation for c-level and investor reporting — finance handles interpretation. 3+ years as an analytics engineer, data engineer or bi engineer with a strong modelling focus. expert-level sql. not “i can do joins” — window functions, incrementality, performance. experience with dbt — or a convincing explanation of how you solved it differently. python for ingestion and automation. experience with databricks, which our data platform runs on. if you come from snowflake or bigquery and pick things up quickly, you are just as welcome. git, code review, tests, ci. your data models are software, not a hobby project. you talk to business teams and translate “can you pull me a report” into a data model. nice to have: you have moved crm data (pipedrive, hubspot, salesforce) into a warehouse before — including the joy of historically grown custom fields. experience with orchestration (airflow, dagster, prefect). bi tooling: metabase, looker, power bi. gdpr awareness when handling personal data — not a side note for us. we are the technology company rethinking group and event sales in hospitality. what runs today through inboxes, spreadsheets and phone calls, our platform rocket turns into one continuous, ai-supported process — from the first enquiry to the signed contract. european hotel groups already run their group sales on it. what that means for you: you work with ai, not despite it. people who join us give feedback that shapes product decisions — and sooner or later come to understand why one prompt works better than another. and because we are growing fast, a lot here is still taking shape. sometimes the honest answer is “we’re still building that.” that is exactly where the opportunity lies: you will find open space rather than finished structures, and what you build here will carry your signature. what we offer work with real ai technology at international level — not as a pilot project, but as our business model. genuine room to shape things. your ideas do not land in a suggestion box; they land in the next iteration. a short path to the management team. decisions take days, not committee rounds. growth you are part of. we are building the company’s next chapter — with roles, responsibility and prospects that did not exist a year ago. leipzig as your primar"
-  }
  },
  "1002129026036_557692": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17226,6 +17064,95 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 85 дн."
+  },
+  "archived": true
+ },
+ "1001454051708_1068": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1068,
+  "date": "2026-12-28T13:54:51+00:00",
+  "link": "https://t.me/dataeng_jobs/1068",
+  "text": "Middle Data Engineer\nVention\n📍 Sofia, Bulgaria\n🧰 SQL · Spark · Kafka · Flink\nVention is hiring a Middle Data Engineer in Sofia, Bulgaria to build, optimize, and maintain scalable ETL/ELT pipelines and cloud-native data architectures. The role includes integrating datasets, supporting analytics and machine learning use cases, and creating dashboards and reports. It requires 2+ years of data engineering experience, strong Python and SQL, Spark/PySpark, and experience with…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Middle Data Engineer"
+ },
+ "1001454051708_1069": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1069,
+  "date": "2026-12-28T13:54:57+00:00",
+  "link": "https://t.me/dataeng_jobs/1069",
+  "text": "Senior Data Engineer\nVention\n📍 Sofia, Bulgaria\n🧰 Spark · Delta Lake · Databricks\nVention is hiring a Senior Data Engineer in Sofia, Bulgaria. The role involves building, optimizing, and maintaining scalable ETL/ELT pipelines and cloud-native data architectures. It requires experience with Python, SQL, Spark/PySpark, and AWS or Azure.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer"
+ },
+ "1001454051708_1070": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1070,
+  "date": "2026-12-28T13:57:34+00:00",
+  "link": "https://t.me/dataeng_jobs/1070",
+  "text": "Senior Data Engineer, Clinical Data\nQureight Ltd\n📍 Cambridge, England, United Kingdom · London, England, United Kingdom\n🧰 pandas · NumPy · Dagster · MLflow\nQureight is hiring a Senior Data Engineer to build automated ingestion, validation, and mapping pipelines for clinical and imaging data. The role creates reproducible, versioned, analysis-ready datasets and shared tooling to support Data Scientists and existing study pipelines. It uses Python, AWS, and workflow orchestration such as Dagster.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer, Clinical Data"
+ },
+ "1001454051708_1071": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1071,
+  "date": "2026-12-28T13:57:40+00:00",
+  "link": "https://t.me/dataeng_jobs/1071",
+  "text": "Data Engineer\nSun King\n📍 Remote (India) · New Delhi, India\n🧰 Spark · Kafka · Airflow · Redshift\nSun King is hiring a Data Engineer to build and maintain scalable ETL/ELT pipelines on AWS, including batch and incremental data loads. The role involves real-time data streaming with Kafka, workflow orchestration with Apache Airflow, and administration and optimization of Amazon Redshift. It also includes data quality checks, API integrations, cloud cost optimization, and collaboration with BI…\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer"
+ },
+ "w_cbf719b593ff": {
+  "source": "web",
+  "title": "Data Engineer (SAP BW / Databricks)",
+  "company": "ZentixSoft",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/863814-data-engineer-sap-bw-databricks/",
+  "date": "2026-12-28T16:33:01.477421+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/863814-data-engineer-sap-bw-databricks/ | ZentixSoft | Data Engineer (SAP BW / Databricks) | Удалённо · |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_b75850bd06f9": {
+  "source": "web",
+  "title": "Cloud AI & Data Engineer – Snowflake m/w/d - remote - deutschlandweit",
+  "company": "23DATA GmbH",
+  "location": "Germany",
+  "comp": "",
+  "site": "Himalayas",
+  "link": "https://himalayas.app/companies/23data-gmbh/jobs/cloud-ai-data-engineer-snowflake-m-w-d-remote-deutschlandweit?utm_source=api",
+  "date": "2026-12-28T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://himalayas.app/companies/23data-gmbh/jobs/cloud-ai-data-engineer-snowflake-m-w-d-remote-deutschlandweit?utm_source=api | 23DATA GmbH | Cloud AI & Data Engineer – Snowflake m/w/d - remote - deutschlandweit | Germany | posted: 2026-12-28",
+  "tags": [
+   "remote"
+  ],
   "status": "new",
   "fav": false
  }
