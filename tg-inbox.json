@@ -16659,52 +16659,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_556279": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556279,
-  "date": "2026-12-27T17:42:00+00:00",
-  "link": "https://t.me/revacancy_global/556279",
-  "text": "🟪 Principal Software Engineer, Data Pipeline and Data Warehouse - Automotive | 15 year(s) | Senior | IC\n▫️ NVIDIA | Semiconductors\n▫️ 285k - 546k USD Annually\n▫️ United States of America | Santa Clara\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Principal Software Engineer, Data Pipeline and Data Warehouse - Automotive 15 year(s) Seni",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/nvidia-principal-software-engineer-data-pipeline-and-data-warehouse-automotive-769826",
-   "title": "Principal Software Engineer, Data Pipeline and Data Warehouse - Automotive",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "nvidia has been transforming computer graphics, pc gaming, and accelerated computing for more than 25 years. it’s a unique legacy of innovation that’s fueled by great technology—and amazing people. today, we’re tapping into the unlimited potential of ai to define the next era of computing. an era in which our gpu acts as the brains of computers, robots, and self-driving cars that can understand the world. doing what’s never been done before takes vision, innovation, and the world’s best talent. as an nvidian, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. come join the team and see how you can make a lasting impact on the world. step into a role where you can make a significant impact on the future of autonomous vehicles. as a principal software engineer, data pipeline and data warehouse - automotive at nvidia, you will be at the forefront of developing and optimizing our data infrastructure. this is your opportunity to work with hardworking individuals and pioneer innovative technologies to contribute to world-class solutions. what you’ll be doing: architect and optimize data pipeline structures, including preprocessing, post-processing, and etl pipelines for the data warehouse, ensuring flawless integration and performance. design and implement a version-based dataset management system to enable seamless dataset releases and empower user self-service capabilities. enhance data loader architecture to improve incremental data delivery to the gpu cloud, driving operational efficiency and streamlining processes. develop an intelligent data tiering management system to manage data asset lifecycles, built on top of existing data retention infrastructure, ensuring robust and scalable solutions. what we need to see: strong experience in cloud software architecture, data pipeline design, and implementation. proficiency in contemporary data technology stacks. excellent communication skills and a collaborative, team-oriented approach. bachelor’s degree or above in computer science or equivalent experience, with 15+ years of relevant industry experience. ways to stand out from the crowd: industry experience in autonomous driving data infrastructure and platforms. proven operational experience balancing cost-effectiveness, engineering excellence, and time-to-market considerations. demonstrated ability to successfully implement solutions in ambitious, high-stakes environments. a proven history of developing and implementing strategies that compete on a global scale. we believe that realizing self-driving cars will be a defining contribution of our generation. we have the funding and scale, but we need your help. nvidia offers highly competitive salaries and a comprehensive benefits package. we have some of the most brilliant and talented people in the world working for us and, due to unprecedented growth, our world-class engineering teams are growing fast. if you're a creative and autonomous engineer"
-  }
- },
- "1002129026036_556376": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556376,
-  "date": "2026-12-27T18:22:53+00:00",
-  "link": "https://t.me/revacancy_global/556376",
-  "text": "🟥 ( FRA) Senior Master Data Analyst | Senior | IC\n▫️ Michelin | Automotive services\n▫️ Romania | Voluntari\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sap\nTags: #red #operations #data_analysis\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "( FRA) Senior Master Data Analyst Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/michelin-fra-senior-master-data-analyst-769937",
-   "title": "( FRA) Senior Master Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "( fra) senior master data analyst euromaster is hiring! contract type: unlimited location: voluntari mission : guarantee the quality, reliability and update of the master data linked to fleet management master data streams activities assigned to ebs. point of contact for any queries concerning fleet management activities received by email, phone or other tools. guarantee the preparation and updating the documentation of all fleet management processes. usage of the existing procedures to perform the daily activities. strong understanding of the systems used, how the dates are working and how the data is exported to the other systems. contribute to data cleansing activities and maintain the accuracy of the database according to the business rules. strong collaboration and involvement in streamlining initiatives. coordination of a range of tasks in the area of functional stream. mentoring of experienced and junior persons in the stream. perform any task autonomously or in collaboration with the stream expert. identifies key issues and patterns from incomplete or inaccurate data. responsibilities: analyze, create and / or update master data for fleet management stream including all related activities and processes. use existing procedures to solve daily tasks, resolve specific situations and support the colleagues from the countries (headquarters, service centers etc.). write the sop (standard operating procedure) for the fleet management master data processes and update them in real time. share the knowledge within the team and collaborate with the other departments involved in the end-to-end process. understand the business context and the specificities of each country. respect the deadlines, consistency & accuracy of the data maintained for fleet management master data processes. ensure business continuity during planned/unplanned absence by providing training for back-up/new colleagues. actively participate to trainings and workshops. identify opportunities to improve the processes under their area of responsibility; actively participate in process improvement or efficiency projects. activities: fleet manangement create and set up a contract (sap and tyc); update a contract (sap and tyc); close a contract; update the technical advisers portfolio; key user tyrecheck report; fleet update (vehicle creation, exit and transfer); vehicle creation; vehicle update; vehicle valuation; etl flow checks; exports & reports (frequently or ad-hoc); interface errors management; is/it errors; training for new joiners. customers knowledge understanding of customer structure and hierarchy quality indicators (kpis): respect of all slas defined (number of slas not respected); reliability of the data load (number of errors); satisfaction surveys (implemented for country users). # li-dni what we’re offering: ● competitive salary + performance bonus ● christmas, easter & international women’s day bonuses ● life insurance coverage ● financial support for life-celebration"
-  }
- },
  "1002129026036_556377": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17239,5 +17193,79 @@
    "countries": [],
    "text": "leidos currently has an opening for a data engineer at its picatinny arsenal, nj location to develop unique software integration design solutions and analytical models to collect and analyze in-process inspection data in a production relevant environment for propulsion materials, develop custom design solutions, integrating data types, hardware, and software, and provide research, development, and production engineering support within the propulsion division, devcom armaments center, picatinny arsenal, nj.. primary responsibilitie design, build, and maintain the software and data infrastructure responsible for capturing, processing, and analyzing high-volume inspection data directly from production lines. bridge the gap between in-process hardware/sensors (ie cameras, optical inspection sensors/lasers, plcs, torque/dimension gauges) and analytics/dashboards, ensuring real-time quality control and defect detection. design and develop reliable, low-latency software applications and microservices to ingest data from production-line sensors, cameras, test stands, and plcs. build edge-to-cloud or edge-to-on-premise data pipelines that handle high-frequency inspection streams without dropping data or lagging production cycles. implement real-time and batch-processing logic to flag out-of-spec tolerances, statistical process control (spc) anomalies, or defect clusters immediately. architect scalable storage solutions (time-series databases, relational dbs, or industrial data lakes) to store historical inspection records for traceability and root-cause analysis. · partner with quality engineers, manufacturing engineers, and data scientists to turn process-control rules and machine-learning models into live production software. · build internal dashboards, apis, or alerting mechanisms for shop-floor operators and quality managers. basic qualifications minimum bachelor’s degree in engineering field; computer science, data science, data engineering, computer engineering preferred; industrial engineering, automation engineering, robotics engineering / mechatronics or other disciplines with relevant experience considered on a case-by-case basis ability to work in a combination of office and pilot scale manufacturing environment for hazardous materials settings, with travel to project sites estimated 25 - 30% of the time. 2+ years of experience as a data engineer or software engineer, ideally in a manufacturing, industrial automation, or hardware-interfacing environment. proven experience writing production software to interface with hardware, sensors, or machinery. programming: strong proficiency in python (preferred for data/backend services) and/or c++ / c# (for edge/hardware integration). protocols & streaming: familiarity with industrial communication protocols (opc-ua, mqtt, modbus) and message brokers (kafka, rabbitmq). databases: experience with relational databases (postgresql, sql server) and time-series or high-throughput storage. data processing: e"
   }
+ },
+ "1002129026036_557131": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557131,
+  "date": "2026-12-28T04:28:16+00:00",
+  "link": "https://t.me/revacancy_global/557131",
+  "text": "🟪 Director of Data Engineering | 10 year(s) | Senior | Lead\n▫️ Mimecast | Cybersecurity\n▫️ 168k - 252k USD Annually\n▫️ United States of America | Lexington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, dbt, sql, git, airflow, fivetran, python, github\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Director of Data Engineering 10 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/mimecast-director-of-data-engineering-770795",
+   "title": "Director of Data Engineering",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "director, data engineering director, data engineering - hybrid role based in lexington, ma (open to candidates anywhere in the us) about mimecast the work people build is worth protecting, and it's harder to protect than it used to be. ai agents now move at machine speed with human-level access, and a small slip-up can become a very public one. we disrupt cybercriminal activity before that happens. we think fast, go big, and always demand more of ourselves. we work hard, deliver, and repeat. we grow with real determination and put success well within reach. we push each other to be better and expect to be pushed back, in a community built on respect, where everyone is counted. work protected. overview as director, data engineering, you'll lead the team that builds and runs the data platform behind mimecast's reporting, analytics and ai. finance, sales, customer success, marketing and product all rely on that platform for the numbers they run the business on, from arr and pipeline to churn and product usage. this is a leadership role with real technical depth. you'll own the data engineering roadmap, grow a team of engineers and managers across regions, and set the standards for how data is ingested, modelled, tested and governed. our stack is snowflake, dbt, github and tableau, with source data from salesforce and other business systems. what you'll do own the data engineering strategy and roadmap, and prioritize it by business impact with finance, go-to-market, customer experience and product leaders. lead, coach and grow a distributed team of data engineers including hiring and developing managers. run the enterprise data platform on snowflake: ingestion, orchestration, dbt transformation, access control and cost. deliver trusted, well-modeled data for company metrics such as arr, bookings, pipeline, churn and retention, working with analytics leaders on one source of truth. set engineering standards for sql, dbt, testing, code review, ci/cd and version control, and stay close enough to the work to review architecture and unblock the team. bring a keen eye for automation: find the manual, repetitive work in pipelines, testing, deployment and reporting, and automate it so the team spends its time on higher-value problems. put reliability on a measured footing with data quality monitoring, freshness and availability slas, incident response and root-cause reviews. lead data governance with security, legal and it: cataloging, lineage, privacy and compliance with regulations such as gdpr. build the data foundation for ai, including governed datasets and semantic models that ai assistants and agents can query safely. embed ai tools in how the team builds, tests and documents data products, and set guidelines for responsible use. manage platform spend, vendor relationships and budget, and report on cost and efficiency to senior leadership. what you'll bring 10+ years in data engineering or analytics engineering, including 5+ years leading teams and ex"
+  }
+ },
+ "1002129026036_557150": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557150,
+  "date": "2026-12-28T04:30:26+00:00",
+  "link": "https://t.me/revacancy_global/557150",
+  "text": "🟪 Data Engineering & Platform Enablement Practice Lead (US) | 10 year(s) | Senior | Lead\n▫️ TD Bank | Financial services\n▫️ 123.6k - 200.2k USD Annually\n▫️ United States of America | Mount Laurel, Fort Lauderdale\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineering & Platform Enablement Practice Lead (US) 10 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/td-bank-data-engineering-platform-enablement-practice-lead-us-770815",
+   "title": "Data Engineering & Platform Enablement Practice Lead (US)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "work location: mount laurel, new jersey, united states of america hours: 40 pay details: $123,680 - $200,200 usd td is committed to providing fair and equitable compensation opportunities to all colleagues. growth opportunities and skill development are defining features of the colleague experience at td. our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. the base pay actually offered may vary based upon the candidate's skills and experience, job-related knowledge, geographic location, and other specific business and organizational needs. as a candidate, you are encouraged to ask compensation related questions and have an open dialogue with your recruiter who can provide you more specific details for this role. line of business: technology solutions job description: the data engineering & platform enablement role is responsible for designing, building, and operating the enterprise technology reference data platform that serves as the foundation for technology governance, reporting, analytics, metrics, and decision-making. reporting to the head of technology data management, this role leads the onboarding, integration, transformation, and delivery of technology data from infrastructure, cyber, cloud, ai, and enterprise systems into a databricks-based data fabric. the role is accountable for establishing scalable data ingestion patterns, integration frameworks, platform engineering standards, and operational controls that ensure technology data is accurate, accessible, reliable, secure, and consumable. this position plays a critical leadership role in enabling enterprise-wide data products, dashboards, kpis, risk reporting, and operational insights through modern data engineering and platform capabilities. data platform strategy & enablement lead the design, implementation, and evolution of the databricks-based technology reference data platform. develop platform standards, engineering patterns, and operating procedures that support enterprise scalability and sustainability. establish a modern data ecosystem capable of supporting governance, reporting, analytics, and ai-driven use cases. drive platform modernization initiatives that improve performance, automation, resilience, and user experience. data ingestion & system onboarding lead onboarding of technology systems of record into the enterprise data platform. design and implement scalable integration patterns including apis, event-driven architectures, data streaming, and zero-copy data sharing. establish standards for source system connectivity, transformation, validation, and data movement. partner with source system owners to ensure data is delivered accurately, securely, and efficiently. data engineering & transformation design, build, and manage data pipelines that transform disparate source data into standardized enterprise data assets. develop reusable ingestion and transformation f"
+  }
+ },
+ "w_01f3cef18a29": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "Haystack",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4505535610",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-at-haystack-4505535610 | Haystack | Data Analyst | Удалённо · New York, NY |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_c1270f268e16": {
+  "source": "web",
+  "title": "Data Analytics Engineer",
+  "company": "Rent The Runway",
+  "location": "Удалённо · Brooklyn, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analytics-engineer-at-rent-the-runway-4494637207",
+  "date": "2026-12-24T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analytics-engineer-at-rent-the-runway-4494637207 | Rent The Runway | Data Analytics Engineer | Удалённо · Brooklyn, NY |  | posted: 2026-12-24",
+  "status": "new",
+  "fav": false
  }
 }
