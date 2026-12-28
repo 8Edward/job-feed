@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 108 дн."
+   "why": "висит 109 дн."
   }
  },
  "1002129026036_358300": {
@@ -16793,27 +16793,6 @@
   "source": "tg",
   "title": "Аналитик данных"
  },
- "w_e62702eeaba0": {
-  "source": "web",
-  "title": "Data Engineer в команду SMT",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "2ГИС",
-  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
-  "date": "2026-12-28T13:43:41.999917+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 85 дн."
-  },
-  "archived": true
- },
  "1001454051708_1068": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -16913,104 +16892,6 @@
   "source": "tg",
   "title": "Аналитик данных (специалист по отчётности) в Силовые машины"
  },
- "1002129026036_558004": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 558004,
-  "date": "2026-12-28T17:05:31+00:00",
-  "link": "https://t.me/revacancy_global/558004",
-  "text": "🟪 Data Engineer | 5 year(s) | Senior | IC\n▫️ Booz Allen | Consulting/Defense\n▫️ 77.5k - 176k USD Annually\n▫️ Belgium | Mons\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-771838",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data engineer the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need an experienced data engineer like you to help our clients find answers in their data to impact important missions—from fraud detection to cancer research to national intelligence. we are seeking a data engineer to support a multinational operational analysis mission focused on monitoring, assessing, and understanding complex activities across multiple domains, including maritime, infrastructure, airspace, cyber, influence, migration, and economic security. this role is responsible for building and maintaining the data infrastructure that enables analysts, planners, and decision-makers to operate effectively in a complex operational environment. you will design and manage data pipelines, api integrations, data models, dashboards, and analytical workflows that transform disparate information sources into a coherent, accessible, and actionable operational picture. the ideal candidate combines strong technical expertise with an understanding of operational analysis and mission-focused environments. you will work alongside analysts, data specialists, and government stakeholders to develop scalable solutions that enhance situational awareness, support assessments, and improve decision-making across multiple mission areas. join us. the world can’t wait. you have: 5+ years of experience in data engineering, including the development of data pipelines, api integrations, data modeling, and dashboard solutions experience supporting military, defense, intelligence, government, multinational, or large enterprise organizations experience developing etl and elt pipelines and data integration workflows experience designing and implementing data models for analytical or operational environments experience working with structured and unstructured data from multiple sources experience developing operational dashboards, visualizations, and reporting solutions experience working with sql and data transformation tools knowledge of modern data engineering principles, architecture, and best practices secret clearance hs diploma or ged nice if you have: experience supporting operational analysis related to maritime security, infrastructure resilience, airspace activities, cyber threats, influence operations, migration dynamics, or economic coercion experience with palantir foundry, mss, or comparable enterprise data and analytics platforms experience building and managing api integrations between operational, commercial, and open-source systems experience with cloud-based data environments, data lakes, and enterprise analytics architectures experience developing geospatial, network-analysis, or event-analysis data products experience supporting "
-  }
- },
- "1002129026036_558005": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 558005,
-  "date": "2026-12-28T17:05:31+00:00",
-  "link": "https://t.me/revacancy_global/558005",
-  "text": "🟪 Data Engineer | 5 year(s) | Senior | IC\n▫️ Booz Allen | Government and defense consulting\n▫️ 61.9k - 141k USD Annually\n▫️ Belgium | Mons\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-771839",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data engineer the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need a data professional like you to help our clients find answers in their data to impact important missions—from fraud detection to cancer research to national intelligence. we are seeking a data engineer to support a multinational operational analysis mission focused on monitoring, assessing, and understanding complex activities across multiple domains, including maritime, infrastructure, airspace, cyber, influence, migration, and economic security. this role is responsible for building and maintaining the data infrastructure that enables analysts, planners, and decision-makers to operate effectively in a complex operational environment. you will design and manage data pipelines, api integrations, data models, dashboards, and analytical workflows that transform disparate information sources into a coherent, accessible, and actionable operational picture. the ideal candidate combines strong technical expertise with an understanding of operational analysis and mission-focused environments. you will work alongside analysts, data specialists, and government stakeholders to develop scalable solutions that enhance situational awareness, support assessments, and improve decision-making across multiple mission areas. join us. the world can’t wait. you have: 5+ years of experience in data engineering, including the development of data pipelines, api integrations, data modeling, and dashboard solutions experience supporting military, defense, intelligence, government, multinational, or large enterprise organizations experience developing etl and elt pipelines and data integration workflows experience designing and implementing data models for analytical or operational environments experience working with structured and unstructured data from multiple sources experience developing operational dashboards, visualizations, and reporting solutions experience working with sql and data transformation tools knowledge of modern data engineering principles, architecture, and best practices secret clearance hs diploma or ged nice if you have: experience supporting operational analysis related to maritime security, infrastructure resilience, airspace activities, cyber threats, influence operations, migration dynamics, or economic coercion experience with palantir foundry, mss, or comparable enterprise data and analytics platforms experience building and managing api integrations between operational, commercial, and open-source systems experience with cloud-based data environments, data lakes, and enterprise analytics architectures experience developing geospatial, network-analysis, or event-analysis data products experience supporting operation"
-  }
- },
- "1002129026036_558029": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 558029,
-  "date": "2026-12-28T17:12:07+00:00",
-  "link": "https://t.me/revacancy_global/558029",
-  "text": "🟪 Data Engineer, Mid | 2 year(s) | Middle | IC\n▫️ Booz Allen | Government consulting\n▫️ 62k - 141k USD Annually\n▫️ United States of America | Alexandria\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer, Mid 2 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-mid-771862",
-   "title": "Data Engineer, Mid",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "data engineer, mid the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need a data professional like you to help our clients find answers in their data to impact important missions—from fraud detection to cancer research to national intelligence. as a data engineer at booz allen, you’ll use your skills and experience to help build advanced technology solutions and implement data engineering activities on some of the most mission-driven projects in the industry. you’ll develop and deploy the pipelines and platforms that organize and make disparate data meaningful. here, you’ll work with a multi-disciplinary team of analysts, data engineers, developers, and data consumers in a fast-paced, agile environment. you’ll sharpen your skills in analytical exploration and data examination while you support the assessment, design, developing, and maintenance of scalable platforms for your clients. work with us to use data for good. join us. the world can’t wait. you have: 2+ years of experience utilizing programming languages, including python experience using data manipulation and extract, transform, and load (etl) procedures experience leveraging apis to query systems experience developing data visualizations, dashboards, or lightweight web applications to communicate key insights experience communicating information in verbal or written formats to an audience with varying technical knowledge experience creating software for retrieving, parsing, and processing structured and unstructured data experience creating solutions within a collaborative, cross-functional team environment experience conducting root cause analysis and developing technical solutions to solve the challenge ts/sci clearance bachelor's degree nice if you have: ts/sci clearance with a polygraph bachelor's degree in mathematics, statistics, computer science, or data analytics clearance: applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; ts/sci clearance is required. compensation at booz allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in booz allen’s benefit programs. individuals that do not meet the threshold are only eligible for select offering"
-  },
-  "archived": true
- },
- "1002129026036_558030": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 558030,
-  "date": "2026-12-28T17:13:37+00:00",
-  "link": "https://t.me/revacancy_global/558030",
-  "text": "🟪 Data Engineer | 5 year(s) | Senior | IC\n▫️ Booz Allen | Government consulting\n▫️ 77.5k - 176k USD Annually\n▫️ Germany | Stuttgart\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, scala, java\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-771865",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data engineer the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need an experienced data engineer like you to help our clients find answers in their data to impact important missions—from fraud detection to cancer research to national intelligence. as a data engineer at booz allen, you’ll help build advanced technology solutions and implement data engineering activities on some of the most mission-driven projects in the industry. you’ll deploy and develop pipelines and platforms that organize and make disparate data meaningful. here, you’ll work with and guide a multi-disciplinary team of analysts, data engineers, developers, and data consumers in a fast-paced, agile environment. you’ll use your experience in analytical exploration and data examination while you manage the assessment, design, building, and maintenance of scalable platforms for your clients. work with us to use data for good. join us. the world can’t wait. you have: 5+ years of experience in application development 5+ years of experience designing, developing, operationalizing and maintaining complex data applications at enterprise scale 3+ years of experience creating software for retrieving, parsing and processing structured and unstructured data 3+ years of experience building scalable etl/elt workflows for reporting and analytics experience creating solutions within a collaborative, cross-functional team environment experience with python, sql, scala, or java secret clearance bachelor’s degree nice if you have: experience with palantir foundry experience with distributed data and computing tools, including databricks experience working on real-time data and streaming applications experience working with military operations experience with agile engineering practices ts/sci clearance clearance: applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; secret clearance is required. compensation at booz allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in booz allen’s benefit programs. individuals that do not meet the threshold are only eligible for select offerings, not inclusive of health benefits. we encourage you to learn more about our to"
-  }
- },
  "1001454051708_1072": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -17037,58 +16918,6 @@
   "source": "tg",
   "title": "Senior Data Engineer"
  },
- "1002129026036_558071": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 558071,
-  "date": "2026-12-28T17:55:57+00:00",
-  "link": "https://t.me/revacancy_global/558071",
-  "text": "🟪 Principal Firmware Engineer - Data Center Server Management | 15 year(s) | Senior | IC\n▫️ Nvidia | Semiconductors\n▫️ 285k - 650k USD Annually\n▫️ United States of America | Santa Clara\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: c++, python, git, perforce, jira\nTags: #purple #research_and_development #remote #embedded\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Principal Firmware Engineer - Data Center Server Management 15 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/nvidia-principal-firmware-engineer-data-center-server-management-771914",
-   "title": "Principal Firmware Engineer - Data Center Server Management",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "nvidia’s invention of the gpu in 1999 sparked the growth of the pc gaming market, redefined modern computer graphics, and revolutionized parallel computing. more recently, gpu deep learning ignited modern deep learning — the next era of computing — with the gpu acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world. today, we are increasingly known as “the ai computing company.” we're looking to grow our company and establish teams with the most thoughtful people in the world. nvidia gh200 superchip provides performance and productivity required for strong scaling for hpc and generative ai workload. scale out is inherent to design of this massive superchip. we are looking for expert engineers to come and help design rack level solutions for next generation scaling ai supercomputing platforms. we are looking for a strong technical architect to own end to end manageability architecture for these products in data centers. you will work with various component leads internally and externally, drive customer use cases, align architecture with customer requirements and release best products to market. join us at the forefront of technological advancement. what you’ll be doing: drive server management for large clusters and data centers deploying gpus and grace solution from nvidia. work with data center architects and cloud customers to narrow down on requirements for implementation to ensure speed of light product development. work with internal teams to make sure requirements are designed and implemented in right way with each firmware and software module collaborate with other leads to design & build data center health management workflow. drive reliability and optimization in firmware architecture from a data center view point. work closely with cluster bring up team and resolve issues at speed of light own firmware delivered to data centers in terms of quality, reliability and telemetry performance. what we need to see: 15+ years of relevant experience working on server firmware (bmc) and platform software development bs, ms, or phd in ee/cs or related field of education or equivalent experience hands on experience with data center health management workflow. proven record of delivering server firmware for large data centers.. strong knowledge of data center management, server architecture and server manageability in data centers and strong and demonstrable skill in c/c++ and python experience programming and debugging skills for server platforms. experience in scm (e.g. git, perforce) and project management tools like jira. you should possess excellent written and oral communication skills, good work ethics, high sense of team-work, love to produce quality work and commitment to finish your tasks every single day. you are a self-starter who loves to find creative solutions to complicated problems and hands on with coding. ways to stand out from the crowd: hands on experience with data center heal"
-  },
-  "archived": true
- },
- "1002129026036_558076": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 558076,
-  "date": "2026-12-28T17:56:58+00:00",
-  "link": "https://t.me/revacancy_global/558076",
-  "text": "🟪 Senior Staff Software Engineer - Data Engineering | 12 year(s) | Senior | IC\n▫️ Nvidia | Semiconductors\n▫️ 217.5k - 416k USD Annually\n▫️ United States of America | Santa Clara\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, databricks, spark, git, ci/cd\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Staff Software Engineer - Data Engineering 12 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/nvidia-senior-staff-software-engineer-data-engineering-771922",
-   "title": "Senior Staff Software Engineer - Data Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "nvidia has been transforming computer graphics, pc gaming, and accelerated computing for more than 25 years. it’s a unique legacy of innovation that’s fueled by great technology—and amazing people. today, we’re tapping into the unlimited potential of ai to define the next era of computing. an era in which our gpu acts as the brains of computers, robots, and self-driving cars that can understand the world. doing what’s never been done before takes vision, innovation, and the world’s best talent. as an nvidian, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. come join the team and see how you can make a lasting impact on the world! we are looking for a senior staff software engineer focused on data engineering to join nvidia’s finops team. you will build and operate the pipelines and data models behind cost allocation, forecasting and optimization. your work will make data more reliable and help the team onboard new sources without repeated manual effort. what you will be doing: design, build and operate production pipelines using python, sql and databricks/spark for cloud billing, saas usage and shared-service telemetry. build reusable ingestion frameworks and data contracts for apis and file-based sources, handling schema changes, late-arriving data and safe backfills. develop cost, usage and ownership models for bu, platform and service allocation, with reconciliation and traceability to source records. implement data freshness, completeness and accuracy checks, lineage and actionable monitoring. diagnose incidents and automate retries, replay and recovery. optimize distributed processing, storage and serving-layer queries for performance, scalability and infrastructure cost. own testing, ci/cd, safe deployments and operational runbooks for data services, and participate in production support. partner with finance, infrastructure and service owners to turn reporting and governance requirements into clear data models and interfaces. lead technical design and code reviews, mentor engineers, and apply access controls and auditability throughout the data lifecycle. what we need to see: bachelor’s or master’s degree in computer science, computer engineering or a related field, or equivalent experience. 12+ years of software or data engineering experience building and operating production data systems. strong python and sql skills, with experience writing maintainable, tested code and debugging complex data transformations. hands-on experience with databricks, apache spark and lakehouse technologies, or comparable distributed data platforms. experience with data modeling, incremental processing, partitioning, schema evolution and analytical query performance. experience building cloud-based pipelines and integrating rest apis, including authentication, pagination, rate limits and error handling. a track record of owning production reliability through automated tests, data quality checks, monito"
-  }
- },
  "w_3db66a597bfc": {
   "source": "web",
   "title": "Аналитик данных, Ozon Select",
@@ -17103,7 +16932,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 85 дн."
+  },
+  "archived": true
  },
  "w_16876032e5c9": {
   "source": "web",
@@ -17119,7 +16953,12 @@
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 53 дн."
+  },
+  "archived": true
  },
  "w_8d21580b4fba": {
   "source": "web",
@@ -17148,5 +16987,58 @@
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-product-analytics-engineer-ads-at-faire-4465181825 | Faire | Senior Product Analytics Engineer - Ads | Удалённо · San Francisco, CA |  | posted: 2026-12-28",
   "status": "new",
   "fav": false
+ },
+ "1001869997490_1728": {
+  "chat": "QA Вакансии. Работа для тестировщиков. QaRocks",
+  "chat_id": -1001869997490,
+  "msg_id": 1728,
+  "date": "2026-12-28T19:24:48+00:00",
+  "link": "https://t.me/jobforqa/1728",
+  "text": "Кандидат подался на 5 вакансий одной компании: Backend, Fullstack, DevOps, Data Engineer и QA Automation.\n\nЧто подумает рекрутер?\nA) Очень хочет в компанию\nB) Сам не понимает, кем хочет работать\nC) Нормально, если подходит под все\n\nМой ответ: B. Слишком широкий разброс часто выглядит как «возьмите куда-нибудь».\n\nА вы как думаете? Влияет ли это на выбор кандидата?\n\nА если хотите улучшить свое резюме - заходите на updatecv.me",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Кандидат подался на 5 вакансий одной компании: Backend, Fullstack, DevOps, Data Engineer и"
+ },
+ "1002129026036_558118": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 558118,
+  "date": "2026-12-28T19:32:07+00:00",
+  "link": "https://t.me/revacancy_global/558118",
+  "text": "🟪 Cyber Data Engineer | 8 year(s) | Senior | Lead\n▫️ Booz Allen | Consulting\n▫️ 112.8k - 257k USD Annually\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Cyber Data Engineer 8 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1002129026036_558119": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 558119,
+  "date": "2026-12-28T19:32:12+00:00",
+  "link": "https://t.me/revacancy_global/558119",
+  "text": "🟪 Data Analyst, Mid | 3 year(s) | Middle | IC\n▫️ Booz Allen | Government services and consulting\n▫️ 62k - 141k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, r, power_bi, tableau, qlickview, office365\nTags: #purple #service #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst, Mid 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-analyst-mid-771974",
+   "title": "Data Analyst, Mid",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "data analyst, mid the opportunity: as a data analyst, you love diving into data and turning it into meaningful insights. with the abundance of structured and unstructured data, you understand the importance of transforming complex data sets into useful information to solve challenges. as a data analyst at booz allen, you can use your skills and experience to support a mission and use data for good. we need a data analyst like you to bring your knowledge to enhance the u.s. navy's ability to identify and minimize gaps at sea. as a client-facing data analyst on our team, you’ll work closely with customers to understand their questions and needs and then dig into their data-rich environments to find the pieces of their information puzzle. not only will you provide a deep understanding of their data, but you’ll also advise customers on what the information means and how it can be used to make an impact on navy's fleet readiness. how you’ll contribute: use your technical knowledge and analytical mindset to support client and stakeholder relationships. research, develop, and test data methodologies, and generate cross-functional solutions through collection, evaluation and analysis of large data sets. contribute to impactful work and guide decision-making across multiple organizations. apply data analytics experience by simplifying technical requirements and trends, based on audience. present data findings and recommendations to clients and stakeholders using your knowledge of databases, scripting languages such as python and r, and microsoft office suite. establish quantitative and qualitative metrics and key performance indicators to drive technical outcomes. apply data visualization through different formats such as graphs, tables, and dashboards. join us. the world can’t wait. you have: 3+ years of experience as a data analyst working with programming languages such as python and r knowledge of mathematical modeling techniques ability to apply statistical methods to evaluate large data sets, establish quantitative metrics and key performance indicators, identify trends and gaps, and translate findings ability to use data visualization tools, such as power bi, tableau, and qlik secret clearance bachelor’s degree in mathematics, statistics, data science, business, law, engineering, social sciences, or a physical or applied science or management discipline such as business administration, accounting, finance, economics, or management information technology nice if you have: experience with super intelligence or machine learning experience with data engineering knowledge of the department of war's war data platform and foundry clearance: applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; secret clearance is required. compensation at booz allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. ou"
+  }
  }
 }
