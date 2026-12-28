@@ -1948,7 +1948,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_4bba52a08409": {
@@ -10807,22 +10807,6 @@
   "status": "new",
   "fav": false
  },
- "w_59f4dfc7323c": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n3ey2qhswz2q",
-  "date": "2026-11-28T15:05:21.243000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n3ey2qhswz2q | @remote-work-app.bsky.social | Staff Analytics Engineer | Bluesky |  | posted: 2026-11-28",
-  "status": "new",
-  "fav": false
- },
  "w_1574c6e6d673": {
   "source": "web",
   "title": "Data Analyst Senior, Gerencia Walmart Tech",
@@ -16781,29 +16765,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_557692": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557692,
-  "date": "2026-12-28T10:42:40+00:00",
-  "link": "https://t.me/revacancy_global/557692",
-  "text": "🟥 Senior Data Engineer (all genders) | 5 year(s) | Senior | IC\n▫️ Eorbit-Gmbh | Hospitality technology\n▫️ Germany | Leipzig, München\n\nOffice 🏢\nRequired languages: 🇬🇧 🇩🇪\n\nSkills: databricks, spark\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer (all genders) 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/eorbit-gmbh-senior-data-engineer-all-genders-771451",
-   "title": "Senior Data Engineer (all genders)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "where the data engineer builds pipelines, you own the platform. rocket’s data layer has to scale from a handful of european hotel groups to enterprise chains across two continents — multi-tenant, reliable, cost-efficient, and fast enough to serve both real-time product features and ml workloads. you will set the architecture, the standards, and the roadmap for our databricks lakehouse, and raise the bar for everyone working on data at mice desk. data platform architecture. own the design of our lakehouse (medallion architecture on databricks): tenancy model, storage layout, orchestration, streaming vs. batch strategy, cost management, and the evolution path as customer volume grows 10x. scalable multi-tenant ingestion. design the ingestion framework that makes onboarding a new hotel group a configuration task, not an engineering project — across wildly heterogeneous pms/crm sources and both eu and us data residency requirements. ml and product data serving. build the interfaces between the data platform and its consumers: feature pipelines for our ml models, low-latency serving for in-product analytics, and the contracts that keep both stable. standards and mentorship. define engineering standards for the data team — testing, ci/cd for pipelines, documentation, data contracts — and mentor data engineers toward them. what success looks like: 3 months: you’ve audited the current platform, set the target architecture, and shipped the first structural improvement. 12 months: the platform onboards new enterprise customers in days, serves ml and product reliably, and the data team operates at a visibly higher standard. 5+ years in data engineering, including architecture ownership of a production data platform deep, hands-on databricks and spark expertise proven design of multi-tenant or large-scale data systems strong software engineering practice: testing, ci/cd, infrastructure-as-code for data experience mentoring engineers or leading data workstreams strong english (b2–c1), german (b2) nice to have, not required: lakehouse/medallion architecture at scale streaming architectures (kafka, delta live tables, structured streaming) ml platform / feature store experience eu data residency / gdpr-aware architecture experience b2b saas background we are the technology company rethinking group and event sales in hospitality. what runs today through inboxes, spreadsheets and phone calls, our platform rocket turns into one continuous, ai-supported process — from the first enquiry to the signed contract. european hotel groups already run their group sales on it. what that means for you: you work with ai, not despite it. people who join us give feedback that shapes product decisions — and sooner or later come to understand why one prompt works better than another. and because we are growing fast, a lot here is still taking shape. sometimes the honest answer is “we’re still building that.” that is exactly where the opportunity lies: you will find open space rathe"
-  }
- },
  "1003810034743_1945": {
   "chat": "Аналитика Вакансии | Analytics Job",
   "chat_id": -1003810034743,
@@ -16818,29 +16779,6 @@
   "fav": false,
   "source": "tg",
   "title": "Продуктовый аналитик в Top Selection"
- },
- "1002129026036_557743": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557743,
-  "date": "2026-12-28T11:15:39+00:00",
-  "link": "https://t.me/revacancy_global/557743",
-  "text": "🟪 Sr. Data Engineer - Data Governance/Analyst | 5 year(s) | Senior | IC\n▫️ CVS Health | Healthcare\n▫️ 101.9k - 203.9k USD Annually\n▫️ United States of America | Hartford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, aws, tableau, github, bigquery, mongodb, mssql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr. Data Engineer - Data Governance/Analyst 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/cvs-health-sr-data-engineer-data-governance-analyst-771509",
-   "title": "Sr. Data Engineer - Data Governance/Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we’re reimagining health care, making it more affordable, accessible, and connected. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger — helping to simplify health care one person, one family and one community at a time. position summary experience: 5+ years focus: ai skills development, data engineering, metadata, knowledge graphs & data quality seeking technically strong data governance analysts/data engineers to implement ai-enabled governance capabilities across 80+ applications. candidates should have hands-on experience with sql, python, aws, data integration, and governance automation, along with practical exposure to claude ai skills, agents, and graph databases. we are seeking highly technical, hands-on data governance engineers to help establish and scale an ai-powered data governance ecosystem across 80+ medicare applications spanning multiple cloud platforms, databases, and enterprise systems. the ideal candidate combines strong data engineering and cloud architecture experience with practical expertise in agentic ai, knowledge graphs, metadata management, data lineage, data quality, and enterprise data governance. this role requires someone who can independently design, build, and deploy ai agents and reusable skills that automate governance activities while establishing business and technical context across complex data environments. this is a hands-on engineering role, not a traditional policy-focused data governance position. key responsibilities 1. agentic automation build reusable claude skills and agentic workflows to automate: metadata discovery, extraction, and enrichment. business glossary creation and management. automated data lineage discovery. data quality rule generation, execution, and monitoring. data classification, tagging, and sensitive-data identification. duplicate identification across files, records, and datasets. data profiling and anomaly detection. develop multi-agent orchestration capabilities to coordinate governance activities across applications. integrate ai agents with enterprise data governance platforms, apis, databases, and cloud services. implement appropriate validation, human approvals, security controls, and monitoring for ai-generated governance outputs. 2. knowledge graph and context graph engineering this is one of the most critical responsibilities. design and implement enterprise knowledge graphs using graph technologies such as meshos or comparable graph database platforms. build context graphs connecting: business domains and subdomains. business processes and capabilities. business terms and definitions. applications and data platforms. databases, tables, columns, and files. data owners and data stewards. data quality rules and controls. data classifications and sensitivity tags. upstream and downstream data lineage."
-  }
  },
  "1002129026036_557753": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17153,6 +17091,37 @@
   "tags": [
    "remote"
   ],
+  "status": "new",
+  "fav": false
+ },
+ "1003810034743_1949": {
+  "chat": "Аналитика Вакансии | Analytics Job",
+  "chat_id": -1003810034743,
+  "msg_id": 1949,
+  "date": "2026-12-28T15:03:01+00:00",
+  "link": "https://t.me/analytics_vacancies/1949",
+  "text": "#middle #data #remote\n\nАналитик данных (специалист по отчётности) в Силовые машины\n\n➡️ Необходимые скиллы:\n\n— От 2–3 лет опыта в аналитике данных или BI-отчётности\n— Разработка отчётов и дашбордов в Power BI\n— Уверенный SQL: запросы, сверка данных, поиск расхождений\n\n➡️ Будет плюсом:\n\n— Опыт работы с отчётностью в дискретном производстве\n\n➡️ Условия:\n\n— Формат работы: удаленный\n\n➡️ Отклик:\n\nСсылка на вакансию",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Аналитик данных (специалист по отчётности) в Силовые машины"
+ },
+ "w_59f4dfc7323c": {
+  "source": "web",
+  "title": "Staff Analytics Engineer",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n3ey2qhswz2q",
+  "date": "2026-11-28T15:05:21.243000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n3ey2qhswz2q | @remote-work-app.bsky.social | Staff Analytics Engineer | Bluesky |  | posted: 2026-11-28",
   "status": "new",
   "fav": false
  }
