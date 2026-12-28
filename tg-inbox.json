@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_39d461b606b1": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 116 дн."
+   "why": "висит 117 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 82 дн."
+   "why": "висит 83 дн."
   }
  },
  "1002129026036_471221": {
@@ -16724,52 +16724,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_557308": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557308,
-  "date": "2026-12-28T05:45:34+00:00",
-  "link": "https://t.me/revacancy_global/557308",
-  "text": "🟥 Associate Data Analyst | Junior | IC\n▫️ Gartner | Research and Advisory\n▫️ 59k - 78k USD Annually\n▫️ United States of America | Stamford, Irving\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: excel, powerpoint, sql, python, r, power_bi\nTags: #red #operations #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Associate Data Analyst Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/gartner-associate-data-analyst-770995",
-   "title": "Associate Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "the insights and product analytics (ipa) organization is responsible for analyzing the business performance of all products within gartner’s business and technology insights (bti) business unit. this includes analyzing key client value drivers, including research content, client interactions, conferences, and events. ipa also supports the bti and gartner product management (gpm) organizations by delivering analytically derived business insights across areas including client retention, associate performance, budget and financial analysis (in partnership with the finance organization), and client demand sensing. we enable data-driven decision making by providing data, insights, and analytic tools to continuously improve our business—both operationally and strategically. we are seeking an associate data analyst with a passion for analytical problem solving to join our growing team. this individual will support a wide range of projects related to content, client interaction, events, role and platform analytics, demand sensing, staffing models, cost reporting, automation, associate performance analytics, standard reporting, and ad-hoc analytics. in this role, you will work closely with ipa leadership to structure problems, identify data sources, perform analysis, and communicate findings. strong performers will have the opportunity to independently own project workstreams and interact with stakeholders. projects will include a mix of collaborative, team-based work and independent ownership, often involving automation and cross-functional collaboration with the information technology team. what you’ll do advanced analytics: · lead or support high-impact analytical projects to drive business insights across gartner’s bti and product teams. · develop skills in statistical analysis, executive-level communication and presentations, cross-team collaboration, and data visualization. · gain hands-on experience and training with the latest llm tools on a range of analytical and business problems. data science: · apply modern machine learning and ai techniques to real business problems with measurable client impact (e.g., defining features of high-impact content and/or client conversations, identifying top areas of client demand). · partner with analytics and project management teams for end-to-end visibility into how data science outputs influence business outcomes. · receive structured mentorship and guidance from senior data science professionals. project management: · manage project planning, execution, and delivery on cutting-edge analytical and business projects. · collaborate with analytics, data science, and data engineering teams. data engineering: · assist with the setup, management, and streamlining of data pipelines for multiple data science and analytics projects. · partner with gartner’s chief data office (cdo) to help manage large volumes of client data. core responsibilities: · partner with colleagues to deliver actionable insights that drive de"
-  }
- },
- "1002129026036_557357": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557357,
-  "date": "2026-12-28T05:49:52+00:00",
-  "link": "https://t.me/revacancy_global/557357",
-  "text": "🟥 Associate Director, Analytics Engineer | 6 year(s) | Senior | Lead\n▫️ Novartis | Pharmaceuticals\n▫️ Greece | Maroussi\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Associate Director, Analytics Engineer 6 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/novartis-associate-director-analytics-engineer-771041",
-   "title": "Associate Director, Analytics Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "salary range: $0.00 - $0.00 band level 5 job description summary the location for this role is maroussi. job description the associate director, analytics engineer designs, builds and operates reusable, ai-ready analytics and data capabilities that power the agentic factory and novaos. working within the greece dsai center of excellence, the role transforms trusted enterprise data into governed, discoverable and high-performance analytical products, features and services that ai agents, data scientists, product teams and business users can reliably consume. the role connects data engineering with agentic analytics, enabling secure natural-language access to data, repeatable analytical workflows and faster delivery of us commercial use cases. it is a hands-on senior engineering role, accountable for technical quality and production readiness of assigned capabilities rather than ownership of the overall analytics strategy or enterprise data platform. major accountabilities analytics-ready data products: design, develop and maintain curated analytical datasets, transformation pipelines, feature engineering workflows and reusable data services for commercial ai and analytics use cases. establish clear contracts for schema, freshness, lineage and quality. agentic analytics enablement: build governed analytical interfaces for ai agents, including semantic-aware query services, natural-language-to-sql patterns, validated tools/apis, structured outputs and guardrails against incorrect or unauthorized queries. implement evaluation and human-review mechanisms for consequential outputs. reliable pipelines and automation: engineer scalable batch and, where appropriate, near-real-time data pipelines with automated testing, orchestration, observability, anomaly detection and recovery. improve performance, maintainability and cost efficiency. production engineering and mlops integration: partner with ai foundations and applied ai teams to make datasets, features and analytics services usable in model development, inference, evaluation and production monitoring. apply ci/cd, infrastructure-as-code where appropriate, versioning and release practices. interoperability and reuse: work with semantic & knowledge engineering to align data products with shared definitions, entities, ontologies and metadata. integrate with the data core, agentic factory services and existing enterprise platforms without duplicating enterprise data ownership. security, privacy and responsible ai: implement role-based access, least privilege, auditability, data minimization and approved handling of sensitive healthcare/commercial data. follow applicable novartis privacy, information security, data governance and responsible ai requirements. cross-functional delivery: collaborate with forward deployed engineers, ai architects, product owners, data platform teams and us/india/greece colleagues to translate business needs into production-ready analytics capabilities. document apis, design de"
-  }
- },
  "1001321264581_3488": {
   "chat": "Data Science Jobs",
   "chat_id": -1001321264581,
@@ -16784,52 +16738,6 @@
   "fav": false,
   "source": "tg",
   "title": "Senior Data Quality Engineer / Инженер по качеству данных"
- },
- "1002129026036_557392": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557392,
-  "date": "2026-12-28T06:29:06+00:00",
-  "link": "https://t.me/revacancy_global/557392",
-  "text": "🟪 Senior Principal Data Engineer | 12 year(s) | Senior | IC\n▫️ Yahoo | Internet\n▫️ 150.3k - 327k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, aws, gcp\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Principal Data Engineer 12 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/yahoo-senior-principal-data-engineer-771078",
-   "title": "Senior Principal Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "yahoo serves as a trusted guide for hundreds of millions of people globally, helping them achieve their goals online through our portfolio of iconic products. for advertisers, yahoo advertising offers omnichannel solutions and powerful data to engage with our brands and deliver results. a little about us you will architect the data platform behind a new ai-powered workplace product, including the access model and retention rules that determine who can reach each kind of data and how long it is kept. you'll join a small, agile founding engineering team that's scaling quickly, as technical lead for the enterprise data platform team, where your architectural decisions and contributions will have an immediate and meaningful impact on the product and its users. a lot about you you bring an ai-first engineering mindset, leveraging ai-assisted development tools to accelerate delivery while ensuring the data platforms you design are secure, resilient, and compliant at scale. you thrive in fast-moving, evolving environments and embrace ai as a means to enhance how data systems are built, tested, and validated. you have experience architecting multi-tenant data platforms with strict data isolation between tenants and between people within each tenant, implementing granular access controls and retention rules at the storage and platform levels, and setting the technical direction and engineering standards for a founding team. responsibilities: define and own the multi-year data architecture and technical strategy for a flagship workplace ai product operating on personal and enterprise data, partnering closely with product, design, and yahoo platform teams. architect and scale the data platform and the ingestion, storage, and serving layers powering the llm product, enforcing granular access controls and data isolation across tenants and between people within each tenant. define the retention and deletion policy for each class of data, and build it into the platform so data is archived or removed on schedule. establish production data infrastructure, pipelines, iam policies, and ci/cd on aws or google cloud, balancing rapid iteration with enterprise reliability. champion ai-augmented engineering workflows across the founding team, using ai coding assistants (such as cursor, copilot, or gemini) to accelerate development while establishing rigorous validation standards for ai-generated code, data pipelines, and data quality. make security and privacy foundational to every design: ead the data platform's part of the end-to-end data flow review, embed access and retention controls directly into the data layer, and drive alignment across yahoo security, privacy, and legal stakeholders. set and elevate engineering excellence across the enterprise data platform team, leading architecture reviews, code reviews, automated testing, data observability, and technical mentorship as the team scales. partner with the product lead and the back-end lead to translate product "
-  }
- },
- "1002129026036_557419": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557419,
-  "date": "2026-12-28T06:57:23+00:00",
-  "link": "https://t.me/revacancy_global/557419",
-  "text": "🟨 Azure & Databricks Data Engineer (m/f) | 3 year(s) | Middle | IC\n▫️ Pwc | Consulting\n▫️ from 2500 EUR Monthly\n▫️ Slovakia | Bratislava, Košice\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, pyspark, azure, microsoft_fabric, python, sql\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Azure & Databricks Data Engineer (m/f) 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/pwc-azure-databricks-data-engineer-m-f-771107",
-   "title": "Azure & Databricks Data Engineer (m/f)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description & summary join pwc’s advisory team as an azure & databricks data engineer (m/f) and help build modern data platforms for clients across the financial services sector. our slovak team works closely with pwc germany as a nearshore consulting team supporting transformation projects in banking, insurance, and other financial services areas . at the same time, you will also be connected to the broader czech technology consulting team , giving you the opportunity to collaborate across countries and work in a wider regional setup. we are looking for an engineer with strong hands-on experience in azure data services and databricks , who is comfortable building production-grade pipelines and working in cross-functional delivery teams. at pwc, ai proficiency is a core capability for modern technology teams, helping deliver faster, higher-quality, and more innovative solutions. we use ai across software development, architecture, data, cloud, automation, and analytics, with tools such as github copilot, cursor, claude code, and our own chatpwc. through collaborations with leaders like microsoft and openai, we bring state-of-the-art ai into everyday work. we expect candidates to actively use ai tools responsibly to improve productivity, strengthen solution quality, and deliver scalable, high-impact outcomes. the role: in this role, you will design, build, and optimize data pipelines and lakehouse solutions on azure and databricks , supporting analytics, ai, and reporting use cases in enterprise environments. the work includes hands-on engineering across ingestion, transformation, orchestration, quality, and deployment, with a strong focus on scalable etl / elt , medallion architecture , and modern cloud data platform design. you may work on both new platform builds and legacy modernization initiatives, including migrations from older data environments into databricks-based lakehouse solutions. the role combines technical depth with delivery collaboration across architects, engineers, and client stakeholders. what you will do: design, develop, and maintain end-to-end data pipelines across structured, semi-structured, and unstructured data sources design and implement medallion (bronze–silver–gold) lakehouse architectures develop and optimize scalable etl / elt processes using databricks , including pyspark , spark sql , and delta lake build ingestion, transformation, and orchestration frameworks using azure data factory , synapse , microsoft fabric , and databricks workflows automate ingestion using tools such as databricks autoloader , including support for schema evolution and incremental loading support legacy-to-cloud migrations from older platforms into modern databricks lakehouse environments implement data quality, validation, reconciliation, lineage, and governance practices support ci/cd and devops automation for reliable and repeatable deployment processes work with architects and delivery teams to design secure, scalable, and compli"
-  }
  },
  "1002129026036_557443": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17215,6 +17123,94 @@
    "only": [],
    "countries": [],
    "text": "we’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. at cvs health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time. a brief overview leads and actively contributes to a team that builds the systems and ai-enabled platforms used to process, store, and serve data across the enterprise. this is a player coach role: roughly 50% of the time is spent hands-on in design, code, and architecture, with the remainder devoted to people leadership, cross-functional partnership, and strategy. the senior manager owns the growth, performance, and delivery of the team, partners closely with product, data science, and business teams, and turns emerging ideas into production-grade solutions. position summary the senior manager, data engineering & ai is both a people leader and a technical leader who leads from the front. this person manages a team of data and software engineers (employees and contractors), owns their development, performance, and delivery, and stays close to the work by committing approximately 50% of their time to hands on engineering, including prototyping, building core components, setting patterns, and solving the hardest technical problems alongside the team. the role sits at the intersection of engineering, product, data science, and the business. the senior manager works with product managers to shape roadmaps, with data scientists to move models from experiment to production, and with business stakeholders to ensure data and ai investments deliver measurable outcomes. the ideal candidate combines deep full stack and data engineering expertise, strong software engineering fundamentals, and first principles thinking with a genuine commitment to building people and relationships. experience in healthcare and contact center analytics engineering is highly valued. what you will do people management & team leadership manages a team of software engineers and data engineers, including hiring, onboarding, goal setting, performance management, career development, and retention. provides regular coaching, feedback, and recognition, and addresses performance concerns directly and constructively. mentors engineers, identifies skill gaps, and provides training and growth opportunities to strengthen team capabilities. leads a blended team of employees and contractors, ensuring clear expectations, accountability, and a cohesive team culture. plans team capacity and priorities, balancing delivery commitments, technical debt, and individual growth. models a growth mindset, encouraging experimentation, learning, and continuous improvement. hands-on engineering & technical leadership dedicates approximately 50% of time to hands-on work, in"
+  }
+ },
+ "1001164864072_1408": {
+  "chat": "Big Data Science job",
+  "chat_id": -1001164864072,
+  "msg_id": 1408,
+  "date": "2026-12-28T11:52:05+00:00",
+  "link": "https://t.me/bds_job/1408",
+  "text": "🔥Аналитик данных                                                                                                                                                                                             \n\nЧетыре лапы                                                                                                                                         Жуковский \n                                                                                                             Требования:                                                                                                                                                ✅Опыт работы от двух лет в аналитике данных или разработке аналитической отчётности;\n✅Уверенное владение SQL. Опыт объединения данных из нескольких источников и обработки таблиц объёмом в миллионы строк;\n✅Опыт самостоятельной разработки дашбордов в BI-системе от подготовки данных до настройки регулярного обновления;\n✅Умение проверять полноту и достоверность данных, выявлять пропуски и дубли, объяснять расхождения между источниками;\n✅Опыт автоматизации регулярной отчётности и согласования методики расчёта показателей с пользователями;\n✅Преимуществом будет опыт анализа товарных остатков, кассовых операций или данных систем «Честный знак» и «Меркурий».\n\n                                                                       Подробнее о вакансии🔎",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Аналитик данных"
+ },
+ "1002129026036_557801": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557801,
+  "date": "2026-12-28T12:02:23+00:00",
+  "link": "https://t.me/revacancy_global/557801",
+  "text": "🟥 Manager, Data Platform and AI Engineering - Remote Opportunity | 8 year(s) | Senior | Lead\n▫️ KinderCare | Early childhood education\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, spark, sql, python\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Manager, Data Platform and AI Engineering - Remote Opportunity 8 year(s) Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/kindercare-manager-data-platform-and-ai-engineering-remote-opportunity-771581",
+   "title": "Manager, Data Platform and AI Engineering - Remote Opportunity",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "futures start here. where first steps, new friendships, and confident learners are born. at kindercare learning companies, the first and only early childhood education provider recognized with the gallup exceptional workplace award , we offer a variety of early education and child care options for families. whether it’s kindercare learning centers, champions, or crème de la crème, we build confidence for kids, families, and the future we share. and we want you to join us in shaping it—in neighborhoods, at work, and in schools nationwide. at kindercare learning companies, you’ll use your skills and expertise to support the work (and fun) that happens in our sites and centers every day. from marketers and strategists to financial analysts and data engineers, and so much more, we’re all passionate about crafting a world where children, families, and organizations can thrive. as a manager, data platform and ai engineering at kindercare, you will play a key role in developing, managing, and optimizing our enterprise data warehousing infrastructure. while familiarity with databricks is a plus, the primary focus of this role is establishing and executing an effective data warehousing strategy, leading technical teams, and ensuring reliable, scalable, and efficient data operations that support the organization’s business and analytical needs. responsibilities: lead, coach, and develop a team of data engineers and bi engineers, onshore and offshore; set clear expectations and hold the team to its delivery commitments own the databricks platform roadmap: medallion architecture, unity catalog, lakeflow pipelines and workflows, sql warehouses, and dbu cost management build the ai-ready data foundation; that means curated gold data, a governed semantic layer with metric views, and the data quality, lineage, and observability that ai depends on bring ai into the team’s own engineering work: ai-assisted coding, pipeline development, testing, documentation, and operations; set the standards, measure the productivity gain, and keep human review in the loop run engineering inside our data-as-a-product model; product owns demand and priority; you own design, execution, technical judgment, and delivery operate within sox; keep access controls, change management, and audit evidence in good order, and extend the same discipline to ai: approved use, data access boundaries, and agent and model risk manage platform cost and capacity; know what each workload costs and make the trade-offs visible to leadership keep architecture, configurations, runbooks, and standards documented and current qualifications: bachelor’s degree in computer science, information technology, or a related field (master’s preferred) 8+ years in data engineering, including 3+ years managing engineering teams deep, hands-on production experience with databricks (delta lake, unity catalog, spark, workflows or lakeflow, medallion design); equivalent depth on a comparable lakehouse platform such as snow"
+  },
+  "archived": true
+ },
+ "1002129026036_557814": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557814,
+  "date": "2026-12-28T12:13:57+00:00",
+  "link": "https://t.me/revacancy_global/557814",
+  "text": "🟪 Data Analyst | 5 year(s) | Senior | IC\n▫️ Thales | Cybersecurity\n▫️ 85.9k - 155.2k USD Annually\n▫️ United States of America | Plano\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, sql, tableau, excel\nTags: #purple #operations #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/thales-data-analyst-771597",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "location: texas, united states of america thales people architect identity management and data protection solutions at the heart of digital security. business and governments rely on us to bring trust to the billions of digital interactions they have with people. our technologies and services help banks exchange funds, people cross borders, energy become smarter and much more. more than 30,000 organizations already rely on us to verify the identities of people and things, grant access to digital services, analyze vast quantities of information and encrypt data to make the connected world more secure. this is a hybrid position located in plano, tx position summary thales is seeking a skilled and analytical data analyst to join our operations & enablement team in plano, texas. in this role, you will be responsible for transforming complex data into meaningful insights that support operational performance, business decision-making, and continuous improvement initiatives. the data analyst will independently manage assigned analytical activities, including data extraction, validation, analysis, reporting, and visualization. leveraging expertise in power bi, sql, and related analytical tools, this position will develop reporting solutions, monitor key performance indicators, identify trends, and provide actionable recommendations that support business objectives. working collaboratively with cross-functional teams and business stakeholders, the data analyst will translate business requirements into effective analytical solutions, improve reporting capabilities, and contribute to data-driven decision-making across operational programs and business transformation initiatives. key areas of responsibility data analysis and business insights independently perform complex data analysis to identify trends, patterns, performance gaps, and opportunities for operational improvement. collect, interpret, and analyze data from multiple sources to provide accurate, timely, and actionable business insights. investigate data anomalies, evaluate underlying causes, and develop recommendations to address identified issues. apply appropriate analytical techniques to assess business performance, measure outcomes, and support operational decision-making. manage assigned analytical deliverables, ensuring accuracy, quality, and completion within established project timelines. business intelligence and reporting design, develop, maintain, and enhance interactive dashboards, reports, and data visualizations using power bi and tableau. develop and maintain key performance indicators (kpis), reporting metrics, and analytical tools to monitor operational effectiveness and business outcomes. translate complex datasets into clear, meaningful visualizations and reports tailored to technical and non-technical audiences. evaluate existing reporting solutions and recommend enhancements to improve usability, performance, accuracy, and accessibility. support the standardization of reporti"
+  }
+ },
+ "1002129026036_557834": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557834,
+  "date": "2026-12-28T12:15:16+00:00",
+  "link": "https://t.me/revacancy_global/557834",
+  "text": "🟥 S&OP Digital and Data Analyst | 5 year(s) | Senior | IC\n▫️ Thales | Defence and aerospace\n▫️ Netherlands | Hengelo\n\nOffice 🏢\nRequired languages: 🇬🇧 🇳🇱\n\nTags: #red #operations #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "S&OP Digital and Data Analyst 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/thales-s-op-digital-and-data-analyst-771619",
+   "title": "S&OP Digital and Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "location: hengelo, netherlands about the team a sales & operations planning (s&op) department has been initiated whose mission is to bridge the gap between strategic and operational planning. the s&op department are part of the thales netherlands one naval (tn-naval) organization, principally based out of hengelo, the netherlands. about your future job the s&op digital and data manager leads a digital transformation plan and provides methodological support to stakeholders within the sales & operations planning (s&op) department. this role supports management in its operational challenges and data-driven transformation by proposing and implementing solutions that bring value to the company, customers, and employees. the candidate will create new ways to analyse data, highlight inaccuracies, and propose methods to streamline data mining in concert with the s&op architect. the role supports and develops the s&op planning capability across entire tnl-naval spectrum (engineering, non-engineering and industry), ensuring stronger planning performance, improved decision-making, and higher maturity of end-to-end planning. key responsibilities focusing on data across naval netherlands. to be able to steer the nl:-naval properly we need to base our decisions on data. key interfaces s&op/ planners (engineering, non-engineering and industry) supply chain / operations leadership commercial / sales planning finance and controlling it / analytics teams (for tool/data enablement when applicable) marketing / strategic planning thales naval mt segment managers experience you would be a good match for the s&op digital and data analyst role if you bring the following background, expertise, and skills: must-have education: master or bachelor level (hbo/wo), preferably in business administration, supply chain or project management, operations management, apics, logistics, and/or production. industry experience: 5-10 years of experience in an engineering, manufacturing, or technological organization in the defence and aerospace sector. data structuring & reporting: proven knowledge and execution of best practices in the structurization of data, data workflows, and data presentation/reporting. data analysis & process design: solid awareness of data analysis, transformation, and process design (with strong hands-on experience in s&op/ibp transformation and supply chain planning process design). analytical & problem-solving skills: strong analytical skills and a structured problem-solving approach, combined with a good balance of social, analytical, and conceptual skills. work style & mindset: structured, process-oriented, agile, and self-aware. communication & stakeholder engagement: excellent communicator with the ability to engage stakeholders at all levels of an organization. languages: fluency in english. adaptability: comfortable working in a volatile and challenging environment where the quality and format of source data, tooling, scenario creation, and reporting ar"
   }
  }
 }
