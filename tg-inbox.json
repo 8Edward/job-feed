@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 95 дн."
+   "why": "висит 96 дн."
   }
  },
  "w_21438d9126b0": {
@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 100 дн."
+   "why": "висит 101 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -16710,121 +16710,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_556790": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556790,
-  "date": "2026-12-28T00:44:35+00:00",
-  "link": "https://t.me/revacancy_global/556790",
-  "text": "🟥 Senior Data Engineer - Digital Gym Replatforming | Senior | Lead\n▫️ Nuffield Health | Healthcare and fitness\n▫️ United Kingdom | London, Epsom\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, dbt, azure, mssql, terraform, newrelic, salesforce\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer - Digital Gym Replatforming Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/nuffield-health-senior-data-engineer-digital-gym-replatforming-770429",
-   "title": "Senior Data Engineer - Digital Gym Replatforming",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "senior data engineer - digital gym replatforming barbican & epsom, london | hybrid working (1 office day per week) | permanent | full-time competitive salary available, depending on experience 37.5 hours per week at nuffield health, everything we give our patients, members and customers starts with our people. your passion, your expertise and your drive to make a difference enable us to deliver exceptional connected healthcare and fitness experiences. we're looking for an experienced senior data engineer to play a pivotal role in re-platforming our fitness & wellbeing technology ecosystem. this is a high-impact, hands-on engineering role where you'll design, build and own the data foundations that connect our new membership platform, member app, digital coaching services and salesforce, making member data available, trusted and joined up across nuffield health. we're transforming the digital experience for members and employees across our fitness & wellbeing estate. our ambition is to deliver seamless, personalised member experiences, simplifying everything from joining and booking to payments and account management, while enabling more connected and automated operations behind the scenes. data sits at the centre of this: a single, trusted customer identity, consistent data flows between platforms, and the reporting and analytics that tell us whether members are achieving their goals. you'll be part of our data engineering team, which is responsible for making data available and trusted across the whole of nuffield health. the team operates a distributed leadership model: each senior data engineer owns a defined functional area and is accountable for the standards and resilience of that area, so that nothing depends on a single person. in this role you'll own the fitness & wellbeing data domain and act as the data engineering lead for the digital gym replatforming programme, with the lead data engineer retaining overall technical direction and the roadmap. you'll work closely with software engineers, cloud infrastructure engineers, technical leads, architects, product owners and third-party suppliers, using technologies including snowflake, dbt, azure data factory, talend, sql server, new relic and terraform. could you play a key role in that? as our senior data engineer, you'll: act as data engineering lead for the digital gym replatforming programme, owning the fitness & wellbeing data domain within the data platform and setting the standards, patterns and tooling the team follows within it. design, build and operate robust ingestion, integration and transformation solutions on snowflake, dbt and azure that bring data from the new membership management system, member app, digital coaching and engagement services, payments and salesforce into the enterprise data warehouse, in line with nuffield health's enterprise architecture and data engineering standards. lead the data design for a single, trusted customer identity across fitness & wellbeing,"
-  }
- },
- "1002129026036_556860": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556860,
-  "date": "2026-12-28T01:50:28+00:00",
-  "link": "https://t.me/revacancy_global/556860",
-  "text": "🟪 Data Engineer - Growth Initiatives | 15 year(s) | Senior | Lead\n▫️ Leidos | Defense and government technology\n▫️ 158.6k - 286.7k USD Annually\n▫️ United States of America | Reston\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, snowflake, databricks, restapi\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer - Growth Initiatives 15 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/leidos-data-engineer-growth-initiatives-770506",
-   "title": "Data Engineer - Growth Initiatives",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "leidos is building an automation and ai-first growth engine to modernize how we find, pursue, and win work. as a data engineer , you will discover → show → pilot → transition ai and automations on live bids. you embed with growth teams, apply our ai and automation in context, and return lessons learned to the broader growth team to improve us all. you own the data growth runs on and connect it to the rest of leidos: pipeline and opportunity records, government and commercial market feeds, award and contract data, internal data from every function and program, and the knowledge store behind our ai. you set the data architecture, build the pipelines that load it, the checks that keep it clean, and the models that make it usable for reporting and ai, and you lead the engineers who maintain it. primary responsibilities set the data architecture and standards for growth: sources, models, taxonomies, lineage and access. build and run pipelines that load opportunity, award and market data from government sources (e.g., sam.gov, fpds, usaspending) and commercial providers by api, several times a day. connect internal data from every leidos function and program (finance and bookings, contracts, program performance and customer feedback, staffing and skills, past performance, proposal libraries and customer engagements) to growth's records and to external feeds, through apis and governed data sharing with each data owner. build the shared keys and entity matching that tie it all together (opportunity, contract, program, customer account, agency and company identifiers such as uei and cage), so one question can be answered across systems. monitor feed health and access-key expirations so loads never stop silently; detect gaps and backfill without duplicates. work with systems operations, which owns the crm system of record and its data quality, on shared identifiers, entity matching and architecture standards, so external and internal data join cleanly. model data in the enterprise data warehouse (e.g., snowflake) for reporting, dashboards and ai retrieval. maintain taxonomies (agencies, customers, competitors, capabilities) and metadata standards for the growth knowledge store. align the capture knowledge bases, bd wiki, bd document vault and growth knowledge store on one common knowledge architecture. make pipeline, submit, award, win-rate and adoption metrics reconcile across every report that uses them. embed with priority pursuits to supply data for competitive analysis, price-to-win and past performance. apply data governance, access controls and sensitivity labels, including for cui; mentor data engineers and analysts. basic qualifications master's degree in computer science, data science, engineering or a related field from an accredited college/university and 15+ years of experience. bachelor's degree and additional years of experience will be considered. expert sql and pytho n ; extensive experience building and running etl/elt pipelines in produc"
-  }
- },
- "1002129026036_556929": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 556929,
-  "date": "2026-12-28T01:55:22+00:00",
-  "link": "https://t.me/revacancy_global/556929",
-  "text": "🟪 Data Engineer | IC\n▫️ Leidos | Defense and Intelligence Technology\n▫️ 89.7k - 162.1k USD Annually\n▫️ United States of America | Gaithersburg, Alexandria, St. Louis, Chantilly, Tucson, Englewood\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, linux, git\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/leidos-data-engineer-770578",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "join leidos and help shape the future of geospatial intelligence! we are seeking talented data engineers at multiple experience levels to support the maru program and our intelligence community customer. whether your expertise is in data engineering, database development, distributed analytics, or cloud-native data architectures, you'll have the opportunity to develop mission-critical capabilities that directly support national security. on the maru program, you'll collaborate with software engineers, architects, data scientists, devsecops engineers, and mission stakeholders to design, develop, and deliver secure, scalable data platforms supporting large-scale operational and analytical workloads in a fast-paced agile environment. this role is open to candidates across a range of experience levels. the scope of the position and corresponding compensation will be aligned with the selected candidate’s background and expertise. for the right candidate, additional incentives such as a sign-on bonus and/or pto sign-on bonus may be considered, subject to experience, program requirements, and approval. location although the core team is located in gaithersburg, md, qualified candidates may also be based in alexandria, va; st louis, mo; englewood, co; tucson, az; or chantilly, va. clearance level required active top secret/sci clearance with the ability to successfully pass a polygraph examination. primary responsibilities design, develop, test, and maintain scalable data pipelines supporting data ingestion, transformation, and analytical processing. develop and optimize database queries, schemas, and data models using relational and nosql database technologies. design and implement modern data lakehouse and hybrid analytical architectures supporting batch, streaming, and incremental data processing. implement data quality, governance, metadata management, and storage optimization strategies. integrate data platforms with cloud infrastructure, enterprise applications, and business intelligence capabilities. develop and deploy secure, containerized data services using modern ci/cd practices. monitor, troubleshoot, and optimize data platforms to ensure reliability, performance, and scalability. participate in agile development activities, technical design discussions, and peer code reviews. for senior-level candidates, provide technical leadership, architectural guidance, and mentoring. required qualifications u.s. citizenship is required per contract. active ts/sci clearance with the ability to successfully pass a polygraph examination. bachelor's degree in computer science, software engineering, information technology, data science, or a related technical discipline, with relevant professional experience appropriate to the position level. professional experience developing or maintaining enterprise data platforms, databases, or data processing pipelines. strong hands-on experience with python and sql. experience developing data ingestion, transformation,"
-  }
- },
- "1002129026036_557030": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557030,
-  "date": "2026-12-28T02:02:17+00:00",
-  "link": "https://t.me/revacancy_global/557030",
-  "text": "🟪 Apache NiFi Engineer/Data Integration Engineer | 3 year(s) | Middle | IC\n▫️ Leidos | Defense and intelligence technology\n▫️ 89.7k - 162.1k USD Annually\n▫️ United States of America | Laurel\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: nifi, python, linux, puppet, splunk, docker, grafana, airflow\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Apache NiFi Engineer/Data Integration Engineer 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/leidos-apache-nifi-engineer-data-integration-engineer-770679",
-   "title": "Apache NiFi Engineer/Data Integration Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "leidos has a new and exciting opportunity for an apache nifi engineer/data integration engineer in our intel sector . our talented team is at the forefront in security engineering, computer network operations (cno), mission software, analytical methods and modeling, signals intelligence (sigint), and cryptographic key management. at leidos , we offer competitive benefits , including paid time off, 11 paid holidays, 401k with a 6% company match and immediate vesting, flexible schedules, discounted stock purchase plans, technical upskilling, education and training support, parental paid leave, and much more. join us and make a difference in national security! job summary: our loe program provides our customer's operations organization with the best possible solutions for their mission needs. we achieve this through rapid prototyping, new development, and advanced technology research. from leading-edge visualizations to analytic development, we're always pushing the boundaries to find new and better data sources and tradecraft to answer intelligence questions. with a focus on collaboration and a fast-paced environment, our prototype development program is the ideal place to grow your skills and make a real impact. click here to learn more about how this program “delivers mission success!” we are seeking a motivated apache nifi engineer / data integration engineer to join our development team supporting cybersecurity defensive operations. in this role, you will build support data flow and sensor operations that directly enhance the efficiency of operations protecting critical government agencies and defense industrial base (dib) resources. you will be providing direct support to mission operations, transforming their real-world challenges into advanced technical capabilities. you will leverage corporate data transport and data transformation solutions to deliver cybersecurity collections from customer to analytic environments utilized by operators. qualified candidates are eligible for enhanced incentives including up to a $25k cash sign on bonus or a paid time off bonus. job responsibilities/qualifications: data transport: build and maintain data flows from sensors to corporate systems for analysis. primary tool for delivery is apache nifi. sensor operations: assist with the build, deployment, and configuration of sensors to support cybersecurity and comsec data collections. strong linux skills required, to include puppet collaborate with operators: work closely with mission operators to institute new collections and troubleshoot existing data flows. integrate ai capabilities: support the integration of ai technologies on the sensor platforms and within the data flow to support data enrichment and transformations. enhance mission capabilities: support critical workflows across vulnerability patching, incident response, and threat emulation. education: m.s. plus 3 years of relevant experience; b.s. plus 5 years of relevant experience, a.a. plus 7 yea"
-  }
- },
- "1002129026036_557037": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 557037,
-  "date": "2026-12-28T02:02:25+00:00",
-  "link": "https://t.me/revacancy_global/557037",
-  "text": "🟪 Data Engineer | 2 year(s) | Middle | IC\n▫️ Leidos | Defense and government services\n▫️ 71.6k - 129.2k USD Annually\n▫️ United States of America | Wharton\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, c++, csharp, airflow, kafka, postgresql, mssql, docker\nTags: #purple #research_and_development #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 2 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/leidos-data-engineer-770682",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "leidos currently has an opening for a data engineer at its picatinny arsenal, nj location to develop unique software integration design solutions and analytical models to collect and analyze in-process inspection data in a production relevant environment for propulsion materials, develop custom design solutions, integrating data types, hardware, and software, and provide research, development, and production engineering support within the propulsion division, devcom armaments center, picatinny arsenal, nj.. primary responsibilitie design, build, and maintain the software and data infrastructure responsible for capturing, processing, and analyzing high-volume inspection data directly from production lines. bridge the gap between in-process hardware/sensors (ie cameras, optical inspection sensors/lasers, plcs, torque/dimension gauges) and analytics/dashboards, ensuring real-time quality control and defect detection. design and develop reliable, low-latency software applications and microservices to ingest data from production-line sensors, cameras, test stands, and plcs. build edge-to-cloud or edge-to-on-premise data pipelines that handle high-frequency inspection streams without dropping data or lagging production cycles. implement real-time and batch-processing logic to flag out-of-spec tolerances, statistical process control (spc) anomalies, or defect clusters immediately. architect scalable storage solutions (time-series databases, relational dbs, or industrial data lakes) to store historical inspection records for traceability and root-cause analysis. · partner with quality engineers, manufacturing engineers, and data scientists to turn process-control rules and machine-learning models into live production software. · build internal dashboards, apis, or alerting mechanisms for shop-floor operators and quality managers. basic qualifications minimum bachelor’s degree in engineering field; computer science, data science, data engineering, computer engineering preferred; industrial engineering, automation engineering, robotics engineering / mechatronics or other disciplines with relevant experience considered on a case-by-case basis ability to work in a combination of office and pilot scale manufacturing environment for hazardous materials settings, with travel to project sites estimated 25 - 30% of the time. 2+ years of experience as a data engineer or software engineer, ideally in a manufacturing, industrial automation, or hardware-interfacing environment. proven experience writing production software to interface with hardware, sensors, or machinery. programming: strong proficiency in python (preferred for data/backend services) and/or c++ / c# (for edge/hardware integration). protocols & streaming: familiarity with industrial communication protocols (opc-ua, mqtt, modbus) and message brokers (kafka, rabbitmq). databases: experience with relational databases (postgresql, sql server) and time-series or high-throughput storage. data processing: e"
-  }
- },
  "1002129026036_557131": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17199,7 +17084,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504775212 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Lexington, KY |  | posted: 2026-12-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 65 дн."
+  },
+  "archived": true
  },
  "w_7ad7dd97dfaf": {
   "source": "web",
@@ -17213,7 +17103,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504776024 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Fort Worth, TX |  | posted: 2026-12-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 65 дн."
+  },
+  "archived": true
  },
  "w_3d18cde106a2": {
   "source": "web",
@@ -17227,7 +17122,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504766634 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Lexington, KY |  | posted: 2026-12-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 65 дн."
+  },
+  "archived": true
  },
  "w_a1b73e000ac2": {
   "source": "web",
@@ -17241,6 +17141,100 @@
   "tags": [],
   "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504771331 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Fort Worth, TX |  | posted: 2026-12-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 65 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_557480": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 557480,
+  "date": "2026-12-28T08:07:31+00:00",
+  "link": "https://t.me/revacancy_global/557480",
+  "text": "🟥 Senior Data Engineer -  Verve for Advertisers (VFA)(contract) | Senior | IC\n▫️ Verve | Advertising technology\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, scala, java, golang, kubernetes, aws, gcp, spark\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "contract",
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer - Verve for Advertisers (VFA)(contract) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/verve-senior-data-engineer-verve-for-advertisers-vfa-contract-771194",
+   "title": "Senior Data Engineer -  Verve for Advertisers (VFA)(contract)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany"
+   ],
+   "countries": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany",
+    "France",
+    "Spain",
+    "Italy",
+    "Netherlands",
+    "Ireland",
+    "Portugal",
+    "Poland",
+    "Sweden",
+    "Finland",
+    "Denmark",
+    "Norway",
+    "Belgium",
+    "Austria",
+    "Switzerland",
+    "Czech Republic",
+    "Estonia",
+    "Latvia",
+    "Lithuania",
+    "Greece",
+    "Romania",
+    "Bulgaria",
+    "Hungary",
+    "Croatia",
+    "Slovenia",
+    "Slovakia",
+    "Cyprus",
+    "Malta",
+    "Iceland",
+    "Luxembourg",
+    "Ukraine",
+    "Georgia",
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Israel",
+    "South Africa",
+    "Egypt",
+    "Kenya",
+    "Nigeria"
+   ],
+   "text": "title: senior data engineer - verve for advertisers (vfa)(contract) location: worldwide - remote who we are verve has created a more efficient and privacy-focused way to buy and monetize advertising. verve is an ecosystem of demand and supply technologies fusing data, media, and technology together to deliver results and growth to both advertisers and publishers–no matter the screen or location, no matter who, what, or where a customer is. with offices across the globe and with an eye on servicing forward-thinking advertising customers, verve’s solutions are trusted by more than 90 of the united states’ top 100 advertisers, 4,000 publishers globally, and the world’s top demand-side platforms. learn more at verve.com . who we are verve has created a more efficient and privacy-focused way to buy and monetize advertising. verve is an ecosystem of demand and supply technologies fusing data, media, and technology together to deliver results and growth to both advertisers and publishers–no matter the screen or location, no matter who, what, or where a customer is. with 30 offices across the globe and with an eye on servicing forward-thinking advertising customers, verve’s solutions are trusted by more than 90 of the united states’ top 100 advertisers, 4,000 publishers globally, and the world’s top demand-side platforms. learn more at www.verve.com . captify, part of verve, enables brands to understand, activate and measure real-time intent across the entire consumer journey, thanks to its proprietary search intent dataset. leveraging over 15 years of machine learning expertise, captify’s ai technology ingests over one billion daily search events from open-web publishers and llms, transforming search signals into actionable audiences. captify’s exclusive, first-party search intent data fuels pre-campaign strategy and audience development, multi-channel activation across quality and brand-safe inventory, and unique measurement and insights for the world’s biggest brands. tech stack python, scala, java, go, kubernetes, karpenter, aws, gcp, spark/pyspark, flink, databricks, postgres, redis, aerospike, kafka, prometheus, grafana, elasticsearch, kibana, nginx, typescript/node.js, terraform, argocd statistics/ml/ai knowledge is a plus what you will do produce quality code and raise the bar for team performance design and develop scalable, maintainable, and secure software architecture for backend systems, including apis, microservices, and data storage solutions ensure performance, scalability, and security, while continuously optimising and updating architecture to incorporate new technologies and best practices collaborate with cross-functional teams of software, data and ml engineers communicate regularly with product managers and business stakeholders such as ad traders what you will bring experience delivering products across backend, data, and ml stacks experience building high-performance distributed systems enthusiasm for solving interesting problems "
+  },
+  "archived": true
+ },
+ "1001166934710_2822": {
+  "chat": "IT Outstaff Projects",
+  "chat_id": -1001166934710,
+  "msg_id": 2822,
+  "date": "2026-12-28T08:51:47+00:00",
+  "link": "https://t.me/it_outstaff_projects/2822",
+  "text": "We are looking for a Senior Database Administrator (MongoDB, SQL Server, AWS)\n\nRequirements:\n•  5+ years of experience as a production DBA\n•  3+ years with MongoDB in production (Atlas and self-managed / on-prem replica sets)\n•  3+ years with SQL Server in production (Always On HA, performance tuning, T-SQL, data warehouse)\n•  Hands-on experience with AWS RDS and S3 (including analytics/backup pipelines)\n•  Proven experience with PITR, snapshots, native SQL Server backups, RPO/RTO, and DR/restore drills\n•  Scripting skills in Python, Bash, or PowerShell\n•  Strong communication with developers and leadership; fluent English\n\nNice to have:\n• AWS Glue ETL (especially MongoDB-to-S3 or incremental loads)\n• Infrastructure as Code (Terraform or MongoDB Atlas provider)\n• Experience in financial services or other regulated environments (SOC 2, ISO 27001, bank due diligence)\n\n📩 Send your CV to cv@talentstoday.com",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "We are looking for a Senior Database Administrator (MongoDB, SQL Server, AWS)"
  }
 }
