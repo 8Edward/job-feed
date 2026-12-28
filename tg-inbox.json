@@ -17108,21 +17108,5 @@
   "fav": false,
   "source": "tg",
   "title": "Аналитик данных (специалист по отчётности) в Силовые машины"
- },
- "w_59f4dfc7323c": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n3ey2qhswz2q",
-  "date": "2026-11-28T15:05:21.243000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n3ey2qhswz2q | @remote-work-app.bsky.social | Staff Analytics Engineer | Bluesky |  | posted: 2026-11-28",
-  "status": "new",
-  "fav": false
  }
 }
