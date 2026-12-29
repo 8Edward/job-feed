@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 98 дн."
+   "why": "висит 99 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -16813,48 +16813,6 @@
   "status": "new",
   "fav": false
  },
- "w_61c1d3c4ab6a": {
-  "source": "web",
-  "title": "Senior / Staff Data Engineer (BI) – CEG Team",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/7529815",
-  "date": "2026-12-28T03:14:58-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/7529815 | Agoda (офис в Бангкоке) | Senior / Staff Data Engineer (BI) – CEG Team | Bangkok |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 82 дн."
-  },
-  "archived": true
- },
- "w_20e6c937716d": {
-  "source": "web",
-  "title": "Staff / Lead Data Engineer - Bidding (Bangkok based, relocation provided)",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/7282375",
-  "date": "2026-12-28T03:14:58-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/7282375 | Agoda (офис в Бангкоке) | Staff / Lead Data Engineer - Bidding (Bangkok based, relocation provided) | Bangkok |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 85 дн."
-  },
-  "archived": true
- },
  "w_6da1a7bfb683": {
   "source": "web",
   "title": "⚡ Remote Data Engineer at Oddball. ✅ Apply here: https:// jobicy.com/jobs/172948-data-en gineer",
@@ -16876,52 +16834,6 @@
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117867442786648133 | @Remotely@mastodon.social | ⚡ Remote Data Engineer at Oddball. ✅ Apply here: https:// jobicy.com/jobs/172948-data-en gineer | mastodon.world |  | posted: 2026-12-29",
   "status": "new",
   "fav": false
- },
- "1002129026036_559098": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 559098,
-  "date": "2026-12-29T04:33:49+00:00",
-  "link": "https://t.me/revacancy_global/559098",
-  "text": "🟥 Senior Systems Engineer (Data Engineer) | Senior | IC\n▫️ Strategic Data Systems | Government/Defense\n▫️ United States of America | Arlington, Washington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Systems Engineer (Data Engineer) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/strategic-data-systems-senior-systems-engineer-data-engineer-773089",
-   "title": "Senior Systems Engineer (Data Engineer)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "senior systems engineer location: the pentagon, washington, dc salary negotiable (depending on experience level) - full time with benefits the senior systems engineer will support data-driven decision-making for complex department of defense programs by applying systems engineering discipline, data analysis, and rapid visualization capabilities. this role will use government-provided enterprise software development and analytics tools, including advana where applicable, to develop code, applications, dashboards, and analytical products that improve access to global force management data initiative (gfm di) data, organizational data, and system features. the position translates operational needs into clear requirements, reliable data products, analytical models, and user-focused solutions that strengthen decision support and support the full system life cycle."
-  }
- },
- "1002129026036_559113": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 559113,
-  "date": "2026-12-29T04:39:52+00:00",
-  "link": "https://t.me/revacancy_global/559113",
-  "text": "🟥 Data Engineer | IC\n▫️ EllisDon | Construction\n▫️ 85k - 95k USD Annually\n▫️ Canada | Mississauga\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, azure, gcp, bigquery, mssql, mongodb\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ellisdon-data-engineer-773105",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "connect with us linkedin, instagram , facebook , twitter . thinking about a change? we recognize that the construction industry is changing at a rapid pace and we continually strive to be at the forefront. our core values empower people to deliver great careers to one another and develop creative solutions for complex problems on some of the most exciting projects. it doesn’t matter what your expertise and craft is – there are no boundaries. we are a group of professionals with a variety of expertise within pre-construction, construction, and post-construction. to learn more, check out our cradle to grave services and hear from our team directly about what a career at ellisdon could look like for you. as you can see, we are a diverse bunch. above all, we are a group of individuals with unique experiences and at ellisdon, we choose to celebrate the strength in our differences, every day. ellisdon’s commitment to inclusive diversity is to work together to create an environment where every employee feels safe to be their true and authentic self. ultimately, ellisdon’s purpose is to provide people with similar values the opportunity to achieve to their full potential; to deliver that opportunity for great careers to one another; and to contribute meaningfully to the community we share with others. in case you’re curious, here’s what the industry thinks of us and some of the impacts we've made to the communities we work in and our latest impact report , highlighting how we're putting our values into practice in areas such as the climate & environment, inclusive diversity, indigenous relations, and health and safety. as a data engineer, you will be responsible for: lead the design and development of high‑throughput data platforms and pipelines supporting operational, analytical, and ai-driven workloads collaborate with business and technology stakeholders to identify data sources, map end‑to‑end data flows, and uncover opportunities for new data acquisition and innovative uses of existing data design, build, test, and maintain scalable and secure data management systems, integrating modern data and ai-enabling technologies into existing enterprise architectures develop and operate robust etl/elt pipelines to ingest internal and external data into ellisdon’s cloud-based data lake and data warehouses enable ai and advanced analytics use cases by preparing high‑quality, well‑governed datasets suitable for machine learning, large language models (llms), and other intelligent applications apply ai‑assisted techniques to improve data engineering workflows, such as automated data validation, anomaly detection, metadata enrichment, and pipeline optimization continuously improve data pipelines with a strong focus on automation, reliability, observability, performance, and data quality provide input and feedback to support continuous improvement in team processes, standards, and tooling offer technical thought leadership across data solutions, ensuring designs m"
-  }
  },
  "1002129026036_559175": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17140,5 +17052,118 @@
    "countries": [],
    "text": "we are looking for a power bi developer to join and support expanding engineering throughout reusable reporting components and automated testing, supporting the emea development window from glasgow and global operational resilience. this position sits within the security testing & risk (str) data management team in morgan stanley cybersecurity. our team develops and operates governed data, analytics and executive reporting products covering security testing, findings, remediation, performance and emerging cyber risks. the role combines hands-on engineering with accountable domain ownership, timezone coverage and disciplined delivery governance. in the technology division, we leverage innovation to build the connections and capabilities that power our firm, enabling our clients and colleagues to redefine markets and shape the future of our communities. this is a power bi developer position at associate level, which is part of the job family responsible for providing specialist data analysis and expertise that drive decision-making and business insights as well as crafting data pipelines, implementing data models, and optimizing data processes for improved data accuracy and accessibility, including applying machine learning and ai-based techniques. since 1935, morgan stanley is known as a global leader in financial services, always evolving and innovating to better serve our clients and our communities in more than 40 countries around the world. what you'll do in the role: design and deliver executive-level power bi dashboards, transforming complex cybersecurity data into actionable insights while adhering to approved reporting templates, metric definitions, and quality standards. develop and maintain power bi reports, reusable semantic models, dax measures, and power query transformations. integrate snowflake and enterprise data sources using sql, ensuring data accuracy, traceability, and quality through reconciliation and validation controls. optimise reporting performance, refresh reliability, model efficiency, and query execution while reducing manual reporting processes. translate stakeholder requirements into prioritised jira tasks, technical designs, acceptance criteria, and delivery plans. conduct functional, regression, and user acceptance testing, manage defects, and ensure appropriate approvals and controls before production deployment. maintain version-controlled code, data lineage, technical documentation, operational runbooks, and deployment and recovery procedures. leverage approved microsoft copilot and github copilot tools to support development, documentation, and automation, ensuring compliance with security and confidentiality standards. take ownership of assigned reporting products, including development, testing, deployment, ongoing support, and operational resilience. coordinate emea/uk development activities from glasgow, managing priorities, escalations, and handovers with north america and apac teams. drive engineering bes"
   }
+ },
+ "1002129026036_559339": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 559339,
+  "date": "2026-12-29T06:13:51+00:00",
+  "link": "https://t.me/revacancy_global/559339",
+  "text": "🟩 Data Engineer I (SAS) | Junior | IC\n▫️ Oklahoma State System of Higher Education\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sas\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer I (SAS) Junior IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "1002129026036_559353": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 559353,
+  "date": "2026-12-29T06:15:28+00:00",
+  "link": "https://t.me/revacancy_global/559353",
+  "text": "🟨 Data Platform Engineer — Cloud BI (EMEA) | 3 year(s) | Middle | IC\n▫️ Synnex | Technology distribution\n▫️ Spain | Barcelona\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, airflow, snowflake, terraform, azure_devops, git\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Platform Engineer — Cloud BI (EMEA) 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/synnex-data-platform-engineer-cloud-bi-emea-773380",
+   "title": "Data Platform Engineer — Cloud BI (EMEA)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "why choose td synnex: td synnex is a fortune 100 company with over $58 billion in revenue (nyse: snx), recognized as one of the world’s leading technology distributors and solutions aggregators . with a diverse team of 24,000 employees operating across more than 100 countries , we support over 150,000 customers in maximizing the value of their technology investments, driving business results, and unlocking growth opportunities. td synnex is a certified great place to work , celebrated for our dynamic culture and comprehensive benefits. our diverse workforce is our greatest strength, fostering success and inclusivity . about role and team: the cloud systems & services team is responsible for the vendor purchasing, credit monitoring and billing process of their assigned vendors. this includes offering shared services through td synnex owned shared service center outsourced to service partners. job purpose: to be the technical backbone of the cloud bi data platform: building and running the ingestion, orchestration and deployment foundations that bring data from aws, gcp, azure and partner sources into snowflake and power bi, and setting the engineering standards the team follows. the platform is in transition (airflow has recently moved to aks and some flows are still manual), so the role combines hands-on engineering with real influence on how it matures, as the second owner of a platform that today depends on very few people. responsibilities: design, run and evolve the ingestion and orchestration layer: airflow on aks, deployed with terraform, helm and azure devops. build config-driven pipelines so that adding a new source means writing a config file, not building a new pipeline. make the platform reliable by design: high availability, zero-downtime deployments, monitoring and alerting, and cost-aware sizing. define engineering standards and reference patterns (pipeline shape, environments, secrets, error handling, documentation) and help the team adopt them. support the data scientists and power bi developers who own the dbt models on snowflake: project structure, source contracts, freshness checks, tests and ci/cd. take over existing ingestion flows and bring manual or scripted jobs into the orchestrator, including the aws billing-data (cur) pipeline, the microsoft api extractions and the gcp billing flows. troubleshoot production issues, find the root cause and fix the class of problem, not just the instance. document as you build, so that no pipeline depends on a single person, and be able to deploy, roll back and triage the platform alongside its current owner. take part in architecture decisions and explain the trade-offs (cost, security, simplicity) to technical and non-technical stakeholders. knowledge skills and experience: 3+ years of experience building and running data pipelines in production.solid sql and python. hands-on experience with a workflow orchestrator (airflow preferred) and a cloud data warehouse (snowflake preferred). gi"
+  }
+ },
+ "w_4ad13b9917a5": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "WOO X",
+  "location": "APAC",
+  "comp": "",
+  "site": "Jobicy",
+  "link": "https://jobicy.com/jobs/172968-senior-data-engineer",
+  "date": "2026-12-29T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://jobicy.com/jobs/172968-senior-data-engineer | WOO X | Senior Data Engineer | APAC | posted: 2026-12-29",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 60 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_559392": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 559392,
+  "date": "2026-12-29T06:42:18+00:00",
+  "link": "https://t.me/revacancy_global/559392",
+  "text": "🟥 Data Engineer-Data Platforms-SnowFlake | 12 year(s) | Senior | IC\n▫️ IBM | IT services and consulting\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Data Platforms-SnowFlake 12 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "none": true
+  }
+ },
+ "w_4e740ec7572c": {
+  "source": "web",
+  "title": "AWS Data Engineer",
+  "company": "KRIMDA",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32153914",
+  "date": "2026-12-29T06:26:12.786000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32153914 | KRIMDA | AWS Data Engineer | Удалённо · весь мир |  | posted: 2026-12-29",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_520c3f22735c": {
+  "source": "web",
+  "title": "⚡ Remote Data Engineer, AI & Analytics (FTC) at Masabi. ✅ Apply here: https:// jobicy.com/jobs/172995-data-en gineer-ai-analytics-ftc-2",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117868206974399499",
+  "date": "2026-12-29T06:35:07+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117868206974399499 | @Remotely@mastodon.social | ⚡ Remote Data Engineer, AI & Analytics (FTC) at Masabi. ✅ Apply here: https:// jobicy.com/jobs/172995-data-en gineer-ai-analytics-ftc-2 | mastodon.world |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
  }
 }
