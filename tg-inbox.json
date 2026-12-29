@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_39d461b606b1": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 117 дн."
+   "why": "висит 118 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 91 дн."
+   "why": "висит 92 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "1002129026036_472337": {
@@ -6821,7 +6821,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139954336 | START | Data Engineer | Москва |  | posted: 2026-11-29",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_2039ada150db": {
   "source": "web",
@@ -16959,52 +16964,6 @@
   "source": "tg",
   "title": "Data Engineer"
  },
- "1002129026036_559738": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 559738,
-  "date": "2026-12-29T10:11:06+00:00",
-  "link": "https://t.me/revacancy_global/559738",
-  "text": "🟪 Data Engineering & AI Solutions Lead, Vice President | 10 year(s) | Senior | Lead\n▫️ MUFG | Banking and Financial Services\n▫️ 150k - 205k USD Annually\n▫️ United States of America | Jersey City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, databricks, aws, pyspark, python, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineering & AI Solutions Lead, Vice President 10 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/mufg-data-engineering-ai-solutions-lead-vice-president-773838",
-   "title": "Data Engineering & AI Solutions Lead, Vice President",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "make your mark with impactful and meaningful work. discover your opportunity with mitsubishi ufj financial group (mufg), one of the world’s leading financial groups. with operations in over 50 countries, we combine global presence with over 360 years of japanese heritage. guided by the mufg way, we are committed to empowering a brighter future, creating a space where you can make meaningful contributions and thrive. our commitment to impact, growth, and wellbeing is at the heart of the employee experience. here, your perspective is valued. your growth is supported. your potential is empowered. join mufg – your brighter future starts here. the selected colleague will work at an mufg office or client sites four days per week and work remotely one day. a member of our recruitment team will provide more details. the enterprise data pipeline team within technology is driving a strategic transformation that is foundational to the enterprise data strategy, accelerating how we design, deliver, and scale critical business outcomes. we are seeking an experienced data engineering & ai solutions lead to design and deliver scalable enterprise data platforms, automated ingestion frameworks, and ai-enabled solutions within the banking and financial services industry. the ideal candidate will bring deep expertise in metadata-driven data engineering, cloud data platforms, automated data pipeline ingestion, data governance, and enterprise-scale data architecture, complemented by hands-on experience with ai-assisted software engineering and agentic ai solutions. a key focus of this role is building reusable, metadata-driven and configuration-based data ingestion frameworks that accelerate source onboarding, minimize custom development, improve data quality, and provide reliable, scalable processing across cloud and on-premises environments. in this role, you will partner closely with technology and business leaders to architect, build, and modernize mission-critical enterprise data applications across both on-premises and cloud environments (aws). leveraging modern data platforms such as snowflake and starburst, you will play a key role in enabling trusted, scalable, and high-performing data solutions that drive strategic decision-making and business value across the organization. responsibilities: partner with business and technology stakeholders to understand requirements and deliver scalable, secure, and data-driven solutions aligned with strategic objectives. architect, design, and implement enterprise-scale data lakes, data warehouses, data marts, and data apis across cloud and on-premises environments. design and develop automated, metadata-driven data ingestion and pipeline frameworks that enable configuration-based onboarding of new data sources with minimal source-specific development. build reusable ingestion capabilities supporting batch and near-real-time processing, full and incremental loads, databases, files, apis, streaming sources, schema evolution"
-  }
- },
- "1002129026036_559745": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 559745,
-  "date": "2026-12-29T10:11:41+00:00",
-  "link": "https://t.me/revacancy_global/559745",
-  "text": "🟪 Sr. Security Data Engineer & Developer | 10 year(s) | Senior | IC\n▫️ MUFG | Financial services\n▫️ 103k - 168k USD Annually\n▫️ United States of America | Jersey City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, javascript, sql, snowflake, kafka, aws, airflow\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr. Security Data Engineer & Developer 10 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/mufg-sr-security-data-engineer-developer-773847",
-   "title": "Sr. Security Data Engineer & Developer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "do you want your voice heard and your actions to count? discover your opportunity with mitsubishi ufj financial group (mufg), one of the world’s leading financial groups. across the globe, we’re 150,000 colleagues, striving to make a difference for every client, organization, and community we serve. we stand for our values, building long-term relationships, serving society, and fostering shared and sustainable growth for a better world. with a vision to be the world’s most trusted financial group, it’s part of our culture to put people first, listen to new and diverse ideas and collaborate toward greater innovation, speed and agility. this means investing in talent, technologies, and tools that empower you to own your career. join mufg, where being inspired is expected and making a meaningful impact is rewarded. the selected colleague will work at an mufg office or client sites four days per week and work remotely one day. a member of our recruitment team will provide more details. job overview: mufg is seeking a highly motivated sr. security data engineer and developer as part of the security engineering team to design and implement cutting-edge technology to improve security posture. this is a senior role that drives engineering standards and implementation across global deployment. responsibilities: hands on development experience for python, javascript (server side), sql and other programming languages to build the integration using ai-assisted coding . ability to build ai agents and automation for research and repetitive tasks . architect, build and maintain high-volume, high-fidelity security data management using cribl (etl) & snowflake (data lakehouse) platforms to support siem , soar, ueba and detection engineering use cases lead the cribl implementation with data ingestion, normalization, enrichment, and correlation of raw security telemetry, including logs, events, metrics, alerts, config, scanning and other data types define and enforce data standards, schemas, and normalization frameworks across using data standards. (primary responsibility) · various log sources data (ocsf data format) · mufg iam (scim data format) and cmdb (asset info) data · vulnerability data, ocsf format with cve (common vulnerabilities and exposures) format and cvss partner with security operations, threat detection, grc and other engineering teams to translate security requirements into scalable data solutions. serve as a technical authority and mentor, influencing data engineering, security analytics and platform strategy. drive continuous improvement in data reliability, performance, and cost efficiency. manage data governance with various reporting and quality checks. research and look for opportunities to adopt the best practices and industry standards identify opportunities to enhance the current baseline processes and configuration produce engineering, integration and process related documentation. manage vendor relationships to drive roadmap, solution d"
-  }
- },
  "1001454051708_1074": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -17017,66 +16976,6 @@
   "fav": false,
   "source": "tg",
   "title": "Senior Analytics Engineer, Growth Alliance"
- },
- "1001321264581_3491": {
-  "chat": "Data Science Jobs",
-  "chat_id": -1001321264581,
-  "msg_id": 3491,
-  "date": "2026-12-29T11:01:50+00:00",
-  "link": "https://t.me/datasciencejobs/3491",
-  "text": "#вакансия #DataEngineer #SQL #Spark #Hadoop #vacancy #job #работа \n\nВакансия: Data Engeneer\nФормат: Офис Москва\nПроект: В2С банк\nОпыт: от 2х лет\n\nТребования к кандидату:\n- SQL - уверенные знания, опыт разработки хранимых процедур\n- Опыт работы с одной из реляционных СУБД (Oracle, MS SQL Server, PostgreSQL, MySQL, Teradata и др.)\n- Понимание основ построения хранилищ данных, создание моделей данных\n- Опыт работы в финансовом секторе\n- Понимание принципов и инструментария CI/CD (Git/Bitbucket).\n- Навыки работы с системами контроля версий (GIT)\n \nБудет плюсом:\n- Опыт работы с инструментарием Hadoop (Spark, Hive, HDFS, YARN)\n- Опыт разработки отчетов в BI системах\n- Опыт работ с DWH\n \nЗадачи (чем предстоит заниматься):\n- Построение витрин данных - разработка новых, оптимизация существующих\n- Проектирование и разработка, тестирование и внедрение ETL процессов\n- Настройка потоков данных из систем источников, их мониторинг, оптимизация\n- Ведение технической документации (Confluence)\nСтек технологий: Hadoop, Spark, Hive, SQL, Scala.\n\nЗарплата:\n200-220 на руки\n\nКонтакт: @wavekate",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Вакансия: Data Engeneer",
-  "archived": true
- },
- "1002129026036_559800": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 559800,
-  "date": "2026-12-29T11:09:12+00:00",
-  "link": "https://t.me/revacancy_global/559800",
-  "text": "🟥 Site Reliability Engineer – Data & Analytics Platform (m/f/d) – with salary details | IC\n▫️ Covestro | Chemicals\n▫️ 77.6k - 93.9k EUR Annually\n▫️ Germany | Leverkusen\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, terraform, python, servicenow\nTags: #red #it #sre\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Site Reliability Engineer – Data & Analytics Platform (m/f/d) – with salary details IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/covestro-site-reliability-engineer-data-analytics-platform-m-f-d-with-salary-details-773913",
-   "title": "Site Reliability Engineer – Data & Analytics Platform (m/f/d) – with salary details",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are covestro. we are curious. we are courageous. we are colorful. we refine chemical material solutions with game-changing products. let us empower you to push boundaries. join us and our 18.000 colleagues now and together we will make the world a brighter place. do you want to make sure that people at covestro can rely on data every single day? as a site reliability engineer within our global data & analytics platform team, you'll bring software engineering and automation to operations, so that our data pipelines, data products and data mesh services on aws run reliably, securely and cost-efficiently. our data & analytics platform is built as a data mesh on aws: business domains publish their own data products, which people and ai agents find through a central catalogue. with covestro's move to sap s/4hana as its erp system, it becomes even more important that our data is available and up to date. our ambition is to shift platform operations from manual ticket handling to automation, observability and ai-assisted processes. you'll work in an international team of internal specialists and external partners in a hands-on role with real room to shape things. in addition to our wide range of benefits, a full-time position comes with an attractive starting salary between eur 77,600 and eur 93,900 per year , plus a variable component. your starting salary will be determined based on your qualifications and professional experience. what you'll shape with us together with product owners and service owners, you define and implement practical reliability standards, service level indicators (slis) and service level objectives (slos), and set up monitoring and alerting for our data pipelines, data products and the central data catalogue using infrastructure as code and ci/cd, you automate how we provision, deploy, configure, scale and maintain infrastructure on aws you improve observability, incident triage and root-cause analysis, learn from every incident together with the team and fix recurring pipeline failures at their source together with engineers and data domains, you make sure from the start that pipelines and services are robust, performant and production-ready, including during the migration of our sap sources to s/4hana you reduce manual operational work through self-service offerings, runbooks, safe automated remediation and ai-assisted incident diagnostics you make deployments safer, strengthen it security and reduce costs; together with finops you investigate cloud cost anomalies and help clarify responsibilities for support and escalation you actively contribute to incident, request and problem processes in servicenow and to service reviews with our external operations partner, and you introduce ai-assisted ticket triage and automated kpi reporting you work closely with the product owner, applied ai engineer, data owners, business data offices, sap basis and bw teams, it operations, change advisory board, cloud infrastructure, cyber secur"
-  }
- },
- "1002129026036_559804": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 559804,
-  "date": "2026-12-29T11:09:43+00:00",
-  "link": "https://t.me/revacancy_global/559804",
-  "text": "🟪 Applied AI Engineer – Data & Analytics Platform (m/f/d) – with salary details | IC\n▫️ Covestro | Chemicals and materials\n▫️ 89.4k - 108.5k EUR Annually\n▫️ Germany | Leverkusen\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, pyspark, sql, aws, lambda, s3\nTags: #purple #it #aiengineer\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Applied AI Engineer – Data & Analytics Platform (m/f/d) – with salary details IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/covestro-applied-ai-engineer-data-analytics-platform-m-f-d-with-salary-details-773917",
-   "title": "Applied AI Engineer – Data & Analytics Platform (m/f/d) – with salary details",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are covestro. we are curious. we are courageous. we are colorful. we refine chemical material solutions with game-changing products. let us empower you to push boundaries. join us and our 18.000 colleagues now and together we will make the world a brighter place. do you want to help shape how a global company works with data and ai? as an applied ai engineer in our global data & analytics platform team, you will develop the data integrations and agentic services through which people and ai agents create and use data pipelines at covestro. our data & analytics platform is built as a data mesh on aws: business domains publish their own data products, which are discoverable through a central catalogue and whose pipelines are centrally monitored. our goal is for finding, transforming and publishing data to take minutes instead of weeks – and for ai agents to build data pipelines autonomously within clear guardrails. you will join an international team of internal specialists and external partners in a hands-on role that combines data engineering on aws with the targeted development of agentic tooling. in addition to our wide range of benefits, a full-time position comes with an attractive starting salary between eur 89,400 and eur 108,500 per year , plus a variable component. your starting salary will be determined based on your qualifications and professional experience. what you'll shape with us you design, develop, test and operate reliable data integrations from erp systems, web apis, databases and plant data systems on your own responsibility – and are accountable for architecture, stability and standards you actively drive agentic data engineering: you develop mcp servers (model context protocol) and tools that allow ai agents to build, test, deploy and publish data pipelines in our data mesh you build a library of ingestion templates, agent skills and coding rules, so that engineers and ai agents have the sap and source-system knowledge they need at hand you develop evaluations and quality gates for agent-built pipelines, from automated tests and data quality and policy checks through to regression tests and human review before go-live you design agentic services and mcp data access apis so that agents act securely and exclusively with the rights of the calling user – with least-privilege credentials, protection against prompt injection and a full audit trail working closely with the product owner, sap basis and bw teams, data owners, business data offices, sre, cyber security and data protection, you deliver solutions within agreed architectural and governance guardrails together with our onboarding expert, you coach data engineers in the business data offices and external developers in agent-assisted data engineering and actively drive platform adoption what makes you stand out you have completed a degree in computer science, information systems, information technology or a related field, or bring equivalent practical experience; strong s"
-  }
  },
  "w_3abf2ec1621e": {
   "source": "web",
@@ -17092,7 +16991,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39733 | Wildberries (RWB) | Data Analyst в направление Cross-border | Удалённо · Москва |  | posted: 2026-12-29",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 34 дн."
+  },
+  "archived": true
  },
  "w_5f61a7ea273e": {
   "source": "web",
@@ -17109,6 +17013,80 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api | Banco Plata, S.A., Institución de Banca Múltiple | Risk Data Analyst [Integrated Risk Management] | Worldwide |  | posted: 2026-12-29",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 57 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_559940": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 559940,
+  "date": "2026-12-29T12:37:56+00:00",
+  "link": "https://t.me/revacancy_global/559940",
+  "text": "🟪 Sr. Data Engineer III (6945) | 10 year(s) | Senior | IC\n▫️ MetroStar | Technology services\n▫️ 200k - 223k USD Annually\n▫️ United States of America | Washington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, nifi, kafka, terraform, aws, ansible, golang, bash\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Sr. Data Engineer III (6945) 10 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/metrostar-sr-data-engineer-iii-6945-774076",
+   "title": "Sr. Data Engineer III (6945)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: sr. data engineer iii (6945) location: washington, dc as sr. data engineer iii , you’ll work with team members to build, deploy, and operate data pipelines and data engineering components to migrate data into next-generation platforms. in this role, you will be responsible for building robust, scalable data pipelines while working collaboratively with cross-functional teams to ensure seamless integration, optimized performance, and efficient delivery of solutions. we know that you can’t have great technology services without amazing people. at metrostar, we are obsessed with our people and have led a two-decade legacy of building the best and brightest teams. because we know our future relies on our deep understanding and relentless focus on our people, we live by our mission: a passion for our people. value for our customers. if you think you can see yourself delivering our mission and pursuing our goals with us, then check out the job description below! what you’ll do: work with ai team members to operationalize data pipelines and ml tasks. provide day-to-day support of deploying python-native ml pipelines and perform data engineering tasks to enable ai/ml capabilities. present results to a diverse audience in presentation or report form. support architectural leadership, technical support, and advisement services to ensure identity management system technologies are integrated and meeting the appropriate security requirements. support leadership who engage with senior level executives at a public facing federal agency and provide subject matter expertise in security architecture and other key domain areas. what you’ll need to succeed: ts/sci with an active ci polygraph clearance 10 years of proven experience in data engineering, with strong expertise in designing, developing, and maintaining data ingestion, transformation, and loading pipelines and components expert experience with infrastructure-as-code (iac) tools, including terraform, cloudformation, or ansible, to automate deployment of data pipeline cloud infrastructure strong experience with rmf security principles and implementing security controls for data pipelines expert scripting and programming skills in languages such as go, python, and bash expert experience with data pipeline tools and technologies such as nifi and kafka strong communication skills, with the ability to clearly convey complex technical concepts salary range: $200,000.00 – $223,000.00 the salary range for this position is determined based on qualifications, skills, and relevant experience. the final salary offered will be determined based on several factors including: the candidate's professional background and relevant work experience the specific responsibilities of the role and organizational needs internal equity and alignment with current team compensation this role is also eligible for additional compensation, subject to the terms and policies of metrostar, which may include: performance-based bonuses"
+  }
+ },
+ "1002129026036_559959": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 559959,
+  "date": "2026-12-29T12:45:34+00:00",
+  "link": "https://t.me/revacancy_global/559959",
+  "text": "🟥 Senior Data Engineer | 3 year(s) | Senior | IC\n▫️ VELUX | Building materials\n▫️ Hungary | Budapest\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, dbt, python, sql\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 3 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/velux-senior-data-engineer-774096",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we are looking for a new colleague in budapest to join our international team as a data engineer. as a data engineer, you will design, build, and maintain robust data pipelines, ensuring a strong foundation in reliable infrastructure. you will create domain-oriented data products utilizing tools like snowflake, dbt, and confluent kafka, while implementing modern devops practices, including ci/cd, to drive efficient data integration and delivery. what you’ll do : design, build and optimise etl and elt pipelines. collect and integrate data from databases, apis, external providers, and streaming platforms, including iot sources. test data quality, tune pipeline performance, and troubleshoot issues that affect data accuracy or delivery. work with data scientists and analysts to understand their data needs and provide clean data for analytics and ai. use ci/cd to test and deploy changes to data pipelines and products. help define security standards, monitor and document data products, and communicate data errors to the business. evaluate new data engineering practices and apply them where they can improve data quality or infrastructure. what you will bring into the organisation : 3+ years of experience in data engineering, with a solid background in data pipeline development proficiency in data modelling, etl/elt processes experience with using snowflake and dbt is beneficial experience with cloud-based data platforms and services (preferred cloud is azure) proficient in programming languages like python and sql for data processing effective problem-solving and communication skills, and high level of responsibility for handling both individual assignments and team efforts what we offer : you’ll build your data engineering expertise across the full lifecycle of a data product, from integrating a new source to deploying and monitoring it. hybrid working, with three days per week in the office and two days working from home modern office facilities in the center of budapest cafeteria benefits medicover health insurance learning, career development and internal mobility opportunities across the velux group ready to apply? please submit your cv and application. we treat all enquiries confidentially. you can learn more about working at velux and our recruitment process on the velux website . about velux in the velux group, we offer you a world of opportunities and the chance to create a bright future. from the forefront of the roof window category, we enable those who live, work and play under the roof to transform their spaces and live a healthier everyday life with more daylight and fresh air. the velux group is an international, family-owned business with strong financial roots and each year we can create real impact by reinvesting in society, our employees and planet through our foundations. with 20 production companies in 12 countries and sales companies in 37 countries, our products are widely available. we employ around 12,000 people, and our company"
+  }
+ },
+ "1002129026036_559975": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 559975,
+  "date": "2026-12-29T12:59:02+00:00",
+  "link": "https://t.me/revacancy_global/559975",
+  "text": "⬜️ Data Engineer | IC\n▫️ Ig | Financial technology\n▫️ Poland\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: gcp, bigquery, kafka, airflow, dbt, python, sql\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ig-data-engineer-774112",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job title data engineer job description compensation details will be shared by the recruiter during the first interview. so, who are we? ig group is a ftse 100 fintech operating across five continents, serving over 1.4m customers and handling billions of dollars in transactions – built on scale, trust, and proof. we didn't pivot to innovation; it's how we've always operated. what that means for the people who work here is real: genuinely complex problems to solve, the technology and resources to tackle them properly, and the kind of scope that's rare in established businesses. the bar is high – bring a curious and forward-thinking mindset and we'll give you the platform to define what comes next. join us at ig – the future gets built here. your team ig’s data function is a central capability serving both central and divisional business lines across the entire ig estate. the data engineering team is responsible for the platforms that underpin analytics, reporting, compliance, and client-facing data products, and that will increasingly power ai and machine-learning use cases across the firm. the current data landscape reflects ig’s growth: a combination of gcp-native capabilities, on-premises systems, and a legacy aws data platform. the strategic direction — endorsed by the cdo and executive-is clear: consolidate onto gcp, raise the bar on data quality, and enable self-service access to trusted data for teams across the business. your role in the team’s success as a data engineer, build, and operate the data pipelines and platform capabilities that power ig’s analytics, compliance, and ai ambitions. working within a squad led by the data engineering team lead, you will be a key technical contributor to ig’s gcp consolidation programme — tackling complex ingestion, transformation, and reliability challenges with a high standard of craft. you will also play a meaningful role in raising the bar for the wider team: mentoring junior engineers, championing data quality, and helping to define how the squad builds and operates at scale. what you’ll do design and build robust batch and real-time data pipelines on gcp, including kafka-based event streams, bigquery transformations, and airflow-orchestrated workflows, as part of the gcp consolidation and medallion architecture build-out own data quality within your delivery area: define and implement data contracts, quality checks, and observability instrumentation so that pipeline health is visible and slas are met develop and maintain in-house connectors and third-party native integrations that form part of ig’s ingestion estate, ensuring resilience, monitoring, and long-term maintainability contribute to engineering standards and best practices across the squad — including code review, dbt modelling patterns, ci/cd pipeline hygiene, and change control for shared datasets support feature engineering and model data pipelines for data science, and help lay the foundations for ai-ready data — including lineage,"
+  }
  }
 }
