@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 96 дн."
+   "why": "висит 97 дн."
   }
  },
  "w_21438d9126b0": {
@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 101 дн."
+   "why": "висит 102 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_983610b51830": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 83 дн."
+   "why": "висит 84 дн."
   }
  },
  "w_076b08a90289": {
@@ -4923,40 +4923,6 @@
    "text": "senior/staff data engineer (x/f/m) set a new pulse for healthcare! we’re hiring a senior or staff data engineer for the analytics platform team in the business performance domain. we’re building the data platform we’d want to use ourselves. anyone at doctolib can ask a question about their product, their market or their team, and get an answer they can trust, with its source attached, in the time it takes to ask. agents will take on more and more of the modelling work, and data engineers will design how the whole system runs: how data gets modelled, what each metric means, which checks every change goes through, and which decisions stay with a person. doctolib handles sensible data, so this has to be done carefully, and done well. what you'll do your responsibilities include but are not limited to: design our ai-native data development lifecycle. agents turn a feature team’s or analyst’s need into dbt models, tests and documentation, then open a pull request. you define the conventions they follow and review what matters. build and evolve core data products on bigquery, dbt and dagster: standard product datamarts (entities, users, usage), certified company kpis and the semantic layer behind them. each one has an owner, freshness slas, lineage, tests and monitoring from day one. capture what our data means (definitions, ontology, metadata, modelling conventions) as machine-readable context that people and agents can both rely on. turn rules into enforcement: data contracts with source-owning teams, trust tiers, privacy classification, and ci checks that make violations impossible. bring data in from day one (“data first”). join feature teams during tech scoping so data is designed, classified and available on the day a feature ships. keep the platform lean and reliable. own bigquery performance and cost, detect when sources change, and retire unused assets, increasingly through maintenance agents you design. turn every incident into a new test, a new guardrail and better context, so the same type of error can’t happen twice. at staff level, set architecture principles for the platform, lead initiatives across teams (data & ai platform, data governance, business analysts), and coach engineers as they move from building to designing systems. who you are before you read on: if you don't have the exact profile described below, but you feel this job description matches your skill set, we still encourage you to apply. you'll be a great fit if you: have significant experience (typically 5+ years) building and running production data systems at scale (billions of rows) bigquery skills (or the equivalent on snowflake or redshift) and strong python have deep hands-on experience with dbt and data modelling, and with an orchestrator such as dagster or airflow use ai coding assistants and agents in your daily work, and are curious about how far they can go and where they need guardrails think in systems: you’d rather build the thing that solves a whole class o"
   }
  },
- "w_fda107bb3f8c": {
-  "source": "web",
-  "title": "Senior Data Analyst (Medtech)",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38316153",
-  "date": "2026-11-29T07:42:06.174538+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38316153 | Finder.work (удалёнка) | Senior Data Analyst (Medtech) | Удалённо |  | posted: 2026-11-29",
-  "status": "new",
-  "fav": false
- },
- "w_96c50d37a6c5": {
-  "source": "web",
-  "title": "Senior Data Engineer (MedTech)",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38315501",
-  "date": "2026-11-29T07:42:06.175535+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38315501 | Finder.work (удалёнка) | Senior Data Engineer (MedTech) | Удалённо |  | posted: 2026-11-29",
-  "status": "new",
-  "fav": false
- },
  "w_a2f0677a44c6": {
   "source": "web",
   "title": "Аналитик данных сейлз и маркетинг",
@@ -4972,7 +4938,12 @@
   ],
   "pipeline_line": "- [ ] https://finder.work/vacancies/38309349 | Finder.work (удалёнка) | Аналитик данных сейлз и маркетинг | Удалённо |  | posted: 2026-11-29",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_c83521679592": {
   "source": "web",
@@ -9437,7 +9408,12 @@
    "remote"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1002035118864_2956": {
   "chat": "Data Вакансии",
@@ -12025,7 +12001,12 @@
   "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540 | Arsipa GmbH | Senior Data Engineer (w/m/d) - Berlin | Homeoffice, Remote | posted: 2026-12-16",
   "tags": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1001454051708_1021": {
   "chat": "Data Engineering Jobs",
@@ -17163,6 +17144,177 @@
    "dataengineering"
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117868206974399499 | @Remotely@mastodon.social | ⚡ Remote Data Engineer, AI & Analytics (FTC) at Masabi. ✅ Apply here: https:// jobicy.com/jobs/172995-data-en gineer-ai-analytics-ftc-2 | mastodon.world |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_3a41f7956898": {
+  "source": "web",
+  "title": "#22 Forward Deployed Airflow Specialist",
+  "company": "Muttdata",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32156262",
+  "date": "2026-12-29T07:50:57.836000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32156262 | Muttdata | #22 Forward Deployed Airflow Specialist | Удалённо · весь мир |  | posted: 2026-12-29",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_96c50d37a6c5": {
+  "source": "web",
+  "title": "Senior Data Engineer (MedTech)",
+  "company": "Finder.work (удалёнка)",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Finder.work (удалёнка)",
+  "link": "https://finder.work/vacancies/38315501",
+  "date": "2026-12-29T07:59:53.946665+00:00",
+  "tags": [
+   "remote",
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://finder.work/vacancies/38315501 | Finder.work (удалёнка) | Senior Data Engineer (MedTech) | Удалённо |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_dee43880c753": {
+  "source": "web",
+  "title": "⚡ Remote Data Engineer, AI & Analytics (Remote – Contractor) at Masabi. ✅ Apply here: https:// jobicy.com/jobs/172999-data-en…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117868284286432990",
+  "date": "2026-12-29T06:54:47+00:00",
+  "tags": [
+   "contract",
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117868284286432990 | @Remotely@mastodon.social | ⚡ Remote Data Engineer, AI & Analytics (Remote – Contractor) at Masabi. ✅ Apply here: https:// jobicy.com/jobs/172999-data-en… | mastodon.world |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_6b2e083a6c52": {
+  "source": "web",
+  "title": "BI Analyst",
+  "company": "Ohio Cat",
+  "location": "Удалённо · Broadview Heights, OH",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/bi-analyst-at-ohio-cat-4473143711",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/bi-analyst-at-ohio-cat-4473143711 | Ohio Cat | BI Analyst | Удалённо · Broadview Heights, OH |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_2ec115681c5a": {
+  "source": "web",
+  "title": "Business Data Analyst II",
+  "company": "DHL Supply Chain",
+  "location": "Удалённо · San Jose, CA",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4503911721",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/business-data-analyst-ii-at-dhl-supply-chain-4503911721 | DHL Supply Chain | Business Data Analyst II | Удалённо · San Jose, CA |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
+ },
+ "w_057b765f0071": {
+  "source": "web",
+  "title": "Data Engineer - Mid Level",
+  "company": "USAA",
+  "location": "Удалённо · Phoenix, AZ",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-engineer-mid-level-at-usaa-4496490341",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-engineer-mid-level-at-usaa-4496490341 | USAA | Data Engineer - Mid Level | Удалённо · Phoenix, AZ |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_8394d8b4dcf5": {
+  "source": "web",
+  "title": "Data Engineer - Intermediate",
+  "company": "USAA",
+  "location": "Удалённо · Phoenix, AZ",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-engineer-intermediate-at-usaa-4496482827",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-engineer-intermediate-at-usaa-4496482827 | USAA | Data Engineer - Intermediate | Удалённо · Phoenix, AZ |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_a5ca3c792def": {
+  "source": "web",
+  "title": "Data Engineer, BI and Analytics",
+  "company": "BoldX Talent",
+  "location": "Удалённо · Las Vegas Metropolitan Area",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-engineer-bi-and-analytics-at-boldx-talent-4506860380",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-engineer-bi-and-analytics-at-boldx-talent-4506860380 | BoldX Talent | Data Engineer, BI and Analytics | Удалённо · Las Vegas Metropolitan Area |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_1e403c0c21cf": {
+  "source": "web",
+  "title": "Старший инженер доступности баз данных",
+  "company": "VK · Дата-сервисы VK Tech",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "VK",
+  "link": "https://team.vk.company/vacancy/55034/",
+  "date": "2026-12-29T07:59:54.000698+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_9efa9030a215": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx",
+  "date": "2026-12-29T07:59:54.001353+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_cff1403e6e62": {
+  "source": "web",
+  "title": "Аналитик данных, Группа аналитики контактного центра",
+  "company": "Ozon",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra",
+  "date": "2026-12-29T07:59:54.002665+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-29",
   "status": "new",
   "fav": false
  }
