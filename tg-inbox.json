@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 115 дн."
+   "why": "висит 116 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -6808,25 +6808,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/140034475 | RDP.RU | Senior/Tech Lead Data Engineer | Москва |  | posted: 2026-12-01",
   "status": "new",
   "fav": false
- },
- "w_d4f046ec0e3c": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "START",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139954336",
-  "date": "2026-11-29T15:14:20.772000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139954336 | START | Data Engineer | Москва |  | posted: 2026-11-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_2039ada150db": {
   "source": "web",
@@ -16977,27 +16958,6 @@
   "source": "tg",
   "title": "Senior Analytics Engineer, Growth Alliance"
  },
- "w_3abf2ec1621e": {
-  "source": "web",
-  "title": "Data Analyst в направление Cross-border",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/39733",
-  "date": "2026-12-29T12:02:43.392212+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39733 | Wildberries (RWB) | Data Analyst в направление Cross-border | Удалённо · Москва |  | posted: 2026-12-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 34 дн."
-  },
-  "archived": true
- },
  "w_5f61a7ea273e": {
   "source": "web",
   "title": "Risk Data Analyst [Integrated Risk Management]",
@@ -17087,6 +17047,52 @@
    "only": [],
    "countries": [],
    "text": "job title data engineer job description compensation details will be shared by the recruiter during the first interview. so, who are we? ig group is a ftse 100 fintech operating across five continents, serving over 1.4m customers and handling billions of dollars in transactions – built on scale, trust, and proof. we didn't pivot to innovation; it's how we've always operated. what that means for the people who work here is real: genuinely complex problems to solve, the technology and resources to tackle them properly, and the kind of scope that's rare in established businesses. the bar is high – bring a curious and forward-thinking mindset and we'll give you the platform to define what comes next. join us at ig – the future gets built here. your team ig’s data function is a central capability serving both central and divisional business lines across the entire ig estate. the data engineering team is responsible for the platforms that underpin analytics, reporting, compliance, and client-facing data products, and that will increasingly power ai and machine-learning use cases across the firm. the current data landscape reflects ig’s growth: a combination of gcp-native capabilities, on-premises systems, and a legacy aws data platform. the strategic direction — endorsed by the cdo and executive-is clear: consolidate onto gcp, raise the bar on data quality, and enable self-service access to trusted data for teams across the business. your role in the team’s success as a data engineer, build, and operate the data pipelines and platform capabilities that power ig’s analytics, compliance, and ai ambitions. working within a squad led by the data engineering team lead, you will be a key technical contributor to ig’s gcp consolidation programme — tackling complex ingestion, transformation, and reliability challenges with a high standard of craft. you will also play a meaningful role in raising the bar for the wider team: mentoring junior engineers, championing data quality, and helping to define how the squad builds and operates at scale. what you’ll do design and build robust batch and real-time data pipelines on gcp, including kafka-based event streams, bigquery transformations, and airflow-orchestrated workflows, as part of the gcp consolidation and medallion architecture build-out own data quality within your delivery area: define and implement data contracts, quality checks, and observability instrumentation so that pipeline health is visible and slas are met develop and maintain in-house connectors and third-party native integrations that form part of ig’s ingestion estate, ensuring resilience, monitoring, and long-term maintainability contribute to engineering standards and best practices across the squad — including code review, dbt modelling patterns, ci/cd pipeline hygiene, and change control for shared datasets support feature engineering and model data pipelines for data science, and help lay the foundations for ai-ready data — including lineage,"
+  }
+ },
+ "1002129026036_559999": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 559999,
+  "date": "2026-12-29T13:15:08+00:00",
+  "link": "https://t.me/revacancy_global/559999",
+  "text": "🟪 Senior Data Engineer | 6 year(s) | Senior | IC\n▫️ JLL | Real estate\n▫️ 141.5k - 242.6k USD Annually\n▫️ United States of America | Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, java, pyspark, databricks, azure, springboot, kafka\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/jll-senior-data-engineer-774149",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "jll empowers you to shape a brighter way . our people at jll are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. we are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. whether you’ve got deep experience in commercial real estate, skilled trades or technology, or you’re looking to apply your relevant experience to a new industry, join our team as we help shape a brighter way forward. senior data engineer about jll and jll technologies jll is a leading professional services firm that specializes in real estate and investment management. our vision is to reimagine the world of real estate, creating rewarding opportunities and amazing spaces where people can achieve their ambitions. in doing so, we will build a better tomorrow for our clients, our people, and our communities. jll technologies is a specialized group within jll. at jll technologies, our mission is to bring technological innovation to commercial real estate. we deliver unparalleled digital advisory, implementation, and services solutions to organizations globally. our goal is to leverage technology to increase the value and liquidity of the world's buildings, while enhancing the productivity and happiness of those that occupy them. what this job involves we are seeking an experienced senior data engineer to join our team. in this role, you will be responsible for designing, building, and scaling a core data platform that powers data-driven insights across jll. you will consolidate siloed systems into a unified data layer, serving as the single source of truth for stakeholders across the business. the ideal candidate is a skilled data architect and software engineer who can translate user requirements into robust data products and applications. what you'll get to do as a senior data engineer, you will have ownership over critical components of our data ecosystem. your \"customers\" are internal and external stakeholders—including brokers, clients, application teams, and data scientists—and your mission is to provide them with the data and tools needed to generate market-leading insights. you will partner with business, product, and engineering teams to build a platform that can keep pace with shifting market priorities. this is an opportunity to make a significant impact by building the foundational data layer for intelligent applications, agentic ai workflows, and llm-powered assistants. key responsibilities platform architecture and design: design, build, and scale the data platform, consolidating regional and country-specific systems into a unified, governed data layer. data integration: integrate structured and unstructured data sources into the platform to enable advanced analytics, model building, and insight generation. application development: build features and applications that bridge structured and unstr"
+  }
+ },
+ "1002129026036_560012": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 560012,
+  "date": "2026-12-29T13:18:12+00:00",
+  "link": "https://t.me/revacancy_global/560012",
+  "text": "🟨 Software Engineer, Data & Analytics | 2 year(s) | Middle | IC\n▫️ Capture One | Photography software\n▫️ Greece | Athens\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, power_bi\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer, Data & Analytics 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/capture-one-software-engineer-data-analytics-774180",
+   "title": "Software Engineer, Data & Analytics",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "who we are some of the most valuable images in the world are made in capture one. based in copenhagen, with teams in athens, london and the us, we give creative teams everything they need to create extraordinary images, from first capture to final delivery. more than 250,000 photographers work in our software, and some of the world's best-known brands run their visual production on it. our tethered workflow, true-to-life color, editing tools and enterprise platform sit behind fashion covers, campaigns for global sports brands, and the e-commerce images of products you use every day. we've been part of professional photography for 25 years. commercial and e-commerce studios around the world shoot with us, and global tech companies and camera manufacturers partner with us on new technology. there are 130 of us today, across 28 nationalities. we're building what comes next in professional image-making. the role as an engineer in the data team at capture one, you will design the data foundations that business development, finance, marketing, product and leadership rely on every day. you will also spend some of your time on engineering projects collaborating with other teams. you will be part of a collaborative, customer obsessed, international team revolutionizing the industry using state of the art technology across desktop, mobile, cloud and ai solutions. you will be part of our data team that has a twofold goal: to harvest data from multiple sources and transform it into actionable insights that can be used to drive tangible business decisions, and to democratize the use of these insights across the organization to maximize impact. moreover, the team is responsible for many automations and integrations of systems used by our sales, finance and other teams to help streamline internal and external flows to ensure the best experience when interacting with our clients. as a software engineer within the data team, you will be designing and developing (1) data products, collaborating closely with business stakeholders and (2) microservices on top of our modern cloud stack. what you will do design, implement and maintain scalable, efficient and reliable data products and microservices. model data, build pipelines that move it from our business systems into the data warehouse, implement business logic and develop power bi reports. deliver high-quality, testable, and demoable increments every sprint. drive continuous improvement in technical aspects and challenge the status quo to maximize customer value and team impact. foster technical excellence across critical project pipelines, balancing robust architecture, risk awareness and alignment with product and engineering priorities. work closely with other software engineers, product managers, bi analysts and qa specialists. implement and maintain monitoring solutions to ensure high availability and reliability of services. what we are looking for 2-5 years of experience in data or software engineering. pri"
   }
  }
 }
