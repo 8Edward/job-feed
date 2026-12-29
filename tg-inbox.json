@@ -496,7 +496,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_f0cc4b56b0ab": {
@@ -2012,142 +2012,6 @@
    "kind": "stale",
    "why": "висит 84 дн."
   }
- },
- "1002129026036_472337": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 472337,
-  "date": "2026-11-16T23:37:00+00:00",
-  "link": "https://t.me/revacancy_global/472337",
-  "text": "🟪 Senior Data Analyst - CRM Analytics | Senior | IC\n▫️ Wise | Fintech\n▫️ 60k - 85k GBP Annually\n▫️ United Kingdom | London\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, snowflake, dbt, python, r, looker, braze, apache_superset\nTags: #purple #marketing #remote #growthanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Analyst - CRM Analytics Senior IC"
- },
- "1002129026036_472381": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 472381,
-  "date": "2026-11-16T23:43:21+00:00",
-  "link": "https://t.me/revacancy_global/472381",
-  "text": "🟪 Senior Data Integration Engineer | 5 year(s) | Senior | IC\n▫️ Clera | Logistics\n▫️ 140k - 180k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, typescript, node_js, sql, azure, aws\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Integration Engineer 5 year(s) Senior IC"
- },
- "1002129026036_472635": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 472635,
-  "date": "2026-11-17T00:28:13+00:00",
-  "link": "https://t.me/revacancy_global/472635",
-  "text": "🟪 Data Engineer | 2 year(s) | Middle | IC\n▫️ Booz Allen | Government Consulting\n▫️ 61.9k - 141k USD Annually\n▫️ United States of America | Atlanta\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 2 year(s) Middle IC"
- },
- "1002129026036_472637": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 472637,
-  "date": "2026-11-17T00:28:43+00:00",
-  "link": "https://t.me/revacancy_global/472637",
-  "text": "🟪 Palantir Foundry Data Platform Analyst | 3 year(s) | Middle | IC\n▫️ Booz Allen | Government consulting\n▫️ 62k - 141k USD Annually\n▫️ United States of America | Arlington\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #purple #it #remote #qa_general\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Palantir Foundry Data Platform Analyst 3 year(s) Middle IC"
- },
- "1002129026036_472659": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 472659,
-  "date": "2026-11-17T00:36:25+00:00",
-  "link": "https://t.me/revacancy_global/472659",
-  "text": "🟨 Analytics Engineer (AI & Automation) - Contract | 4 year(s) | Middle | IC\n▫️ ISI Enterprises | Defense and cybersecurity managed services\n▫️ United States of America | Herndon\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, snowflake, dbt\nTags: #yellow #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "contract",
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer (AI & Automation) - Contract 4 year(s) Middle IC"
- },
- "1002129026036_472664": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 472664,
-  "date": "2026-11-17T00:40:56+00:00",
-  "link": "https://t.me/revacancy_global/472664",
-  "text": "⬜️ Software Engineer (Data) | IC\n▫️ Codat | Financial technology\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: csharp, python, sql, spark, databricks, dbt, docker, azure\nTags: #grey #it #remote #aiengineer\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Software Engineer (Data) IC"
- },
- "1002129026036_472665": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 472665,
-  "date": "2026-11-17T00:40:56+00:00",
-  "link": "https://t.me/revacancy_global/472665",
-  "text": "⬜️ Software Engineer (Data) | IC\n▫️ Codat | Financial technology\n▫️ United Kingdom | London\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, csharp, sql, docker, azure, ci/cd\nTags: #grey #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Software Engineer (Data) IC"
- },
- "1002129026036_472666": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 472666,
-  "date": "2026-11-17T00:41:26+00:00",
-  "link": "https://t.me/revacancy_global/472666",
-  "text": "⬜️ Payment & Fraud Data Analyst | IC\n▫️ Patrianna | Gaming\n▫️ Gibraltar\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, tableau, power_bi, looker\nTags: #grey #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Payment & Fraud Data Analyst IC"
- },
- "1002129026036_472793": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 472793,
-  "date": "2026-11-17T01:37:55+00:00",
-  "link": "https://t.me/revacancy_global/472793",
-  "text": "🟪 Senior Analytics Engineer, Regulatory Reporting | Senior | IC\n▫️ Underdog | Sports betting and fantasy sports\n▫️ 160k - 195k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: dbt, sql\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Analytics Engineer, Regulatory Reporting Senior IC"
  },
  "1002129026036_472796": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -16958,65 +16822,6 @@
   "source": "tg",
   "title": "Senior Analytics Engineer, Growth Alliance"
  },
- "w_55a30f8a28ff": {
-  "source": "web",
-  "title": "Data Quality Engineer в платформу данных",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "2ГИС",
-  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
-  "date": "2026-12-29T15:10:23.338429+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 74 дн."
-  },
-  "archived": true
- },
- "w_ea3f5c090c50": {
-  "source": "web",
-  "title": "Аналитик DWH",
-  "company": "Джетлин",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000167559",
-  "date": "2026-12-29T17:27:06+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167559 | Джетлин | Аналитик DWH | Удалённо |  | posted: 2026-12-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 86 дн."
-  },
-  "archived": true
- },
- "w_28c5e19813a3": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Лига Цифровой Экономики",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000169529",
-  "date": "2026-12-25T16:27:18+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-25",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 64 дн."
-  },
-  "archived": true
- },
  "w_91dc69bee529": {
   "source": "web",
   "title": "Senior Analyst, Analytics Engineer",
@@ -17073,7 +16878,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168358 | ИТ-компания «Лоция» | Backend-разработчик BItrix/PHP (cтажер) | Удалённо |  | posted: 2026-12-29",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 86 дн."
+  },
+  "archived": true
  },
  "w_87d7dded3da3": {
   "source": "web",
@@ -17087,7 +16897,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 74 дн."
+  },
+  "archived": true
  },
  "w_00fe6ed80716": {
   "source": "web",
@@ -17101,7 +16916,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 86 дн."
+  },
+  "archived": true
  },
  "w_5eee22a900d5": {
   "source": "web",
@@ -17115,7 +16935,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171101 | Top Selection | Data Engineer | Удалённо · от 190 000 до 200 000 ₽ |  | posted: 2026-12-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 86 дн."
+  },
+  "archived": true
  },
  "w_abf551a026fc": {
   "source": "web",
@@ -17129,7 +16954,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-28",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 86 дн."
+  },
+  "archived": true
  },
  "w_5a5729af4668": {
   "source": "web",
@@ -17143,7 +16973,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169560 | Top Selection | Senior Аналитик DWH / Аналитик данных | Удалённо · от 210 000 до 225 000 ₽ |  | posted: 2026-12-27",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 62 дн."
+  },
+  "archived": true
  },
  "w_7f17bfd7a7ff": {
   "source": "web",
@@ -17157,7 +16992,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169643 | Extyl | Системный аналитик DWH/Проектная работа/ АУТСТАФФ | Удалённо |  | posted: 2026-12-26",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 86 дн."
+  },
+  "archived": true
  },
  "w_a18d0b56bb98": {
   "source": "web",
@@ -17171,7 +17011,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170238 | Top Selection | Data Analyst | Удалённо · от 265 000 до 280 000 ₽ |  | posted: 2026-12-24",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 39 дн."
+  },
+  "archived": true
  },
  "w_872c05a3ba9b": {
   "source": "web",
@@ -17187,7 +17032,12 @@
   ],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168291 | Авито | Тимлид разработки в команду DWH | Удалённо · от 500 000 ₽ |  | posted: 2026-12-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 86 дн."
+  },
+  "archived": true
  },
  "w_cd5ed007b566": {
   "source": "web",
@@ -17201,7 +17051,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000151387 | Монетка | Разработчик баз данных BI/DWH | Удалённо |  | posted: 2026-12-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 39 дн."
+  },
+  "archived": true
  },
  "w_05f2dc4776ff": {
   "source": "web",
@@ -17215,7 +17070,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000170935 | Top Selection | Аналитик DWH | Удалённо · от 200 000 до 250 000 ₽ |  | posted: 2026-12-21",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 86 дн."
+  },
+  "archived": true
  },
  "w_5a4f42f010c7": {
   "source": "web",
@@ -17231,35 +17091,91 @@
   "status": "new",
   "fav": false
  },
- "w_9890ee7dcdef": {
+ "w_4ed60acf5391": {
   "source": "web",
-  "title": "Software Engineer, Data Infrastructure",
-  "company": "Genesis",
-  "location": "San Carlos, CA",
+  "title": "Senior Data Engineer",
+  "company": "Джетлин",
+  "location": "Удалённо",
   "comp": "",
-  "site": "Genesis",
-  "link": "https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c",
-  "date": "2026-04-30T18:37:18.519000+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c | Genesis | Software Engineer, Data Infrastructure | San Carlos, CA |  | posted: 2026-04-30",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169350",
+  "date": "2026-12-26T10:43:55+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169350 | Джетлин | Senior Data Engineer | Удалённо |  | posted: 2026-12-26",
   "status": "new",
   "fav": false
  },
- "w_f3cc8ebfb0da": {
+ "w_cbb9f835110b": {
+  "source": "web",
+  "title": "BI-аналитик",
+  "company": "Иви",
+  "location": "Москва (Дмитровская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37221-bi-analitik",
+  "date": "2026-12-10T09:10:18.748385+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37221-bi-analitik | Иви | BI-аналитик | Москва (Дмитровская) |  | posted: 2026-12-10",
+  "status": "new",
+  "fav": false
+ },
+ "w_fdf5ffda668c": {
+  "source": "web",
+  "title": "Marketing Data Analyst (Bangkok Based, Relocation provided)",
+  "company": "Agoda (офис в Бангкоке)",
+  "location": "Bangkok",
+  "comp": "",
+  "site": "Agoda (офис в Бангкоке)",
+  "link": "https://job-boards.greenhouse.io/agoda/jobs/6219574",
+  "date": "2026-12-28T03:14:58-05:00",
+  "tags": [
+   "офис_бангкок"
+  ],
+  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/6219574 | Agoda (офис в Бангкоке) | Marketing Data Analyst (Bangkok Based, Relocation provided) | Bangkok |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_b30b104db4fc": {
   "source": "web",
   "title": "Software Engineer, Data Infrastructure",
   "company": "Genesis",
-  "location": "Paris",
+  "location": "London",
   "comp": "",
   "site": "Genesis",
-  "link": "https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553",
-  "date": "2026-04-30T18:37:05.871000+00:00",
+  "link": "https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf",
+  "date": "2026-09-07T13:50:02.877000+00:00",
   "tags": [
    "ru-company"
   ],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/9719ee70-1c41-443f-858b-dba2fa690553 | Genesis | Software Engineer, Data Infrastructure | Paris |  | posted: 2026-04-30",
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/genesis/00d164a7-dda1-479c-8340-aab2cb09cbaf | Genesis | Software Engineer, Data Infrastructure | London |  | posted: 2026-09-07",
+  "status": "new",
+  "fav": false
+ },
+ "w_9e2964ac2cf1": {
+  "source": "web",
+  "title": "Senior Manager, Data Engineering",
+  "company": "Headway",
+  "location": "New York City",
+  "comp": "",
+  "site": "Headway",
+  "link": "https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671",
+  "date": "2026-06-12T17:18:34.801000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/headway/c2fe7b67-15bc-44fc-b6bf-c57ad648a671 | Headway | Senior Manager, Data Engineering | New York City |  | posted: 2026-06-12",
+  "status": "new",
+  "fav": false
+ },
+ "w_77637ef794f6": {
+  "source": "web",
+  "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+  "company": "ClickHouse",
+  "location": "New York",
+  "comp": "",
+  "site": "ClickHouse",
+  "link": "https://jobs.ashbyhq.com/clickhouse/9b55104c-6579-4bd2-9589-afdfe2c2450c",
+  "date": "2026-11-23T20:21:30.381000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/clickhouse/9b55104c-6579-4bd2-9589-afdfe2c2450c | ClickHouse | Senior Software Engineer - Data Warehousing & Transformation Ecosystem | New York |  | posted: 2026-11-23",
   "status": "new",
   "fav": false
  }
