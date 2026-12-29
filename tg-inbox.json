@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_82d342147843": {
@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -16814,28 +16814,6 @@
   "status": "new",
   "fav": false
  },
- "w_96c50d37a6c5": {
-  "source": "web",
-  "title": "Senior Data Engineer (MedTech)",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38315501",
-  "date": "2026-12-29T07:59:53.946665+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38315501 | Finder.work (удалёнка) | Senior Data Engineer (MedTech) | Удалённо |  | posted: 2026-12-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_dee43880c753": {
   "source": "web",
   "title": "⚡ Remote Data Engineer, AI & Analytics (Remote – Contractor) at Masabi. ✅ Apply here: https:// jobicy.com/jobs/172999-data-en…",
@@ -16915,46 +16893,6 @@
   "status": "new",
   "fav": false
  },
- "w_1e403c0c21cf": {
-  "source": "web",
-  "title": "Старший инженер доступности баз данных",
-  "company": "VK · Дата-сервисы VK Tech",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "VK",
-  "link": "https://team.vk.company/vacancy/55034/",
-  "date": "2026-12-29T07:59:54.000698+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2026-12-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 70 дн."
-  },
-  "archived": true
- },
- "w_9efa9030a215": {
-  "source": "web",
-  "title": "Data Quality Engineer в платформу данных",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx",
-  "date": "2026-12-29T07:59:54.001353+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 73 дн."
-  },
-  "archived": true
- },
  "w_cff1403e6e62": {
   "source": "web",
   "title": "Аналитик данных, Группа аналитики контактного центра",
@@ -17012,28 +16950,6 @@
    "countries": [],
    "text": "engineering manager lounge data platform the role & the team we are looking for an engineering manager to lead our bi platform team (8 data engineers) within the lounge data platform—the central data foundation powering zalando lounge & outlets. reporting to the head of data platform, you will lead the engineering team building the curated data products, semantic layers, and self-service tooling used across the business unit. your mission is to evolve our platform from traditional reporting into an ai-ready data foundation that shortens time-to-insight and supports new business models. you will partner closely with product management, analytics & applied science leaders, and business stakeholders, ensuring our core datasets are reliable, well-governed, and ready for both human analysts and ai-powered workflows. learn more about our culture and what our hiring process looks like. inclusive by design if you think you have what it takes, we encourage you to apply even if you don't meet every single requirement. you may just be the right candidate for this or other roles! at zalando, our vision is to be the leading european technology platform for fashion and lifestyle – one that thrives on diversity and is truly inclusive by design. we believe that diverse teams fuel innovation and creativity, and we actively seek out talent from all backgrounds. we actively seek to reduce bias in our hiring and employment processes, focusing on your qualifications, skills, and contributions. to support this, we kindly ask that you refrain from including personal details such as your photo, age, or marital status in your cv, ensuring a fair and equitable evaluation based solely on your abilities and potential. we are committed to providing an exceptional and accessible candidate experience for everyone. if you require any accommodations to support you throughout the hiring process, please let us know – we are here to assist you. discover more about our commitment to creating a diverse and inclusive workplace: what we’d love you to do (and love doing ) people leadership & engineering excellence lead, coach, and grow a team of 8 data engineers, fostering a culture of technical ownership, psychological safety, and continuous improvement. partner closely with analytics engineers / bi analysts to establish seamless handoffs, shared standards, and clear domain ownership. raise the bar on operational excellence, defining best practices for ci/cd, observability, cost efficiency, and platform reliability. own team capacity planning, hiring, performance reviews, and technical delivery. data platform & product strategy co-own the technical vision and roadmap for the bi platform alongside your product manager and the head of data platform. champion a \"data-as-a-product\" mindset, ensuring core datasets have clear ownership, slas, discoverability, and trust. balance immediate commercial priorities with architectural simplification and tech debt reduction. architecture, governance"
   }
- },
- "w_c83e9c9ad737": {
-  "source": "web",
-  "title": "Data Engineer, AI & Analytics (Remote - Contractor)",
-  "company": "Masabi",
-  "location": "Poland",
-  "comp": "",
-  "site": "Jobicy",
-  "link": "https://jobicy.com/jobs/172999-data-engineer-ai-analytics-remote-contractor-2",
-  "date": "2026-12-29T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://jobicy.com/jobs/172999-data-engineer-ai-analytics-remote-contractor-2 | Masabi | Data Engineer, AI & Analytics (Remote - Contractor) | Poland | posted: 2026-12-29",
-  "tags": [
-   "contract",
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 32 дн."
-  },
-  "archived": true
  },
  "w_ae886f6da656": {
   "source": "web",
@@ -17098,6 +17014,70 @@
   "tags": [],
   "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-20",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 85 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_559738": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 559738,
+  "date": "2026-12-29T10:11:06+00:00",
+  "link": "https://t.me/revacancy_global/559738",
+  "text": "🟪 Data Engineering & AI Solutions Lead, Vice President | 10 year(s) | Senior | Lead\n▫️ MUFG | Banking and Financial Services\n▫️ 150k - 205k USD Annually\n▫️ United States of America | Jersey City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, databricks, aws, pyspark, python, sql\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineering & AI Solutions Lead, Vice President 10 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/mufg-data-engineering-ai-solutions-lead-vice-president-773838",
+   "title": "Data Engineering & AI Solutions Lead, Vice President",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "make your mark with impactful and meaningful work. discover your opportunity with mitsubishi ufj financial group (mufg), one of the world’s leading financial groups. with operations in over 50 countries, we combine global presence with over 360 years of japanese heritage. guided by the mufg way, we are committed to empowering a brighter future, creating a space where you can make meaningful contributions and thrive. our commitment to impact, growth, and wellbeing is at the heart of the employee experience. here, your perspective is valued. your growth is supported. your potential is empowered. join mufg – your brighter future starts here. the selected colleague will work at an mufg office or client sites four days per week and work remotely one day. a member of our recruitment team will provide more details. the enterprise data pipeline team within technology is driving a strategic transformation that is foundational to the enterprise data strategy, accelerating how we design, deliver, and scale critical business outcomes. we are seeking an experienced data engineering & ai solutions lead to design and deliver scalable enterprise data platforms, automated ingestion frameworks, and ai-enabled solutions within the banking and financial services industry. the ideal candidate will bring deep expertise in metadata-driven data engineering, cloud data platforms, automated data pipeline ingestion, data governance, and enterprise-scale data architecture, complemented by hands-on experience with ai-assisted software engineering and agentic ai solutions. a key focus of this role is building reusable, metadata-driven and configuration-based data ingestion frameworks that accelerate source onboarding, minimize custom development, improve data quality, and provide reliable, scalable processing across cloud and on-premises environments. in this role, you will partner closely with technology and business leaders to architect, build, and modernize mission-critical enterprise data applications across both on-premises and cloud environments (aws). leveraging modern data platforms such as snowflake and starburst, you will play a key role in enabling trusted, scalable, and high-performing data solutions that drive strategic decision-making and business value across the organization. responsibilities: partner with business and technology stakeholders to understand requirements and deliver scalable, secure, and data-driven solutions aligned with strategic objectives. architect, design, and implement enterprise-scale data lakes, data warehouses, data marts, and data apis across cloud and on-premises environments. design and develop automated, metadata-driven data ingestion and pipeline frameworks that enable configuration-based onboarding of new data sources with minimal source-specific development. build reusable ingestion capabilities supporting batch and near-real-time processing, full and incremental loads, databases, files, apis, streaming sources, schema evolution"
+  }
+ },
+ "1002129026036_559745": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 559745,
+  "date": "2026-12-29T10:11:41+00:00",
+  "link": "https://t.me/revacancy_global/559745",
+  "text": "🟪 Sr. Security Data Engineer & Developer | 10 year(s) | Senior | IC\n▫️ MUFG | Financial services\n▫️ 103k - 168k USD Annually\n▫️ United States of America | Jersey City\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, javascript, sql, snowflake, kafka, aws, airflow\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Sr. Security Data Engineer & Developer 10 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/mufg-sr-security-data-engineer-developer-773847",
+   "title": "Sr. Security Data Engineer & Developer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "do you want your voice heard and your actions to count? discover your opportunity with mitsubishi ufj financial group (mufg), one of the world’s leading financial groups. across the globe, we’re 150,000 colleagues, striving to make a difference for every client, organization, and community we serve. we stand for our values, building long-term relationships, serving society, and fostering shared and sustainable growth for a better world. with a vision to be the world’s most trusted financial group, it’s part of our culture to put people first, listen to new and diverse ideas and collaborate toward greater innovation, speed and agility. this means investing in talent, technologies, and tools that empower you to own your career. join mufg, where being inspired is expected and making a meaningful impact is rewarded. the selected colleague will work at an mufg office or client sites four days per week and work remotely one day. a member of our recruitment team will provide more details. job overview: mufg is seeking a highly motivated sr. security data engineer and developer as part of the security engineering team to design and implement cutting-edge technology to improve security posture. this is a senior role that drives engineering standards and implementation across global deployment. responsibilities: hands on development experience for python, javascript (server side), sql and other programming languages to build the integration using ai-assisted coding . ability to build ai agents and automation for research and repetitive tasks . architect, build and maintain high-volume, high-fidelity security data management using cribl (etl) & snowflake (data lakehouse) platforms to support siem , soar, ueba and detection engineering use cases lead the cribl implementation with data ingestion, normalization, enrichment, and correlation of raw security telemetry, including logs, events, metrics, alerts, config, scanning and other data types define and enforce data standards, schemas, and normalization frameworks across using data standards. (primary responsibility) · various log sources data (ocsf data format) · mufg iam (scim data format) and cmdb (asset info) data · vulnerability data, ocsf format with cve (common vulnerabilities and exposures) format and cvss partner with security operations, threat detection, grc and other engineering teams to translate security requirements into scalable data solutions. serve as a technical authority and mentor, influencing data engineering, security analytics and platform strategy. drive continuous improvement in data reliability, performance, and cost efficiency. manage data governance with various reporting and quality checks. research and look for opportunities to adopt the best practices and industry standards identify opportunities to enhance the current baseline processes and configuration produce engineering, integration and process related documentation. manage vendor relationships to drive roadmap, solution d"
+  }
+ },
+ "1001454051708_1074": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1074,
+  "date": "2026-12-29T10:13:30+00:00",
+  "link": "https://t.me/dataeng_jobs/1074",
+  "text": "Senior Analytics Engineer, Growth Alliance\nHelloFresh\n📍 Warsaw, Masovian Voivodeship, Poland\n🧰 SQL · Databricks · dbt\nHelloFresh is hiring a Senior Analytics Engineer in Warsaw to build and own data models, business marts, and SQL/Python pipelines for the Growth Alliance. The role includes pipeline reliability, data quality, monitoring, migrations, documentation, and mentoring analytics engineers and product analysts.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Analytics Engineer, Growth Alliance"
  }
 }
