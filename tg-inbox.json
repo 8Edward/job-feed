@@ -16893,27 +16893,6 @@
   "status": "new",
   "fav": false
  },
- "w_cff1403e6e62": {
-  "source": "web",
-  "title": "Аналитик данных, Группа аналитики контактного центра",
-  "company": "Ozon",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra",
-  "date": "2026-12-29T07:59:54.002665+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2026-12-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 85 дн."
-  },
-  "archived": true
- },
  "1001011903786_76658": {
   "chat": "Хабр Карьера",
   "chat_id": -1001011903786,
@@ -16965,28 +16944,6 @@
   "status": "new",
   "fav": false
  },
- "w_a2f0677a44c6": {
-  "source": "web",
-  "title": "Аналитик данных сейлз и маркетинг",
-  "company": "Finder.work (удалёнка)",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Finder.work (удалёнка)",
-  "link": "https://finder.work/vacancies/38309349",
-  "date": "2026-12-29T09:00:27.500144+00:00",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://finder.work/vacancies/38309349 | Finder.work (удалёнка) | Аналитик данных сейлз и маркетинг | Удалённо |  | posted: 2026-12-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "1001483488834_2898": {
   "chat": "Data jobs — вакансии по data science, анализу данных, аналитике, искусственному интеллекту",
   "chat_id": -1001483488834,
@@ -17001,25 +16958,6 @@
   "fav": false,
   "source": "tg",
   "title": "Data Engineer"
- },
- "w_ff144ab3d65b": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "SimbirSoft",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "Хабр Карьера (удалёнка)",
-  "link": "https://career.habr.com/vacancies/1000168887",
-  "date": "2026-12-20T14:27:23+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 85 дн."
-  },
-  "archived": true
  },
  "1002129026036_559738": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17079,5 +17017,98 @@
   "fav": false,
   "source": "tg",
   "title": "Senior Analytics Engineer, Growth Alliance"
+ },
+ "1001321264581_3491": {
+  "chat": "Data Science Jobs",
+  "chat_id": -1001321264581,
+  "msg_id": 3491,
+  "date": "2026-12-29T11:01:50+00:00",
+  "link": "https://t.me/datasciencejobs/3491",
+  "text": "#вакансия #DataEngineer #SQL #Spark #Hadoop #vacancy #job #работа \n\nВакансия: Data Engeneer\nФормат: Офис Москва\nПроект: В2С банк\nОпыт: от 2х лет\n\nТребования к кандидату:\n- SQL - уверенные знания, опыт разработки хранимых процедур\n- Опыт работы с одной из реляционных СУБД (Oracle, MS SQL Server, PostgreSQL, MySQL, Teradata и др.)\n- Понимание основ построения хранилищ данных, создание моделей данных\n- Опыт работы в финансовом секторе\n- Понимание принципов и инструментария CI/CD (Git/Bitbucket).\n- Навыки работы с системами контроля версий (GIT)\n \nБудет плюсом:\n- Опыт работы с инструментарием Hadoop (Spark, Hive, HDFS, YARN)\n- Опыт разработки отчетов в BI системах\n- Опыт работ с DWH\n \nЗадачи (чем предстоит заниматься):\n- Построение витрин данных - разработка новых, оптимизация существующих\n- Проектирование и разработка, тестирование и внедрение ETL процессов\n- Настройка потоков данных из систем источников, их мониторинг, оптимизация\n- Ведение технической документации (Confluence)\nСтек технологий: Hadoop, Spark, Hive, SQL, Scala.\n\nЗарплата:\n200-220 на руки\n\nКонтакт: @wavekate",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Вакансия: Data Engeneer",
+  "archived": true
+ },
+ "1002129026036_559800": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 559800,
+  "date": "2026-12-29T11:09:12+00:00",
+  "link": "https://t.me/revacancy_global/559800",
+  "text": "🟥 Site Reliability Engineer – Data & Analytics Platform (m/f/d) – with salary details | IC\n▫️ Covestro | Chemicals\n▫️ 77.6k - 93.9k EUR Annually\n▫️ Germany | Leverkusen\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, terraform, python, servicenow\nTags: #red #it #sre\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Site Reliability Engineer – Data & Analytics Platform (m/f/d) – with salary details IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/covestro-site-reliability-engineer-data-analytics-platform-m-f-d-with-salary-details-773913",
+   "title": "Site Reliability Engineer – Data & Analytics Platform (m/f/d) – with salary details",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we are covestro. we are curious. we are courageous. we are colorful. we refine chemical material solutions with game-changing products. let us empower you to push boundaries. join us and our 18.000 colleagues now and together we will make the world a brighter place. do you want to make sure that people at covestro can rely on data every single day? as a site reliability engineer within our global data & analytics platform team, you'll bring software engineering and automation to operations, so that our data pipelines, data products and data mesh services on aws run reliably, securely and cost-efficiently. our data & analytics platform is built as a data mesh on aws: business domains publish their own data products, which people and ai agents find through a central catalogue. with covestro's move to sap s/4hana as its erp system, it becomes even more important that our data is available and up to date. our ambition is to shift platform operations from manual ticket handling to automation, observability and ai-assisted processes. you'll work in an international team of internal specialists and external partners in a hands-on role with real room to shape things. in addition to our wide range of benefits, a full-time position comes with an attractive starting salary between eur 77,600 and eur 93,900 per year , plus a variable component. your starting salary will be determined based on your qualifications and professional experience. what you'll shape with us together with product owners and service owners, you define and implement practical reliability standards, service level indicators (slis) and service level objectives (slos), and set up monitoring and alerting for our data pipelines, data products and the central data catalogue using infrastructure as code and ci/cd, you automate how we provision, deploy, configure, scale and maintain infrastructure on aws you improve observability, incident triage and root-cause analysis, learn from every incident together with the team and fix recurring pipeline failures at their source together with engineers and data domains, you make sure from the start that pipelines and services are robust, performant and production-ready, including during the migration of our sap sources to s/4hana you reduce manual operational work through self-service offerings, runbooks, safe automated remediation and ai-assisted incident diagnostics you make deployments safer, strengthen it security and reduce costs; together with finops you investigate cloud cost anomalies and help clarify responsibilities for support and escalation you actively contribute to incident, request and problem processes in servicenow and to service reviews with our external operations partner, and you introduce ai-assisted ticket triage and automated kpi reporting you work closely with the product owner, applied ai engineer, data owners, business data offices, sap basis and bw teams, it operations, change advisory board, cloud infrastructure, cyber secur"
+  }
+ },
+ "1002129026036_559804": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 559804,
+  "date": "2026-12-29T11:09:43+00:00",
+  "link": "https://t.me/revacancy_global/559804",
+  "text": "🟪 Applied AI Engineer – Data & Analytics Platform (m/f/d) – with salary details | IC\n▫️ Covestro | Chemicals and materials\n▫️ 89.4k - 108.5k EUR Annually\n▫️ Germany | Leverkusen\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, pyspark, sql, aws, lambda, s3\nTags: #purple #it #aiengineer\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Applied AI Engineer – Data & Analytics Platform (m/f/d) – with salary details IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/covestro-applied-ai-engineer-data-analytics-platform-m-f-d-with-salary-details-773917",
+   "title": "Applied AI Engineer – Data & Analytics Platform (m/f/d) – with salary details",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we are covestro. we are curious. we are courageous. we are colorful. we refine chemical material solutions with game-changing products. let us empower you to push boundaries. join us and our 18.000 colleagues now and together we will make the world a brighter place. do you want to help shape how a global company works with data and ai? as an applied ai engineer in our global data & analytics platform team, you will develop the data integrations and agentic services through which people and ai agents create and use data pipelines at covestro. our data & analytics platform is built as a data mesh on aws: business domains publish their own data products, which are discoverable through a central catalogue and whose pipelines are centrally monitored. our goal is for finding, transforming and publishing data to take minutes instead of weeks – and for ai agents to build data pipelines autonomously within clear guardrails. you will join an international team of internal specialists and external partners in a hands-on role that combines data engineering on aws with the targeted development of agentic tooling. in addition to our wide range of benefits, a full-time position comes with an attractive starting salary between eur 89,400 and eur 108,500 per year , plus a variable component. your starting salary will be determined based on your qualifications and professional experience. what you'll shape with us you design, develop, test and operate reliable data integrations from erp systems, web apis, databases and plant data systems on your own responsibility – and are accountable for architecture, stability and standards you actively drive agentic data engineering: you develop mcp servers (model context protocol) and tools that allow ai agents to build, test, deploy and publish data pipelines in our data mesh you build a library of ingestion templates, agent skills and coding rules, so that engineers and ai agents have the sap and source-system knowledge they need at hand you develop evaluations and quality gates for agent-built pipelines, from automated tests and data quality and policy checks through to regression tests and human review before go-live you design agentic services and mcp data access apis so that agents act securely and exclusively with the rights of the calling user – with least-privilege credentials, protection against prompt injection and a full audit trail working closely with the product owner, sap basis and bw teams, data owners, business data offices, sre, cyber security and data protection, you deliver solutions within agreed architectural and governance guardrails together with our onboarding expert, you coach data engineers in the business data offices and external developers in agent-assisted data engineering and actively drive platform adoption what makes you stand out you have completed a degree in computer science, information systems, information technology or a related field, or bring equivalent practical experience; strong s"
+  }
+ },
+ "w_3abf2ec1621e": {
+  "source": "web",
+  "title": "Data Analyst в направление Cross-border",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39733",
+  "date": "2026-12-29T12:02:43.392212+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39733 | Wildberries (RWB) | Data Analyst в направление Cross-border | Удалённо · Москва |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_5f61a7ea273e": {
+  "source": "web",
+  "title": "Risk Data Analyst [Integrated Risk Management]",
+  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+  "location": "Worldwide",
+  "comp": "",
+  "site": "Himalayas: открыто для Таиланда",
+  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api",
+  "date": "2026-12-29T12:02:43.396634+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api | Banco Plata, S.A., Institución de Banca Múltiple | Risk Data Analyst [Integrated Risk Management] | Worldwide |  | posted: 2026-12-29",
+  "countries": [],
+  "status": "new",
+  "fav": false
  }
 }
