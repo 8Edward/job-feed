@@ -17179,63 +17179,6 @@
   },
   "archived": true
  },
- "w_ea90f5b42d72": {
-  "source": "web",
-  "title": "Engineering Manager - Data Platform",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Home based - Worldwide",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/5667860",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5667860 | Canonical (Home based, весь мир) | Engineering Manager - Data Platform | Home based - Worldwide |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "evergreen",
-   "why": "висит 145 дн., 17 копий сразу"
-  },
-  "archived": true
- },
- "w_63ca98deec3c": {
-  "source": "web",
-  "title": "Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Home based - Worldwide",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/5703396",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5703396 | Canonical (Home based, весь мир) | Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics | Home based - Worldwide |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 145 дн."
-  },
-  "archived": true
- },
- "w_aae21ca084dd": {
-  "source": "web",
-  "title": "Python Engineer - Data Center Hardware Integration (Taipei)",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Office Based - Taipei, Taiwan",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/4536726",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/4536726 | Canonical (Home based, весь мир) | Python Engineer - Data Center Hardware Integration (Taipei) | Office Based - Taipei, Taiwan |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 145 дн."
-  },
-  "archived": true
- },
  "w_e718e8366dab": {
   "source": "web",
   "title": "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)",
@@ -17293,6 +17236,131 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34374-senior-data-engineer-data-analyst | Сбер | Senior Data Engineer / Data Analyst | Москва · 250000–350000 RUB |  | posted: 2026-12-17",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 85 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_558802": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 558802,
+  "date": "2026-12-29T02:11:50+00:00",
+  "link": "https://t.me/revacancy_global/558802",
+  "text": "🟥 Senior Data Engineer, Security Data | 5 year(s) | Senior | IC\n▫️ Globaldev Group | Cybersecurity\n▫️ Ukraine\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: clickhouse, dbt, sql, python, aws, git, golang\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer, Security Data 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/globaldev-group-senior-data-engineer-security-data-772771",
+   "title": "Senior Data Engineer, Security Data",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "our client is a cyber incident response and resilience company. they help organizations respond to incidents, restore operations, and strengthen resilience. their engineering team builds the platform. analysts use to investigate incidents, including ai agents that query forensic evidence directly. requirements 5+ years in data engineering, including ownership of production pipelines. expert sql, including complex transformations over nested and semi-structured data. production experience with clickhouse: mergetree engines, deduplication, partitioning, materialized views, and query tuning. deep dbt experience: incremental models, macros, custom materializations, and testing. sqlmesh experience also counts. strong python for pipeline tooling, validation, and automation. experience with idempotent processing, large backfills, and data contracts. working knowledge of aws, especially s3, sqs, and lambda, plus git-based ci/cd. clear written communication. you will document mapping decisions that others depend on. nice to have cybersecurity experience, such as incident response, digital forensics, detection engineering, or siem work. experience with ocsf or a similar schema, such as elastic common schema or splunk cim. familiarity with windows and linux forensic artifacts, endpoint detection data, or saas audit logs. go, which our ingestion services use. experience with multi-tenant data platforms or data built for ai agents. responsibilities build and maintain sql models that map raw source tables to shared ocsf tables. design the framework around those models: shared macros, column and type contracts, and deterministic row identity. run transformations across many isolated case databases, with new data available within minutes of ingest. build backfills that can stop, restart, and rerun without losing or duplicating evidence. handle schema drift, including older data with missing columns or different types. test models with fixtures, ocsf conformance checks, and source-to-output row accounting in ci. tune clickhouse table design, query performance, and cost. work with forensic analysts and platform engineers to decide what each record does and does not prove."
+  }
+ },
+ "1002129026036_558882": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 558882,
+  "date": "2026-12-29T02:38:28+00:00",
+  "link": "https://t.me/revacancy_global/558882",
+  "text": "🟥 Product Data Engineering & Analytics Director | Senior | Lead\n▫️ Careerwise-UK | Software\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, sql, python\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Product Data Engineering & Analytics Director Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/careerwise-uk-product-data-engineering-analytics-director-772863",
+   "title": "Product Data Engineering & Analytics Director",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany"
+   ],
+   "countries": [
+    "Canada",
+    "Montenegro",
+    "United States",
+    "United Kingdom",
+    "Germany",
+    "France",
+    "Spain",
+    "Italy",
+    "Netherlands",
+    "Ireland",
+    "Portugal",
+    "Poland",
+    "Sweden",
+    "Finland",
+    "Denmark",
+    "Norway",
+    "Belgium",
+    "Austria",
+    "Switzerland",
+    "Czech Republic",
+    "Estonia",
+    "Latvia",
+    "Lithuania",
+    "Greece",
+    "Romania",
+    "Bulgaria",
+    "Hungary",
+    "Croatia",
+    "Slovenia",
+    "Slovakia",
+    "Cyprus",
+    "Malta",
+    "Iceland",
+    "Luxembourg",
+    "Ukraine",
+    "Georgia",
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Israel",
+    "South Africa",
+    "Egypt",
+    "Kenya",
+    "Nigeria"
+   ],
+   "text": "product data engineering & analytics director required by a global software company to lead the design and delivery of data systems that capture and analyse product usage across its software portfolio. you’ll own the telemetry architecture end to end, from instrumentation standards through to governed metrics and dashboards, and lead a team of data engineers and product analysts. key responsibilities: define and implement the data architecture for product telemetry across all products own the event data pipeline, from instrumentation through ingestion and transformation to storage in a lakehouse environment set and enforce standards for event instrumentation, including schemas, naming, versioning and required attributes build reusable data assets: curated datasets, semantic layers and governed metrics define measurement frameworks, data models and success metrics for usage, engagement and outcomes deliver analytics, reporting and dashboards for product, engineering and leadership teams evaluate and select product analytics tools, balancing platform integration, governance and cost lead, mentor and grow a team of data engineers and product analysts required experience and skills strong background in data engineering and large-scale data platform design experience implementing event-based telemetry systems and instrumentation standards for software products experience defining product metrics, kpis, and measurement frameworks hands-on experience with databricks strong sql and python skills experience working across the full data lifecycle experience leading and mentoring engineering or analytics teams familiarity with product analytics tools and experimentation platforms experience applying machine learning techniques to usage or behavioural data will be beneficial"
+  },
+  "archived": true
+ },
+ "w_731f599d0904": {
+  "source": "web",
+  "title": "⚡ Remote Senior Software Engineer, Backend (Analytics Engineering EU) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/172930-senior-…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117867202632681126",
+  "date": "2026-12-29T02:19:42+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117867202632681126 | @Remotely@mastodon.social | ⚡ Remote Senior Software Engineer, Backend (Analytics Engineering EU) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/172930-senior-… | mastodon.world |  | posted: 2026-12-29",
   "status": "new",
   "fav": false
  }
