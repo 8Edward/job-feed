@@ -1389,7 +1389,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_968039711731": {
@@ -16955,25 +16955,6 @@
   "status": "new",
   "fav": false
  },
- "w_4a5d71f03a2d": {
-  "source": "web",
-  "title": "Mid/Senior Marketing Data Analyst",
-  "company": "Surfshark",
-  "location": "Vilnius",
-  "comp": "",
-  "site": "Surfshark",
-  "link": "https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4",
-  "date": "2026-10-20T13:49:30.176000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/surfshark/3876db4a-8a78-4cf4-9502-aa5ee33853a4 | Surfshark | Mid/Senior Marketing Data Analyst | Vilnius |  | posted: 2026-10-20",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 70 дн."
-  },
-  "archived": true
- },
  "w_686c87ab66ba": {
   "source": "web",
   "title": "Mid/Senior User Data Analyst",
@@ -17096,5 +17077,21 @@
    "text": "alignment health is breaking the mold in conventional health care, committed to serving seniors and those who need it most: the chronically ill and frail. it takes an entire team of passionate and caring people, united in our mission to put the senior first. we have built a team of talented and experienced people who are passionate about transforming the lives of the seniors we serve. in this fast-growing company, you will find ample room for growth and innovation alongside the alignment health community. working at alignment health provides an opportunity to do work that really matters, not only changing lives but saving them. together. the provider performance analyst supports the delegation oversight performance management function by establishing continuous surveillance of delegated provider data and translating data-quality signals into reliable, actionable performance information. the role monitors whether required data is submitted timely, completely, and accurately across encounters, claims, prior authorization, supplemental/hedis, provider rosters, laboratory, asm, and other delegated data domains. the analyst develops and maintains provider-group profiles, exception reports, thresholds, risk tiers, and dashboard measures that connect data health to stars, mra/raf, utilization, claims, network/provider, financial, and operational outcomes. the role works directly with delegation oversight leadership and partners with the project manager delegate performance and functional teams to validate data, identify deteriorating trends, measure remediation, and support evidence-based performance improvement. job duties/responsibilities: data surveillance and quality monitoring monitor required delegated data submissions for receipt, frequency, timeliness, completeness, accuracy, and trend. develop repeatable controls for encounters, claims, prior authorization, supplemental/hedis, asm, laboratory, provider rosters, credentialing, and other delegated data. identify missing, late, incomplete, duplicate, rejected, or inconsistent data and route validated exceptions to the appropriate owner. maintain reconciliation-aging, data-quality, accuracy-threshold, and exception measures for priority provider groups. performance dashboard and analytics build and maintain integrated provider-group profiles and the performance management dashboard/scorecard. create thresholds, risk tiers, benchmarks, trend indicators, and drill-down views that distinguish data-health risk from provider-performance risk. connect data indicators to stars/hedis, mra/raf, utilization, claims/pdr, provider/network, and financial outcomes. prepare monthly performance-review materials and concise narratives for market and executive audiences. data validation and root-cause support validate source data, measure logic, refresh cadence, lineage, and reconciliation results before performance findings are escalated. work directly with delegation oversight leadership, the project manager deleg"
   },
   "archived": true
+ },
+ "1001454051708_1080": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1080,
+  "date": "2026-12-29T20:58:01+00:00",
+  "link": "https://t.me/dataeng_jobs/1080",
+  "text": "Data Platform Engineer (Service Agreement)\nFlix\n📍 Remote (Poland) · Warsaw, Poland\n💰 PLN 90–120 / hour (contract rate)\n🧰 Kafka · Snowflake · Terraform · Kubernetes\nFlix is seeking a Data Platform Engineer on a B2B service agreement to design, build, and maintain scalable data infrastructure on AWS and Kubernetes. The role includes streaming and data warehouse work with Kafka and Snowflake, Infrastructure as Code, CI/CD, monitoring, and on-call support. The engagement is open to contractors based in Poland.\n🔗 View the job",
+  "tags": [
+   "contract",
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Platform Engineer (Service Agreement)"
  }
 }
