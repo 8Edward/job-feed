@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 105 дн."
+   "why": "висит 106 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 96 дн."
+   "why": "висит 97 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -16958,120 +16958,6 @@
   "source": "tg",
   "title": "Senior Analytics Engineer, Growth Alliance"
  },
- "w_5f61a7ea273e": {
-  "source": "web",
-  "title": "Risk Data Analyst [Integrated Risk Management]",
-  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api",
-  "date": "2026-12-29T12:02:43.396634+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api | Banco Plata, S.A., Institución de Banca Múltiple | Risk Data Analyst [Integrated Risk Management] | Worldwide |  | posted: 2026-12-29",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 57 дн."
-  },
-  "archived": true
- },
- "1002129026036_559940": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 559940,
-  "date": "2026-12-29T12:37:56+00:00",
-  "link": "https://t.me/revacancy_global/559940",
-  "text": "🟪 Sr. Data Engineer III (6945) | 10 year(s) | Senior | IC\n▫️ MetroStar | Technology services\n▫️ 200k - 223k USD Annually\n▫️ United States of America | Washington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, nifi, kafka, terraform, aws, ansible, golang, bash\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr. Data Engineer III (6945) 10 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/metrostar-sr-data-engineer-iii-6945-774076",
-   "title": "Sr. Data Engineer III (6945)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: sr. data engineer iii (6945) location: washington, dc as sr. data engineer iii , you’ll work with team members to build, deploy, and operate data pipelines and data engineering components to migrate data into next-generation platforms. in this role, you will be responsible for building robust, scalable data pipelines while working collaboratively with cross-functional teams to ensure seamless integration, optimized performance, and efficient delivery of solutions. we know that you can’t have great technology services without amazing people. at metrostar, we are obsessed with our people and have led a two-decade legacy of building the best and brightest teams. because we know our future relies on our deep understanding and relentless focus on our people, we live by our mission: a passion for our people. value for our customers. if you think you can see yourself delivering our mission and pursuing our goals with us, then check out the job description below! what you’ll do: work with ai team members to operationalize data pipelines and ml tasks. provide day-to-day support of deploying python-native ml pipelines and perform data engineering tasks to enable ai/ml capabilities. present results to a diverse audience in presentation or report form. support architectural leadership, technical support, and advisement services to ensure identity management system technologies are integrated and meeting the appropriate security requirements. support leadership who engage with senior level executives at a public facing federal agency and provide subject matter expertise in security architecture and other key domain areas. what you’ll need to succeed: ts/sci with an active ci polygraph clearance 10 years of proven experience in data engineering, with strong expertise in designing, developing, and maintaining data ingestion, transformation, and loading pipelines and components expert experience with infrastructure-as-code (iac) tools, including terraform, cloudformation, or ansible, to automate deployment of data pipeline cloud infrastructure strong experience with rmf security principles and implementing security controls for data pipelines expert scripting and programming skills in languages such as go, python, and bash expert experience with data pipeline tools and technologies such as nifi and kafka strong communication skills, with the ability to clearly convey complex technical concepts salary range: $200,000.00 – $223,000.00 the salary range for this position is determined based on qualifications, skills, and relevant experience. the final salary offered will be determined based on several factors including: the candidate's professional background and relevant work experience the specific responsibilities of the role and organizational needs internal equity and alignment with current team compensation this role is also eligible for additional compensation, subject to the terms and policies of metrostar, which may include: performance-based bonuses"
-  }
- },
- "1002129026036_559959": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 559959,
-  "date": "2026-12-29T12:45:34+00:00",
-  "link": "https://t.me/revacancy_global/559959",
-  "text": "🟥 Senior Data Engineer | 3 year(s) | Senior | IC\n▫️ VELUX | Building materials\n▫️ Hungary | Budapest\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, dbt, python, sql\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 3 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/velux-senior-data-engineer-774096",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "we are looking for a new colleague in budapest to join our international team as a data engineer. as a data engineer, you will design, build, and maintain robust data pipelines, ensuring a strong foundation in reliable infrastructure. you will create domain-oriented data products utilizing tools like snowflake, dbt, and confluent kafka, while implementing modern devops practices, including ci/cd, to drive efficient data integration and delivery. what you’ll do : design, build and optimise etl and elt pipelines. collect and integrate data from databases, apis, external providers, and streaming platforms, including iot sources. test data quality, tune pipeline performance, and troubleshoot issues that affect data accuracy or delivery. work with data scientists and analysts to understand their data needs and provide clean data for analytics and ai. use ci/cd to test and deploy changes to data pipelines and products. help define security standards, monitor and document data products, and communicate data errors to the business. evaluate new data engineering practices and apply them where they can improve data quality or infrastructure. what you will bring into the organisation : 3+ years of experience in data engineering, with a solid background in data pipeline development proficiency in data modelling, etl/elt processes experience with using snowflake and dbt is beneficial experience with cloud-based data platforms and services (preferred cloud is azure) proficient in programming languages like python and sql for data processing effective problem-solving and communication skills, and high level of responsibility for handling both individual assignments and team efforts what we offer : you’ll build your data engineering expertise across the full lifecycle of a data product, from integrating a new source to deploying and monitoring it. hybrid working, with three days per week in the office and two days working from home modern office facilities in the center of budapest cafeteria benefits medicover health insurance learning, career development and internal mobility opportunities across the velux group ready to apply? please submit your cv and application. we treat all enquiries confidentially. you can learn more about working at velux and our recruitment process on the velux website . about velux in the velux group, we offer you a world of opportunities and the chance to create a bright future. from the forefront of the roof window category, we enable those who live, work and play under the roof to transform their spaces and live a healthier everyday life with more daylight and fresh air. the velux group is an international, family-owned business with strong financial roots and each year we can create real impact by reinvesting in society, our employees and planet through our foundations. with 20 production companies in 12 countries and sales companies in 37 countries, our products are widely available. we employ around 12,000 people, and our company"
-  }
- },
- "1002129026036_559975": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 559975,
-  "date": "2026-12-29T12:59:02+00:00",
-  "link": "https://t.me/revacancy_global/559975",
-  "text": "⬜️ Data Engineer | IC\n▫️ Ig | Financial technology\n▫️ Poland\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: gcp, bigquery, kafka, airflow, dbt, python, sql\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ig-data-engineer-774112",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job title data engineer job description compensation details will be shared by the recruiter during the first interview. so, who are we? ig group is a ftse 100 fintech operating across five continents, serving over 1.4m customers and handling billions of dollars in transactions – built on scale, trust, and proof. we didn't pivot to innovation; it's how we've always operated. what that means for the people who work here is real: genuinely complex problems to solve, the technology and resources to tackle them properly, and the kind of scope that's rare in established businesses. the bar is high – bring a curious and forward-thinking mindset and we'll give you the platform to define what comes next. join us at ig – the future gets built here. your team ig’s data function is a central capability serving both central and divisional business lines across the entire ig estate. the data engineering team is responsible for the platforms that underpin analytics, reporting, compliance, and client-facing data products, and that will increasingly power ai and machine-learning use cases across the firm. the current data landscape reflects ig’s growth: a combination of gcp-native capabilities, on-premises systems, and a legacy aws data platform. the strategic direction — endorsed by the cdo and executive-is clear: consolidate onto gcp, raise the bar on data quality, and enable self-service access to trusted data for teams across the business. your role in the team’s success as a data engineer, build, and operate the data pipelines and platform capabilities that power ig’s analytics, compliance, and ai ambitions. working within a squad led by the data engineering team lead, you will be a key technical contributor to ig’s gcp consolidation programme — tackling complex ingestion, transformation, and reliability challenges with a high standard of craft. you will also play a meaningful role in raising the bar for the wider team: mentoring junior engineers, championing data quality, and helping to define how the squad builds and operates at scale. what you’ll do design and build robust batch and real-time data pipelines on gcp, including kafka-based event streams, bigquery transformations, and airflow-orchestrated workflows, as part of the gcp consolidation and medallion architecture build-out own data quality within your delivery area: define and implement data contracts, quality checks, and observability instrumentation so that pipeline health is visible and slas are met develop and maintain in-house connectors and third-party native integrations that form part of ig’s ingestion estate, ensuring resilience, monitoring, and long-term maintainability contribute to engineering standards and best practices across the squad — including code review, dbt modelling patterns, ci/cd pipeline hygiene, and change control for shared datasets support feature engineering and model data pipelines for data science, and help lay the foundations for ai-ready data — including lineage,"
-  }
- },
- "1002129026036_559999": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 559999,
-  "date": "2026-12-29T13:15:08+00:00",
-  "link": "https://t.me/revacancy_global/559999",
-  "text": "🟪 Senior Data Engineer | 6 year(s) | Senior | IC\n▫️ JLL | Real estate\n▫️ 141.5k - 242.6k USD Annually\n▫️ United States of America | Chicago\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, java, pyspark, databricks, azure, springboot, kafka\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 6 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/jll-senior-data-engineer-774149",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "jll empowers you to shape a brighter way . our people at jll are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. we are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. whether you’ve got deep experience in commercial real estate, skilled trades or technology, or you’re looking to apply your relevant experience to a new industry, join our team as we help shape a brighter way forward. senior data engineer about jll and jll technologies jll is a leading professional services firm that specializes in real estate and investment management. our vision is to reimagine the world of real estate, creating rewarding opportunities and amazing spaces where people can achieve their ambitions. in doing so, we will build a better tomorrow for our clients, our people, and our communities. jll technologies is a specialized group within jll. at jll technologies, our mission is to bring technological innovation to commercial real estate. we deliver unparalleled digital advisory, implementation, and services solutions to organizations globally. our goal is to leverage technology to increase the value and liquidity of the world's buildings, while enhancing the productivity and happiness of those that occupy them. what this job involves we are seeking an experienced senior data engineer to join our team. in this role, you will be responsible for designing, building, and scaling a core data platform that powers data-driven insights across jll. you will consolidate siloed systems into a unified data layer, serving as the single source of truth for stakeholders across the business. the ideal candidate is a skilled data architect and software engineer who can translate user requirements into robust data products and applications. what you'll get to do as a senior data engineer, you will have ownership over critical components of our data ecosystem. your \"customers\" are internal and external stakeholders—including brokers, clients, application teams, and data scientists—and your mission is to provide them with the data and tools needed to generate market-leading insights. you will partner with business, product, and engineering teams to build a platform that can keep pace with shifting market priorities. this is an opportunity to make a significant impact by building the foundational data layer for intelligent applications, agentic ai workflows, and llm-powered assistants. key responsibilities platform architecture and design: design, build, and scale the data platform, consolidating regional and country-specific systems into a unified, governed data layer. data integration: integrate structured and unstructured data sources into the platform to enable advanced analytics, model building, and insight generation. application development: build features and applications that bridge structured and unstr"
-  }
- },
  "1002129026036_560012": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17094,5 +16980,198 @@
    "countries": [],
    "text": "who we are some of the most valuable images in the world are made in capture one. based in copenhagen, with teams in athens, london and the us, we give creative teams everything they need to create extraordinary images, from first capture to final delivery. more than 250,000 photographers work in our software, and some of the world's best-known brands run their visual production on it. our tethered workflow, true-to-life color, editing tools and enterprise platform sit behind fashion covers, campaigns for global sports brands, and the e-commerce images of products you use every day. we've been part of professional photography for 25 years. commercial and e-commerce studios around the world shoot with us, and global tech companies and camera manufacturers partner with us on new technology. there are 130 of us today, across 28 nationalities. we're building what comes next in professional image-making. the role as an engineer in the data team at capture one, you will design the data foundations that business development, finance, marketing, product and leadership rely on every day. you will also spend some of your time on engineering projects collaborating with other teams. you will be part of a collaborative, customer obsessed, international team revolutionizing the industry using state of the art technology across desktop, mobile, cloud and ai solutions. you will be part of our data team that has a twofold goal: to harvest data from multiple sources and transform it into actionable insights that can be used to drive tangible business decisions, and to democratize the use of these insights across the organization to maximize impact. moreover, the team is responsible for many automations and integrations of systems used by our sales, finance and other teams to help streamline internal and external flows to ensure the best experience when interacting with our clients. as a software engineer within the data team, you will be designing and developing (1) data products, collaborating closely with business stakeholders and (2) microservices on top of our modern cloud stack. what you will do design, implement and maintain scalable, efficient and reliable data products and microservices. model data, build pipelines that move it from our business systems into the data warehouse, implement business logic and develop power bi reports. deliver high-quality, testable, and demoable increments every sprint. drive continuous improvement in technical aspects and challenge the status quo to maximize customer value and team impact. foster technical excellence across critical project pipelines, balancing robust architecture, risk awareness and alignment with product and engineering priorities. work closely with other software engineers, product managers, bi analysts and qa specialists. implement and maintain monitoring solutions to ensure high availability and reliability of services. what we are looking for 2-5 years of experience in data or software engineering. pri"
   }
+ },
+ "1002129026036_560054": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 560054,
+  "date": "2026-12-29T14:08:29+00:00",
+  "link": "https://t.me/revacancy_global/560054",
+  "text": "🟪 Data, Risk & Privacy - Data Governance & Data Engineer - Manager | 5 year(s) | Senior | Lead\n▫️ PwC | Professional Services\n▫️ 99k - 232k USD Annually\n▫️ United States of America | Dallas, Chicago, Denver, Washington, Boston, Cleveland, New York, Philadelphia, Hartford, Houston\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure\nTags: #purple #it #infosec\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data, Risk & Privacy - Data Governance & Data Engineer - Manager 5 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/pwc-data-risk-privacy-data-governance-data-engineer-manager-774242",
+   "title": "Data, Risk & Privacy - Data Governance & Data Engineer - Manager",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "industry/sector not applicable specialism forensic technology management level manager job description & summary the opportunity as a data, risk & privacy - data governance & data engineer - manager, you will help clients manage data risk through governance and engineering approaches that protect sensitive information. working within our advisory practice, you will bring together information security, privacy, and technology consulting to map data flows, shape data architecture, and support security controls and regulatory compliance. your work may use azure data factory and other digital tools to improve data handling, archiving, and information rights management, as well as inform incident response planning and data breach analysis. as a manager, you will lead client workstreams, taking ownership of planning, budgets, timelines, and the review of team deliverables. you will coach colleagues through feedback, draw on their different strengths, and foster inclusive collaboration when requirements change. applying professional skepticism, you will consider how technical controls, information security management systems, and operating models interact before making decisions or escalating concerns. you will build client relationships, address difficult issues directly, and uphold professional standards, independence, and integrity. you will also encourage thoughtful use of technology, including ai-enabled tools, to identify ways to improve delivery. responsibilities - leading client engagements that assess data handling risks and design governance and protection approaches for sensitive information across cloud, network, and endpoint environments - mapping data flows and designing data architectures that support secure handling, appropriate access, information rights management, and privacy requirements - overseeing data engineering work using azure data factory and digital tools to support controlled data movement, archiving, and enterprise content management - assessing security controls and information security management systems against applicable frameworks, identifying gaps, and guiding remediation plans with client stakeholders - directing data risk analysis and first-response remediation for known breaches, including evaluating affected information, incident scope, and security incident management processes - developing data protection operating models and incident response plans that address regulatory obligations, security compliance, and the confidentiality and integrity of client information - managing engagement plans, budgets, timelines, and deliverables while reviewing technical work, resolving complex issues, and communicating findings and trade-offs to clients - coaching team members through feedback and collaborative problem-solving, using appropriate ai tools to support analysis while maintaining sound judgment and professional standards what you must have - at least a bachelor's degree - at least 5 years of experience what sets y"
+  }
+ },
+ "1002129026036_560057": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 560057,
+  "date": "2026-12-29T14:09:00+00:00",
+  "link": "https://t.me/revacancy_global/560057",
+  "text": "🟥 Data Engineer-Associate | 4 year(s) | Middle | IC\n▫️ PwC | Professional Services\n▫️ 80k - 90k USD Annually\n▫️ United States of America | Dallas, Austin\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer-Associate 4 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/pwc-data-engineer-associate-774245",
+   "title": "Data Engineer-Associate",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "industry/sector not applicable specialism managed services management level associate job description & summary the opportunity as a data engineer-associate you will design, develop, test, and maintain data solutions that help clients move information into usable insights and dependable technology products. asa data engineer you will continue to learn from experienced team members, adapt to a fast-paced environment, take ownership of your workstream, and bring curiosity, reliability, and a learning mindset to client work and project delivery. in this role at pwc, you will participate in building data pipelines, work with cloud-based data tools, contribute to platform and application engineering efforts, and apply coding and problem-solving skills responsibilities - developing and testing data pipelines that support cloud-based analytics and software solutions - writing python code and applying programming languages to build reusable data engineering components - reviewing code for alignment with coding standards and engineering practices, and recommending improvements to those standards - translating business and technical requirements into data structures, transformations, and workflow logic - monitoring data movement, pipeline performance, and error handling to support dependable delivery - using ai-enabled tools and automation to streamline engineering tasks and improve development efficiency - gathering information from multiple sources to identify data patterns, issues, and opportunities for improvement, and presenting recommendations to stakeholders - documenting technical work clearly and contributing to team knowledge sharing and project continuity what you must have - at least a bachelor's degree or, in lieu of a degree, demonstrating in addition to the minimum years of experience required for the role, three years of specialized training and/or progressively responsible work experience in data engineering for each missing year of college is required - at least 4 years of experience what sets you apart - applying python, programming languages, and coding standards to support data engineering work - leading workstreams and/or supporting data engineering workflows, code review, testing, and technical documentation - working with cloud platforms, analytics tools, and engineering technologies - gathering information, analyzing patterns, and asking questions to support problem-solving - using git, ci/cd pipelines, and infrastructure-as-code concepts to support development and deployment - communicating clearly, listening actively, and applying feedback - learning and applying technical standards, professional conduct, and independence requirements travel requirements up to 40% job posting end date the salary range for this position is: $80,000 - $90,000. actual compensation within the range will be dependent upon the individual's skills, experience, qualifications and location, and applicable employment laws. all hired individuals are eligibl"
+  }
+ },
+ "1002129026036_560059": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 560059,
+  "date": "2026-12-29T14:09:00+00:00",
+  "link": "https://t.me/revacancy_global/560059",
+  "text": "🟪 Tax Innovation - Data Engineer - Senior Associate | 3 year(s) | Senior | IC\n▫️ PwC | Professional Services\n▫️ 77k - 214k USD Annually\n▫️ United States of America | Dallas, Chicago, Washington, New York\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, databricks, snowflake\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Tax Innovation - Data Engineer - Senior Associate 3 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/pwc-tax-innovation-data-engineer-senior-associate-774247",
+   "title": "Tax Innovation - Data Engineer - Senior Associate",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "industry/sector not applicable specialism data engineering management level senior associate job description & summary the opportunity as a tax innovation - data engineer - senior associate, you will design data infrastructure and pipelines within our tax practice to help clients turn tax data into information they can use for decision-making. in this role, you will contribute to technology-driven improvements in tax service delivery, building data integration and transformation solutions that support efficient processing and analysis. your work may draw on azure data factory, databricks, and snowflake, alongside data modeling, validation, and security practices. you will collaborate with tax professionals to understand how data solutions can support their work across tax planning and compliance. as a senior associate, you will manage assigned workstreams, use critical thinking to address complex data challenges, and connect technical decisions to the broader goals of each client engagement. you will build client relationships by listening to changing needs, asking questions when requirements are unclear, and communicating your recommendations. you will also review the work of junior team members, offer constructive feedback, and help them develop their skills. throughout your work, you will apply professional and technical standards, including applicable tax guidance and independence requirements, while continuing to deepen your own data engineering skills. responsibilities - designing scalable data architectures for tax service delivery, translating client requirements into data lake and warehouse designs that support efficient processing and analysis - developing data pipelines with azure data factory and azure databricks, integrating and transforming data from multiple sources for tax reporting and decision-making - modeling datasets in snowflake and database management systems, applying dimensional modeling and snowflake schemas to support analysis and efficient retrieval - validating data quality and transformation results while applying anonymization and database security controls to sensitive information during ingestion, storage, and use - tuning pipeline performance and optimizing queries across databricks and snowflake, resolving processing bottlenecks as data volumes and workload requirements change - managing assigned engineering workstreams through iterative delivery, breaking down ambiguous requirements and aligning implementation choices with client needs and tax innovation goals - guiding junior colleagues through design reviews and feedback, explaining technical tradeoffs to tax and client stakeholders, and incorporating their input into data solutions what you must have - at least a bachelor's degree - at least 3 years of experience what sets you apart - preference for at least one of the following fields of study: analytics/data science, business administration/management, computer science/information systems, economics, engin"
+  }
+ },
+ "1002129026036_560060": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 560060,
+  "date": "2026-12-29T14:09:00+00:00",
+  "link": "https://t.me/revacancy_global/560060",
+  "text": "🟥 Senior Data Engineer | 6 year(s) | Senior | IC\n▫️ PwC | Professional Services\n▫️ 95k - 106k USD Annually\n▫️ United States of America | San Francisco, Seattle\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, databricks, snowflake, redshift\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 6 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/pwc-senior-data-engineer-774248",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "industry/sector not applicable specialism managed services management level senior associate job description & summary the opportunity as a senior data engineer you will develop and support data engineering solutions that help clients improve data pipelines, platform performance, and analytics readiness within our advisory practice. as a senior data engineer, you will analyze complex problems, independently lead workstreams, guide junior team members, build meaningful client connections, and advise on technology approaches that affect client business operations. in this role at pwc, you will apply software engineering methods to design, code, test, and refine data-focused solutions across cloud, analytics, and platform engineering work, while using critical thinking to break down complex concepts and interpret data to inform recommendations. you will also drive delivery efforts in a scalable engineering environment, respond to changing client needs, and maintain professional and technical standards. responsibilities - developing data engineering solutions for cloud platforms, data architectures, and analytics workflows that support client service delivery - building and optimizing scalable pipelines for ingestion, transformation, and orchestration across distributed data environments - writing python code and applying programming standards to create maintainable, testable, and reusable components - reviewing code, resolving defects, and improving performance, reliability, and data movement across systems, and determining priorities and approaches for remediation - applying ai fluency and ai-human collaboration to streamline engineering tasks and evaluate and recommend automation opportunities - interpreting complex data requirements and translating them into technical designs, implementation steps, and deployment plans - collaborating with client-facing workstreams by anticipating needs, clarifying technical tradeoffs, and communicating progress across delivery teams - using analytical thinking to identify root causes, determine how to resolve issues, and recommend improvements to data processing workflows - mentoring junior team members through code review feedback, technical guidance, and shared delivery practices - maintaining alignment with coding standards, security controls, and platform governance across engineering deliverables what you must have - at least a bachelor's degree or, in lieu of a degree, demonstrating in addition to the minimum years of experience required for the role, three years of specialized training and/or progressively responsible work experience in engineering product management for each missing year of college is required - at least 6 years of experience what sets you apart - supporting data engineering workstreams across delivery and implementation - applying specialized knowledge of python, code review, and programming standards to develop reliable technology solutions - working with cloud data platforms, analytic"
+  }
+ },
+ "1002129026036_560071": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 560071,
+  "date": "2026-12-29T14:12:41+00:00",
+  "link": "https://t.me/revacancy_global/560071",
+  "text": "🟥 Senior Data Engineer | Senior | IC\n▫️ CloudPay | Payroll and HR technology\n▫️ from 51.2k EUR Annually\n▫️ Spain | Barcelona\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, databricks, dbt, airflow, snowflake, aws, docker\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cloudpay-senior-data-engineer-774261",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Spain"
+   ],
+   "countries": [
+    "Spain"
+   ],
+   "text": "about this job opportunity our vision to be the world's most trusted global payroll partner, simplifying pay for all employees. our mission empowering global workforces with seamless, compliant, and innovative payroll and payment solutions, enabling businesses to thrive in a connected world. our people our fundamental beliefs at cloudpay are built on core values of professionalism, passion, empowerment, innovation, and teamwork. we value our employees and strive to create a great workplace where everyone is valued, heard, inspired, and encouraged to bring their authentic selves to work. we're committed to providing an excellent employee experience through fulfilling projects, empowerment to make a difference, and an environment that inspires innovation. what makes this role exciting this role is part of a new team responsible for building cloudpay’s new modern data platform. we’re looking for a motivated and impact-driven data engineer to join our data team. you will strengthen our data platform by designing and maintaining infrastructure and tooling that empower teams to build their own analytics, reports, and data products. you will also support the delivery of reliable, production-ready datasets that power analytics and ai/ml initiatives across cloudpay, including enabling ai/ml experimentation, training pipelines, and deploying models in production, with a focus on enhancing payroll and hr solutions. you will be joining a newly created data engineering team with the mandate to build cloudpay’s modern data platform from scratch. this is a rare opportunity to influence architectural decisions, define engineering standards, and shape a platform that will power analytics, ai/ml initiatives, and next‑generation payroll and hr products at global scale. if you’re passionate about data, thrive at the intersection of innovation and want to build a platform that powers data-driven and ai-first solutions at global scale, this role is for you. main responsibilities build and maintain pipelines: design, develop, and optimize end-to-end data pipelines (real-time and batch) to support ml model training, inference, and analytics in a fast-paced, production environment. data infrastructure & platform evolution: build and evolve scalable data infrastructure that empowers teams to autonomously build and run pipelines, ai/ml models, and data products. support ai/ml initiatives: collaborate with data scientists and ml engineers to operationalize machine learning and generative ai solutions, including model training, deployment, and monitoring. optimize data storage & access: design and maintain data storage and access patterns for high performance, scalability, and reliability. ensure data quality & security: implement governance, monitoring, and best practices to maintain accurate, performant, and compliant systems. deploy & manage model serving systems: ensure seamless integration of models into production environments and maintain robust monitoring and perform"
+  },
+  "archived": true
+ },
+ "w_55a30f8a28ff": {
+  "source": "web",
+  "title": "Data Quality Engineer в платформу данных",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/600",
+  "date": "2026-12-29T15:10:23.338429+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_ea3f5c090c50": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Джетлин",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000167559",
+  "date": "2026-12-29T17:27:06+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167559 | Джетлин | Аналитик DWH | Удалённо |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_28c5e19813a3": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169529",
+  "date": "2026-12-25T16:27:18+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-25",
+  "status": "new",
+  "fav": false
+ },
+ "w_91dc69bee529": {
+  "source": "web",
+  "title": "Senior Analyst, Analytics Engineer",
+  "company": "Colgate-Palmolive",
+  "location": "Удалённо · Mumbai Metropolitan Region",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://in.linkedin.com/jobs/view/senior-analyst-analytics-engineer-at-colgate-palmolive-4504681202",
+  "date": "2026-12-23T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://in.linkedin.com/jobs/view/senior-analyst-analytics-engineer-at-colgate-palmolive-4504681202 | Colgate-Palmolive | Senior Analyst, Analytics Engineer | Удалённо · Mumbai Metropolitan Region |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "w_7c1451544807": {
+  "source": "web",
+  "title": "Senior Analytics Engineer (f/m/x)",
+  "company": "Eye Security",
+  "location": "Удалённо · Rotterdam and The Hague",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://nl.linkedin.com/jobs/view/senior-analytics-engineer-f-m-x-at-eye-security-4495998316",
+  "date": "2026-12-22T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://nl.linkedin.com/jobs/view/senior-analytics-engineer-f-m-x-at-eye-security-4495998316 | Eye Security | Senior Analytics Engineer (f/m/x) | Удалённо · Rotterdam and The Hague |  | posted: 2026-12-22",
+  "status": "new",
+  "fav": false
  }
 }
