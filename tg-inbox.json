@@ -16950,81 +16950,6 @@
   "source": "tg",
   "title": "Data Platform Engineer (Service Agreement)"
  },
- "1002129026036_560811": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 560811,
-  "date": "2026-12-29T21:15:42+00:00",
-  "link": "https://t.me/revacancy_global/560811",
-  "text": "🟨 Data Engineer | 2 year(s) | Middle | IC\n▫️ Howden | Insurance\n▫️ United Kingdom | London, Bristol, Manchester\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: microsoft_fabric, azure, mssql, azure_devops, git\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 2 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/howden-data-engineer-775136",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "who are we? howden is a global insurance group with employee ownership at its heart. together, we have pushed the boundaries of insurance. we are united by a shared passion and no-limits mindset, and our strength lies in our ability to collaborate as a powerful international team comprised of 24,000 employees spanning over 56 countries. people join howden for many different reasons, but they stay for the same one: our culture. it’s what sets us apart, and the reason our employees have been turning down headhunters for years. whatever your priorities – work / life balance, career progression, sustainability, volunteering – you’ll find like-minded people driving change at howden. about the role we have an exciting permanent opportunity for an azure data engineer to join our data engineering team and work from our london or bristol office (hybrid working with flexibility). manchester may also be considered. the data team is based across the amersham and london offices and is responsible for all aspects of structured data, supporting the software development teams in their database projects and advising on data design and architecture in collaboration with the operations, platform and security teams. reporting to the data team lead and as part of the it team, you’ll play a key role in the development of our modern cloud-based data platform. you’ll design, develop and support scalable data solutions using microsoft fabric and the wider azure ecosystem. the role will focus on building data pipelines, lakehouse solutions, analytical datasets and data models that enable trusted reporting, analytics and business intelligence across the organisation. as our platform matures, you will also have the opportunity to contribute to the adoption of azure databricks/microsoft fabric and modern data engineering capabilities, including spark-based processing and advanced lakehouse architectures. as well as building out the data platform, you will work alongside skilled data engineers and collaborate with our application development teams, data-scientists and analysts to help them implement data solutions. you will have the opportunity to work on several projects critical to the success of the firm. this role is ideal for an individual with excellent data engineering skills who enjoys solving data challenges, building reliable data products and working with modern cloud technologies in a collaborative environment. a snapshot of your day the data team’s responsibilities include all aspects of data solution development and operation – research, analysis, scripting/automation, testing, deployment, support, monitoring, and performance/cost management. design, develop and maintain scalable and efficient data ingestion & integration pipelines and etl/elt processes, integrating data from a variety of internal and external sources. support the onboarding of new data sources while ensuring performance, reliability ,scalability and maintainability. develop and optimise data so"
-  }
- },
- "1002129026036_560876": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 560876,
-  "date": "2026-12-29T21:48:40+00:00",
-  "link": "https://t.me/revacancy_global/560876",
-  "text": "⬜️ BI Developer with Databricks & Genie AI solution\n▫️ Nagarro1\n▫️ Poland | Warsaw\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, mlflow, power_bi, git\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "BI Developer with Databricks & Genie AI solution",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/nagarro1-bi-developer-with-databricks-genie-ai-solution-775212",
-   "title": "BI Developer with Databricks & Genie AI solution",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about the role you will build the metric views, dashboards and genie agents that put data products in front of users and prove that they pass the evaluation gate. you will own quality from first prototype through to production monitoring. what you will do model business measures as databricks metric views so that dashboards and agents use the same definitions. build and maintain ai/bi dashboards using databricks sql. create and tune genie agents so that users can ask questions of data in plain language. configure sql warehouses and keep queries fast and cost-effective. build golden datasets and llm-as-judge evaluations in mlflow, and show that each release passes the evaluation gate. use mlflow tracing and production monitoring to find and fix quality issues. manage your work in git, with code review and version control. work with data product and business teams to turn user questions into trusted metrics and answers. must have experience delivering bi solutions on databricks. experience with powerbi. working knowledge of git. nice to have experience with mcp. experience designing evaluations for llm or agent systems. knowledge of pharma commercial kpis. experience with ai dev kit style templates. tools you will work with databricks sql, metric views, ai/bi dashboards, genie, sql warehouses, mlflow and git."
-  }
- },
- "1002129026036_560877": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 560877,
-  "date": "2026-12-29T21:48:41+00:00",
-  "link": "https://t.me/revacancy_global/560877",
-  "text": "🟪 Staff Data Engineer | 8 year(s) | Senior | IC\n▫️ SoFi Tech Solutions | Financial technology\n▫️ 144k - 247.5k USD Annually\n▫️ United States of America | San Francisco, Seattle, Sandy, New York, Frisco\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, postgresql, python, sql, gitlab, aws, airflow, dbt\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Data Engineer 8 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/sofi-tech-solutions-staff-data-engineer-775213",
-   "title": "Staff Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "title: staff data engineer location: ca - san francisco; wa - seattle; ut - sandy; ny - new york; tx - frisco employee applicant privacy notice who we are: welcoming, collaborative and having the opportunity to make an impact - is how our employees describe working here. sofi tech solutions (formerly galileo financial technologies) is a financial technology company that provides innovative and revolutionary software products and services that power some of the world's largest fintechs. we are the only payments innovator that applies tech and engineering capabilities to empower fintechs and financial institutions to unleash their full creativity to achieve their most inspired goals. sofi tech solutions leads its industry with superior fraud detection, security, decision-making analytics and regulatory compliance functionality combined with customized, responsive and flexible programs to accelerate the success of all payments companies and solve tomorrow's payments challenges today. we hire energetic and creative employees while providing them the opportunity to excel in their careers and make a difference for our clients. learn more about us and why we work here at . the role: sofi tech solutions (sts) is seeking an experienced and motivated staff data engineer to guide high-standard technical solutions for the data analytics and engineering team. the mission of our data engineering team is to build and operate trusted, scalable data platforms that deliver reliable insights and enable better choices across sofi tech solutions. as a staff data engineer you will shape the vision and strategy for foundational data models and infrastructure leveraged across sofi tech solutions for customer, reporting, and business use cases. you will work at the intersection of data and engineering to deliver high-quality, high-availability, and democratized data that empowers teams to measure results effectively. what you’ll do: design, build, and evolve robust data models and pipelines to support data ingestion, processing, storage, and retrieval across sofi tech solutions. evaluate and select appropriate technologies, frameworks, and tools to build scalable, resilient, and reliable data infrastructure. optimize data engineering systems and processes to handle large-scale datasets efficiently, designing solutions that scale horizontally and vertically. partner cross-functionally with data scientists, software engineers, and business stakeholders to understand data requirements, deliver solutions that meet business needs, and communicate complex technical concepts clearly to non-technical audiences. maintain data governance policies and practices to uphold data integrity, security, and compliance with relevant regulations, partnering with data governance and security teams to implement data protection mechanisms and access controls. raise the engineering bar through high-quality code reviews, active mentorship of engineers, and establishing team standards, patterns, "
-  },
-  "archived": true
- },
  "1001454051708_1082": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -17077,6 +17002,91 @@
    "remote"
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n3hv2n5i7u24 | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-29",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_560958": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 560958,
+  "date": "2026-12-29T23:02:06+00:00",
+  "link": "https://t.me/revacancy_global/560958",
+  "text": "🟪 Data Engineer III | 3 year(s) | Middle | IC\n▫️ RELX | Data analytics and risk management\n▫️ 98.9k - 119.4k USD Annually\n▫️ United States of America | Alpharetta\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: java, sql, grafana, power_bi\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer III 3 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/relx-data-engineer-iii-775306",
+   "title": "Data Engineer III",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "lexisnexis risk data management, llc data engineer iii 1000 alderman drive, alpharetta, ga 30005 job description: design and maintain scalable data pipelines and processing frameworks using ecl (enterprise control language) on hpcc systems platform. apply data modeling techniques and data lifecycle management principles for large-scale datasets. optimize data architecture for performance, reliability, scalability, and maintainability across on-premises and azure cloud environments. develop reusable and maintainable code using ecl, java, sql, and shell scripting. use github for source control and code review practices to improve quality and collaboration. troubleshoot, debug, and enhance existing applications and data solutions. build and support etl/elt workflows that process large data volumes using informatica powercenter, iics (informatica intelligent cloud services), and hpcc systems. integrate data from multiple internal and external sources including vendor feeds and regulatory datasets. implement validation and reconciliation controls including key count validation and data quality checks to ensure data quality. identify opportunities to automate repetitive processes using build library framework, removing hard-coded values and adding parameters for reusability. develop monitoring and alerting capabilities using grafana dashboards and grafana oncall that improve system reliability. contribute to ci/cd pipelines using github actions and continuous improvement initiatives. diagnose complex production issues through structured root-cause analysis, coordinating with data receiving, qa, and development teams. translate business requirements into scalable technical solutions. evaluate implementation alternatives and recommend optimal approaches. apply testing, validation, and quality assurance practices throughout the delivery lifecycle. support data governance, security, and compliance requirements. maintain accurate technical documentation and operational procedures. partner effectively with stakeholders, business analysts, product teams, and engineers. present technical concepts clearly using power bi dashboards with dax to both technical and non-technical audiences. contribute to project planning, estimation, status reporting, and risk management using jira and agile methodologies. mentor junior engineers and share technical knowledge across teams. demonstrate ownership, accountability, and continuous learning. perform other duties as needed. requirements: bachelor’s degree (or foreign equivalent) in computer science, computer engineering, information systems, or related field required. 3 years of experience in job offered or related occupations required. also required is: 3 years of experience: troubleshooting and resolving production issues through root-cause analysis and coordinating with cross-functional teams. 2 years of experience: developing and maintaining etl workflows and data pipelines using informatica powercenter and iics (infor"
+  },
+  "archived": true
+ },
+ "1002129026036_560978": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 560978,
+  "date": "2026-12-29T23:03:58+00:00",
+  "link": "https://t.me/revacancy_global/560978",
+  "text": "🟥 Senior Product Manager – Patent Data Platform | 8 year(s) | Senior | IC\n▫️ RELX | Legal information and intellectual property data\n▫️ United Kingdom | London, Cardiff, Nottingham, Cambridge, Oxford, Leeds, Exeter, Richmond, East Grinstead\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, r\nTags: #red #it #it_product_mgmt\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Product Manager – Patent Data Platform 8 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/relx-senior-product-manager-patent-data-platform-775326",
+   "title": "Senior Product Manager – Patent Data Platform",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "senior product manager – patent data platform lexisnexis intellectual property · london (hybrid) about us lexisnexis intellectual property, part of relx, helps the world's innovators, ip professionals, law firms and investors understand patents: their own, their competitors', and those of the companies they're assessing. our products, including patentsight+, iplytics and totalpatent one, and the patent data we deliver directly into customers' own systems, are used to make decisions about r&d investment, licensing, litigation, m&a and competitive strategy. all of it rests on one foundation: a global patent data platform that brings together documents from more than 100 patent authorities, in dozens of languages, and turns them into data that customers and ai systems can trust. we're looking for the product leader who will shape that foundation. why this role is interesting patent data is one of the hardest data problems in the information industry. the same invention is filed in many countries, under different numbering systems and legal rules. companies own patents through subsidiaries, acquisitions and name variants in several scripts. a patent's legal status can change at any point in a lifecycle that runs across decades and jurisdictions. getting this right at global scale, and keeping it right as new sources and data types arrive, is a genuine intellectual challenge. it's also becoming more important every year. as customers move from searching for documents to asking ai systems for answers, the quality of the underlying data decides whether those answers can be trusted. in this role, your decisions will shape what every one of our products, and many of our customers' own systems, can do. what you'll do own the product strategy, roadmap and outcomes for our patent data platform: how we ingest, clean, connect and enrich patent data and the data around it, such as legal status, litigation, prosecution and company information define what \"good\" looks like for the data, in partnership with patent subject matter experts, and turn it into measurable quality, coverage and freshness goals work closely with engineering, data and architecture leaders to set priorities and make the trade-offs that a large, long-lived platform demands understand deeply how product teams and enterprise customers use the data, and the competitive and regulatory landscape around it, and make sure the platform serves their real needs represent the platform to senior stakeholders across the business, and to customers and industry audiences, and build the case for investment identify valuable data we don't yet have, such as new authorities, sources or data types, and how to acquire it own the data-layer parts of cross-team programmes, such as expanding authority coverage plan and communicate changes that affect data customers, including migrations mentor colleagues and informally lead cross-functional team members, and help interview and recruit new product managers as the tea"
+  }
+ },
+ "w_35ee2628998a": {
+  "source": "web",
+  "title": "Разработчик Vertica / Инженер данных (Node.js)",
+  "company": "Смарт Геймс Девелопмент",
+  "location": "",
+  "comp": "",
+  "site": "GeekJob (IT)",
+  "link": "https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf",
+  "date": "2026-12-29T23:14:30.584106+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf | Смарт Геймс Девелопмент | Разработчик Vertica / Инженер данных (Node.js) |  |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_82cb49b5a5c1": {
+  "source": "web",
+  "title": "Data Analyst (CRM)",
+  "company": "Сравни",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1558355/data-analyst-crm",
+  "date": "2026-12-29T23:14:30.624285+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1558355/data-analyst-crm | Сравни | Data Analyst (CRM) | Удалённо |  | posted: 2026-12-29",
   "status": "new",
   "fav": false
  }
