@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_39d461b606b1": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 92 дн."
+   "why": "висит 93 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -17012,31 +17012,76 @@
   "status": "new",
   "fav": false
  },
- "w_a1318de62050": {
+ "w_403b33867e6c": {
   "source": "web",
-  "title": "Data Analyst Sr - E3",
-  "company": "Lockheed Martin",
-  "location": "Удалённо · Lexington, KY",
+  "title": "⚡ Remote Data Engineer at WIN Home Inspection. ✅ Apply here: https:// jobicy.com/jobs/173452-data-en gineer-2",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
   "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504775212",
-  "date": "2026-12-28T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504775212 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Lexington, KY |  | posted: 2026-12-28",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117875124830171197",
+  "date": "2026-12-30T11:54:25+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117875124830171197 | @Remotely@mastodon.social | ⚡ Remote Data Engineer at WIN Home Inspection. ✅ Apply here: https:// jobicy.com/jobs/173452-data-en gineer-2 | mastodon.world |  | posted: 2026-12-30",
   "status": "new",
   "fav": false
  },
- "w_7ad7dd97dfaf": {
-  "source": "web",
-  "title": "Data Analyst Sr - E3",
-  "company": "Lockheed Martin",
-  "location": "Удалённо · Fort Worth, TX",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504776024",
-  "date": "2026-12-28T00:00:00+00:00",
+ "1002129026036_563161": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 563161,
+  "date": "2026-12-30T12:38:54+00:00",
+  "link": "https://t.me/revacancy_global/563161",
+  "text": "🟥 Senior Business Data Analyst | 8 year(s) | Senior | IC\n▫️ Ingram Micro | IT distribution and technology services\n▫️ Bulgaria | Sofia\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: bigquery, sql, looker, qlik_sense, power_bi, tableau\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
   "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504776024 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Fort Worth, TX |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Business Data Analyst 8 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ingram-micro-senior-business-data-analyst-777758",
+   "title": "Senior Business Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "it's fun to work in a company where people truly believe in what they're doing! job description: who we are ingram micro is a leading technology company for the global information technology ecosystem.​ with the ability to reach nearly 90% of the global population, we play a vital role in the worldwide it sales channel, bringing products and services from technology manufacturers and cloud providers to business-to-business technology experts. ​our market reach, diverse solutions and services portfolio, and digital platform ingram micro xvantage™ set us apart​. the opportunity as a senior business data analyst, you will lead the design and delivery of data-driven insights from large, complex, multi-source datasets that support forecasting, performance management, and strategic decision-making across the business. you will own the analytics and reporting strategy for your area, working with modern cloud-based data platforms, reporting tools, and advanced analytics techniques to deliver meaningful business outcomes. in this role, you will translate complex business challenges into analytical solutions, apply predictive and data science methodologies to measure and anticipate business performance, and support the adoption of ai-driven analytics capabilities. you will also help establish reporting, governance, and data quality standards while partnering with senior stakeholders and cross-functional teams across a global organization. what you'll do define and evolve reporting and analytics architecture across cloud-based platforms, ensuring scalable, efficient, and governed reporting solutions. own and optimize the reporting portfolio across bi tools, establishing kpi standards, certified data sources, and reporting best practices. establish data quality controls, governance processes, and documentation standards to support reliable business reporting. lead large-scale data analysis initiatives, including segmentation, cohort analysis, forecasting, anomaly detection, and performance measurement. design and deliver predictive models, forecasts, and analytical solutions that support operational and commercial decision-making. measure the impact of business initiatives through experimentation, pilots, and advanced analytical techniques. support the adoption of ai-driven analytics capabilities, including automated insights, forecasting solutions, and natural-language reporting tools. lead requirements gathering, business analysis, and process assessments for cross-functional initiatives. develop business cases, cost-benefit analyses, success metrics, and data-driven recommendations for stakeholders and senior leadership. design executive dashboards, performance reports, and visualizations that support strategic decision-making. drive adoption of self-service analytics and data visualization standards across the organization. partner with senior stakeholders, business teams, and external vendors to ensure reporting and analytics solutions meet business req"
+  }
+ },
+ "w_52edd2555dd5": {
+  "source": "web",
+  "title": "Senior Data Engineer (PySpark & Cloud Data Platforms)",
+  "company": "Proxify AB",
+  "location": "Anywhere in the World",
+  "comp": "",
+  "site": "We Work Remotely",
+  "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-pyspark-cloud-data-platforms?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "date": "2026-12-30T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-pyspark-cloud-data-platforms?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs | Proxify AB | Senior Data Engineer (PySpark & Cloud Data Platforms) | Anywhere in the World | posted: 2026-12-30",
+  "tags": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_34915df39bb5": {
+  "source": "web",
+  "title": "Senior dbt Developer (Analytics Engineer)",
+  "company": "Proxify AB",
+  "location": "Anywhere in the World",
+  "comp": "",
+  "site": "We Work Remotely",
+  "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "date": "2026-12-30T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs | Proxify AB | Senior dbt Developer (Analytics Engineer) | Anywhere in the World | posted: 2026-12-30",
+  "tags": [],
   "status": "new",
   "fav": false
  }
