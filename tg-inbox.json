@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 91 дн."
+   "why": "висит 92 дн."
   }
  },
  "w_82d342147843": {
@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -2012,34 +2012,6 @@
    "kind": "stale",
    "why": "висит 84 дн."
   }
- },
- "1002129026036_473120": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473120,
-  "date": "2026-11-17T04:28:45+00:00",
-  "link": "https://t.me/revacancy_global/473120",
-  "text": "🟥 Big Data Software Engineer (BE-CSS-IDE-2026-176-GRAP) | 2 year(s) | Middle | IC\n▫️ CERN | Research\n▫️ 6372 - 7004 CHF Monthly\n▫️ Switzerland | Geneva\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧 🇫🇷\n\nSkills: java, spring, spark, kafka, hadoop, hdfs, hbase, clickhouse\nTags: #red #it #relocation #java\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Big Data Software Engineer (BE-CSS-IDE-2026-176-GRAP) 2 year(s) Middle IC"
- },
- "1002129026036_473131": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473131,
-  "date": "2026-11-17T04:30:25+00:00",
-  "link": "https://t.me/revacancy_global/473131",
-  "text": "🟥 Data Migration Engineer | IC\n▫️ Canada-Appliedsystems | Insurance technology\n▫️ 60k - 85k CAD Annually\n▫️ Canada\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, bigquery, jira, microsoft_sharepoint\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Migration Engineer IC"
  },
  "1002129026036_473150": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17037,6 +17009,34 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://team.vk.company/vacancy/56096/ | VK · Дата-сервисы VK Tech | Старший менеджер по развитию бизнеса VK Data-решений (Tarantool, S3, Data Platform) | Алма-Ата |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
+ },
+ "w_a1318de62050": {
+  "source": "web",
+  "title": "Data Analyst Sr - E3",
+  "company": "Lockheed Martin",
+  "location": "Удалённо · Lexington, KY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504775212",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504775212 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Lexington, KY |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_7ad7dd97dfaf": {
+  "source": "web",
+  "title": "Data Analyst Sr - E3",
+  "company": "Lockheed Martin",
+  "location": "Удалённо · Fort Worth, TX",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504776024",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504776024 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Fort Worth, TX |  | posted: 2026-12-28",
   "status": "new",
   "fav": false
  }
