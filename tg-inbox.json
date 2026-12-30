@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -1209,7 +1209,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_213481c5409b": {
@@ -1481,7 +1481,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "1002129026036_358704": {
@@ -16973,21 +16973,6 @@
   "source": "tg",
   "title": "Senior MLOps Engineer / Zoolatech"
  },
- "w_6cb252ce220e": {
-  "source": "web",
-  "title": "Lead Data Engineer",
-  "company": "Massive Rocket",
-  "location": "Удалённо · весь мир",
-  "comp": "",
-  "site": "AgileFluent (работа за рубежом, удалёнка)",
-  "link": "https://jobboard.agilefluent.ru/jobs/32200631",
-  "date": "2026-12-30T08:44:08.321000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32200631 | Massive Rocket | Lead Data Engineer | Удалённо · весь мир |  | posted: 2026-12-30",
-  "countries": [],
-  "status": "new",
-  "fav": false
- },
  "w_33f00b89a6ed": {
   "source": "web",
   "title": "Fully Remote | SWE Bench Data Engineer / Data Scientist Contract. Pay discussed during screening. ✅ Python data processing and local…",
@@ -17038,5 +17023,21 @@
   "fav": false,
   "source": "tg",
   "title": "Senior Amazon Web Services Data Platform Engineer"
+ },
+ "w_a7f21f754259": {
+  "source": "web",
+  "title": "Старший менеджер по развитию бизнеса VK Data-решений (Tarantool, S3, Data Platform)",
+  "company": "VK · Дата-сервисы VK Tech",
+  "location": "Алма-Ата",
+  "comp": "",
+  "site": "VK",
+  "link": "https://team.vk.company/vacancy/56096/",
+  "date": "2026-12-30T10:19:57.419273+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://team.vk.company/vacancy/56096/ | VK · Дата-сервисы VK Tech | Старший менеджер по развитию бизнеса VK Data-решений (Tarantool, S3, Data Platform) | Алма-Ата |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
  }
 }
