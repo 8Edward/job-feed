@@ -496,7 +496,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_f0cc4b56b0ab": {
@@ -2012,21 +2012,6 @@
    "kind": "stale",
    "why": "висит 85 дн."
   }
- },
- "1002129026036_475088": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 475088,
-  "date": "2026-11-17T20:38:59+00:00",
-  "link": "https://t.me/revacancy_global/475088",
-  "text": "🟥 Senior Analytics Engineer (Looker) | 5 year(s) | Senior | IC\n▫️ Fusemachines | Artificial Intelligence Services\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: tableau, looker, bigquery, snowflake, dbt, google_data_studio\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Analytics Engineer (Looker) 5 year(s) Senior IC"
  },
  "1002129026036_475118": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17069,20 +17054,17 @@
   "source": "tg",
   "title": "Data Engineering Associate"
  },
- "w_e62702eeaba0": {
-  "source": "web",
-  "title": "Data Engineer в команду SMT",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "2ГИС",
-  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
-  "date": "2026-12-30T16:29:42.733349+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-30",
+ "1001092674389_4933": {
+  "chat": "Get IT",
+  "chat_id": -1001092674389,
+  "msg_id": 4933,
+  "date": "2026-12-30T17:31:33+00:00",
+  "link": "https://t.me/getitrussia/4933",
+  "text": "#вакансия #Senior #DataAnalyst #Analyst\n\nИщу Senior Data Analyst в сегменте Retail/FMCG \n\nЧто важно:\n- Уверенный опыт работы с данными на позиции аналитика от 4-5 лет\n- Опыт работы с аналогичным функционалом в Retail/ FMCG в разрезе продаж, категорий\n- Приветствуется опыт работы в крупных компаниях производителях FMCG\n- Опыт работы с большими данными\n- Продвинутый уровень SQL и Excel, ClickHouse. Важно уметь формировать SQL запросы без помощи нейронок\n- Опыт построения отчётности на базе справочников и аналитических агрегатов\n- Опыт постановки ТЗ для формирования отчётов \n- Умение находить оптимальные способы решения задачи (оптимально по скорости, затраченным ресурсам и работе с БД)\n- Интерес к профессии, желание развиваться и решать сложные задачи.\n\nЧем предстоит заниматься:\n- Работать с большим объемом данных\n- Разрабатывать логику аналитических выборок и отчётов \n- Работать с данными продаж, чеков, заказов, формировать агрегаты из транзакций, обогащать сырые данные\n- Писать сложные SQL запросы\n- Переводить бизнес-запросы в понятные технические задания для разработки отчётов, витрин\n- Работать с расхождениями в данных, находить и анализировать ошибки\n- Настраивать фильтры и метрики для BI\n\nПросьба указывать ваши финансовые ожидания при отклике.\n\nОткликнуться можно сюда:\n@DinaGet\nd.odinokova@getit.agency",
+  "tags": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "source": "tg",
+  "title": "Ищу Senior Data Analyst в сегменте Retail/FMCG"
  }
 }
