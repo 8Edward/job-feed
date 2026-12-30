@@ -2013,21 +2013,6 @@
    "why": "висит 85 дн."
   }
  },
- "1002129026036_475521": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 475521,
-  "date": "2026-11-17T21:58:41+00:00",
-  "link": "https://t.me/revacancy_global/475521",
-  "text": "🟪 Senior Analytics Engineer | Senior | IC\n▫️ Coinbase | Cryptocurrency / Fintech\n▫️ 191.1k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Analytics Engineer Senior IC"
- },
  "1002129026036_475533": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17022,36 +17007,6 @@
   "source": "tg",
   "title": "Аналитик данных / BI-аналитик в Софтум"
  },
- "w_59f4dfc7323c": {
-  "source": "web",
-  "title": "Staff Analytics Engineer",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n3ey2qhswz2q",
-  "date": "2026-11-28T15:05:21.243000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n3ey2qhswz2q | @remote-work-app.bsky.social | Staff Analytics Engineer | Bluesky |  | posted: 2026-11-28",
-  "status": "new",
-  "fav": false
- },
- "w_66e48c059f2f": {
-  "source": "web",
-  "title": "Senior Software Engineer (Data Pipeline Team)",
-  "company": "Amplitude",
-  "location": "San Francisco",
-  "comp": "",
-  "site": "Amplitude",
-  "link": "https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807",
-  "date": "2026-11-30T18:42:32.295000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807 | Amplitude | Senior Software Engineer (Data Pipeline Team) | San Francisco |  | posted: 2026-11-30",
-  "status": "new",
-  "fav": false
- },
  "1001454051708_1105": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -17066,5 +17021,72 @@
   "fav": false,
   "source": "tg",
   "title": "Senior Data Developer, Brazil"
+ },
+ "1001454051708_1106": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1106,
+  "date": "2026-12-30T20:57:25+00:00",
+  "link": "https://t.me/dataeng_jobs/1106",
+  "text": "Senior Data Engineer Retail Media, Measure & Forecast\nAdvertima Vision AG\n📍 Belgrade\n🧰 Spark · Iceberg · Hadoop · Trino\nSenior Data Engineer role focused on designing, building, and maintaining scalable batch and streaming data pipelines for retail media measurement and forecasting. Responsibilities include optimizing lakehouse storage, enabling distributed querying, developing APIs and data contracts, and supporting visualization and data product integration. The role is located in Belgrade and requires strong…\n🔗 View the job",
+  "tags": [
+   "contract"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer Retail Media, Measure & Forecast"
+ },
+ "1002129026036_564130": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 564130,
+  "date": "2026-12-30T21:54:36+00:00",
+  "link": "https://t.me/revacancy_global/564130",
+  "text": "🟨 Cloud & Data Platform Engineer | IC\n▫️ Irium Portugal\n▫️ 2300 - 2800 EUR Monthly\n▫️ Portugal | Lisbon\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: aws, terraform, kubernetes, ansible, helm, jenkins\nTags: #yellow #it #it_infrastructure\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Cloud & Data Platform Engineer IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/irium-portugal-cloud-data-platform-engineer-778886",
+   "title": "Cloud & Data Platform Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "at irium, we want you to always chase your dreams! here, prepare yourself to conquer your goals while enjoying the journey. we are currently looking for a cloud & data platform engineer to support the development and evolution of an internal developer platform in a complex international environment. main responsibilities: design, build and evolve an internal developer platform for java/spring boot services running across aws, azure and kubernetes environments. create reusable deployment patterns, helm charts and self-service templates for containerised applications. develop and maintain infrastructure as code using terraform, ansible and cloudformation. build and improve ci/cd capabilities using github, jenkins, argo cd, maven, gradle, nexus and sonar. enable reliable api and integration delivery using apigee, openapi, rest, soap and grpc. support authentication and authorisation patterns based on oauth2/oidc, saml, azure ad and azure ad b2c. support event-driven architectures and data integration solutions. provide observability capabilities, including dashboards, alerting and tracing standards. embed security and compliance controls into platform services. collaborate with engineering teams to improve developer experience, platform reliability and operational efficiency. improve platform resilience through automation, capacity management, incident analysis and runbooks. monitor platform adoption, reliability and software delivery outcomes. required competencies: several years of hands-on experience in platform engineering, devops, cloud engineering, site reliability engineering or a related role. strong practical experience with at least one major cloud provider, ideally aws. experience with infrastructure as code, ideally terraform or cloud-native tooling. hands-on experience with containers and kubernetes, including deployment, networking, storage, security and troubleshooting. strong understanding of ci/cd, git-based workflows, automated testing, artefact management and release practices. experience designing or operating observability, logging and monitoring solutions. ability to troubleshoot distributed systems. good scripting or software engineering skills, preferably python. solid knowledge of cloud security fundamentals, including identity and access management, secrets management, encryption, network controls and audit logging. product-oriented mindset and ability to collaborate with engineering teams. clear communication skills in english and ability to work with distributed, cross-functional and international teams. preferred competencies: experience with microsoft azure. experience with typescript, java or similar programming languages. experience building internal developer platforms, service catalogues or self-service workflows. experience in large-scale migration, hybrid-cloud or multi-country enterprise environments. knowledge of azure ai, data platforms, event-driven architectures or api management. cloud, kubernetes or securit"
+  }
+ },
+ "1002129026036_564136": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 564136,
+  "date": "2026-12-30T21:56:07+00:00",
+  "link": "https://t.me/revacancy_global/564136",
+  "text": "🟩 Working Student (m/w/d) Data Engineering & DevOps | Junior | IC\n▫️ Mabanaft | Energy\n▫️ Germany | Hamburg\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, python, sql, git\nTags: #green #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Working Student (m/w/d) Data Engineering & DevOps Junior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/mabanaft-working-student-m-w-d-data-engineering-devops-778892",
+   "title": "Working Student (m/w/d) Data Engineering & DevOps",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Germany"
+   ],
+   "countries": [
+    "Germany"
+   ],
+   "text": "mb energy , founded in 1947 and headquartered in hamburg, is an independent and integrated energy company with operations in europe, the united states, and singapore. the company is active in the import, storage, distribution, and marketing of petroleum products, liquefied petroleum gas (lpg), chemicals, and biofuels. with decades of industry experience and an innovative approach, mb energy plays an active role in the global energy landscape, supporting its customers in the transition to lower-emission energy sources by developing and providing forward-looking alternatives. let’s shape the future of the energy industry together! for our company headquarters in hamburg's hafencity , we are looking for you to start as soon as possible as working student (m/w/d) data engineering & devops our offer to you: ability to work freely : flexible working hours and individual remote work arrangement support in various life situations: through our partner pme family service, offering support in life crises as well as professional advice on work-related and personal matters, such as childcare, elder care, and more health: subsidized membership with egym wellpass, providing access to a wide range of sports facilities across germany, as well as online courses in fitness, nutrition and meditation learning & development : support on your individual development path with internal and external training opportunities networking: networks within the company to establish cross-team and international connections, as well as company events open corporate culture: at heart, a family-owned company with drive, a culture of lived tolerance, speak-up mentality and strong team spirit on the path to a green future modern collaborative office: with a subsidized employee restaurant, open-plan office concept and views of the elbe river and the harbour here’s what you can look forward to: as a working student (m/w/d) data engineering & devops in our “data, integration & ai platforms” team, you will join catalyst, mb energy’s central platform team for data, integration and ai. we build and run shared platforms that help teams across the company connect systems, analyse data and adopt ai. you will help our engineers keep growing analytics and ai platforms reliable and scalable, contributing to data pipelines, automated deployments and day-to-day support. you will gain hands-on experience with databricks, infrastructure as code, ci/cd automation, devops and agile sprint delivery, supported by experienced engineers working on business-critical platforms. your tasks in a nutshell: build data pipelines: support senior engineers in developing and maintaining data ingestion pipelines, data quality checks and reusable templates on our analytics platform. automate platform delivery: help automate deployments and cloud infrastructure, and develop usage and health dashboards for our analytics and ai platforms. support platform operations: assist with day-to-day platform operations, triage aler"
+  },
+  "archived": true
  }
 }
