@@ -2013,21 +2013,6 @@
    "why": "висит 84 дн."
   }
  },
- "1002129026036_472796": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 472796,
-  "date": "2026-11-17T01:38:26+00:00",
-  "link": "https://t.me/revacancy_global/472796",
-  "text": "🟪 Senior Data Analyst | 5 year(s) | Senior | IC\n▫️ Mass General Brigham | Healthcare\n▫️ 79.5k - 115.7k USD Annually\n▫️ United States of America | Somerville\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi, tableau, office365\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Analyst 5 year(s) Senior IC"
- },
  "1002129026036_472860": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17003,50 +16988,6 @@
   "status": "new",
   "fav": false
  },
- "w_25d0e76a7721": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n5m4czav6s22",
-  "date": "2026-12-26T22:00:35.282000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5m4czav6s22 | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-26",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 85 дн."
-  },
-  "archived": true
- },
- "1002129026036_561339": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 561339,
-  "date": "2026-12-30T00:59:47+00:00",
-  "link": "https://t.me/revacancy_global/561339",
-  "text": "⬜️ Data Engineer | IC\n▫️ Leonardo | Aerospace and Defence\n▫️ United Kingdom | Yeovil\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, git, azure_devops, azure_pipelines, kubernetes, argocd\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/leonardo-data-engineer-775720",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description: join leonardo helicopters as a data engineer and play a key role in driving innovation through data and advanced analytics. you'll develop automated data pipelines, improve processes and create intelligent solutions that support smarter decision-making, increase efficiency and transform the way we use data. your impact the big data & advanced analytics team is responsible for the continued drive towards leonardo helicopters uk becoming a data-driven organisation, delivering projects that aid decision making, increasing workforce efficiency, and developing product & process advanced analytics to aid in the delivery and supportability of our fleets. the primary purpose of the role is to aid in the development of efficient data engineering activities and processes within lhuk. as directed by the data engineering manager & senior data engineers, the data engineer will deliver data pipeline services that are automated, reliable and secure. the job holder will liaise with a range of business and user stakeholders to deliver dynamic, data and artificial intelligence driven solutions that achieve core business objectives in line with the data engineering framework as defined by the data engineering manager. for the awareness of internal applicants: this role is a jff level 5. what you will do as a data engineer design, develop and maintaining solutions that manage the lifecycle of data (data acquisition, integration, storage, processing and supporting analysis) from a range of sources, whilst considering security, compliance, scalability, efficiency, reliability, fidelity, flexibility and portability. developing tools that help to provide data-driven solutions and automated tasks. design and implement internal process improvements: automating manual processes, optimizing data delivery, re-designing infrastructure for data modelling, mining and production. continuous testing and monitoring of systems to isolate errors quickly and improve overall performance proactive learning and researching new technologies and software versions employ sophisticated methods to prepare data for use in predictive and prescriptive modelling. advocate data governance and data management standards and guidelines within your team’s products and services seek to automate data management activities where possible what you’ll bring critical thinking and problem-solving capability capable of self-driven learning & development exposure to cloud technologies & modern data lake architectures experience delivering data pipelines and processes competency in python & sql experience in code version management & documentation applications (git, azure devops) exposure to deploying data pipelines using continuous integration & continuous deployment techniques (container images, azure pipelines, kubernetes, argocd) this is not an exhaustive list, and we are keen to hear from you even if you might not have experience in all the above. the most important skill is a good attitu"
-  }
- },
  "w_9ec1b5ab45af": {
   "source": "web",
   "title": "⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://…",
@@ -17067,7 +17008,12 @@
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117855648332073862 | @Remotely@mastodon.social | ⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://… | mastodon.world |  | posted: 2026-12-27",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 32 дн."
+  },
+  "archived": true
  },
  "w_e2ab44fbc2c9": {
   "source": "web",
