@@ -975,7 +975,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_2488a2ab963c": {
@@ -1011,7 +1011,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_8456184ecd98": {
@@ -1047,7 +1047,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_b8e24b4bc5c6": {
@@ -1083,7 +1083,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_926accbe52d2": {
@@ -1130,7 +1130,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_fe72a8fe6731": {
@@ -2012,21 +2012,6 @@
    "kind": "stale",
    "why": "висит 85 дн."
   }
- },
- "1002129026036_475118": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 475118,
-  "date": "2026-11-17T20:44:19+00:00",
-  "link": "https://t.me/revacancy_global/475118",
-  "text": "🟪 Data Engineer Sr (ETL) Advisor-Raleigh, NC-Eligible for Public Trust | 15 year(s) | Senior | IC\n▫️ Gdit | Technology services\n▫️ 129.8k - 166.7k USD Annually\n▫️ United States of America | Raleigh\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, azure\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer Sr (ETL) Advisor-Raleigh, NC-Eligible for Public Trust 15 year(s) Senior IC"
  },
  "1002129026036_475167": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17066,5 +17051,20 @@
   "fav": false,
   "source": "tg",
   "title": "Ищу Senior Data Analyst в сегменте Retail/FMCG"
+ },
+ "1003810034743_1973": {
+  "chat": "Аналитика Вакансии | Analytics Job",
+  "chat_id": -1003810034743,
+  "msg_id": 1973,
+  "date": "2026-12-30T18:10:13+00:00",
+  "link": "https://t.me/analytics_vacancies/1973",
+  "text": "#middle #data #remote\n\nАналитик данных / BI-аналитик в Софтум\n\n➡️ Необходимые скиллы:\n\n— Практический опыт анализа данных или BI-аналитики\n— SQL, Python, Excel и работа с реляционными базами данных\n— Подготовка отчётов, визуализация данных и рекомендации на основе анализа\n\n➡️ Условия:\n\n— Формат работы: удаленный\n— Вилка: от 180 000 ₽ \n\n➡️ Отклик:\n\nСсылка на вакансию",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Аналитик данных / BI-аналитик в Софтум"
  }
 }
