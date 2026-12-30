@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 118 дн."
+   "why": "висит 119 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,143 +2010,8 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
- },
- "1002129026036_473150": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473150,
-  "date": "2026-11-17T04:32:39+00:00",
-  "link": "https://t.me/revacancy_global/473150",
-  "text": "🟥 Data Analyst (Product Operations Analyst) | Senior | IC\n▫️ Endava | IT services and consulting\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: office365\nTags: #red #operations #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst (Product Operations Analyst) Senior IC"
- },
- "1002129026036_473246": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473246,
-  "date": "2026-11-17T05:01:27+00:00",
-  "link": "https://t.me/revacancy_global/473246",
-  "text": "🟪 Senior Software Engineer, Data Platform | 3 year(s) | Senior | IC\n▫️ Chronograph | Financial technology for private capital markets\n▫️ 150k - 180k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: typescript, node_js, postgresql, graphql, aws, snowflake\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Software Engineer, Data Platform 3 year(s) Senior IC"
- },
- "1002129026036_473321": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473321,
-  "date": "2026-11-17T05:18:11+00:00",
-  "link": "https://t.me/revacancy_global/473321",
-  "text": "🟨 Data Engineer II | 3 year(s) | Middle | IC\n▫️ Jack Henry | Financial services technology\n▫️ United States of America | Allen, Birmingham, Louisville, Overland Park, Springfield, Monett\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: mssql, csharp, python, powershell, kafka, ssis, docker, git\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer II 3 year(s) Middle IC"
- },
- "1002129026036_473379": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473379,
-  "date": "2026-11-17T06:06:27+00:00",
-  "link": "https://t.me/revacancy_global/473379",
-  "text": "🟨 Analytics Engineer - Power Trading | 4 year(s) | Middle | IC\n▫️ Ostrom | Energy\n▫️ Germany | Berlin\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, aws, dbt, git\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer - Power Trading 4 year(s) Middle IC"
- },
- "1001011903786_76364": {
-  "chat": "Хабр Карьера",
-  "chat_id": -1001011903786,
-  "msg_id": 76364,
-  "date": "2026-11-17T08:13:22+00:00",
-  "link": "https://t.me/habr_career/76364",
-  "text": "Вакансии в разработке на Хабр Карьере.\n\nРазработчик SQL (MSSQL, T-SQL) в Bell Integrator. Можно удаленно. Москва. Санкт-Петербург. Минск.\n\nПреподаватель IT-дисциплин, тренер, эксперт в IBS. Можно удаленно. Неполный день.\n\nРазработчик 1С (Интеграция с AI / LLM) в Action tech. Можно удаленно. Москва.\n\nРазработчик баз данных BI/DWH в Монетку. Можно удаленно. Екатеринбург. Пермь. Тюмень.\n\nOracle+Delphi developer в SM Lab. Можно удаленно.\n\nБольше вакансий\n\n#development",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Вакансии в разработке на Хабр Карьере."
- },
- "1001011903786_76366": {
-  "chat": "Хабр Карьера",
-  "chat_id": -1001011903786,
-  "msg_id": 76366,
-  "date": "2026-11-17T10:14:20+00:00",
-  "link": "https://t.me/habr_career/76366",
-  "text": "Вакансии в техподдержке на Хабр Карьере.\n\nРуководитель первой линии поддержки ИТ-систем и сервисов в Магнитогорский металлургический комбинат. Магнитогорск.\n\nИнженер службы качества (фасады) в ТЕХНОНИКОЛЬ. Москва.\n\nSupport DWH, ODS , ETL, IPC в Ренессанс Кредит. Можно удаленно. Москва.\n\nСпециалист техподдержки в ПИК. Можно удаленно. Нижний Новгород.\n\nКонсультант SAP FI в Норникель. Можно удаленно. Саратов.\n\nБольше вакансий\n\n#technical_support",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Вакансии в техподдержке на Хабр Карьере."
- },
- "1002129026036_473803": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473803,
-  "date": "2026-11-17T10:48:45+00:00",
-  "link": "https://t.me/revacancy_global/473803",
-  "text": "🟥 Senior Data Engineer | 7 year(s) | Senior | IC\n▫️ Circular Action Alliance | Environmental Services\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: azure, microsoft_fabric, python, sql\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 7 year(s) Senior IC"
- },
- "1002129026036_473854": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473854,
-  "date": "2026-11-17T11:48:57+00:00",
-  "link": "https://t.me/revacancy_global/473854",
-  "text": "🟪 Staff Software Engineer, Data | 6 year(s) | Senior | IC\n▫️ Stability AI | Artificial Intelligence\n▫️ 175.5k - 230k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, dbt, aws, kubernetes, terraform, helm, postgresql\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Staff Software Engineer, Data 6 year(s) Senior IC"
- },
- "1002129026036_473868": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473868,
-  "date": "2026-11-17T11:58:31+00:00",
-  "link": "https://t.me/revacancy_global/473868",
-  "text": "🟥 Business Data Analyst I | 1 year(s) | Junior | IC\n▫️ Liberty University | Education\n▫️ 45k - 55k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: excel, sql, tableau\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Business Data Analyst I 1 year(s) Junior IC"
  },
  "1002129026036_473999": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17034,29 +16899,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_563161": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 563161,
-  "date": "2026-12-30T12:38:54+00:00",
-  "link": "https://t.me/revacancy_global/563161",
-  "text": "🟥 Senior Business Data Analyst | 8 year(s) | Senior | IC\n▫️ Ingram Micro | IT distribution and technology services\n▫️ Bulgaria | Sofia\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: bigquery, sql, looker, qlik_sense, power_bi, tableau\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Business Data Analyst 8 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ingram-micro-senior-business-data-analyst-777758",
-   "title": "Senior Business Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "it's fun to work in a company where people truly believe in what they're doing! job description: who we are ingram micro is a leading technology company for the global information technology ecosystem.​ with the ability to reach nearly 90% of the global population, we play a vital role in the worldwide it sales channel, bringing products and services from technology manufacturers and cloud providers to business-to-business technology experts. ​our market reach, diverse solutions and services portfolio, and digital platform ingram micro xvantage™ set us apart​. the opportunity as a senior business data analyst, you will lead the design and delivery of data-driven insights from large, complex, multi-source datasets that support forecasting, performance management, and strategic decision-making across the business. you will own the analytics and reporting strategy for your area, working with modern cloud-based data platforms, reporting tools, and advanced analytics techniques to deliver meaningful business outcomes. in this role, you will translate complex business challenges into analytical solutions, apply predictive and data science methodologies to measure and anticipate business performance, and support the adoption of ai-driven analytics capabilities. you will also help establish reporting, governance, and data quality standards while partnering with senior stakeholders and cross-functional teams across a global organization. what you'll do define and evolve reporting and analytics architecture across cloud-based platforms, ensuring scalable, efficient, and governed reporting solutions. own and optimize the reporting portfolio across bi tools, establishing kpi standards, certified data sources, and reporting best practices. establish data quality controls, governance processes, and documentation standards to support reliable business reporting. lead large-scale data analysis initiatives, including segmentation, cohort analysis, forecasting, anomaly detection, and performance measurement. design and deliver predictive models, forecasts, and analytical solutions that support operational and commercial decision-making. measure the impact of business initiatives through experimentation, pilots, and advanced analytical techniques. support the adoption of ai-driven analytics capabilities, including automated insights, forecasting solutions, and natural-language reporting tools. lead requirements gathering, business analysis, and process assessments for cross-functional initiatives. develop business cases, cost-benefit analyses, success metrics, and data-driven recommendations for stakeholders and senior leadership. design executive dashboards, performance reports, and visualizations that support strategic decision-making. drive adoption of self-service analytics and data visualization standards across the organization. partner with senior stakeholders, business teams, and external vendors to ensure reporting and analytics solutions meet business req"
-  }
- },
  "w_52edd2555dd5": {
   "source": "web",
   "title": "Senior Data Engineer (PySpark & Cloud Data Platforms)",
@@ -17071,17 +16913,149 @@
   "status": "new",
   "fav": false
  },
- "w_34915df39bb5": {
+ "w_5e3e70f0e045": {
   "source": "web",
-  "title": "Senior dbt Developer (Analytics Engineer)",
-  "company": "Proxify AB",
-  "location": "Anywhere in the World",
+  "title": "⚡ Remote Senior Data Engineer (TypeScript) – Real Estate – Brazil at Truelogic. ✅ Apply here: https:// jobicy.com/jobs/173469-senior-…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
   "comp": "",
-  "site": "We Work Remotely",
-  "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "date": "2026-12-30T00:00:00+00:00",
-  "pipeline_line": "- [ ] https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs | Proxify AB | Senior dbt Developer (Analytics Engineer) | Anywhere in the World | posted: 2026-12-30",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117875350403960391",
+  "date": "2026-12-30T12:51:47+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117875350403960391 | @Remotely@mastodon.social | ⚡ Remote Senior Data Engineer (TypeScript) – Real Estate – Brazil at Truelogic. ✅ Apply here: https:// jobicy.com/jobs/173469-senior-… | mastodon.world |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
+ },
+ "w_303a593b86b6": {
+  "source": "web",
+  "title": "⚡ Remote Senior Data Engineer (TypeScript) – Real Estate – Mexico at Truelogic. ✅ Apply here: https:// jobicy.com/jobs/173467-senior-…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117875311736641620",
+  "date": "2026-12-30T12:41:57+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117875311736641620 | @Remotely@mastodon.social | ⚡ Remote Senior Data Engineer (TypeScript) – Real Estate – Mexico at Truelogic. ✅ Apply here: https:// jobicy.com/jobs/173467-senior-… | mastodon.world |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
+ },
+ "w_a1b73e000ac2": {
+  "source": "web",
+  "title": "Data Analyst Sr - E3",
+  "company": "Lockheed Martin",
+  "location": "Удалённо · Fort Worth, TX",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504771331",
+  "date": "2026-12-28T00:00:00+00:00",
   "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504771331 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Fort Worth, TX |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_d1e018847def": {
+  "source": "web",
+  "title": "Data Analyst (Python) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · Chile",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4505810378",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4505810378 | BairesDev | Data Analyst (Python) - Remote Work | Удалённо · Chile |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_7c6d91984b8a": {
+  "source": "web",
+  "title": "Data Engineer (Databricks) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · Peru",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://pe.linkedin.com/jobs/view/data-engineer-databricks-remote-work-at-bairesdev-4505806568",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://pe.linkedin.com/jobs/view/data-engineer-databricks-remote-work-at-bairesdev-4505806568 | BairesDev | Data Engineer (Databricks) - Remote Work | Удалённо · Peru |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_6df0f1de8755": {
+  "source": "web",
+  "title": "Senior Analytics Engineer",
+  "company": "Valon",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/senior-analytics-engineer-at-valon-4481993389",
+  "date": "2026-12-27T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-analytics-engineer-at-valon-4481993389 | Valon | Senior Analytics Engineer | Удалённо · New York, NY |  | posted: 2026-12-27",
+  "status": "new",
+  "fav": false
+ },
+ "w_fa07fa5f4912": {
+  "source": "web",
+  "title": "Analytics Engineer",
+  "company": "Snowflake",
+  "location": "Удалённо · Dublin, CA",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/analytics-engineer-at-snowflake-4500236328",
+  "date": "2026-12-30T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/analytics-engineer-at-snowflake-4500236328 | Snowflake | Analytics Engineer | Удалённо · Dublin, CA |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
+ },
+ "w_236726c32088": {
+  "source": "web",
+  "title": "Sr Data Engineer",
+  "company": "Skydance",
+  "location": "Удалённо · New York, NY",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/sr-data-engineer-at-skydance-4438644544",
+  "date": "2026-12-29T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/sr-data-engineer-at-skydance-4438644544 | Skydance | Sr Data Engineer | Удалённо · New York, NY |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_21a2a8c68fdd": {
+  "source": "web",
+  "title": "Senior BI Analytics Engineer",
+  "company": "Stord",
+  "location": "Удалённо · Atlanta, GA",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://www.linkedin.com/jobs/view/senior-bi-analytics-engineer-at-stord-4481002554",
+  "date": "2026-12-27T00:00:00+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/senior-bi-analytics-engineer-at-stord-4481002554 | Stord | Senior BI Analytics Engineer | Удалённо · Atlanta, GA |  | posted: 2026-12-27",
   "status": "new",
   "fav": false
  }
