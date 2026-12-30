@@ -211,7 +211,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_09a0b196053c": {
@@ -245,7 +245,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_38ab9cd54244": {
@@ -16989,79 +16989,6 @@
   "source": "tg",
   "title": "Senior Software Engineer, Data Infrastructure"
  },
- "w_6c99ff91c09c": {
-  "source": "web",
-  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
-  "company": "@remoteornothing.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n3hv2n5i7u24",
-  "date": "2026-11-29T18:49:35.443000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n3hv2n5i7u24 | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "1002129026036_560958": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 560958,
-  "date": "2026-12-29T23:02:06+00:00",
-  "link": "https://t.me/revacancy_global/560958",
-  "text": "🟪 Data Engineer III | 3 year(s) | Middle | IC\n▫️ RELX | Data analytics and risk management\n▫️ 98.9k - 119.4k USD Annually\n▫️ United States of America | Alpharetta\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: java, sql, grafana, power_bi\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer III 3 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/relx-data-engineer-iii-775306",
-   "title": "Data Engineer III",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "lexisnexis risk data management, llc data engineer iii 1000 alderman drive, alpharetta, ga 30005 job description: design and maintain scalable data pipelines and processing frameworks using ecl (enterprise control language) on hpcc systems platform. apply data modeling techniques and data lifecycle management principles for large-scale datasets. optimize data architecture for performance, reliability, scalability, and maintainability across on-premises and azure cloud environments. develop reusable and maintainable code using ecl, java, sql, and shell scripting. use github for source control and code review practices to improve quality and collaboration. troubleshoot, debug, and enhance existing applications and data solutions. build and support etl/elt workflows that process large data volumes using informatica powercenter, iics (informatica intelligent cloud services), and hpcc systems. integrate data from multiple internal and external sources including vendor feeds and regulatory datasets. implement validation and reconciliation controls including key count validation and data quality checks to ensure data quality. identify opportunities to automate repetitive processes using build library framework, removing hard-coded values and adding parameters for reusability. develop monitoring and alerting capabilities using grafana dashboards and grafana oncall that improve system reliability. contribute to ci/cd pipelines using github actions and continuous improvement initiatives. diagnose complex production issues through structured root-cause analysis, coordinating with data receiving, qa, and development teams. translate business requirements into scalable technical solutions. evaluate implementation alternatives and recommend optimal approaches. apply testing, validation, and quality assurance practices throughout the delivery lifecycle. support data governance, security, and compliance requirements. maintain accurate technical documentation and operational procedures. partner effectively with stakeholders, business analysts, product teams, and engineers. present technical concepts clearly using power bi dashboards with dax to both technical and non-technical audiences. contribute to project planning, estimation, status reporting, and risk management using jira and agile methodologies. mentor junior engineers and share technical knowledge across teams. demonstrate ownership, accountability, and continuous learning. perform other duties as needed. requirements: bachelor’s degree (or foreign equivalent) in computer science, computer engineering, information systems, or related field required. 3 years of experience in job offered or related occupations required. also required is: 3 years of experience: troubleshooting and resolving production issues through root-cause analysis and coordinating with cross-functional teams. 2 years of experience: developing and maintaining etl workflows and data pipelines using informatica powercenter and iics (infor"
-  },
-  "archived": true
- },
- "1002129026036_560978": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 560978,
-  "date": "2026-12-29T23:03:58+00:00",
-  "link": "https://t.me/revacancy_global/560978",
-  "text": "🟥 Senior Product Manager – Patent Data Platform | 8 year(s) | Senior | IC\n▫️ RELX | Legal information and intellectual property data\n▫️ United Kingdom | London, Cardiff, Nottingham, Cambridge, Oxford, Leeds, Exeter, Richmond, East Grinstead\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, r\nTags: #red #it #it_product_mgmt\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Product Manager – Patent Data Platform 8 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/relx-senior-product-manager-patent-data-platform-775326",
-   "title": "Senior Product Manager – Patent Data Platform",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "senior product manager – patent data platform lexisnexis intellectual property · london (hybrid) about us lexisnexis intellectual property, part of relx, helps the world's innovators, ip professionals, law firms and investors understand patents: their own, their competitors', and those of the companies they're assessing. our products, including patentsight+, iplytics and totalpatent one, and the patent data we deliver directly into customers' own systems, are used to make decisions about r&d investment, licensing, litigation, m&a and competitive strategy. all of it rests on one foundation: a global patent data platform that brings together documents from more than 100 patent authorities, in dozens of languages, and turns them into data that customers and ai systems can trust. we're looking for the product leader who will shape that foundation. why this role is interesting patent data is one of the hardest data problems in the information industry. the same invention is filed in many countries, under different numbering systems and legal rules. companies own patents through subsidiaries, acquisitions and name variants in several scripts. a patent's legal status can change at any point in a lifecycle that runs across decades and jurisdictions. getting this right at global scale, and keeping it right as new sources and data types arrive, is a genuine intellectual challenge. it's also becoming more important every year. as customers move from searching for documents to asking ai systems for answers, the quality of the underlying data decides whether those answers can be trusted. in this role, your decisions will shape what every one of our products, and many of our customers' own systems, can do. what you'll do own the product strategy, roadmap and outcomes for our patent data platform: how we ingest, clean, connect and enrich patent data and the data around it, such as legal status, litigation, prosecution and company information define what \"good\" looks like for the data, in partnership with patent subject matter experts, and turn it into measurable quality, coverage and freshness goals work closely with engineering, data and architecture leaders to set priorities and make the trade-offs that a large, long-lived platform demands understand deeply how product teams and enterprise customers use the data, and the competitive and regulatory landscape around it, and make sure the platform serves their real needs represent the platform to senior stakeholders across the business, and to customers and industry audiences, and build the case for investment identify valuable data we don't yet have, such as new authorities, sources or data types, and how to acquire it own the data-layer parts of cross-team programmes, such as expanding authority coverage plan and communicate changes that affect data customers, including migrations mentor colleagues and informally lead cross-functional team members, and help interview and recruit new product managers as the tea"
-  }
- },
  "w_35ee2628998a": {
   "source": "web",
   "title": "Разработчик Vertica / Инженер данных (Node.js)",
@@ -17074,7 +17001,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf | Смарт Геймс Девелопмент | Разработчик Vertica / Инженер данных (Node.js) |  |  | posted: 2026-12-29",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 69 дн."
+  },
+  "archived": true
  },
  "w_82cb49b5a5c1": {
   "source": "web",
@@ -17087,6 +17019,45 @@
   "date": "2026-12-29T23:14:30.624285+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1558355/data-analyst-crm | Сравни | Data Analyst (CRM) | Удалённо |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_561232": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 561232,
+  "date": "2026-12-30T00:09:12+00:00",
+  "link": "https://t.me/revacancy_global/561232",
+  "text": "🟪 Data Engineer | Junior | IC\n▫️ Pg | Consumer goods\n▫️ 92k - 122.2k USD Annually\n▫️ United States of America | Cincinnati\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, databricks, spark, git, json, yaml\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer Junior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/pg-data-engineer-775602",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job location cincinnati general offices job description the data engineer will be responsible for designing, developing, and implementing data and analytics cloud-based analytics platforms (dap) and pipelines that acquire, cleanse, transform, and publish data from a wide variety of sources. key responsibilities: assemble large complex data sets which meet functional and non-functional business requirements. partner with data asset managers, architects, and development leads to ensure a technical solution provides data which is fit for use and in line with architecture blueprints. contribute to and leverage coding standards and best practices to ensure services and components are efficient and reusable. identify, design, and implement internal process improvements. job qualifications required: bachelor's degree in computer science or related field. experience in data engineering, data science or related field. proficiency with data architecture and data processing tools. working knowledge of python and sql, with the ability to develop, test, and troubleshoot data transformations. familiarity with databricks and apache spark through coursework, projects, internships, or professional experience. ability to work with apis and structured formats such as json and yaml to collect and integrate metadata from multiple systems. foundational understanding of metadata concepts, including schemas, ownership, lineage, business definitions, and relationships between data assets. ability to map source metadata to a common model and implement validation checks for completeness, consistency, and accuracy. familiarity with git, automated testing, and ci/cd concepts to support reliable pipeline development and maintenance. strong problem-solving and learning skills, with the ability to deliver defined engineering tasks, document solutions, and communicate issues with guidance from senior engineers. preferred: certifications: azure associate data engineer (dp-203), databricks professional data engineer, apache spark developer associate, professional data engineer - google cloud platform (gcp). exposure to databricks unity catalog, with interest in how metadata enables data discovery, governance, and ai readiness. compensation for roles at p&g varies depending on a wide array of non-discriminatory factors including but not limited to the specific office location, role, degree/credentials, relevant skill set, and level of relevant experience. at p&g compensation decisions are dependent on the facts and circumstances of each case. total rewards at p&g include salary + bonus (if applicable) + benefits. your recruiter may be able to share more about our total rewards offerings and the specific salary range for the relevant location(s) during the hiring process. at p&g, we believe that diverse experiences help build strong leaders. mobility is a key component of many management careers, providing opportunities to grow through different assignments, locations, and business "
+  }
+ },
+ "w_25d0e76a7721": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n5m4czav6s22",
+  "date": "2026-12-26T22:00:35.282000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5m4czav6s22 | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-26",
   "status": "new",
   "fav": false
  }
