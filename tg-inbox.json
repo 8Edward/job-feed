@@ -1948,7 +1948,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_4bba52a08409": {
@@ -2012,170 +2012,6 @@
    "kind": "stale",
    "why": "висит 85 дн."
   }
- },
- "1001011903786_76370": {
-  "chat": "Хабр Карьера",
-  "chat_id": -1001011903786,
-  "msg_id": 76370,
-  "date": "2026-11-17T14:20:29+00:00",
-  "link": "https://t.me/habr_career/76370",
-  "text": "Вакансии для эйчаров на Хабр Карьере.\n\nIT recruiter в Vital Partners. Можно удаленно.\n\nHR manager в Employ City. Тбилиси.\n\nАналитик данных (HR-аналитика) в Деловые Линии. Санкт-Петербург.\n\nСпециалист по охране труда и кадровому делу в Сибирские сети. Норильск.\n\nВедущий HR-аналитик в Петрович. Санкт-Петербург.\n\nБольше вакансий\n\n#hr",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Вакансии для эйчаров на Хабр Карьере."
- },
- "1002129026036_474197": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 474197,
-  "date": "2026-11-17T15:38:41+00:00",
-  "link": "https://t.me/revacancy_global/474197",
-  "text": "🟪 Senior Data Engineer | 4 year(s) | Senior | IC\n▫️ Centene | Healthcare\n▫️ 87k - 161.3k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, dbt, informatica, sql, git\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 4 year(s) Senior IC"
- },
- "1002129026036_474291": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 474291,
-  "date": "2026-11-17T16:05:38+00:00",
-  "link": "https://t.me/revacancy_global/474291",
-  "text": "🟪 Senior Data Engineer - Clearance Required | Senior | IC\n▫️ LMI | Government services and defense technology\n▫️ 130k - 190k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, airflow, dagster, dbt\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer - Clearance Required Senior IC"
- },
- "1002129026036_474486": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 474486,
-  "date": "2026-11-17T17:04:07+00:00",
-  "link": "https://t.me/revacancy_global/474486",
-  "text": "🟪 Principal / Sr Principal Data Analytics Engineer | 5 year(s) | Senior | IC\n▫️ Ngc | Aerospace and Defense\n▫️ 101.5k - 221k USD Annually\n▫️ United States of America | Melbourne, Palmdale\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: sql, python, tableau\nTags: #purple #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Principal / Sr Principal Data Analytics Engineer 5 year(s) Senior IC"
- },
- "1002129026036_474533": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 474533,
-  "date": "2026-11-17T17:24:27+00:00",
-  "link": "https://t.me/revacancy_global/474533",
-  "text": "🟪 Data Engineer | 5 year(s) | Senior | IC\n▫️ Claritas Rx | Healthcare Technology\n▫️ 120k - 140k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, java, sql, jira\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 5 year(s) Senior IC"
- },
- "1002129026036_474608": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 474608,
-  "date": "2026-11-17T17:39:05+00:00",
-  "link": "https://t.me/revacancy_global/474608",
-  "text": "🟪 Senior Software Engineer, Data Solutions | 5 year(s) | Senior | IC\n▫️ StackAdapt | Advertising technology\n▫️ 170.4k - 234.3k CAD Annually\n▫️ North America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: flink, spark, kafka, iceberg, golang, kubernetes\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Software Engineer, Data Solutions 5 year(s) Senior IC"
- },
- "1003810034743_1667": {
-  "chat": "Аналитика Вакансии | Analytics Job",
-  "chat_id": -1003810034743,
-  "msg_id": 1667,
-  "date": "2026-11-17T19:03:01+00:00",
-  "link": "https://t.me/analytics_vacancies/1667",
-  "text": "#senior #data #remote\n\nСтарший аналитик данных в команду Private Users в Авито\n\n➡️ Необходимые скиллы:\n\n— Уверенный SQL и опыт построения витрин данных\n— Python для анализа данных\n— Знание теории и практический опыт проведения A/B-тестов\n— Умение самостоятельно проводить исследования и понятно объяснять результаты\n\n➡️ Условия:\n\n— Формат работы: удаленный\n\n➡️ Отклик:\n\nСсылка на LinkedIn",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Старший аналитик данных в команду Private Users в Авито"
- },
- "1002129026036_474761": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 474761,
-  "date": "2026-11-17T19:09:46+00:00",
-  "link": "https://t.me/revacancy_global/474761",
-  "text": "🟪 Data Analyst | Middle | IC\n▫️ Strategic Staffing Solutions\n▫️ 62 - 64 USD Hourly\n▫️ United States of America | St Petersburg, Charlotte\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst Middle IC"
- },
- "1002129026036_474774": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 474774,
-  "date": "2026-11-17T19:20:19+00:00",
-  "link": "https://t.me/revacancy_global/474774",
-  "text": "🟪 Lead Data Analytics Engineer | 5 year(s) | Senior | IC\n▫️ Mercury Insurance | Insurance\n▫️ 118.6k - 230.6k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, aws, shell_scripting, dbt\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Lead Data Analytics Engineer 5 year(s) Senior IC"
- },
- "1002129026036_474900": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 474900,
-  "date": "2026-11-17T19:43:53+00:00",
-  "link": "https://t.me/revacancy_global/474900",
-  "text": "🟪 Data Engineer - CLEARED | 7 year(s) | Senior | IC\n▫️ The Squires Group | Staffing and recruitment\n▫️ 65 - 95 USD Hourly\n▫️ United States of America | Washington\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: aws, redshift, spark, postgresql, oracle, mssql, dynamodb\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer - CLEARED 7 year(s) Senior IC"
- },
- "1002129026036_474935": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 474935,
-  "date": "2026-11-17T19:51:43+00:00",
-  "link": "https://t.me/revacancy_global/474935",
-  "text": "🟪 Solution Architect / Sr. Solution Architect - Snowflake Data Engineer | 4 year(s) | Senior | IC\n▫️ Alpha Financial Markets Consulting | Management Consulting\n▫️ 110k - 160k USD Annually\n▫️ United States of America | Columbia\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, composer, github, sql, python\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Solution Architect / Sr. Solution Architect - Snowflake Data Engineer 4 year(s) Senior IC"
  },
  "1002129026036_475088": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17148,5 +16984,105 @@
   "fav": false,
   "source": "tg",
   "title": "Lead Data Engineer"
+ },
+ "1001454051708_1098": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1098,
+  "date": "2026-12-30T16:02:20+00:00",
+  "link": "https://t.me/dataeng_jobs/1098",
+  "text": "Senior Data Engineer (PySpark and Cloud Data Platforms)\nProxify AB · Agency\n📍 Remote (Worldwide) · Worldwide\n🧰 Spark · Glue · EMR · Redshift\nA staffing agency is recruiting a Senior Data Engineer on behalf of a client to design, build, and optimize large-scale distributed data pipelines and cloud data architectures. The remote role involves end-to-end ingestion, transformation, modeling, Spark performance tuning, orchestration, CI/CD, and data quality. Required experience includes PySpark, Python, SQL, cloud data platforms, and…\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (PySpark and Cloud Data Platforms)"
+ },
+ "1001454051708_1099": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1099,
+  "date": "2026-12-30T16:03:20+00:00",
+  "link": "https://t.me/dataeng_jobs/1099",
+  "text": "Senior Snowflake Developer (Data Architect)\nProxify AB\n📍 Remote (Worldwide) · Worldwide\n🧰 Snowflake · dbt · Terraform · Git\nThe role is a remote senior Snowflake developer position focused on designing, building, and optimizing a cloud data warehouse. Responsibilities include creating near real-time ingestion pipelines, transforming data with SQL and Snowpark, and implementing governance and access controls. It also requires dbt, cloud data services, CI/CD, and infrastructure-as-code experience.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Snowflake Developer (Data Architect)"
+ },
+ "1001454051708_1100": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1100,
+  "date": "2026-12-30T16:04:20+00:00",
+  "link": "https://t.me/dataeng_jobs/1100",
+  "text": "Senior Data Build Tool Developer (Analytics Engineer)\nProxify AB\n📍 Remote (Worldwide) · Anywhere in the World\n🧰 dbt · Git · GitHub Actions · GitLab CI\nThis remote role is for a Senior Analytics Engineer focused on building, testing, documenting, and optimizing dbt data models for client cloud data warehouses. The position emphasizes advanced SQL, dimensional modeling, CI/CD for data changes, warehouse performance tuning, and data quality frameworks. Proxify presents the role as a long-term remote client opportunity.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Build Tool Developer (Analytics Engineer)"
+ },
+ "1001454051708_1101": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1101,
+  "date": "2026-12-30T16:05:20+00:00",
+  "link": "https://t.me/dataeng_jobs/1101",
+  "text": "Data Engineering Lead\nMetyis AG\n📍 Gurgaon, Haryana, India\n🧰 Docker · Spark · Airflow · Git\nMetyis is hiring a full-time Data Engineering Lead in Gurgaon, India. The role involves leading data engineering projects and building operational data platforms, including ETL pipelines, data lakes, streaming data hubs, and analytics-related solutions. It requires 7-10 years of hands-on experience with Python, SQL, distributed processing, data warehousing, and data platform delivery.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineering Lead"
+ },
+ "1001454051708_1103": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1103,
+  "date": "2026-12-30T16:07:20+00:00",
+  "link": "https://t.me/dataeng_jobs/1103",
+  "text": "Data Engineering Lead\nMetyis AG\n📍 Bangalore, Karnataka, India\n🧰 Docker · Git · GitLab · Spark\nMetyis is hiring a full-time Data Engineering Lead in Bangalore to lead execution of data engineering projects and build operational data platforms. The role includes designing and building ETL pipelines, data lakes, streaming data hubs, and related technical solutions for business challenges. It requires 7-10 years of hands-on experience with Python, SQL, distributed data processing, data…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineering Lead"
+ },
+ "1001454051708_1104": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1104,
+  "date": "2026-12-30T16:08:20+00:00",
+  "link": "https://t.me/dataeng_jobs/1104",
+  "text": "Data Engineering Associate\nMetyis AG\n📍 Bangalore, Karnataka, India\n🧰 Git\nMetyis is hiring a Data Engineering Associate in Bangalore for a full-time role supporting client data engineering projects. The position involves ELT work, processing structured and unstructured data, automation, and building scalable data solutions. Required experience includes 3 to 6 years in data engineering, SQL, Python or Scala, Azure, and strong English communication skills.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineering Associate"
+ },
+ "w_e62702eeaba0": {
+  "source": "web",
+  "title": "Data Engineer в команду SMT",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
+  "date": "2026-12-30T16:29:42.733349+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
  }
 }
