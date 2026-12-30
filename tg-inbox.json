@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 97 дн."
+   "why": "висит 98 дн."
   }
  },
  "w_21438d9126b0": {
@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 102 дн."
+   "why": "висит 103 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 84 дн."
+   "why": "висит 85 дн."
   }
  },
  "w_076b08a90289": {
@@ -16971,29 +16971,6 @@
   "source": "tg",
   "title": "Data Engineer (Financial Sector) - Tieto Tech Consulting"
  },
- "1002129026036_562282": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 562282,
-  "date": "2026-12-30T07:23:29+00:00",
-  "link": "https://t.me/revacancy_global/562282",
-  "text": "🟥 Senior Data Engineer | 8 year(s) | Senior | IC\n▫️ Agilent | Life sciences and diagnostics\n▫️ 57.4k - 89.7k EUR Annually\n▫️ Spain | Barcelona\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: microsoft_fabric, snowflake\nTags: #red #operations #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 8 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/agilent-senior-data-engineer-776796",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description agilent inspires and supports discoveries that advance the quality of life by providing life science, diagnostic, and applied market laboratories worldwide with instruments, services, consumables, applications, and expertise in both measurement and asset management. about the role as a member of the commercial analytics and data governance coe, you will be a data engineering subject matter expert within a cross-functional analytics team, working alongside data engineers, data scientists, domain experts, business stakeholders, data owners, and platform teams. you will build data products, pipelines, metadata, and retrieval-ready assets that power ai-enabled business and scientific workflows across the enterprise. every data product created by the team is designed for governance, reuse, and long-term value, with the next consumer in mind from day one. this role goes beyond traditional data engineering. you will work with structured and unstructured data, semantic definitions, quality scoring, lineage, contracts, embeddings, vector search, and retrieval foundations for ai systems. you will also use ai-assisted techniques, such as metadata generation, entity resolution, and content classification, to create trusted, ai-ready data products at scale. you do not need prior experience with agilent's internal data architecture. we are looking for a strong data engineer who understands data quality, governance, and ai-ready data foundations and is excited to help shape the future of enterprise ai at agilent. what you will do data products & governance build and maintain ai-ready data products and pipelines, ensuring appropriate governance, lineage, metadata, access controls, and documentation from the start. design data products for reuse, treating every asset as a potential enterprise capability rather than a point integration. data quality & trust establish data quality standards, quality scoring, and model-readiness criteria that support reliable ai behavior and business outcomes. ensure quality issues are identified and addressed before they affect downstream ai solutions. domain understanding & partnership partner with data owners, stewards, business stakeholders, and it teams to establish trusted definitions, authoritative sources, and domain data models. ensure ai solutions are grounded in validated business meaning rather than convenience-based access to data. retrieval & ai foundations design retrieval foundations that support ai applications, including structured and unstructured grounding, vector search, graph-based approaches, and semantic enrichment where appropriate. apply ai-assisted techniques such as metadata generation, entity resolution, and content classification to improve the quality, scalability, and discoverability of data assets. engineering delivery & reuse design and implement scalable ingestion, integration, and storage frameworks across cloud and on-premises environments. build reusable data assets, tools, and s"
-  }
- },
  "1001804835860_4547": {
   "chat": "Connectable Jobs",
   "chat_id": -1001804835860,
@@ -17024,21 +17001,47 @@
   "source": "tg",
   "title": "Senior MLOps Engineer / Zoolatech"
  },
- "1002129026036_562389": {
+ "w_d86acb1614c1": {
+  "source": "web",
+  "title": "Senior/Middle Data Engineer",
+  "company": "Raiffeisen Bank",
+  "location": "Удалённо · UA",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/855141-senior-middle-data-engineer/",
+  "date": "2026-12-30T09:55:05.226142+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/855141-senior-middle-data-engineer/ | Raiffeisen Bank | Senior/Middle Data Engineer | Удалённо · UA |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_562798": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 562389,
-  "date": "2026-12-30T08:13:39+00:00",
-  "link": "https://t.me/revacancy_global/562389",
-  "text": "⬜️ AI & Data Platform Product Manager | IC\n▫️ Apple | Technology\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #it_product_mgmt\n\n👉 Contacts and Full Description",
-  "tags": [],
+  "msg_id": 562798,
+  "date": "2026-12-30T08:57:33+00:00",
+  "link": "https://t.me/revacancy_global/562798",
+  "text": "🟪 Power BI Developer | 2 year(s) | Middle | IC\n▫️ HUB International | Insurance\n▫️ 100k - 118k USD Annually\n▫️ United States of America | Chicago\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: power_bi, dax, powerquery, sql, azure_devops\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "AI & Data Platform Product Manager IC",
-  "archived": true,
+  "title": "Power BI Developer 2 year(s) Middle IC",
   "orig": {
-   "none": true
-  }
+   "url": "https://app.rvc.global/vacancy/view/hub-international-power-bi-developer-777346",
+   "title": "Power BI Developer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "a path for every ambition. at hub, we believe the best work happens when people are given real space to grow and then given the autonomy to exercise it. we power progress and protect ambition: for the clients who count on us, and equally for the people who make that possible every day. we’re creative thinkers and determined doers, guided by values that show up in how we work together: with empathy, adaptability, accountability and a genuine commitment to one another’s success. we foster bold ideas, celebrate curiosity and share what we know. because when people grow, the work they do grows with them. our purpose is deeply human: to help people navigate the world on their terms, at their speed, toward their future. we hold that same commitment to the people building careers here. whether you’re starting out or leveling up, you’ll find the resources to evolve, the support to take on more and a team ready to back you at every stage. your ambition has a home here. a path for every ambition. at hub, we believe the best work happens when people are given real space to grow and then given the autonomy to exercise it. we power progress and protect ambition: for the clients who count on us, and equally for the people who make that possible every day. we’re creative thinkers and determined doers, guided by values that show up in how we work together: with empathy, adaptability, accountability and a genuine commitment to one another’s success. we foster bold ideas, celebrate curiosity and share what we know. because when people grow, the work they do grows with them. our purpose is deeply human: to help people navigate the world on their terms, at their speed, toward their future. we hold that same commitment to the people building careers here. whether you’re starting out or leveling up, you’ll find the resources to evolve, the support to take on more and a team ready to back you at every stage. your ambition has a home here. job overview – power bi developer hub international is rapidly expanding our data product offerings and technological solutions and is seeking a motivated, detail-oriented power bi developer, who is passionate about transforming data into actionable insights. in this role, you will build sophisticated reports and applications that serve thousands of users across our enterprise, working within established governance frameworks and enterprise standards to ensure consistency, quality, and reliability. the power bi developer plays a critical role in translating business needs into visual analytics solutions that drive strategic decisions across the organization. you will work closely with product owners, quality assurance teams, engineers, and business stakeholders throughout hub international to understand requirements, validate data, design intuitive user experiences, and deliver production-quality reports that meet enterprise standards for performance, security, and governance. you will work within agile scrum methodology using two-wee"
+  },
+  "archived": true
  }
 }
