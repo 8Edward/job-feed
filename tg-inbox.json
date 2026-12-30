@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 93 дн."
+   "why": "висит 94 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 99 дн."
+   "why": "висит 100 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -2012,34 +2012,6 @@
    "kind": "stale",
    "why": "висит 84 дн."
   }
- },
- "1002129026036_473035": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473035,
-  "date": "2026-11-17T03:58:36+00:00",
-  "link": "https://t.me/revacancy_global/473035",
-  "text": "🟪 Senior DataOps Engineer | 8 year(s) | Senior | IC\n▫️ Scout Motors | Automotive\n▫️ 140k - 170k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, pyspark, terraform, aws, python, sql\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior DataOps Engineer 8 year(s) Senior IC"
- },
- "1002129026036_473094": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473094,
-  "date": "2026-11-17T04:24:57+00:00",
-  "link": "https://t.me/revacancy_global/473094",
-  "text": "⬜️ DevOps Engineer (DWH) | IC\n▫️ Mayflower\n▫️ Cyprus | Limassol\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: kubernetes, airflow, spark, trino, iceberg, helm, gitlab\nTags: #grey #it #relocation #devops\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "DevOps Engineer (DWH) IC"
  },
  "1002129026036_473120": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17001,47 +16973,70 @@
   "source": "tg",
   "title": "Senior MLOps Engineer / Zoolatech"
  },
- "w_d86acb1614c1": {
+ "w_6cb252ce220e": {
   "source": "web",
-  "title": "Senior/Middle Data Engineer",
-  "company": "Raiffeisen Bank",
-  "location": "Удалённо · UA",
+  "title": "Lead Data Engineer",
+  "company": "Massive Rocket",
+  "location": "Удалённо · весь мир",
   "comp": "",
-  "site": "Djinni (IT, Украина и удалёнка)",
-  "link": "https://djinni.co/jobs/855141-senior-middle-data-engineer/",
-  "date": "2026-12-30T09:55:05.226142+00:00",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32200631",
+  "date": "2026-12-30T08:44:08.321000+00:00",
   "tags": [],
-  "pipeline_line": "- [ ] https://djinni.co/jobs/855141-senior-middle-data-engineer/ | Raiffeisen Bank | Senior/Middle Data Engineer | Удалённо · UA |  | posted: 2026-12-30",
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32200631 | Massive Rocket | Lead Data Engineer | Удалённо · весь мир |  | posted: 2026-12-30",
+  "countries": [],
   "status": "new",
   "fav": false
  },
- "1002129026036_562798": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 562798,
-  "date": "2026-12-30T08:57:33+00:00",
-  "link": "https://t.me/revacancy_global/562798",
-  "text": "🟪 Power BI Developer | 2 year(s) | Middle | IC\n▫️ HUB International | Insurance\n▫️ 100k - 118k USD Annually\n▫️ United States of America | Chicago\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: power_bi, dax, powerquery, sql, azure_devops\nTags: #purple #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+ "w_33f00b89a6ed": {
+  "source": "web",
+  "title": "Fully Remote | SWE Bench Data Engineer / Data Scientist Contract. Pay discussed during screening. ✅ Python data processing and local…",
+  "company": "@nearskill",
+  "location": "mastodon.social",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@nearskill/117874366776261185",
+  "date": "2026-12-30T08:41:38.632000+00:00",
+  "tags": [
+   "contract",
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@nearskill/117874366776261185 | @nearskill | Fully Remote / SWE Bench Data Engineer / Data Scientist Contract. Pay discussed during screening. ✅ Python data processing and local… | mastodon.social |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
+ },
+ "1001483488834_2899": {
+  "chat": "Data jobs — вакансии по data science, анализу данных, аналитике, искусственному интеллекту",
+  "chat_id": -1001483488834,
+  "msg_id": 2899,
+  "date": "2026-12-30T09:17:02+00:00",
+  "link": "https://t.me/datajob/2899",
+  "text": "💻 Data Engineer / Python Developer · товарные данные\nМосква · можно удалённо · Middle\n\nSM Lab ищет инженера для работы с товарными данными: дедупликации карточек, извлечения характеристик и подготовки датасетов для моделей.\n\nТребования:\n— Python и SQL\n— ETL/ELT и работа с данными\n\nВ стеке команды указаны FastAPI, PostgreSQL, Airflow, Spark и другие инструменты.\n\n➡️ Подробнее о вакансии на career.habr.com\n\n📍 Навигация: База знаний • Задачи • Собеседования",
   "tags": [
    "remote"
   ],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Power BI Developer 2 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/hub-international-power-bi-developer-777346",
-   "title": "Power BI Developer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "a path for every ambition. at hub, we believe the best work happens when people are given real space to grow and then given the autonomy to exercise it. we power progress and protect ambition: for the clients who count on us, and equally for the people who make that possible every day. we’re creative thinkers and determined doers, guided by values that show up in how we work together: with empathy, adaptability, accountability and a genuine commitment to one another’s success. we foster bold ideas, celebrate curiosity and share what we know. because when people grow, the work they do grows with them. our purpose is deeply human: to help people navigate the world on their terms, at their speed, toward their future. we hold that same commitment to the people building careers here. whether you’re starting out or leveling up, you’ll find the resources to evolve, the support to take on more and a team ready to back you at every stage. your ambition has a home here. a path for every ambition. at hub, we believe the best work happens when people are given real space to grow and then given the autonomy to exercise it. we power progress and protect ambition: for the clients who count on us, and equally for the people who make that possible every day. we’re creative thinkers and determined doers, guided by values that show up in how we work together: with empathy, adaptability, accountability and a genuine commitment to one another’s success. we foster bold ideas, celebrate curiosity and share what we know. because when people grow, the work they do grows with them. our purpose is deeply human: to help people navigate the world on their terms, at their speed, toward their future. we hold that same commitment to the people building careers here. whether you’re starting out or leveling up, you’ll find the resources to evolve, the support to take on more and a team ready to back you at every stage. your ambition has a home here. job overview – power bi developer hub international is rapidly expanding our data product offerings and technological solutions and is seeking a motivated, detail-oriented power bi developer, who is passionate about transforming data into actionable insights. in this role, you will build sophisticated reports and applications that serve thousands of users across our enterprise, working within established governance frameworks and enterprise standards to ensure consistency, quality, and reliability. the power bi developer plays a critical role in translating business needs into visual analytics solutions that drive strategic decisions across the organization. you will work closely with product owners, quality assurance teams, engineers, and business stakeholders throughout hub international to understand requirements, validate data, design intuitive user experiences, and deliver production-quality reports that meet enterprise standards for performance, security, and governance. you will work within agile scrum methodology using two-wee"
-  },
-  "archived": true
+  "title": "Data Engineer / Python Developer товарные данные"
+ },
+ "1001454051708_1090": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1090,
+  "date": "2026-12-30T09:41:14+00:00",
+  "link": "https://t.me/dataeng_jobs/1090",
+  "text": "Senior Amazon Web Services Data Platform Engineer\nWeekday AI\n📍 Bengaluru, Karnataka, India\n🧰 Kinesis · Terraform · GitHub Actions\nA Senior AWS Data Platform Engineer role for one of Weekday's clients in Bengaluru, focused on designing and operating high-throughput data ingestion and streaming pipelines. Responsibilities include infrastructure as code, S3 lifecycle management, CI/CD for data jobs, performance troubleshooting, data governance, and mentoring. The posting requires 10+ years of experience building…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Amazon Web Services Data Platform Engineer"
  }
 }
