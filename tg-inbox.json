@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 91 дн."
+   "why": "висит 92 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 106 дн."
+   "why": "висит 107 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 97 дн."
+   "why": "висит 98 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -2012,21 +2012,6 @@
    "kind": "stale",
    "why": "висит 85 дн."
   }
- },
- "1002129026036_473999": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 473999,
-  "date": "2026-11-17T13:44:25+00:00",
-  "link": "https://t.me/revacancy_global/473999",
-  "text": "🟥 Data Governance Analyst | 2 year(s) | Middle | IC\n▫️ Associated Bank | Banking\n▫️ 59.5k - 102k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #red #it #remote #data_analysis\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Governance Analyst 2 year(s) Middle IC"
  },
  "1001011903786_76370": {
   "chat": "Хабр Карьера",
@@ -6526,25 +6511,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139976078 | ROSSKO | Аналитик-разработчик DWH | Москва | 240 000–290 000 ₽ | posted: 2026-12-06",
   "status": "new",
   "fav": false
- },
- "w_2f33d9d2d664": {
-  "source": "web",
-  "title": "Разработчик DWH",
-  "company": "АБП",
-  "location": "Москва",
-  "comp": "от 270 000 ₽",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/139991786",
-  "date": "2026-11-30T17:02:04.100000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139991786 | АБП | Разработчик DWH | Москва | от 270 000 ₽ | posted: 2026-11-30",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_f05966a45293": {
   "source": "web",
@@ -16962,46 +16928,6 @@
   "status": "new",
   "fav": false
  },
- "w_a1b73e000ac2": {
-  "source": "web",
-  "title": "Data Analyst Sr - E3",
-  "company": "Lockheed Martin",
-  "location": "Удалённо · Fort Worth, TX",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504771331",
-  "date": "2026-12-28T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504771331 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Fort Worth, TX |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
- "w_d1e018847def": {
-  "source": "web",
-  "title": "Data Analyst (Python) - Remote Work",
-  "company": "BairesDev",
-  "location": "Удалённо · Chile",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4505810378",
-  "date": "2026-12-28T00:00:00+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4505810378 | BairesDev | Data Analyst (Python) - Remote Work | Удалённо · Chile |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 61 дн."
-  },
-  "archived": true
- },
  "w_7c6d91984b8a": {
   "source": "web",
   "title": "Data Engineer (Databricks) - Remote Work",
@@ -17118,5 +17044,109 @@
   "fav": false,
   "source": "tg",
   "title": "Senior Data Engineer (Growth Intelligence)"
+ },
+ "1001454051708_1094": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1094,
+  "date": "2026-12-30T15:22:20+00:00",
+  "link": "https://t.me/dataeng_jobs/1094",
+  "text": "Senior Data Engineer — European Union Remote\nIRIUM Portugal\n📍 Remote (Europe) · Lisbon, Portugal\n💰 €2,900–3,200 / month\n🧰 Databricks\nIRIUM Portugal is hiring a Senior Data Engineer for an international project focused on Databricks engineering, data security, and data quality monitoring. The role is fully remote within Europe and requires professional data engineering experience with Databricks and C1 English proficiency. The stated gross monthly salary includes fixed remuneration, variable remuneration, meal allowance…\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer — European Union Remote"
+ },
+ "w_ad4fadb0c37b": {
+  "source": "web",
+  "title": "Аналитик данных (Озон СНГ)",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/141165213",
+  "date": "2026-12-30T15:29:08.090261+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/141165213 | Ozon | Аналитик данных (Озон СНГ) | Москва |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
+ },
+ "w_06476e059c28": {
+  "source": "web",
+  "title": "OEM Parts, Catalogs Estimation Data Engineer (Automotive) Location (Async-first)",
+  "company": "vivinwind",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/864001-oem-parts-catalogs-estimation-data-engineer-a/",
+  "date": "2026-12-30T16:39:04.984342+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/864001-oem-parts-catalogs-estimation-data-engineer-a/ | vivinwind | OEM Parts, Catalogs Estimation Data Engineer (Automotive) Location (Async-first) | Удалённо · |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
+ },
+ "w_fe2c39913eab": {
+  "source": "web",
+  "title": "⚡ Remote Senior Fullstack Data Analyst (Growth Intelligence) at Pleo. ✅ Apply here: https:// jobicy.com/jobs/173497-senior-…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117875902399281032",
+  "date": "2026-12-30T15:12:10+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117875902399281032 | @Remotely@mastodon.social | ⚡ Remote Senior Fullstack Data Analyst (Growth Intelligence) at Pleo. ✅ Apply here: https:// jobicy.com/jobs/173497-senior-… | mastodon.world |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
+ },
+ "w_ef97077126ec": {
+  "source": "web",
+  "title": "⚡ Remote Senior Data Engineer (Growth Intelligence) at Pleo. ✅ Apply here: https:// jobicy.com/jobs/173496-senior-…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117875883683820885",
+  "date": "2026-12-30T15:07:24+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117875883683820885 | @Remotely@mastodon.social | ⚡ Remote Senior Data Engineer (Growth Intelligence) at Pleo. ✅ Apply here: https:// jobicy.com/jobs/173496-senior-… | mastodon.world |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
+ },
+ "1001454051708_1097": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1097,
+  "date": "2026-12-30T15:44:20+00:00",
+  "link": "https://t.me/dataeng_jobs/1097",
+  "text": "Lead Data Engineer\nWeekday AI\n📍 Remote (India) · India\n🧰 Spark · Delta Lake\nLead Data Engineer role for a Weekday AI client. The position focuses on building scalable Azure Databricks, PySpark, and Spark SQL data pipelines and lakehouse solutions. It also includes SAP data integration, data governance, CI/CD, and mentoring data engineers.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Lead Data Engineer"
  }
 }
