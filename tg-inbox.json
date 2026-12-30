@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 99 дн."
+   "why": "висит 100 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_983610b51830": {
@@ -16971,102 +16971,74 @@
   "source": "tg",
   "title": "Data Engineer (Financial Sector) - Tieto Tech Consulting"
  },
- "1002129026036_561828": {
+ "1002129026036_562282": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 561828,
-  "date": "2026-12-30T04:16:32+00:00",
-  "link": "https://t.me/revacancy_global/561828",
-  "text": "⬜️ Product Engineer - Data | IC\n▫️ AstraZeneca | Pharmaceutical\n▫️ Spain | Barcelona\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: s3, aws, postgresql, fivetran, snowflake, power_bi\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "msg_id": 562282,
+  "date": "2026-12-30T07:23:29+00:00",
+  "link": "https://t.me/revacancy_global/562282",
+  "text": "🟥 Senior Data Engineer | 8 year(s) | Senior | IC\n▫️ Agilent | Life sciences and diagnostics\n▫️ 57.4k - 89.7k EUR Annually\n▫️ Spain | Barcelona\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: microsoft_fabric, snowflake\nTags: #red #operations #data_engineering\n\n👉 Contacts and Full Description",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Product Engineer - Data IC",
+  "title": "Senior Data Engineer 8 year(s) Senior IC",
   "archived": true,
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/astrazeneca-product-engineer-data-776268",
-   "title": "Product Engineer - Data",
+   "url": "https://app.rvc.global/vacancy/view/agilent-senior-data-engineer-776796",
+   "title": "Senior Data Engineer",
    "mode": "",
    "remote": null,
    "only": [],
    "countries": [],
-   "text": "role overview we are looking for a data-focused product engineer to design, build, test, deploy, and continuously improve data products within the cmc portfolio. you will be a hands-on engineer, working where business needs, user experience, and technology meet. you will work closely with the product manager and business stakeholders to understand the problems we are solving. alongside other engineers, architects, designers, and delivery leads, you will refine, estimate, and plan the work, implement and test solutions, and support release and ongoing maintenance. some of those colleagues are in other locations, so a collaborative approach is essential. you will be a t-shaped engineer, with broad knowledge across the stack and the domains you work in, and real depth in at least one technical area. you will keep building your understanding of the product and the business it serves, and contribute back to the shared stack. about the cmc domain in drug development, highly skilled scientists run experiments to support complex drug projects, in an environment of scientific and technical innovation, with diverse workflows, data, and vendors. the r&d it chemistry, manufacturing, and controls (cmc) domain drives digitization in multiple business areas, across both complex synthetic modalities and biologics, from confirming that potential new products have the pharmaceutical properties needed to reach patients to defining the manufacturing practices and specifications that keep products safe and consistent between batches. the product team works with scientists to turn their goals into a technology and data roadmap, then with r&d it platforms and other technical teams to take ideas quickly to production. in line with astrazeneca's fair data strategy, our cross-functional it teams build and deliver data products on a modern data stack, with the goal of being as automated and simple as possible. key responsibilities design & build: design, build, test, and deploy product features and solutions, taking technical designs from blueprint through to hypercare and continuous enhancement; act as the technical point of reference for the product. delivery: partner with the product manager to refine, estimate, and plan the backlog; use agile and lean practices, or the approach best suited to the product; deliver working, tested increments frequently. continuous improvement: introduce automation (ci/cd, automated testing) and other process and technology improvements to speed up delivery and increase business value; keep learning the stack and the domain, and contribute back to both. team effectiveness: pair with engineers, architects, and testers; share knowledge and what works, including lessons learned from using ai; foster an inclusive, collaborative, evidence-based team culture, including with globally distributed colleagues. stakeholder management: build trusted relationships with the product manager and business stakeholders; communicate progress, risks, and tec"
+   "text": "job description agilent inspires and supports discoveries that advance the quality of life by providing life science, diagnostic, and applied market laboratories worldwide with instruments, services, consumables, applications, and expertise in both measurement and asset management. about the role as a member of the commercial analytics and data governance coe, you will be a data engineering subject matter expert within a cross-functional analytics team, working alongside data engineers, data scientists, domain experts, business stakeholders, data owners, and platform teams. you will build data products, pipelines, metadata, and retrieval-ready assets that power ai-enabled business and scientific workflows across the enterprise. every data product created by the team is designed for governance, reuse, and long-term value, with the next consumer in mind from day one. this role goes beyond traditional data engineering. you will work with structured and unstructured data, semantic definitions, quality scoring, lineage, contracts, embeddings, vector search, and retrieval foundations for ai systems. you will also use ai-assisted techniques, such as metadata generation, entity resolution, and content classification, to create trusted, ai-ready data products at scale. you do not need prior experience with agilent's internal data architecture. we are looking for a strong data engineer who understands data quality, governance, and ai-ready data foundations and is excited to help shape the future of enterprise ai at agilent. what you will do data products & governance build and maintain ai-ready data products and pipelines, ensuring appropriate governance, lineage, metadata, access controls, and documentation from the start. design data products for reuse, treating every asset as a potential enterprise capability rather than a point integration. data quality & trust establish data quality standards, quality scoring, and model-readiness criteria that support reliable ai behavior and business outcomes. ensure quality issues are identified and addressed before they affect downstream ai solutions. domain understanding & partnership partner with data owners, stewards, business stakeholders, and it teams to establish trusted definitions, authoritative sources, and domain data models. ensure ai solutions are grounded in validated business meaning rather than convenience-based access to data. retrieval & ai foundations design retrieval foundations that support ai applications, including structured and unstructured grounding, vector search, graph-based approaches, and semantic enrichment where appropriate. apply ai-assisted techniques such as metadata generation, entity resolution, and content classification to improve the quality, scalability, and discoverability of data assets. engineering delivery & reuse design and implement scalable ingestion, integration, and storage frameworks across cloud and on-premises environments. build reusable data assets, tools, and s"
   }
  },
- "1002129026036_561846": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 561846,
-  "date": "2026-12-30T04:33:42+00:00",
-  "link": "https://t.me/revacancy_global/561846",
-  "text": "🟥 Data Engineer - Customer Solutions | 1 year(s) | Junior | IC\n▫️ Home Depot | Home improvement retail\n▫️ 90k - 100k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, pyspark, airflow, bigquery, javascript\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+ "1001804835860_4547": {
+  "chat": "Connectable Jobs",
+  "chat_id": -1001804835860,
+  "msg_id": 4547,
+  "date": "2026-12-30T08:03:00+00:00",
+  "link": "https://t.me/zarubezhom_jobs/4547",
+  "text": "Talent Partner в Finom\n\n💙Уже несколько наших читателей получили оффер в эту компанию\n📍Remote (Нидерланды — похожая вакансия в др. странах)\n💎5+ лет опыта в full-cycle recruiting in-house или в агентстве \n🚀Фаундеры — основатели «Модульбанка» Андрей Петров, Олег Лагута, Яков Новиков и другие. \n\nFinom — онлайн-банкинг для малого и среднего бизнеса в 10+ странах Европы со 100+ тыс. клиентов.\n\nРазмер команды — 300+ | Инвестиции — $346M \n\nУзнать подробнее и откликнуться: тут\n\n🤝Больше вакансий HR/Recruiter/People в компаниях с русскоговорящими фаундерами / командами — в нашем боте\n\nДругие вакансии:\n— Engineering Manager\n— Lead Analytics Engineer - Finance Data",
   "tags": [
    "remote"
   ],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Data Engineer - Customer Solutions 1 year(s) Junior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/home-depot-data-engineer-customer-solutions-776289",
-   "title": "Data Engineer - Customer Solutions",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "with a career at the home depot, you can be yourself and also be part of something bigger. position purpose: customer solutions data engineer at the home depot translate business requirements and build the infrastructure needed to capture customer data. they acquire datasets that align with business needs and develop algorithms to transform data into useful, actionable information. additionally, they build, test, and maintain database pipeline architectures. they create new data validation methods and data analysis tools. data engineers develop application programming interfaces (apis) to retrieve data. our data engineers develop, host, and maintain in-house enterprise solutions to improve reliability and confidence through monitoring, continually testing, and validating the products we support. these associates use big-data techniques to cleanse, organize and transform data and to maintain, defend and update data structures and integrity on an automated basis. the data engineer - customer solutions position creates and establishes design standards and assurance processes for software, systems and applications development to ensure compatibility and operability of data connections, flows and storage requirements. reviews internal and external business and product requirements for data operations and activity and suggests changes and upgrades to systems and storage to accommodate ongoing needs. key responsibilities: 20% - business collaboration - leverage extensive business knowledge into solution approach; effectively develop trust and collaboration with internal customers and cross-functional teams; provide general education on advanced analytics to technical and non-technical business partners; deep understanding of it needs for the team to be successful in tackling business problems; actively seek out new business opportunities to leverage data science as a competitive advantage. 30% - project management & team support - work with project teams and business partners to determine project goals; provide direction on prioritization of work and ensure quality of work; provide mentoring and coaching to more junior roles to support their technical competencies; collaborate with managers and team in the distribution of workload and resources; support recruiting and hiring efforts for the team. 35% - solution development - execute tasks with high levels of efficiency and quality; make appropriate selection, utilization and interpretation of advanced analytical methodologies; effectively communicate insights and recommendations to both technical and non-technical leaders and business customers/partners; prepare reports, updates and/or presentations related to progress made on a project or solution; clearly communicate impacts of recommendations to drive alignment and appropriate implementation. 15% - technical exploration & development - guide and direct project teams in the requirements gathering, design, and development of complex applications/progra"
-  },
-  "archived": true
+  "title": "Talent Partner в Finom"
  },
- "1002129026036_561851": {
+ "1001928055327_987": {
+  "chat": "Data Science 🛸 & ML Jobs за рубежом",
+  "chat_id": -1001928055327,
+  "msg_id": 987,
+  "date": "2026-12-30T08:04:30+00:00",
+  "link": "https://t.me/opento_data/987",
+  "text": "Senior MLOps Engineer / Zoolatech\nEurope, Poland (Remote)\n\nZoolatech is a Miami-based software engineering company founded in 2017. It builds engineering teams for US and European enterprises from centers in Poland, Ukraine, Mexico and Turkey.\n\nTLDR: Join a team building scalable ML infrastructure for a leading fashion retailer, focusing on production ML workflows and cloud solutions.\n\nТребования к кандидату:\n- 5+ years of experience in MLOps, DevOps, or Infrastructure Engineering\n- Solid hands-on experience with AWS infrastructure\n- Strong Linux systems administration skills\n- Hands-on experience with Kubernetes and Docker\n- Solid Python programming skills\n- Experience with Git, CI/CD pipelines, and Infrastructure as Code\n\nЧитать подробнее: \n→ Откликнуться тут\n\nДругие вакансии:\n• Technical Program / Project Manager\n• Senior Data Engineer",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior MLOps Engineer / Zoolatech"
+ },
+ "1002129026036_562389": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 561851,
-  "date": "2026-12-30T04:34:18+00:00",
-  "link": "https://t.me/revacancy_global/561851",
-  "text": "🟩 Data Engineer II | Junior | IC\n▫️ Home Depot | Retail\n▫️ United States of America | Atlanta\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, bigquery, snowflake, git, gcp\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
+  "msg_id": 562389,
+  "date": "2026-12-30T08:13:39+00:00",
+  "link": "https://t.me/revacancy_global/562389",
+  "text": "⬜️ AI & Data Platform Product Manager | IC\n▫️ Apple | Technology\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nTags: #grey #it #it_product_mgmt\n\n👉 Contacts and Full Description",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Data Engineer II Junior IC",
+  "title": "AI & Data Platform Product Manager IC",
   "archived": true,
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/home-depot-data-engineer-ii-776294",
-   "title": "Data Engineer II",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "with a career at the home depot, you can be yourself and also be part of something bigger. position purpose: at the home depot, data engineering connects the decisions and operations of a business spanning stores, digital commerce, supply chain, merchandising, customer experience, and finance. our engineers build the data products and platforms that help associates serve customers, move products through our distribution network, understand business performance, and deliver new ai capabilities. the scale makes the engineering consequential. our enterprise environment spans petabytes of data, billions of records, and shared capabilities used across business functions. data engineers tackle challenges in distributed processing, data modeling, workload performance, and production reliability. a better design can shorten the path from data to decision, simplify work for thousands of users, and reduce operating costs across the enterprise. we expect data engineers to understand the business problem, question assumptions, and take ownership from design through production. our engineering standards emphasize thoughtful design reviews, automated testing, secure development, observability, and measurable improvements in correctness, freshness, reliability, and cost. we value clear technical reasoning, constructive debate, and solutions that make complex systems easier to operate and evolve. you will work alongside other engineers and business partners with different areas of expertise, deepen your understanding of demanding production systems, and help improve how we build. as your scope grows, so does your opportunity to shape shared capabilities, develop other engineers, and influence technical direction. key responsibilities: 60% delivery & execution – data engineering & architecture – uses sql and programmatic scripting (python preferred) to execute data cleaning, transformation, and warehouse loading, resulting in accurate, production-ready datasets within core cloud data platforms (e.g., google cloud platform/bigquery). pipeline automation & optimization: builds, maintains, and optimizes automated data pipelines and workflow orchestration components to improve data accessibility, reduce manual effort, and ensure stable data availability for downstream consumption. integrates data pipelines with existing cloud infrastructure, monitoring, and automation tools. security, privacy & governance: responsible for deploying secure and well-tested data software that strictly meets data privacy, governance, and compliance requirements. tool integration: configures commercial off-the-shelf software and tools to align infrastructure with changing business needs, minimizing custom engineering debt for standard data tasks. delivery & collaboration: works with the product team to break down requirements via user stories to construct developer-ready, easy to understand, and testable blocks of delivery code maintaining a predictable sprint velocity and transparent roa"
-  }
- },
- "1002129026036_562204": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 562204,
-  "date": "2026-12-30T06:51:42+00:00",
-  "link": "https://t.me/revacancy_global/562204",
-  "text": "🟪 Senior Business Systems & Data Analyst (Workday) | 5 year(s) | Senior | IC\n▫️ Thehartford | Insurance\n▫️ 112.8k - 169.2k USD Annually\n▫️ United States of America | Hartford\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: workday\nTags: #purple #it #system_analyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Business Systems & Data Analyst (Workday) 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/thehartford-senior-business-systems-data-analyst-workday-776697",
-   "title": "Senior Business Systems & Data Analyst (Workday)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "sr analyst, business systems and data - ga07se we’re determined to make a difference and are proud to be an insurance company that goes well beyond coverages and policies. working here means having every opportunity to achieve your goals – and to help others accomplish theirs, too. join our team as we help shape the future. we’re looking for a senior business systems & data analyst who will serve as the bridge between hr/business stakeholders and technology delivery—owning requirements and executing hands-on configuration in workday. you’ll translate business strategy into scalable, secure, and compliant solutions across workday (e.g., hcm, compensation, advanced compensation, recurring, talent management, time & absence, security, and related frameworks). you will drive the full lifecycle: discovery → design → configuration → testing → change management → post-go-live optimization. the senior business systems & data analyst serves as a senior‑level, hands‑on technical practitioner and solution consultant within the hr technology organization. this role combines deep hr domain knowledge, strong business and data analysis capabilities, and advanced configuration and development expertise across saas hr platforms such as workday and qualtrics. the role acts as a bridge between hr business stakeholders data & analytics partners, and external vendors to analyze, consult, design, configure, deliver, and sustain scalable hr technology solutions that optimize hr processes, data integrity, and end user experience. key responsibilities: business & data analysis serve as a consultative liaison between hr stakeholders, developers, and data teams to ensure alignment between business objectives, technology delivery, and analytics outcomes. lead discovery and requirements: facilitate workshops, map current/future state processes, define features and user stories, acceptance criteria, and non-functional needs (security, audit, data retention). document functional, technical, and data requirements with a focuses on end to end impacts across business processes and downstream reporting. translate business needs into configuration design docs. advise stakeholders on process design, best practices, and change impact to ensure solutions are scalable, compliant, and maintainable. workday configuration & solution delivery configure and maintain workday objects and features such as: compensation / advanced compensation (plans, grades, packages, merit/bonus cycles, eligibility rules, proration, rounding rules) hcm foundation (organizations, supervisory orgs, job profiles, positions, locations) business processes (conditional steps, routing, notifications, alerts, escalations) security (roles, domains, policies, sod considerations) calculated fields and condition rules to enable complex logic partner with integration teams on eibs, studio, and core connectors. drive root cause analysis and permanent fixes for production issues. partner with data engineering and bi teams t"
+   "none": true
   }
  }
 }
