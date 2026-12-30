@@ -16989,25 +16989,6 @@
   "source": "tg",
   "title": "Senior Software Engineer, Data Infrastructure"
  },
- "w_35ee2628998a": {
-  "source": "web",
-  "title": "Разработчик Vertica / Инженер данных (Node.js)",
-  "company": "Смарт Геймс Девелопмент",
-  "location": "",
-  "comp": "",
-  "site": "GeekJob (IT)",
-  "link": "https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf",
-  "date": "2026-12-29T23:14:30.584106+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf | Смарт Геймс Девелопмент | Разработчик Vertica / Инженер данных (Node.js) |  |  | posted: 2026-12-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 69 дн."
-  },
-  "archived": true
- },
  "w_82cb49b5a5c1": {
   "source": "web",
   "title": "Data Analyst (CRM)",
@@ -17022,29 +17003,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_561232": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 561232,
-  "date": "2026-12-30T00:09:12+00:00",
-  "link": "https://t.me/revacancy_global/561232",
-  "text": "🟪 Data Engineer | Junior | IC\n▫️ Pg | Consumer goods\n▫️ 92k - 122.2k USD Annually\n▫️ United States of America | Cincinnati\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, databricks, spark, git, json, yaml\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/pg-data-engineer-775602",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job location cincinnati general offices job description the data engineer will be responsible for designing, developing, and implementing data and analytics cloud-based analytics platforms (dap) and pipelines that acquire, cleanse, transform, and publish data from a wide variety of sources. key responsibilities: assemble large complex data sets which meet functional and non-functional business requirements. partner with data asset managers, architects, and development leads to ensure a technical solution provides data which is fit for use and in line with architecture blueprints. contribute to and leverage coding standards and best practices to ensure services and components are efficient and reusable. identify, design, and implement internal process improvements. job qualifications required: bachelor's degree in computer science or related field. experience in data engineering, data science or related field. proficiency with data architecture and data processing tools. working knowledge of python and sql, with the ability to develop, test, and troubleshoot data transformations. familiarity with databricks and apache spark through coursework, projects, internships, or professional experience. ability to work with apis and structured formats such as json and yaml to collect and integrate metadata from multiple systems. foundational understanding of metadata concepts, including schemas, ownership, lineage, business definitions, and relationships between data assets. ability to map source metadata to a common model and implement validation checks for completeness, consistency, and accuracy. familiarity with git, automated testing, and ci/cd concepts to support reliable pipeline development and maintenance. strong problem-solving and learning skills, with the ability to deliver defined engineering tasks, document solutions, and communicate issues with guidance from senior engineers. preferred: certifications: azure associate data engineer (dp-203), databricks professional data engineer, apache spark developer associate, professional data engineer - google cloud platform (gcp). exposure to databricks unity catalog, with interest in how metadata enables data discovery, governance, and ai readiness. compensation for roles at p&g varies depending on a wide array of non-discriminatory factors including but not limited to the specific office location, role, degree/credentials, relevant skill set, and level of relevant experience. at p&g compensation decisions are dependent on the facts and circumstances of each case. total rewards at p&g include salary + bonus (if applicable) + benefits. your recruiter may be able to share more about our total rewards offerings and the specific salary range for the relevant location(s) during the hiring process. at p&g, we believe that diverse experiences help build strong leaders. mobility is a key component of many management careers, providing opportunities to grow through different assignments, locations, and business "
-  }
- },
  "w_25d0e76a7721": {
   "source": "web",
   "title": "Data Analyst",
@@ -17058,6 +17016,88 @@
    "remote"
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5m4czav6s22 | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-26",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 85 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_561339": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 561339,
+  "date": "2026-12-30T00:59:47+00:00",
+  "link": "https://t.me/revacancy_global/561339",
+  "text": "⬜️ Data Engineer | IC\n▫️ Leonardo | Aerospace and Defence\n▫️ United Kingdom | Yeovil\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, git, azure_devops, azure_pipelines, kubernetes, argocd\nTags: #grey #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/leonardo-data-engineer-775720",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job description: join leonardo helicopters as a data engineer and play a key role in driving innovation through data and advanced analytics. you'll develop automated data pipelines, improve processes and create intelligent solutions that support smarter decision-making, increase efficiency and transform the way we use data. your impact the big data & advanced analytics team is responsible for the continued drive towards leonardo helicopters uk becoming a data-driven organisation, delivering projects that aid decision making, increasing workforce efficiency, and developing product & process advanced analytics to aid in the delivery and supportability of our fleets. the primary purpose of the role is to aid in the development of efficient data engineering activities and processes within lhuk. as directed by the data engineering manager & senior data engineers, the data engineer will deliver data pipeline services that are automated, reliable and secure. the job holder will liaise with a range of business and user stakeholders to deliver dynamic, data and artificial intelligence driven solutions that achieve core business objectives in line with the data engineering framework as defined by the data engineering manager. for the awareness of internal applicants: this role is a jff level 5. what you will do as a data engineer design, develop and maintaining solutions that manage the lifecycle of data (data acquisition, integration, storage, processing and supporting analysis) from a range of sources, whilst considering security, compliance, scalability, efficiency, reliability, fidelity, flexibility and portability. developing tools that help to provide data-driven solutions and automated tasks. design and implement internal process improvements: automating manual processes, optimizing data delivery, re-designing infrastructure for data modelling, mining and production. continuous testing and monitoring of systems to isolate errors quickly and improve overall performance proactive learning and researching new technologies and software versions employ sophisticated methods to prepare data for use in predictive and prescriptive modelling. advocate data governance and data management standards and guidelines within your team’s products and services seek to automate data management activities where possible what you’ll bring critical thinking and problem-solving capability capable of self-driven learning & development exposure to cloud technologies & modern data lake architectures experience delivering data pipelines and processes competency in python & sql experience in code version management & documentation applications (git, azure devops) exposure to deploying data pipelines using continuous integration & continuous deployment techniques (container images, azure pipelines, kubernetes, argocd) this is not an exhaustive list, and we are keen to hear from you even if you might not have experience in all the above. the most important skill is a good attitu"
+  }
+ },
+ "w_9ec1b5ab45af": {
+  "source": "web",
+  "title": "⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117855648332073862",
+  "date": "2026-12-27T01:21:17+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117855648332073862 | @Remotely@mastodon.social | ⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://… | mastodon.world |  | posted: 2026-12-27",
+  "status": "new",
+  "fav": false
+ },
+ "w_e2ab44fbc2c9": {
+  "source": "web",
+  "title": "Senior Data Engineer (Azure Databricks) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · Greater Rio de Janeiro",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://br.linkedin.com/jobs/view/senior-data-engineer-azure-databricks-remote-work-at-bairesdev-4506264002",
+  "date": "2026-12-29T00:00:00+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://br.linkedin.com/jobs/view/senior-data-engineer-azure-databricks-remote-work-at-bairesdev-4506264002 | BairesDev | Senior Data Engineer (Azure Databricks) - Remote Work | Удалённо · Greater Rio de Janeiro |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_44d5199ffb41": {
+  "source": "web",
+  "title": "Data Engineer (AWS Glue & Redshift) - Remote Work",
+  "company": "BairesDev",
+  "location": "Удалённо · Torreon Metropolitan Area",
+  "comp": "",
+  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
+  "link": "https://mx.linkedin.com/jobs/view/data-engineer-aws-glue-redshift-remote-work-at-bairesdev-4505584443",
+  "date": "2026-12-28T00:00:00+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://mx.linkedin.com/jobs/view/data-engineer-aws-glue-redshift-remote-work-at-bairesdev-4505584443 | BairesDev | Data Engineer (AWS Glue & Redshift) - Remote Work | Удалённо · Torreon Metropolitan Area |  | posted: 2026-12-28",
   "status": "new",
   "fav": false
  }
