@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 110 дн."
+   "why": "висит 111 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 110 дн."
+   "why": "висит 111 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 110 дн."
+   "why": "висит 111 дн."
   }
  },
  "1002129026036_358300": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -11059,20 +11059,6 @@
   "status": "new",
   "fav": false
  },
- "w_66e48c059f2f": {
-  "source": "web",
-  "title": "Senior Software Engineer (Data Pipeline Team)",
-  "company": "Amplitude",
-  "location": "San Francisco",
-  "comp": "",
-  "site": "Amplitude",
-  "link": "https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807",
-  "date": "2026-11-30T18:42:32.295000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807 | Amplitude | Senior Software Engineer (Data Pipeline Team) | San Francisco |  | posted: 2026-11-30",
-  "status": "new",
-  "fav": false
- },
  "w_4f525d96391b": {
   "source": "web",
   "title": "Data Analytics Engineer",
@@ -17066,5 +17052,34 @@
   "fav": false,
   "source": "tg",
   "title": "Аналитик данных / BI-аналитик в Софтум"
+ },
+ "1002129026036_563870": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 563870,
+  "date": "2026-12-30T19:52:54+00:00",
+  "link": "https://t.me/revacancy_global/563870",
+  "text": "🟪 Lead AI and Data Platform Architect | 7 year(s) | Senior | Lead\n▫️ Fractal | Artificial Intelligence and Analytics\n▫️ 150k - 180k USD Annually\n▫️ United States of America | New York\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: databricks, pyspark, sql, azure\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Lead AI and Data Platform Architect 7 year(s) Senior Lead",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/fractal-lead-ai-and-data-platform-architect-778585",
+   "title": "Lead AI and Data Platform Architect",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "it's fun to work in a company where people truly believe in what they are doing! we're committed to bringing passion and customer focus to the business. fractal analytics is a strategic ai partner to fortune 500 companies with a vision to power every human decision in the enterprise. fractal is building a world where individual choices, freedom, and diversity are the greatest assets. an ecosystem where human imagination is at the heart of every decision. where no possibility is written off, only challenged to get better. we believe that a true fractalite empowers imagination with intelligence. and that it will be such fractalites that will continue to build the company for the next 100 years. please visit fractal | intelligence for imagination for more information about fractal. lead ai and data platform architect remote role brief: we are looking for a strong ai engineer who thrives at the intersection of technical ownership, ai assisted development, data platform engineering, and high velocity delivery. accelerate engineering productivity using vibe coding and ai assisted development tools lead and execute migration of data & ai workloads from databricks to fabric build production ready data and ai services using specific action based and spec-driven development work closely with architects, product owners, and customers to translate clear functional specs into scalable, automated implementations this is a hands-on engineering role for someone who enjoys shipping fast, improving developer experience, and modernizing ai/data platforms. you may need to work with pst overlapping hours. responsibilities: technical ownership & delivery leadership serve as fractal’s technical owner and delivery lead for data platform modernization initiatives, accountable for architecture, execution quality, and delivery outcomes. define and govern end‑to‑end technical architecture, ensuring scalable, modular, and fabric‑native solutions. act as the primary technical interface to client stakeholders, driving architectural alignment, transparency, and rapid decision‑making. own technical risks, dependencies, and tradeoffs across design, build, and operate phases. ai accelerated engineering & vibe coding leverage vibe coding techniques (ai copilots, llm assisted coding, prompt driven development) to significantly speed up development and refactoring apply ai assisted workflows to generate, refine, and validate production quality code from specifications continuously improve developer velocity while maintaining code quality, test coverage, and architectural standards specification based & spec driven development use llms (e.g., claude, github copilot) to assist with spec interpretation, interface generation, schema validation, and test generation while maintaining clear ownership of engineering decisions translate business and technical specifications into robust, maintainable implementations follow spec driven engineering practices (clear contracts, schemas, interfaces"
+  },
+  "archived": true
  }
 }
