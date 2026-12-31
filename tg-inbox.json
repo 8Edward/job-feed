@@ -2013,36 +2013,6 @@
    "why": "висит 85 дн."
   }
  },
- "1002129026036_475533": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 475533,
-  "date": "2026-11-17T21:59:50+00:00",
-  "link": "https://t.me/revacancy_global/475533",
-  "text": "🟪 Senior Software Engineer, Data Platform | 4 year(s) | Senior | IC\n▫️ Okta | Identity and access management software\n▫️ 147k - 227k USD Annually\n▫️ United States of America | Bellevue\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: java, typescript, python, golang, postgresql, redis, react\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Software Engineer, Data Platform 4 year(s) Senior IC"
- },
- "1002129026036_475567": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 475567,
-  "date": "2026-11-17T22:04:14+00:00",
-  "link": "https://t.me/revacancy_global/475567",
-  "text": "🟪 Data Engineering Manager | 7 year(s) | Senior | Lead\n▫️ Fult | Banking\n▫️ 114.1k - 190.1k USD Annually\n▫️ United States of America | Lancaster\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineering Manager 7 year(s) Senior Lead"
- },
  "1002129026036_475707": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17074,36 +17044,50 @@
   "status": "new",
   "fav": false
  },
- "w_3db66a597bfc": {
-  "source": "web",
-  "title": "Аналитик данных, Ozon Select",
-  "company": "Ozon",
-  "location": "Москва",
-  "comp": "",
-  "site": "Ozon",
-  "link": "https://hh.ru/vacancy/139281759",
-  "date": "2026-12-31T01:35:52.833823+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-31",
+ "1002129026036_564617": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 564617,
+  "date": "2026-12-31T02:34:41+00:00",
+  "link": "https://t.me/revacancy_global/564617",
+  "text": "⬜️ Power BI Developer | IC\n▫️ Planet Technologies | IT services\n▫️ United States of America | Washington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, power_platform\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "source": "tg",
+  "title": "Power BI Developer IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/planet-technologies-power-bi-developer-779439",
+   "title": "Power BI Developer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "planet technologies, the nation’s leading microsoft services provider to the public sector, is looking for a highly motivated individual to join our growing team as a power bi developer. in this role, you will be supporting impactful projects that benefit our country. in this role you will be using power bi and power platform tools to redevelop existing on-prem reports into automated and more efficient cloud-based products."
+  }
  },
- "w_16876032e5c9": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "ПАО МТС-Банк",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/724201952522534984",
-  "date": "2026-12-31T01:35:52.835409+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-31",
+ "1002129026036_564669": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 564669,
+  "date": "2026-12-31T02:53:07+00:00",
+  "link": "https://t.me/revacancy_global/564669",
+  "text": "🟥 Senior Analytics Engineer | 5 year(s) | Senior | IC\n▫️ Circle K | Retail\n▫️ Poland | Warsaw\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, dax, powerquery, sql, microsoft_fabric, databricks, snowflake\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Analytics Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/circle-k-senior-analytics-engineer-779500",
+   "title": "Senior Analytics Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job description we are seeking a highly skilled and experienced senior bi engineer with expertise in microsoft technology to join our dynamic team. the ideal candidate will be responsible for designing, developing, and maintaining business intelligence solutions using microsoft tools and technologies. this role will involve collaborating with cross-functional teams to gather requirements, design data models, and implement scalable bi solutions to support business objectives. key responsibilities: 1. design and development of bi solutions: architect, design, and develop end-to-end business intelligence solutions using microsoft bi stack. design, develop, and maintain end-to-end business intelligence solutions. define data models, metrics, and kpis for reporting and analytics. leading efforts to design and optimize scalable multidimensional and tabular data models using ssas to support interactive analytics and reporting. proficient in dax, power query, sql, and graphical design of power bi presentation layer to create and design intuitive and interactive reports and dashboards using power bi to enable data-driven decisions. 2. project management and collaboration: manage the design of project deadlines, priorities, and deliverables using expertise. collaborate with other departments and teams to complete cross-departmental projects. excellent communication skills; must discuss requirements effectively with stakeholders. serve as a best practices resource for bi initiatives in the organization. conduct training and user-group sessions on modern bi tools and methodologies. mentoring and guiding junior team members on bi development best practices. 3. administration and documentation: monitor and administrate the power bi service capacities. troubleshoot, debug, and tune bi solutions (reports, cubes, and semantic models) to ensure optimal performance and reliability. experience defining bi framework models, semantic layers, and metadata repositories to support data governance and administration. responsible for documenting contents in a data warehouse and metadata storage. acts as the escalation point for power bi-related issues. creating technical documentation for bi tools. qualifications: bachelor’s degree in computer science, engineering, or related field. 5-7 years of experience designing and developing business intelligence solutions using microsoft bi stack. strong proficiency in sql, ssas/aas tabular modeling, dax, power bi, paginated reports, power bi gateway, service, and security. experience working with azure-based bi solutions, including azure sql, azure synapse, data factory, blob storages & data lakes. experience with power bi services, admin portal, and capacity governance. experience designing and querying snowflake databases and delivering analytics through power bi reports excellent problem-solving and analytical skills. strong communication and collaboration skills. hands-on experience with etl development and data integration. st"
+  }
  }
 }
