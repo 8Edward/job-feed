@@ -418,7 +418,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 111 дн."
+   "why": "висит 112 дн."
   }
  },
  "1002129026036_358300": {
@@ -16986,148 +16986,6 @@
   "source": "tg",
   "title": "Staff Software Engineer, Data Governance (United States)"
  },
- "w_a065689e2d28": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "JBHired",
-  "location": "Thailand",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/jbhired/jobs/senior-data-engineer-9173046992?utm_source=api",
-  "date": "2026-12-31T17:47:33.327854+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/jbhired/jobs/senior-data-engineer-9173046992?utm_source=api | JBHired | Senior Data Engineer | Thailand |  | posted: 2026-12-31",
-  "countries": [
-   "Thailand"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 87 дн."
-  },
-  "archived": true
- },
- "w_ecc2266c7d6d": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "RevenueBase Inc",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api",
-  "date": "2026-12-31T17:47:33.328035+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api | RevenueBase Inc | Data Engineer | Worldwide |  | posted: 2026-12-31",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 87 дн."
-  },
-  "archived": true
- },
- "w_2848878ec8ca": {
-  "source": "web",
-  "title": "Senior Data Engineer (AWS & Confluent Data/AI Projects) | Remote",
-  "company": "TASQ Staffing Solutions",
-  "location": "American Samoa, Australia, Bangladesh, Bhutan +50",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-data-engineer-aws-confluent-data-ai-projects-remote?utm_source=api",
-  "date": "2026-12-31T17:47:33.328448+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-data-engineer-aws-confluent-data-ai-projects-remote?utm_source=api | TASQ Staffing Solutions | Senior Data Engineer (AWS & Confluent Data/AI Projects) / Remote | American Samoa, Australia, Bangladesh, Bhutan +50 |  | posted: 2026-12-31",
-  "countries": [
-   "American Samoa",
-   "Australia",
-   "Bangladesh",
-   "Bhutan",
-   "British Indian Ocean Territory",
-   "Brunei Darussalam",
-   "Cambodia",
-   "China",
-   "Christmas Island",
-   "Cocos (Keeling) Islands",
-   "Fiji",
-   "French Polynesia",
-   "Guam",
-   "Hong Kong",
-   "India",
-   "Indonesia",
-   "Japan",
-   "Kiribati",
-   "Lao People's Democratic Republic",
-   "Macao",
-   "Malaysia",
-   "Maldives",
-   "Marshall Islands",
-   "Micronesia, Federated States of",
-   "Mongolia",
-   "Myanmar",
-   "Nauru",
-   "Nepal",
-   "New Caledonia",
-   "New Zealand",
-   "Niue",
-   "Norfolk Island",
-   "Northern Mariana Islands",
-   "Pakistan",
-   "Palau",
-   "Papua New Guinea",
-   "Philippines",
-   "Pitcairn",
-   "Russian Federation",
-   "Samoa",
-   "Singapore",
-   "Solomon Islands",
-   "South Korea",
-   "Sri Lanka",
-   "Taiwan",
-   "Thailand",
-   "Timor-Leste",
-   "Tokelau",
-   "Tonga",
-   "Tuvalu",
-   "United States Minor Outlying Islands",
-   "Vanuatu",
-   "Vietnam",
-   "Wallis and Futuna"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 60 дн."
-  },
-  "archived": true
- },
- "1002129026036_566239": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 566239,
-  "date": "2026-12-31T18:53:22+00:00",
-  "link": "https://t.me/revacancy_global/566239",
-  "text": "🟥 Sr Technical Data Analyst (SQL) | 7 year(s) | Senior | IC\n▫️ Clearwater Analytics | Financial services\n▫️ United Kingdom | Edinburgh\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, tableau, power_bi, d3js, aws, gcp, azure, office365\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr Technical Data Analyst (SQL) 7 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/clearwater-analytics-sr-technical-data-analyst-sql-781299",
-   "title": "Sr Technical Data Analyst (SQL)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job summary: the sr. technical data analyst is responsible for maintaining investment data for clients. this role involves tasks such as analyzing and organizing raw data, building data systems and pipelines, conducting complex data analysis, and presenting information through data visualization techniques. additionally, the analyst collaborates with clients and project management teams to grasp customer and company needs. this role requires the ability to merge data from various sources and present it in alignment with customer/company requirements, while also striving to improve data quality and reliability. responsibilities: utilize your analytical expertise to decipher and organize raw data, transforming it into valuable insights. build efficient and robust data systems and pipelines, ensuring seamless data flow. dive into complex data sets, conducting thorough analysis and delivering insightful reports on outcomes. showcase your findings using cutting-edge data visualization techniques, making data come to life. harness the power of multiple data sources, combining raw information into comprehensive and actionable insights. continuously explore innovative methods to improve data quality and reliability, contributing to the highest standards. develop and implement analytical tools and programs that empower teams to make data-driven decisions. collaborate closely with system architects and product development teams, fostering an environment of innovation and excellence. engage directly with clients and project management teams, gaining a deep understanding of customer and company needs. play an integral role in creating, implementing, and maintaining investment data for clearwater's esteemed clients. required skills: deep understanding of investment data. familiarity with cloud platforms and big data technologies (e.g., aws, gcp, azure). understanding of database design and data warehouse principles. knowledge of one or more programming languages (e.g. java, python, vba). proficiency in data manipulation and data cleansing techniques. knowledge of data governance and best practices in data management. continuous improvement mindset for self and team. ability to work collaboratively in a cross-functional team environment. ability to work with large datasets and perform data mining tasks. strong computer skills, including proficiency in microsoft office. excellent attention to detail and strong documentation skills. outstanding verbal and written communication skills. strong organizational and interpersonal skills. exceptional problem-solving abilities. education and experience: bachelor’s degree in data analytics, statistics, accounting, computer science, or related discipline. 7+ years of relevant experience in data analytics, reporting, and visualization. hands-on experience with sql and nosql databases. experience with data integration and exchange, transfer, load processes. experience with data visualization tools such as tableau, power bi,"
-  }
- },
  "1002129026036_566248": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17149,6 +17007,98 @@
    "only": [],
    "countries": [],
    "text": "stv is seeking a senior infrastructure data analyst for our digital solutions analytics division. you will lead client engagements from requirements gathering through delivery, own scope, budget and schedule, and direct a small team while remaining hands-on. you will build trusted analytics and data solutions across the microsoft ecosystem and help clients apply automation and ai where they can improve infrastructure planning, delivery and operations. as a senior infrastructure data analyst at stv, you will: act as a business and technology translator: lead client discovery, translate business needs into feasible technical solutions and defined scopes of work, and set realistic expectations on what can be delivered deliver analytics projects on scope, budget and schedule through estimating, work planning, risk management, financial tracking and client status reporting support proposals, fee development and growth of existing client relationships lead, mentor and review the work of other analysts while remaining hands-on in analysis, design and delivery design and build power bi dashboards, semantic models and paginated reports, including report builder, that make performance data clear and actionable for technical and non-technical audiences develop solutions across the microsoft ecosystem, integrating power bi and microsoft fabric with power platform, sharepoint, pmis platforms and other client systems automate data workflows and reporting using sql, python and/or r; create reliable data ingestion, transformation, validation and refresh processes integrate structured and unstructured data from multiple sources, resolve data quality issues, and apply appropriate data governance, security and access controls use git-based version control and standard team delivery practices, including branches, pull requests, peer review, release planning and deployment coordination assess analytics, automation and ai opportunities in the context of existing business workflows; design or prototype appropriate solutions and explain limitations, risks and human review needs collaborate with project managers, engineers and cross-functional teams to establish analytics practices and document data definitions, methods and solutions for reproducibility explain technical concepts, tradeoffs and results clearly to clients, executives, project teams and conference audiences required experience bachelor’s degree in analytics, computer science, information technology, engineering or a related stem field 6+ years in data analysis and business intelligence, preferably in project, infrastructure or consulting environments direct client-facing experience gathering requirements, managing expectations and translating business needs into feasible technical solutions with minimal supervision track record delivering projects on scope, budget and schedule experience leading or mentoring a small team advanced power bi skills, including data modeling, dax, power query and dashboard desi"
+  }
+ },
+ "1002129026036_566271": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 566271,
+  "date": "2026-12-31T19:34:27+00:00",
+  "link": "https://t.me/revacancy_global/566271",
+  "text": "🟪 Data Engineer | 8 year(s) | Senior | IC\n▫️ The Aerospace Corporation | Aerospace\n▫️ 144.5k - 216.7k USD Annually\n▫️ United States of America | El Segundo\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: java, python, golang, docker, kubernetes, airflow, spark, iceberg\nTags: #purple #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 8 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/the-aerospace-corporation-data-engineer-781343",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "the aerospace corporation is the trusted partner to the nation’s space programs, solving the hardest problems and providing unmatched technical expertise. as the operator of a federally funded research and development center (ffrdc), we are broadly engaged across all aspects of space— delivering innovative solutions that span satellite, launch, ground, and cyber systems for defense, civil and commercial customers. when you join our team, you’ll be part of a special collection of problem solvers, thought leaders, and innovators. join us and take your place in space. all roles require onsite presence a minimum of four days per week. some roles may require five days onsite based on role responsibilities, business needs and manager discretion. schedule flexibility may be available depending on the role and manager approval, including a 9/80 work schedule and compensatory time off (time off earned for hours worked beyond 40 per week) for eligible employees. &#xa;&#xa; information systems and cyber division (iscd) staff couple the latest in information system technologies, such as elastic compute clouds, containerization, microservices, real-time operating systems, and visualization frameworks, with expertise in cyber security, software architecture, software engineering, data science, artificial intelligence, process improvement, and software development to deliver responsive, resilient, high-performance software intensive systems to our intelligence community, dod, and civilian customers. the data-centric platforms and architectures department designs and develops data platforms and solutions that leverage cloud capabilities for a variety of civil and national security space customers. join us to accomplish innovative work on modern data platforms and data-intensive cloud native applications for the space enterprise. we are seeking a skilled and experienced software and data engineer to design, develop, and maintain robust, scalable, and resilient applications and data platforms. the ideal candidate will be adept at building modular, independently deployable services using modern development practices for on-prem datacenter and hybrid cloud solutions. you will collaborate with cross-functional teams to deliver high-quality software solutions and ensure operational excellence in a fast-paced, agile environment. this is a full-time position based in el segundo, ca, which requires 100% onsite work. what you'll be doing lead, coordinate, and collaborate with multi-functional teams to design, build, and deploy data-intensive cloud native applications to some of the most challenging problems currently facing the space enterprise. providing advanced data architecture and engineering designs and solutions for the space enterprise by interfacing directly with product owners and customers to iterate on the best solutions to their most complex problems. supporting our customers by managing rapidly growing data volumes with innovative data platforms. driving inc"
+  },
+  "archived": true
+ },
+ "1002129026036_566273": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 566273,
+  "date": "2026-12-31T19:34:28+00:00",
+  "link": "https://t.me/revacancy_global/566273",
+  "text": "🟪 Data Engineer / Data Architect | 8 year(s) | Senior | IC\n▫️ The Aerospace Corporation | Aerospace and defense\n▫️ 144.5k - 216.7k USD Annually\n▫️ United States of America | Boulder\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: java, python, golang, docker, kubernetes, airflow, spark, iceberg\nTags: #purple #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer / Data Architect 8 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/the-aerospace-corporation-data-engineer-data-architect-781345",
+   "title": "Data Engineer / Data Architect",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "the aerospace corporation is the trusted partner to the nation’s space programs, solving the hardest problems and providing unmatched technical expertise. as the operator of a federally funded research and development center (ffrdc), we are broadly engaged across all aspects of space— delivering innovative solutions that span satellite, launch, ground, and cyber systems for defense, civil and commercial customers. when you join our team, you’ll be part of a special collection of problem solvers, thought leaders, and innovators. join us and take your place in space. all roles require onsite presence a minimum of four days per week. some roles may require five days onsite based on role responsibilities, business needs and manager discretion. schedule flexibility may be available depending on the role and manager approval, including a 9/80 work schedule and compensatory time off (time off earned for hours worked beyond 40 per week) for eligible employees. &#xa;&#xa; the data-centric platforms and architectures department designs and develops data platforms and solutions that leverage cloud capabilities for a variety of civil and national security space customers. join us to accomplish innovative work on modern data platforms and data-intensive cloud native applications for the space enterprise. we are seeking a skilled and experienced software and data engineer to design, develop, and maintain robust, scalable, and resilient applications and data platforms. the ideal candidate will be adept at building modular, independently deployable services using modern development practices for on-prem datacenter and hybrid cloud solutions. you will collaborate with cross-functional teams to deliver high-quality software solutions and ensure operational excellence in a fast-paced, agile environment. this is a full-time position based in boulder, co, which requires 100% onsite work. what you'll be doing lead, coordinate, and collaborate with multi-functional teams to design, build, and deploy data-intensive cloud native applications to some of the most challenging problems currently facing the space enterprise. providing advanced data architecture and engineering designs and solutions for the space enterprise by interfacing directly with product owners and customers to iterate on the best solutions to their most complex problems. supporting our customers by managing rapidly growing data volumes with innovative data platforms. driving increased velocity and innovation for aerospace and our customers through the development of these data solutions, while adapting duties, responsibilities, and activities as needed to meet evolving organizational requirements. working closely with national security space, united states space force, and other department of defense customers. stay up-to-date with emerging cloud technologies, industry trends, and best practices. what you need to be successful minimum requirements: bachelor's degree in computer science, electrical engin"
+  },
+  "archived": true
+ },
+ "1002129026036_566392": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 566392,
+  "date": "2026-12-31T20:14:13+00:00",
+  "link": "https://t.me/revacancy_global/566392",
+  "text": "🟪 Data Analyst – Federal Procurement & Operations | 3 year(s) | Middle | IC\n▫️ Caci | Government services and defense IT\n▫️ 70.8k - 148.6k USD Annually\n▫️ United States of America | Washington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: excel, power_bi, tableau, sql, dax, python, r, aws\nTags: #purple #operations #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst – Federal Procurement & Operations 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/caci-data-analyst-federal-procurement-operations-781473",
+   "title": "Data Analyst – Federal Procurement & Operations",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job title: data analyst – federal procurement & operations job category: logistics time type: full time minimum clearance required to start: top secret employee type: regular percentage of travel required: up to 25% type of travel: continental us * * * the opportunity: caci is looking for a data analyst to play a critical role in a high-visibility transformation initiative with the u.s. department of energy (doe). in this position, you will help modernize the way the doe delivers procurement and inventory support across the country—shaping smarter, faster, and more agile operations in service of national energy programs. your work will directly impact decision-makers at the highest levels and empower field teams to execute their missions more efficiently and effectively. this is more than a technical role—it's an opportunity to drive change and build tools that will influence the future of how the federal government approaches procurement and program execution. responsibilities: collect, transform, and prepare procurement and inventory data for analysis, ensuring the integrity and accuracy of datasets. conduct statistical and predictive analyses to uncover insights and identify opportunities for improved operational performance. design intuitive dashboards, reports, and data models that enable leadership to make fast, informed decisions. identify patterns and trends in complex data sets and translate findings into clear, actionable recommendations. build tools and systems that support long-term efficiency, standardization, and program effectiveness. help implement data-driven approaches that reduce procurement lead times and increase field-level autonomy qualifications: required: bachelor’s degree from an accredited institution. active doe q clearance (preferred), or an active dod top secret clearance with a favorable background investigation completed within the past five (5) years. three (3) to five (5) years of hands-on experience in data analytics. expert-level proficiency with excel, including pivot tables, data cleansing, data extraction, and the data analysis toolpak. expertise in tools like power bi, tableau, or other data visualization platforms. proven ability to build dashboards using large datasets and multiple parameters to support high-stakes decisions. demonstrated success creating performance reporting tools by synthesizing data from multiple sources into impactful, executive-ready work products. a sharp eye for detail—you notice the things others miss. desired: a strong working knowledge of aws platforms. a degree in business analytics, statistics, operations research, or a related field. experience with federal procurement, contracting, or inventory management, especially in mission-critical environments. skill in simplifying complex data insights for executive and non-technical audiences. expertise in tools like power bi, tableau, or other data visualization platforms. familiarity with sql, dax, python, r, or json for deeper an"
+  }
+ },
+ "1002129026036_566394": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 566394,
+  "date": "2026-12-31T20:14:44+00:00",
+  "link": "https://t.me/revacancy_global/566394",
+  "text": "🟪 Data Scientist (Foundry Data Analyst) | 5 year(s) | Senior | IC\n▫️ Caci | Defense and government IT services\n▫️ 75.2k - 158.1k USD Annually\n▫️ United States of America | Fort Belvoir, Washington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, r, sql, splunk\nTags: #purple #it #datascientist\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Scientist (Foundry Data Analyst) 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/caci-data-scientist-foundry-data-analyst-781476",
+   "title": "Data Scientist (Foundry Data Analyst)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job title: data scientist (foundry data analyst) job category: information technology time type: full time minimum clearance required to start: secret employee type: regular percentage of travel required: up to 10% type of travel: local * * * the opportunity: the opportunity caci is seeking an experienced data scientist supporting the army dcs, g-6, network command, control, communications, and computers (c4) services integration (nc4si) directorate in support of a task order - g-6 network plans & enterprise information environment mission area (eiema) management. nc4si provides comprehensive planning, analytical, operational, policy, technical and management services at the pentagon, washington d.c. and ft. belvoir, va. responsibilities: · proficiency in data science tools, programming languages and frameworks (python, r, sql, palantir ontology, palantir data marketplace, etc.). · experience with building and integrating apis into army vantage and other army or dod platforms. deep understanding in api orchestration and policy considerations within dod/army and proven operational implementation track record of deploying apis and integrating automated data pipelines army and vendor platforms (aesmp, army 365, disa circuit utilization, netops tools, splunk, first alert). ·familiarity with army data systems and protocols for api integration across army platforms. army vantage environment development: · familiarity with palantir foundry applications such as, workshop, pipeline builder and automate. ability to leverage the palantir aip tools to include aip logic functions, aip threads and aip chatbot studio. · understanding of the palantir ontology manager and knowledge of data architecture and infrastructure required for army vantage. · development of dynamic visualizations for executive level consumption. data analysis and modeling: · strong skills in data analysis, statistical modeling, and machine learning (ml) techniques. familiarity and proven track record of deploying ensemble predictive ml models, neural networks, llm vectorization and customization. · ability to interpret complex datasets and provide actionable insights for senior leadership decision-making. qualifications: required: · active secret clearance with ability to obtain a ts/sci clearance. · bachelor’s degree in a stem field (computer science, mathematics, data engineering, etc.) · minimum of 5-7 years of experience in data science roles, preferably with military or government projects. · familiarity with army-specific data tools and platforms. · excellent communication skills to translate technical concepts into actionable strategies for senior leadership decision-making. understanding of the palantir ontology manager and knowledge of data architecture and infrastructure required for army vantage desired: · master’s degree in a stem field (computer science, mathematics, data engineering, etc.) · experience working with cross-functional teams and collaborating across disciplines t"
   }
  }
 }
