@@ -346,7 +346,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 111 дн."
+   "why": "висит 112 дн."
   }
  },
  "w_9fa41697f9c9": {
@@ -382,7 +382,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 111 дн."
+   "why": "висит 112 дн."
   }
  },
  "w_1d02a2bd1443": {
@@ -1254,7 +1254,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_ba92bbaa7aad": {
@@ -16986,21 +16986,6 @@
   "source": "tg",
   "title": "Staff Software Engineer, Data Governance (United States)"
  },
- "w_b7d5b408ff39": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Hivex",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api",
-  "date": "2026-12-31T17:47:33.327625+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2026-12-31",
-  "countries": [],
-  "status": "new",
-  "fav": false
- },
  "w_a065689e2d28": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -17016,7 +17001,12 @@
    "Thailand"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 87 дн."
+  },
+  "archived": true
  },
  "w_ecc2266c7d6d": {
   "source": "web",
@@ -17031,7 +17021,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api | RevenueBase Inc | Data Engineer | Worldwide |  | posted: 2026-12-31",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 87 дн."
+  },
+  "archived": true
  },
  "w_2848878ec8ca": {
   "source": "web",
@@ -17103,22 +17098,57 @@
    "Wallis and Futuna"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 60 дн."
+  },
+  "archived": true
  },
- "w_e718e8366dab": {
-  "source": "web",
-  "title": "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/8194692",
-  "date": "2026-12-28T03:14:58-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/8194692 | Agoda (офис в Бангкоке) | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) | Bangkok |  | posted: 2026-12-28",
+ "1002129026036_566239": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 566239,
+  "date": "2026-12-31T18:53:22+00:00",
+  "link": "https://t.me/revacancy_global/566239",
+  "text": "🟥 Sr Technical Data Analyst (SQL) | 7 year(s) | Senior | IC\n▫️ Clearwater Analytics | Financial services\n▫️ United Kingdom | Edinburgh\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, tableau, power_bi, d3js, aws, gcp, azure, office365\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "source": "tg",
+  "title": "Sr Technical Data Analyst (SQL) 7 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/clearwater-analytics-sr-technical-data-analyst-sql-781299",
+   "title": "Sr Technical Data Analyst (SQL)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job summary: the sr. technical data analyst is responsible for maintaining investment data for clients. this role involves tasks such as analyzing and organizing raw data, building data systems and pipelines, conducting complex data analysis, and presenting information through data visualization techniques. additionally, the analyst collaborates with clients and project management teams to grasp customer and company needs. this role requires the ability to merge data from various sources and present it in alignment with customer/company requirements, while also striving to improve data quality and reliability. responsibilities: utilize your analytical expertise to decipher and organize raw data, transforming it into valuable insights. build efficient and robust data systems and pipelines, ensuring seamless data flow. dive into complex data sets, conducting thorough analysis and delivering insightful reports on outcomes. showcase your findings using cutting-edge data visualization techniques, making data come to life. harness the power of multiple data sources, combining raw information into comprehensive and actionable insights. continuously explore innovative methods to improve data quality and reliability, contributing to the highest standards. develop and implement analytical tools and programs that empower teams to make data-driven decisions. collaborate closely with system architects and product development teams, fostering an environment of innovation and excellence. engage directly with clients and project management teams, gaining a deep understanding of customer and company needs. play an integral role in creating, implementing, and maintaining investment data for clearwater's esteemed clients. required skills: deep understanding of investment data. familiarity with cloud platforms and big data technologies (e.g., aws, gcp, azure). understanding of database design and data warehouse principles. knowledge of one or more programming languages (e.g. java, python, vba). proficiency in data manipulation and data cleansing techniques. knowledge of data governance and best practices in data management. continuous improvement mindset for self and team. ability to work collaboratively in a cross-functional team environment. ability to work with large datasets and perform data mining tasks. strong computer skills, including proficiency in microsoft office. excellent attention to detail and strong documentation skills. outstanding verbal and written communication skills. strong organizational and interpersonal skills. exceptional problem-solving abilities. education and experience: bachelor’s degree in data analytics, statistics, accounting, computer science, or related discipline. 7+ years of relevant experience in data analytics, reporting, and visualization. hands-on experience with sql and nosql databases. experience with data integration and exchange, transfer, load processes. experience with data visualization tools such as tableau, power bi,"
+  }
+ },
+ "1002129026036_566248": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 566248,
+  "date": "2026-12-31T19:04:32+00:00",
+  "link": "https://t.me/revacancy_global/566248",
+  "text": "🟥 Senior Infrastructure Data Analyst | 6 year(s) | Senior | Lead\n▫️ STV | Engineering consulting\n▫️ 88.7k - 101.4k USD Annually\n▫️ United States of America | Charlotte\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, sql, python, r, microsoft_fabric, power_platform, microsoft_sharepoint, git\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Infrastructure Data Analyst 6 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/stv-senior-infrastructure-data-analyst-781314",
+   "title": "Senior Infrastructure Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "stv is seeking a senior infrastructure data analyst for our digital solutions analytics division. you will lead client engagements from requirements gathering through delivery, own scope, budget and schedule, and direct a small team while remaining hands-on. you will build trusted analytics and data solutions across the microsoft ecosystem and help clients apply automation and ai where they can improve infrastructure planning, delivery and operations. as a senior infrastructure data analyst at stv, you will: act as a business and technology translator: lead client discovery, translate business needs into feasible technical solutions and defined scopes of work, and set realistic expectations on what can be delivered deliver analytics projects on scope, budget and schedule through estimating, work planning, risk management, financial tracking and client status reporting support proposals, fee development and growth of existing client relationships lead, mentor and review the work of other analysts while remaining hands-on in analysis, design and delivery design and build power bi dashboards, semantic models and paginated reports, including report builder, that make performance data clear and actionable for technical and non-technical audiences develop solutions across the microsoft ecosystem, integrating power bi and microsoft fabric with power platform, sharepoint, pmis platforms and other client systems automate data workflows and reporting using sql, python and/or r; create reliable data ingestion, transformation, validation and refresh processes integrate structured and unstructured data from multiple sources, resolve data quality issues, and apply appropriate data governance, security and access controls use git-based version control and standard team delivery practices, including branches, pull requests, peer review, release planning and deployment coordination assess analytics, automation and ai opportunities in the context of existing business workflows; design or prototype appropriate solutions and explain limitations, risks and human review needs collaborate with project managers, engineers and cross-functional teams to establish analytics practices and document data definitions, methods and solutions for reproducibility explain technical concepts, tradeoffs and results clearly to clients, executives, project teams and conference audiences required experience bachelor’s degree in analytics, computer science, information technology, engineering or a related stem field 6+ years in data analysis and business intelligence, preferably in project, infrastructure or consulting environments direct client-facing experience gathering requirements, managing expectations and translating business needs into feasible technical solutions with minimal supervision track record delivering projects on scope, budget and schedule experience leading or mentoring a small team advanced power bi skills, including data modeling, dax, power query and dashboard desi"
+  }
  }
 }
