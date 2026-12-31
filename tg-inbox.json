@@ -16884,103 +16884,6 @@
   "source": "tg",
   "title": "Senior Analytics Engineer, Growth Alliance"
  },
- "w_cc7fc1ea38b5": {
-  "source": "web",
-  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
-  "company": "ООО МТС Веб Сервисы",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/722771772289581355",
-  "date": "2026-12-31T04:39:42.827188+00:00",
-  "tags": [
-   "contract",
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false
- },
- "w_c465fab30a07": {
-  "source": "web",
-  "title": "PHP-разработчик Bitrix24",
-  "company": "ПАО МГТС",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/624857696176182816",
-  "date": "2026-12-31T04:39:42.828705+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false
- },
- "w_df77986062f9": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо ·",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40550",
-  "date": "2026-12-31T04:39:42.829178+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40550 | Wildberries (RWB) | Data Engineer | Удалённо · |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false
- },
- "w_2b4fbe2daabc": {
-  "source": "web",
-  "title": "SOC Engineer ETL",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо ·",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40361",
-  "date": "2026-12-31T04:39:42.829400+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false
- },
- "w_580e173d0091": {
-  "source": "web",
-  "title": "Data Engineer/Такси",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40730",
-  "date": "2026-12-31T04:39:42.829653+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false
- },
- "w_3e1d7045d6d9": {
-  "source": "web",
-  "title": "Data Engineer/Такси",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40731",
-  "date": "2026-12-31T04:39:42.829893+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false
- },
  "w_6a7cfabf3cf3": {
   "source": "web",
   "title": "Аналитик данных Такси",
@@ -16995,7 +16898,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/32795 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2026-12-31",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 71 дн."
+  },
+  "archived": true
  },
  "w_b40fe09c2f0e": {
   "source": "web",
@@ -17011,7 +16919,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2026-12-31",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 68 дн."
+  },
+  "archived": true
  },
  "w_3c2887f71bb7": {
   "source": "web",
@@ -17027,7 +16940,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2026-12-31",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 87 дн."
+  },
+  "archived": true
  },
  "w_521a91fc41fd": {
   "source": "web",
@@ -17043,7 +16961,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2026-12-31",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 55 дн."
+  },
+  "archived": true
  },
  "w_63abde86c7d4": {
   "source": "web",
@@ -17059,7 +16982,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2026-12-31",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 78 дн."
+  },
+  "archived": true
  },
  "w_429f21d9e425": {
   "source": "web",
@@ -17075,6 +17003,117 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2026-12-31",
   "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 87 дн."
+  },
+  "archived": true
+ },
+ "w_d7c9f067aef5": {
+  "source": "web",
+  "title": "Аналитик данных в закупки",
+  "company": "Lamoda",
+  "location": "Москва",
+  "comp": "",
+  "site": "Lamoda",
+  "link": "https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377",
+  "date": "2026-10-26T12:53:18+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377 | Lamoda | Аналитик данных в закупки | Москва |  | posted: 2026-10-26",
+  "status": "new",
   "fav": false
+ },
+ "w_720d72b699fb": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "МКБ",
+  "location": "Удалённо · Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35836-analitik-dwh",
+  "date": "2026-12-16T09:10:19.506304+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_80d04fbf583e": {
+  "source": "web",
+  "title": "Senior DevOps Engineer",
+  "company": "Data Driven Lab",
+  "location": "Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37560-senior-devops-engineer",
+  "date": "2026-12-14T08:57:14.124354+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37560-senior-devops-engineer | Data Driven Lab | Senior DevOps Engineer | Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_e7201517c347": {
+  "source": "web",
+  "title": "Старший инженер данных, Ozon Банк",
+  "company": "Ozon Банк",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank",
+  "date": "2026-12-09T09:10:16.622746+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank | Ozon Банк | Старший инженер данных, Ozon Банк | Удалённо · Москва |  | posted: 2026-12-09",
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_564958": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 564958,
+  "date": "2026-12-31T05:38:27+00:00",
+  "link": "https://t.me/revacancy_global/564958",
+  "text": "🟪 Data Engineer, II | 2 year(s) | Middle | IC\n▫️ LPL Financial | Financial services\n▫️ 40 - 66 USD Hourly\n▫️ United States of America | Fort Mill, Charlotte\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, snowflake, aws\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer, II 2 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/lpl-financial-data-engineer-ii-779843",
+   "title": "Data Engineer, II",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "where ambition meets innovation build a career that matches all your initiative with an impressive dose of innovation. from cutting-edge resources and a collaborative environment to the freedom to make an impact and more, you’ll find the ingredients you need at lpl financial to shape your success while helping clients pursue their financial goals. job overview lpl financial is seeking a data engineer ii to help advance our growing data and analytics capabilities. this is an opportunity to contribute to innovative technology solutions that empower financial advisors with meaningful insights to better serve their clients and grow their practices. in this role, you'll support cyan growth , a product designed to help financial advisors understand the drivers of practice growth and identify opportunities through actionable insights. you'll play an important role in developing and enhancing the snowflake and aws data pipelines that power advisor-facing capabilities, including next best action insights, household data, and financial planning trends. we're looking for a hands-on engineer who enjoys solving complex data challenges, building reliable solutions, and collaborating across engineering, product, and qa teams. you'll have opportunities to take ownership of technical deliverables, contribute to new product enhancements, and help scale our data capabilities as adoption continues to grow. work location: this position follows lpl financial's hybrid work schedule and requires working onsite at our fort mill, sc office three days per week . responsibilities design, develop, and maintain scalable data ingestion and transformation pipelines using sql, python, snowflake, and aws. translate business and product requirements into reliable data models and datasets supporting advisor dashboards and analytics capabilities. develop and enhance data solutions supporting cyan growth's evolving product roadmap. ensure data accuracy, quality, and consistency through testing, validation, and reconciliation across multiple data sources. monitor production data pipelines, troubleshoot failures, identify root causes, and implement sustainable solutions. collaborate with engineering, product, and qa teams to deliver enhancements and support production releases. participate in code reviews, maintain technical documentation, and follow established engineering, security, and change management standards. identify opportunities to improve pipeline performance, automation, reliability, and scalability. what are we looking for? we’re looking for strong collaborators who deliver exceptional client experiences and thrive in fast-paced, team-oriented environments. our ideal candidates pursue greatness , act with integrity , and are driven to help our clients succeed . we value those who embrace creativity, continuous improvement, and contribute to a culture where we win together and create and share joy in our work. requirements : strong sql skills, minimum of 2 years with hands"
+  }
+ },
+ "1002129026036_564973": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 564973,
+  "date": "2026-12-31T05:44:07+00:00",
+  "link": "https://t.me/revacancy_global/564973",
+  "text": "⬜️ Data Analyst | IC\n▫️ nVent | Electrical equipment\n▫️ United States of America | Solon\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, snowflake, tableau, excel\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/nvent-data-analyst-779858",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "we’re looking for people who put their innovation to work to advance our success – and their own. join an organization that ensures a more secure world through connecting and protecting our customers with inventive electrical solutions. join nvent and help convert enterprise data into meaningful financial and operational insights that enable informed business decisions. you will work alongside various departments to build scalable reporting and analytics solutions while boosting data accuracy, consistency, and efficiency. **this is a hybrid role that works 4 days in office and 1 day at home in solon, ohio. ** what you will experience in this position: build, implement, maintain, and support enterprise data, reporting, and analytics solutions. carry out in-depth examinations of sales, financial, and operational data to offer actionable insights and assist in making informed business decisions. build and update data models to aid sales reporting, dashboards, and self-service analytics. employ advanced sql to query, analyze, and transform large datasets, including complex queries, aggregations, and window functions. work with data from snowflake, erp systems, and other source systems to understand data structures, relationships, and business logic. collaborate with sales, it, and other functional groups to collect business requirements and convert them into scalable data and analytics solutions. analyze business processes, systems, and data workflows to find opportunities for improvement, automation, and efficiency. develop and maintain data used for sales reporting and dashboards that support divisional leadership and other business collaborators. monitor and troubleshoot data to ensure the accuracy, integrity, security, and consistency of source data and reported results. gather, document, and validate business processes, data definitions, and data quality requirements to establish trusted data sources and reporting standards. maintain and improve existing data flows, pipelines, and reporting solutions, troubleshooting issues and implementing improvements as needed. manage multiple projects and priorities independently while collaborating with cross-functional and distributed team members. you have: bachelor's degree in data analytics, information systems, business analytics, computer science, or a related field, with relevant experience in analytics, financial reporting, process improvement, or data management. advanced proficiency in sql with experience crafting intricate queries, including joins, aggregations, subqueries, and window functions. experience developing and maintaining data models and working with large, complex datasets using sql-based databases, data warehouses, or cloud-based data platforms; snowflake experience is preferred. experience supporting sales, financial, or operational reporting and analytics using tableau or other business intelligence tools. proficient in microsoft excel with experience in data analysis and reporting"
+  }
  }
 }
