@@ -17046,20 +17046,27 @@
   "source": "tg",
   "title": "Staff Software Engineer, Data Governance (United States)"
  },
- "1001454051708_1121": {
-  "chat": "Data Engineering Jobs",
-  "chat_id": -1001454051708,
-  "msg_id": 1121,
-  "date": "2026-12-31T16:06:44+00:00",
-  "link": "https://t.me/dataeng_jobs/1121",
-  "text": "Data Engineer (Mid-Senior)\nNorrin Oy\n📍 Remote · Hybrid · Helsinki, Uusimaa, Finland\n🧰 Databricks · Microsoft Fabric · Azure Data Factory · Synapse\nNorrin is hiring a mid-senior Data Engineer in Helsinki to design and build scalable data pipelines, integrations, and modern data platforms for client projects. The role uses Azure, Databricks, and Microsoft Fabric, and requires strong SQL, Python, PySpark, and data engineering experience. It is a hybrid position with remote flexibility and requires fluent Finnish and English.\n🔗 View the job",
-  "tags": [
-   "remote"
-  ],
+ "1002129026036_566034": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 566034,
+  "date": "2026-12-31T17:03:33+00:00",
+  "link": "https://t.me/revacancy_global/566034",
+  "text": "🟥 Senior DevOps Engineer – Data (Python / Databricks) | 5 year(s) | Senior | IC\n▫️ Rabobank | Banking\n▫️ 5030 - 7183 EUR Monthly\n▫️ Netherlands | Utrecht\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, pyspark, databricks, azure_devops, kafka, splunk\nTags: #red #it #devops\n\n👉 Contacts and Full Description",
+  "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Data Engineer (Mid-Senior)",
-  "archived": true
+  "title": "Senior DevOps Engineer – Data (Python / Databricks) 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/rabobank-senior-devops-engineer-data-python-databricks-781064",
+   "title": "Senior DevOps Engineer – Data (Python / Databricks)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "this is what we offer you gross monthly salary between € 5.030 and € 7.183 (scale 09). thirteenth month's salary and 8% holiday allowance 10% employee benefit budget eur 1,400 development budget per year hybrid working: balance between home and office work (possible for most roles) a pension, for which you can set the maximum amount of your personal contribution view all our benefits. job title senior devops engineer – data (python / databricks) job description senior devops engineer – data (python / databricks) can you turn a complex data model into a reliable production service while helping engineers deliver changes faster and safely? summary as a senior devops engineer – data (python / databricks) at rabobank, you will work within risk detection on the engineering behind our customer due diligence (cdd) risk model. the model helps screen customers for financial-crime risk. you will use python, pyspark, databricks and devops engineering practices to make the solution reliable, secure and easier to change. you will combine hands-on development with improving delivery processes and sharing technical knowledge across the team. at a glance make a rule-based cdd risk model production-ready and reliable. develop automated delivery pipelines, monitoring and recovery procedures. help engineers release changes safely and operate the solution independently. what will you do as a senior devops engineer – data (python / databricks)? you will work on the engineering foundations of a cdd risk model that runs on databricks. the solution uses python and pyspark, with both kafka-driven event processing and full-population batch runs. your responsibilities include: improve production reliability. build monitoring, alerting, incident management and tested recovery procedures so the model operates securely and consistently. automate safe software delivery. develop azure devops pipelines and databricks asset bundle templates with automated testing, rollback capabilities and traceable releases. develop and optimise the execution engine. improve the components responsible for execution modes, state management and input/output processing, while functional teams remain responsible for the model's rules. embed security and change controls. integrate controls into delivery pipelines and automate the collection of audit evidence. strengthen engineering practices. introduce practical standards, improve documentation and coach colleagues in reliable software development and operations. the aim is to create a stable production service where tested rule changes can reach production within a day, processing becomes measurably faster and colleagues can independently manage releases and incident exercises. skills, tools and areas of expertise you will use a combination of software engineering, data processing and operational engineering skills. python and pyspark: develop and debug the model's execution engine and processing logic. databricks: run production workloads and impro"
+  }
  }
 }
