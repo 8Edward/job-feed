@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -16928,240 +16928,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_565566": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565566,
-  "date": "2026-12-31T10:58:00+00:00",
-  "link": "https://t.me/revacancy_global/565566",
-  "text": "🟪 Data Engineer Technical Lead | 5 year(s) | Senior | Lead\n▫️ Pnc | Financial Services\n▫️ 91k - 185.9k USD Annually\n▫️ United States of America | Strongsville, Pittsburgh\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: hadoop, spark, hive, trino, iceberg, airflow, python\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer Technical Lead 5 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/pnc-data-engineer-technical-lead-780540",
-   "title": "Data Engineer Technical Lead",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "overview at pnc, our people are our greatest differentiator and competitive advantage in the markets we serve. we are all united in delivering the best experience for our customers. we work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. as a data engineer technical lead you can be based in pittsburgh pa or strongsville oh and report into a software engineering manager sr. ***pnc will not provide sponsorship for employment visas or participate in stem opt for this position.*** we are seeking an experienced data engineer technical lead to lead the design, build, and operation of data movement, control, and reconciliation pipelines within our on-premises d&a data ecosystem. you will guide a team of engineers delivering high-throughput, low-latency data services that connect relational data warehouses, legacy hadoop infrastructure, and modern on-premises lakehouse environments. you will set engineering standards that ensure high availability, strict enterprise security, and accurate, audited data movement across networks and private storage clusters, while partnering with architecture and product leadership to deliver business priorities through monthly releases. key responsibilities technical leadership & delivery provide technical leadership and mentorship to the data engineering team, setting direction for the evolution of data pipelines and control frameworks within the dna data ops ecosystem. partner with architecture leadership to shape the technical roadmap for all applications and ensure engineering and technical priorities are appropriately planned. work with product owners to prioritize and deliver business priorities on time through monthly releases. participate in requirements-gathering sessions, translate client needs into technical designs, and create, present, and obtain signoff on design documents. lead code reviews and proofs of concept that evaluate new technologies and improve the current platform. ensure compliance with architecture and technology standards, and manage exceptions and vulnerabilities. data movement & control engineering control and reconciliation frameworks: build automated, enterprise-wide data validation (source-to-target row count verification, checksum validation, threshold alerting, and schema evolution tracking) across internal networks. dual orchestration: implement and operate workflows that bridge enterprise job scheduling (control-m for batch and legacy workflows) with programmatic dag orchestration. auditability and lineage: maintain complete operational metadata, structural tracking, and end-to-end data lineage across all internal data movement paths to support regulatory compliance. lakehouse, catalog & query engineering catalog governance: implement and maintain the centralized rest catalog for apache iceberg tables, enforcing role-based access control (rbac) and credential sco"
-  }
- },
- "1002129026036_565611": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565611,
-  "date": "2026-12-31T11:15:00+00:00",
-  "link": "https://t.me/revacancy_global/565611",
-  "text": "🟥 Data Engineer I | Junior | IC\n▫️ CoorsTek | Advanced ceramics manufacturing\n▫️ 83.7k - 105k USD Annually\n▫️ United States of America | Golden\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, pyspark, sql, python, mlflow, azure, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer I Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/coorstek-data-engineer-i-780588",
-   "title": "Data Engineer I",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "it's exciting to work for a company that makes the world measurably better. we're committed to bringing safety, quality, and customer focus to the business of advanced ceramics manufacturing. job title data engineer i coorstek is seeking a manufacturing data engineer to build the data foundation that supports manufacturing analytics, traceability, digitalization, and ai initiatives across our operations. this role partners with process engineering, manufacturing, and it to transform data from systems such as apriso, ignition, sap/qad, and quality systems into trusted, reusable databricks data products. the position focuses on building reliable pipelines, data models, and data quality processes that enable engineers and business teams to make better decisions. this role is well suited for a recent graduate or early-career engineer looking to apply software and data engineering skills to real-world manufacturing challenges. responsibilities develop and maintain data pipelines using databricks, sql, python, and pyspark. build and support bronze, silver, and gold manufacturing data assets. implement source-to-target mappings, business rules, and data quality checks. create testing, monitoring, and deployment processes for production data pipelines. document data transformations, source-to-target mappings, pipeline dependencies, and support procedures. support the transition of analytical prototypes into production-ready solutions. collaborate with engineering, manufacturing, quality, and it teams to improve data accessibility and trust. qualifications required bachelor's degree in computer science, data engineering, software engineering, information systems, industrial engineering, or related field. experience with mlflow, sql and python through coursework, internships, projects, or professional work. strong analytical, problem-solving, and communication skills. ability to learn manufacturing processes and work in a collaborative environment. preferred experience with databricks, pyspark, azure, git, or cloud-based data platforms. internship, co-op, research, or project work involving data engineering, analytics, or software development. exposure to manufacturing or industrial data environments. why join coorstek? you will work directly with manufacturing engineers and data professionals to solve real business problems involving traceability, process optimization, ai enablement, and digital transformation. this role provides an opportunity to develop modern data engineering skills while supporting advanced manufacturing operations around the world. target hiring range annual salary: usd 83,750.00 - usd 105,000.00 actual compensation is commensurate with experience, skills and education. coorstek strives to give all qualified applicants equal opportunity and to make selection decisions on job related factors. do not provide any information on the application which will indicate your race, color, religion, national origin, sex, age, disability, sexual "
-  }
- },
- "1002129026036_565615": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565615,
-  "date": "2026-12-31T11:24:31+00:00",
-  "link": "https://t.me/revacancy_global/565615",
-  "text": "🟥 AI Data Engineer - Head Office | 3 year(s) | Middle | IC\n▫️ Orag | Automotive retail\n▫️ 90k - 130k CAD Annually\n▫️ Canada | Richmond\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, gcp, aws, bigquery, terraform, docker, kubernetes\nTags: #red #it #aiengineer\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "AI Data Engineer - Head Office 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/orag-ai-data-engineer-head-office-780592",
-   "title": "AI Data Engineer - Head Office",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "driving possibilities. position : ai data engineer status : full-time location : head office, richmond, british columbia department : business technology compensation: $90,000 - $130,000 per annum we believe in doing good for our customers and for ourselves. whether it’s launching the most anticipated model of the year or purchasing a vehicle for your next adventure, great people and relationships are at every turn with openroad. we are proud of our forward-thinking culture developed over 40 years of continuous improvement initiatives. openroad is one of the largest and fastest-growing automotive retail groups in the country (representing 21 brands across 41 locations) with a shared vision to become the national automotive leader in customer experience. as one of “canada’s best employers” and “best managed companies”, we are looking for team players who are excited to continually learn, work hard, and take ownership of their role. if you love the idea of joining an organization with unlimited possibilities to accelerate your career, then apply to openroad and grow with us today! a career at openroad means you’ll enjoy: opportunity to work with a variety of oem brands including audi, bmw, buick, cadillac, chevrolet, chrysler, dodge, gmc, honda, jaguar, jeep, land rover, lexus, mazda, mercedes-benz, mini, porsche, ram, rolls-royce, subaru, toyota, volkswagen exclusive perks and benefits, including a discounted vehicle purchasing program, rrsp matching, and referral bonuses comprehensive extended health and dental plan (applicable for full-time positions only) strong focus on training, development, and internal promotion opportunities be part of collaborative, friendly, and progressive work culture with an emphasis on transparency, innovation, relationship, and empowerment be part of a culture that celebrates you through employee recognition programs and engagement events what you will contribute as part of openroad's business technology team, you will have the opportunity to contribute to the organization's evolving ai and data strategy, develop innovative technology solutions and deliver meaningful business improvements across our automotive retail operations. you will work with modern cloud platforms, enterprise data systems and emerging ai technologies to help build a secure, scalable and intelligent technology ecosystem that supports openroad's continued growth and commitment to exceptional customer experiences. position overview openroad auto group is seeking a talented and innovative ai data engineer to join our business technology team. this role will be responsible for designing, developing, implementing and maintaining scalable and secure cloud-based data and artificial intelligence solutions across google cloud platform (gcp) and amazon web services (aws). the successful candidate will bring a strong foundation in data engineering, cloud technologies, backend software development and practical experience implementing generative ai solutio"
-  }
- },
- "w_aa222f8b94bd": {
-  "source": "web",
-  "title": "BI Analyst",
-  "company": "Fountain Forward",
-  "location": "American Samoa, Anguilla, Antigua and Barbuda, Argentina +95",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/fountain-forward/jobs/bi-analyst?utm_source=api",
-  "date": "2026-12-31T11:43:47.656321+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/fountain-forward/jobs/bi-analyst?utm_source=api | Fountain Forward | BI Analyst | American Samoa, Anguilla, Antigua and Barbuda, Argentina +95 |  | posted: 2026-12-31",
-  "countries": [
-   "American Samoa",
-   "Anguilla",
-   "Antigua and Barbuda",
-   "Argentina",
-   "Aruba",
-   "Australia",
-   "Bahamas",
-   "Bangladesh",
-   "Barbados",
-   "Belize",
-   "Bermuda",
-   "Bhutan",
-   "Bolivia",
-   "Bonaire, Sint Eustatius and Saba",
-   "Brazil",
-   "British Indian Ocean Territory",
-   "Brunei Darussalam",
-   "Cambodia",
-   "Cayman Islands",
-   "Chile",
-   "China",
-   "Christmas Island",
-   "Cocos (Keeling) Islands",
-   "Colombia",
-   "Costa Rica",
-   "Cuba",
-   "Dominica",
-   "Dominican Republic",
-   "Ecuador",
-   "El Salvador",
-   "Falkland Islands (Malvinas)",
-   "Fiji",
-   "French Polynesia",
-   "Grenada",
-   "Guam",
-   "Guatemala",
-   "Guyana",
-   "Haiti",
-   "Honduras",
-   "Hong Kong",
-   "India",
-   "Indonesia",
-   "Jamaica",
-   "Japan",
-   "Kiribati",
-   "Lao People's Democratic Republic",
-   "Macao",
-   "Malaysia",
-   "Maldives",
-   "Marshall Islands",
-   "Mexico",
-   "Micronesia, Federated States of",
-   "Mongolia",
-   "Montserrat",
-   "Myanmar",
-   "Nauru",
-   "Nepal",
-   "New Caledonia",
-   "New Zealand",
-   "Nicaragua",
-   "Niue",
-   "Norfolk Island",
-   "Northern Mariana Islands",
-   "Pakistan",
-   "Palau",
-   "Panama",
-   "Papua New Guinea",
-   "Paraguay",
-   "Peru",
-   "Philippines",
-   "Pitcairn",
-   "Puerto Rico",
-   "Russian Federation",
-   "Saint Kitts and Nevis",
-   "Saint Lucia",
-   "Saint Vincent and the Grenadines",
-   "Samoa",
-   "Singapore",
-   "Solomon Islands",
-   "South Georgia and the South Sandwich Islands",
-   "South Korea",
-   "Sri Lanka",
-   "Suriname",
-   "Taiwan",
-   "Thailand",
-   "Timor-Leste",
-   "Tokelau",
-   "Tonga",
-   "Trinidad and Tobago",
-   "Turks and Caicos Islands",
-   "Tuvalu",
-   "United States Minor Outlying Islands",
-   "Uruguay",
-   "Vanuatu",
-   "Venezuela",
-   "Vietnam",
-   "Virgin Islands, British",
-   "Virgin Islands, U.S.",
-   "Wallis and Futuna"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 62 дн."
-  },
-  "archived": true
- },
- "w_d11f4b0033d8": {
-  "source": "web",
-  "title": "Senior BI DATA ANALYST Manhattan WMS, MAWM.",
-  "company": "Kapres Technology, S.L.",
-  "location": "Argentina, Bangladesh, Brazil, Bulgaria +20",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-bi-data-analyst-manhattan-wms-mawm?utm_source=api",
-  "date": "2026-12-31T11:43:47.656557+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-bi-data-analyst-manhattan-wms-mawm?utm_source=api | Kapres Technology, S.L. | Senior BI DATA ANALYST Manhattan WMS, MAWM. | Argentina, Bangladesh, Brazil, Bulgaria +20 |  | posted: 2026-12-31",
-  "countries": [
-   "Argentina",
-   "Bangladesh",
-   "Brazil",
-   "Bulgaria",
-   "Colombia",
-   "Côte d'Ivoire",
-   "Egypt",
-   "India",
-   "Indonesia",
-   "Kenya",
-   "Lebanon",
-   "Malaysia",
-   "Mexico",
-   "Morocco",
-   "Panama",
-   "Peru",
-   "Philippines",
-   "South Africa",
-   "Thailand",
-   "Turkey",
-   "Uganda",
-   "Ukraine",
-   "Vietnam",
-   "Zimbabwe"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 80 дн."
-  },
-  "archived": true
- },
  "w_a3c05d356ebf": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -17176,78 +16942,202 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_565687": {
+ "1002129026036_565725": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 565687,
-  "date": "2026-12-31T12:54:55+00:00",
-  "link": "https://t.me/revacancy_global/565687",
-  "text": "🟪 FedNow Sr Software Engineer - Data Platform | 8 year(s) | Senior | IC\n▫️ Federal Reserve Bank | Financial services\n▫️ 165.4k - 248.2k USD Annually\n▫️ United States of America | Boston, St. Louis, Cleveland, Philadelphia, Chicago, San Francisco, New York, Kansas City, Atlanta, Minneapolis, Dallas, Richmond\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: java, python, sql, linux, docker, aws, kafka, iceberg\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "msg_id": 565725,
+  "date": "2026-12-31T13:14:44+00:00",
+  "link": "https://t.me/revacancy_global/565725",
+  "text": "🟪 Senior GIS Data Analyst – EHRA | 2 year(s) | Senior | IC\n▫️ NC Department of Adult Correction | Government / Public Administration\n▫️ 81.5k - 122.2k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "FedNow Sr Software Engineer - Data Platform 8 year(s) Senior IC",
+  "title": "Senior GIS Data Analyst – EHRA 2 year(s) Senior IC",
   "archived": true,
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/federal-reserve-bank-fednow-sr-software-engineer-data-platform-780672",
-   "title": "FedNow Sr Software Engineer - Data Platform",
+   "url": "https://app.rvc.global/vacancy/view/nc-department-of-adult-correction-senior-gis-data-analyst-ehra-780712",
+   "title": "Senior GIS Data Analyst – EHRA",
    "mode": "",
    "remote": null,
    "only": [],
    "countries": [],
-   "text": "company federal reserve bank of boston federal reserve financial services (frfs) delivers a suite of payments services to financial institutions via fedline® solutions, fednowsm, fedwire®, national settlement service (nss), fedcash®, fedach® (automated clearing house), and check services. we are currently leading a strategic effort to transform frfs to a national, enterprise-focused organization. through our evolved structure, we will meet the needs of the marketplace for new products and services more quickly, seek to provide a more robust and unified customer experience across our financial service offerings, and create new career growth opportunities for frfs staff. the federal reserve has developed a new interbank 24x7x365 real-time gross settlement (rtgs) service with integrated clearing functionality, called the fednow service. this service enables financial institutions to provide their customers with the ability to send and receive payments any time, any day, and have full access to those funds within seconds. this position is a unique opportunity to be part of this mission-critical federal reserve initiative that is transforming the payments landscape in the united states. this position offers a unique opportunity to contribute to a mission-critical federal reserve initiative that is helping transform the u.s. payments landscape. the position will be primarily on-site with residency commutable to one of our offices required a senior software engineer opportunity is available to help build, scale, and operate a modern cloud-based data platform supporting fednow. the role will focus on improving the reliability, scalability, performance, and cost efficiency of large-scale apache iceberg tables and the data pipelines that power them. it provides end-to-end ownership of complex engineering challenges, from diagnosing problems and evaluating alternatives to designing and implementing solutions and validating their impact in production. success in this role is less about matching every technology on a checklist and more about bringing strong engineering fundamentals, a deep understanding of data systems, sound technical judgment, curiosity, and a passion for solving complex problems at scale. candidates with strong software and data engineering foundations are encouraged to apply, even if they have not worked with every technology listed. the ability to learn, adapt, and apply strong engineering principles is highly valued. what will be expected of you- build, enhance, and maintain reliable, scalable data pipelines in accordance with fednow and federal reserve standards. optimize and maintain large-scale data lake tables, with a focus on reliability, performance, scalability, and cost efficiency. identify, troubleshoot, and resolve complex data quality, integrity, and correctness issues. evaluate technical approaches through experimentation and data-driven analysis to recommend and implement effective solutions. provide technical leadership an"
+   "text": "agency department of information technology division dit transportation job classification title applications systems analyst ii (ns) position number 60027607 grade dt09 about us the n.c. department of information technology (ncdit) serves as the technology center for the state of nc. services that ncdit provides reach a client base of state and local government agencies, as well as schools, colleges and universities. ncdit’s mission is to enable trusted business-driven solutions that meet the needs of north carolinians. ncdit provides technology services to state agencies and is charged with closing the digital divide by expanding availability of broadband services and promoting the adoption of affordable, high-speed internet. description of work salary range: $81,504 - $122,256 the position is designated statutory exempt (ehra) and is exempt from the state human resources act this position may be eligible for hybrid remote work in accordance with state policy and the agency’s remote work program but does require weekly onsite work. any telework will be under the conditions of the state teleworking program policy and the employer may end any teleworking arrangement at any time in the employer's sole discretion. this is a repost. previous applicants must reapply to be considered. are you ready to take the next step in your career? we currently have an opening for a senior gis data analyst ncdit is seeking a highly skilled senior gis data analyst to design, implement, and administer enterprise geospatial data systems. this role is critical in ensuring data quality, security, and integrity while supporting the organization’s growing gis infrastructure. duties include, but are not limited, to: • participate as a senior team member in the design, implementation, and maintenance of enterprise geospatial data systems • ensure compliance with data standards, security protocols, and integrity best practices • create and refine data schemas and metadata for new projects, ensuring compliance and consistency across the enterprise • review and optimize etl scripts used to migrate data from legacy systems into modern gis databases using sql, python and other scripting languages • guide and mentor junior staff in the spatial data management group, providing technical direction and delegating tasks as needed • coordinate with the database team on schema modifications, data migrations, and database upgrades the primary purpose of the geographic information systems (gis) unit is to provide gis services, direct all gis based application systems development, reports, server/system architecture, and gis system maintenance for the ncdot infrastructure. • the gis team employs management, architects, application developers, gis analysts, and subject matter experts to meet the growing business and technological needs of ncdot departments and external users. • the gis team meets with ncdot clients and gathers established strategic business requirements needed to create n"
   }
  },
- "1002129026036_565689": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565689,
-  "date": "2026-12-31T12:57:26+00:00",
-  "link": "https://t.me/revacancy_global/565689",
-  "text": "⬜️ People Insight & Data Quality Analyst | Middle | IC\n▫️ Haven Leisure | Hospitality/Leisure\n▫️ United Kingdom | Hemel Hempstead\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: workday, excel\nTags: #grey #hr #dataanalyst\n\n👉 Contacts and Full Description",
+ "1001164864072_1409": {
+  "chat": "Big Data Science job",
+  "chat_id": -1001164864072,
+  "msg_id": 1409,
+  "date": "2026-12-31T13:23:46+00:00",
+  "link": "https://t.me/bds_job/1409",
+  "text": "🔥Аналитик данных                                                                                                                                                                                             \n\nRWB                                                                                                                                    Москва, Гибрид \n                                                                                                             Требования:                                                                                                                                                ✅Имеете опыт анализа больших объёмов данных и формирования выводов на основе выявленных паттернов;\n✅Хорошо разбираетесь в статистике и теории вероятностей;\n✅Уверенно владеете SQL: читаете чужие скрипты и можете воспроизводить сложные оптимизированные расчёты;\n✅Умеете работать с PostgreSQL, знаете, что такое временные таблицы, CTE, план запроса, партиции и функции;\n✅️Знаете, как работают реляционные базы данных «под капотом», и понимаете принципы построения DWH;\n✅️Работаете с BI-инструментами для визуализации данных (например, Apache Superset, Grafana, Power BI и т. д.);\n✅️Имеете опыт автоматизации расчётов: умеете адаптировать свои скрипты для регламентного запуска;\n✅️Уверенно владеете Excel.\n\n                                                                       Подробнее о вакансии🔎",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "People Insight & Data Quality Analyst Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/haven-leisure-people-insight-data-quality-analyst-780674",
-   "title": "People Insight & Data Quality Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "people insight and data quality analyst hemel hempstead (hybrid, 3 days a week in office) annual salary + bonus & benefits about the role at haven, our people services team supports thousands of team members across our 40 parks and in our central support centre. as we continue to improve our people services, systems and ways of working, we want to make it simpler and easier for our team members and leaders to get the support they need. we’re looking for an experienced data lead who is passionate about data quality, workforce analytics and using insights to drive better decision-making. you’ll join a people function that is evolving how it supports a large and varied workforce, you’ll be working closely with people services, payroll, people systems and wider people teams, you'll identify what reporting and insights different roles require, drive the automation of routine reporting, deliver meaningful analysis on key people metrics, and ensure high standards of data integrity. you'll also identify opportunities to improve people processes and reporting. our breath of fresh air values; do it with pride, bring the sunshine and dare to care, guide how we work: taking pride in getting things right, supporting each other and caring about every team member’s experience. what you’ll be doing people reporting strategy & automation identify what reporting and insights different roles and stakeholders need to do their jobs effectively assess current reporting processes and identify opportunities for automation and efficiency gains design and implement automated reporting solutions and self-service dashboards challenge existing reporting to ensure it remains relevant and valuable data quality & auditing carry out regular people data audits to ensure completeness, accuracy and integrity across people systems identify and investigate data anomalies, gaps and inconsistencies work with people services, payroll and people systems to resolve data quality issues support compliance with gdpr, audit requirements and internal governance standards workforce insight & analytics analyse key people metrics, including workforce, absence, turnover and people performance indicators identify trends and opportunities for improvement provide insight and recommendations to leadership and people services teams support evidence-based decision-making across the organisation people systems & process improvement work closely with the people systems lead to identify reporting and process improvement opportunities support testing and validation of new reports following system changes contribute to improved reporting processes and standards maintain the reporting library and manage new reporting requirements payroll reporting & audit produce payroll validation reports and reconciliation data, identifying automation opportunities support payroll audit activities by identifying discrepancies and exceptions work collaboratively with payroll to investigate and resolve data issues annual peop"
-  }
+  "title": "Аналитик данных",
+  "archived": true
  },
- "1002129026036_565700": {
+ "1002129026036_565769": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 565700,
-  "date": "2026-12-31T13:07:28+00:00",
-  "link": "https://t.me/revacancy_global/565700",
-  "text": "🟨 Business & Data Analyst - UK | 3 year(s) | Middle | IC\n▫️ Five Sigma | InsurTech\n▫️ United Kingdom | London\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #yellow #it #remote #business_analyst\n\n👉 Contacts and Full Description",
+  "msg_id": 565769,
+  "date": "2026-12-31T13:35:33+00:00",
+  "link": "https://t.me/revacancy_global/565769",
+  "text": "🟪 Sr. Data Engineer | 5 year(s) | Senior | IC\n▫️ Alkami | Financial technology (banking software)\n▫️ 120k - 150k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, pyspark, sql, aws, spark, kafka, terraform\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
   "tags": [
    "remote"
   ],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Business & Data Analyst - UK 3 year(s) Middle IC",
+  "title": "Sr. Data Engineer 5 year(s) Senior IC",
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/five-sigma-business-data-analyst-uk-780687",
-   "title": "Business & Data Analyst - UK",
+   "url": "https://app.rvc.global/vacancy/view/alkami-sr-data-engineer-780758",
+   "title": "Sr. Data Engineer",
    "mode": "",
    "remote": true,
    "only": [
-    "United Kingdom"
+    "United States of America"
    ],
    "countries": [
-    "United Kingdom"
+    "United States of America"
    ],
-   "text": "five sigma is an ai-native insurtech company transforming the insurance claims management industry. our cloud-based claims management platform enables insurance carriers and organizations to streamline operations, automate workflows, and make smarter, data-driven decisions. we are looking for a highly analytical and detail-oriented business & data analyst to join our global delivery team. you will work directly with uk-based insurance customers to translate complex business requirements and data into functional solutions within five sigma's claims management platform. this is a hands-on, customer-facing role combining business analysis, data investigation, functional solution design, and validation throughout the implementation lifecycle. key responsibilities business analysis & functional design lead discovery sessions with insurance customers to understand their claims operations, workflows, business rules, and challenges. translate business needs into detailed functional requirements, solution designs, and acceptance criteria. identify edge cases, business exceptions, and gaps in customer requirements. map business requirements to five sigma's platform capabilities and define appropriate configurations. partner with delivery managers and technical implementation teams to evaluate solution approaches. data analysis & integration analyze customer data structures, quality, and business meaning. own source-to-target data mappings, transformation rules, and reconciliation criteria. support data migrations, integrations, and reporting requirements. use sql to investigate datasets, identify inconsistencies, and validate results. ensure data accuracy and alignment with customer business processes. testing & validation define business test scenarios and expected outcomes. validate configurations, workflows, calculations, reports, and migrated data. supporttroubleshoot functional and data-related issues. ensure the delivered solution meets agreed business requirements. stakeholder collaboration collaborate with customers, delivery managers, product, and engineering teams. maintain clear documentation of requirements, mappings, decisions, and acceptance criteria. communicate complex findings to technical and non-technical stakeholders. remain actively involved from discovery through go-live. 3+ years of experience as a business analyst, business systems analyst, or business & data analyst in a saas or enterprise technology environment. experience in property & casualty (p&c) insurance, claims management, or insurance technology. familiarity with claims workflows, policy administration, and insurance data. experience with enterprise software implementations, data migration, and system integrations. proven ability to translate complex business processes into functional requirements and specifications. experience working directly with customers and cross-functional technical teams. strong analytical thinking, problem-solving skills, and attention to detail."
+   "text": "alkami is the digital sales and service platform provider for u.s. banks and credit unions. our unified platform integrates onboarding, digital banking, and data and marketing—each solution can stand alone, but together they deliver more—to help institutions onboard, engage, and grow relationships. as the future shifts toward anticipatory banking, we help data-informed bankers meet the moment with technology that drives action. founded in 2009, we continue to be recognized for our intentional culture and tremendous growth (best place to work in fintech; best & brightest to work for nationally; and comparably’s best company culture, best career growth, best engineering team, and best places to work in dallas, among others). we’re building a culture where each alkamist can perform to their highest potential, and we’re always on the lookout for the best and brightest minds. if you’re ready to experience the power of alchemy - transforming the ordinary into the extraordinary - come join one of the fastest growing saas companies in the u.s. as a remote-first company, most of our positions can be remote in the us, except for key roles, which will be indicated in the job title. follow us on glassdoor and linkedin ! the senior data engineer will build and maintain data lake and data warehousing solutions for a b2b multi-tenant saas solution. position requires a demonstrated ability to design processes from end to end and a strong technical understanding of modern data pipelines and strategies. in depth knowledge of python, spark, multiple data sources, data design patterns, etl transformation, sql, and performance tuning are required. in 2027 alkami will take a big step to consolidate our data across several datalakes and warehouses into a single unified data lake allowing us to further leverage our data for client and internal stakeholders. this is a unique opportunity to work on data engineering problems at scale, across multiple tenants, for internal and external customers. our team owns the processing of large scale data across all of our digital banking clients. the right person will know when and how to use ai during every stage of development including code gen, agentic workflows, & code reviews, while maintaining the technical skillset to stay hands on.&#xa;&#xa; essential duties & responsibilities: build and maintain data pipelines and data lake and data warehouse processes end to end, from ingestion through transformation and delivery. ingest data from streaming, cdc, batch, and file-based sources into the data lake. write clean, tested code and infrastructure as code for pipelines and supporting infrastructure. contribute to the consolidation of data sources into the unified data lake. contribute to the design and documentation of the data lake platform. implement and support data governance practices, including cataloging, access control, and tenant data isolation. gather technical and design requirements and collaborate with cross-functional"
+  },
+  "archived": true
+ },
+ "1002129026036_565772": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565772,
+  "date": "2026-12-31T13:47:04+00:00",
+  "link": "https://t.me/revacancy_global/565772",
+  "text": "🟪 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Unum | Employee benefits and insurance\n▫️ 89.4k - 183.5k USD Annually\n▫️ United States of America | Chattanooga, Portland\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, teradata, snowflake, dbt, python, tableau, alteryx, power_bi\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/unum-senior-data-engineer-780766",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "when you join the team at unum, you become part of an organization committed to helping you thrive. here, we work to provide the employee benefits and service solutions that enable employees at our client companies to thrive throughout life’s moments. and this starts with ensuring that every one of our team members enjoys opportunities to succeed both professionally and personally. to enable this, we provide: award-winning culture inclusion and diversity as a priority performance based incentive plans competitive benefits package that includes: health, vision, dental, short & long-term disability generous pto (including paid time to volunteer!) up to 9.5% 401(k) employer contribution mental health support career advancement opportunities student loan repayment options tuition reimbursement flexible work environments *all the benefits listed above are subject to the terms of their individual plans . and that’s just the beginning… with 10,000 employees helping more than 39 million people worldwide, every role at unum is meaningful and impacts the lives of our customers. whether you’re directly supporting a growing family, or developing online tools to help navigate a difficult loss, customers are counting on the combined talents of our entire team. help us help others, and join team unum today! general summary: general summary our finance data modernization team is seeking a senior data engineer to serve as a technical leader in designing, developing, and delivering scalable data solutions that support finance analytics, operational reporting, and strategic business decision-making. this role will provide hands-on technical leadership within a matrixed portfolio of initiatives, partnering with business stakeholders, architects, and technology teams to translate business needs into practical, high-quality data solutions. the senior data engineer is expected to be a proactive thought leader who identifies opportunities, develops innovative solutions aligned with enterprise architecture and technical strategies, and takes ownership of driving those solutions through successful implementation. success in this role requires a combination of strong technical expertise, curiosity about how the business operates, and the ability to communicate effectively with both technical and non-technical audiences. the position will also mentor less-experienced engineers, champion modern engineering practices, and advance the adoption of ai and agentic development capabilities to improve engineering efficiency, solution quality, and business outcomes. principal duties and responsibilities provide technical and thought leadership across data engineering initiatives, proactively identifying opportunities, developing innovative solutions aligned with enterprise architecture and technical strategies, and collaborating across business and technology teams to influence decisions and drive successful delivery. own end-to-end technical execution of scalable data pipelines, an"
+  }
+ },
+ "1002129026036_565775": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565775,
+  "date": "2026-12-31T13:47:35+00:00",
+  "link": "https://t.me/revacancy_global/565775",
+  "text": "🟥 Senior Data Engineering Manager | Senior | Lead\n▫️ Unum | Insurance\n▫️ United Kingdom | Dorking\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: azure, databricks, mssql, ssis, informatica\nTags: #red #it #se_management\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineering Manager Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/unum-senior-data-engineering-manager-780769",
+   "title": "Senior Data Engineering Manager",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "job posting end date: february 27 who are we? we’re a specialist employee benefits provider, striving to create healthy, happy workplaces. as part of the international unum group, we’re on a collective mission to help the working world thrive. key accountabilities: lead, coach, mentor and line‑manage a team of technical data colleagues, developing skills, capabilities and a high‑performance culture. provide senior technical leadership across both cloud and on‑premise data platforms, ensuring scalable, secure and reliable architectures. establish and maintain engineering standards, patterns, frameworks and best practices across pipelines, platforms and services. own overall technical quality, including code standards, testing, observability, data integrity and documentation. manage and reduce technical debt through structured remediation, modernisation and continuous refactoring activities. lead the design and build of data platforms, infrastructure components, data pipelines and supporting tooling, using modern technologies and engineering practices. drive continuous improvement, automation and maturity uplift as the organisation evolves, embedding modern dataops/devops principles. own end‑to‑end delivery outcomes, including timelines, quality, resources, risks and issue management. deliver complex data engineering projects and platform capabilities that enable analytics, ai and operational insights at scale. manage and govern third‑party engineering resources, ensuring effective delivery, quality and alignment with internal standards. partner with cross‑functional teams (architecture, governance, product, data science, insights) to ensure engineering outputs meet strategic and technical requirements. ensure compliance with security, governance, regulatory and operational standards across all engineered solutions. communicate technical decisions, risks and progress effectively to senior stakeholders and non‑technical partners. ensures the continued protection of unum’s information, by following all applicable information security policies and procedures and by reporting suspected weaknesses to the information security officer. embed and contribute to the requirements of conduct risk, solvency ii systems of governance, treating customers fairly, consumer duty and the risk management framework as it applies to the role and divisional activities and drive improvements as required. comply with unum’s code of conduct and other company policies and procedures as appropriate to the role and drive the behaviours of others. live the unum leadership expectations and values. required knowledge and skills: proven track record building modern data platforms and pipelines (not just operating existing processes), from first principles through to run. demonstrated experience modernising or transforming legacy/on‑prem data estates to cloud/hybrid target architectures, with measurable outcomes. hands‑on expertise with hybrid architectures spanning on‑prem (e.g., s"
+  }
+ },
+ "1002129026036_565795": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565795,
+  "date": "2026-12-31T13:53:20+00:00",
+  "link": "https://t.me/revacancy_global/565795",
+  "text": "🟪 Data Platform Engineer | 3 year(s) | Middle | IC\n▫️ SailPoint | Identity security software\n▫️ 69.2k - 116.5k USD Annually\n▫️ United States of America | Dallas\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: java, kafka, flink, spark, snowflake, dbt, airflow, sql\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Platform Engineer 3 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/sailpoint-data-platform-engineer-780791",
+   "title": "Data Platform Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "about sailpoint sailpoint is the leader in identity security for the cloud enterprise. our identity security solutions secure and enable thousands of companies worldwide, giving our customers unmatched visibility into the entirety of their digital workforce and ensuring workers have the right access to do their job — no more, no less. built on a foundation of ai and ml, our identity security cloud platform delivers the right level of access to the right identities and resources at the right time, matching the scale, velocity, and changing needs of today's cloud-oriented modern enterprise. about the role join the team building the sailpoint next gen identity data platform, an industry-leading lakehouse and streaming foundation for identity security. it powers identity security cloud, the identity graph, and analytics and ml products across sailpoint, so product teams can ingest, store, process, and serve identity data at saas scale. as a data platform engineer , you will design, build, and operate critical pieces of that platform: batch and streaming pipelines, warehouse and lakehouse models, and the data services product teams depend on. the platform supports identity security cloud, non-employee risk management, machine identity security, agent identity security, data access security, and cloud infrastructure and entitlement management — so the shape of your data and the quality of your pipelines directly determine how fast, clear, and trustworthy those products feel to customers. this is a strong individual contributor role. you will own features and components end to end, raise the engineering bar for your team, and mentor more junior engineers. what you will do design, build, and operate scalable etl/elt pipelines and data services on our managed lake-house. own meaningful pipelines and datasets end to end — from requirements through production support. build robust data models for the warehouse and lakehouse that support product features, analytics, and ml. contribute to data architecture and design discussions; write and review design documents. improve performance, reliability, and cost across snowflake, iceberg, spark/flink, and the storage and serving layers. implement data quality checks, governance, lineage, and observability standards for the work you own. partner with product, infrastructure, security, and analytics teams, and with data scientists and software engineers, to ship practical solutions. set a strong example in code reviews and give constructive, high-signal feedback to peers. mentor junior engineers and contribute to team practices, tooling, and onboarding. use ai-assisted development practices to accelerate delivery while upholding code review, security, and data governance standards. participate in the on-call rotation for data systems and turn incident learnings into lasting fixes. what you bring required 3+ years of professional experience building production software, with substantial time in data engineering. 2+ ye"
+  },
+  "archived": true
+ },
+ "1002129026036_565805": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565805,
+  "date": "2026-12-31T13:54:59+00:00",
+  "link": "https://t.me/revacancy_global/565805",
+  "text": "🟨 Mid Data Engineer | 2 year(s) | Middle | IC\n▫️ Cloudfide | Information Technology\n▫️ Poland | Warszawa, Wrocław, Katowice, Kraków, Gdańsk, Poznań, Łódź, Lublin\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, databricks, azure\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Mid Data Engineer 2 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cloudfide-mid-data-engineer-780801",
+   "title": "Mid Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Poland"
+   ],
+   "countries": [
+    "Poland"
+   ],
+   "text": "why join us at cloudfide, you’ll work where data truly has impact, scale, and purpose. we design and deliver advanced big data and cloud-native data platforms for international clients, including major players in retail and fortune 500. we process massive datasets, operate fully in the cloud ecosystem, and use the latest technologies, including ai, ml, and mlops. opportunity overview you will join an engineering team responsible for building modern cloud data lake / data platform solutions. tools like databricks, cloud-native services, and ci/cd pipelines will be your daily drivers. expect a wide variety of projects, support from exceptional engineers, and a culture of knowledge sharing, openness, and practical growth in your chosen direction. your responsibilities building and launching data pipelines and data models in cloud environments (azure is our main ecosystem). close collaboration with clients - gathering requirements, discussing solutions, communicating progress clearly. implementing best practices in data engineering: data integrity, quality checks, testing, documentation, and data lineage. optimizing existing analytical solutions for performance, cost efficiency, and reliability. contributing to cloud architecture design and standards (security, governance, scalability). working with ci/cd, automation, monitoring, and production-ready processes (dataops). supporting integrations across bi/ml/devops teams. what we’re looking for (mid level) 2+ years of experience as a data engineer or in a similar data engineering-focused role. 1+ year of experience working with cloud platforms - we use azure, but aws or gcp experience is also welcome. 2+ years of python - strong coding skills and confidence in writing clean, production-ready code. 2+ years of sql and hands-on experience with relational databases (sql server, postgresql, or similar). understanding of dwh data modeling and etl/elt development. general awareness of cloud architecture, networking, and security concepts. creativity, openness to innovation, and a willingness to grow in dynamic, fast‑evolving projects. nice to have experience with databricks, apache spark or pyspark. knowledge of apache airflow (orchestration). familiarity with azure devops or github actions (ci/cd). why you’ll love cloudfide professional growth: annual 2,000 pln development budget access to e‑learning platforms real opportunities to expand responsibility and lead initiatives - most of our leads come from internal promotions as the company continuously grows, you get real opportunities to expand your responsibilities, explore new areas, and even take ownership of your own initiatives. work environment: long-term cooperation: uz or b2b (we value stable, lasting relationships) remote-first, work from anywhere in the world (workation) flexible hours & strong focus on work-life balance collaboration with top engineers you can truly learn from flat structure - every voice counts, and you help shape the company cu"
+  },
+  "archived": true
+ },
+ "1002129026036_565806": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565806,
+  "date": "2026-12-31T13:55:59+00:00",
+  "link": "https://t.me/revacancy_global/565806",
+  "text": "⬜️ Backend / Data Engineer (FastAPI, Databricks) | IC\n▫️ CLOUDFIDE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ | IT services\n▫️ Poland | Warszawa, Wrocław, Poznań, Katowice, Kraków\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, fastapi, databricks, pyspark, sql, git, docker\nTags: #grey #it #remote #python\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Backend / Data Engineer (FastAPI, Databricks) IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/cloudfide-spo-ka-z-ograniczona-odpowiedzialnoscia-backend-data-engineer-fastapi-databricks-780802",
+   "title": "Backend / Data Engineer (FastAPI, Databricks)",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Poland"
+   ],
+   "countries": [
+    "Poland"
+   ],
+   "text": "we are looking for an engineer who will build the backend layer of ai-powered products: apis that serve machine learning models and llm-based features on top of data processed in databricks. this role sits between backend engineering and data/ml engineering, and we welcome candidates from both sides: backend developers (python) who have worked with data or ml flows and want to go deeper into ai data / ml engineers who have built apis and want to grow into backend and ai product engineering your responsibilities design and build backend services and rest apis in python with fastapi expose ml models, llm features and data products through reliable, well-documented apis work with databricks: data processing (pyspark, delta lake), ml pipelines, model serving and mlflow connect backend services with machine learning flows: feature preparation, inference, monitoring take care of performance, security, testing and observability of production services collaborate with data scientists, data engineers and product teams to turn prototypes into production-ready solutions our requirements commercial experience in python (backend or data engineering) fastapi – hands-on experience building apis databricks – practical experience (spark / pyspark, delta lake, jobs or ml workloads) experience with machine learning flows and/or data engineering – e.g. data pipelines, feature engineering, model training/deployment, mlops good sql skills and understanding of data modeling familiarity with git, ci/cd and containerization (docker) english at a level that allows comfortable daily communication in an international team optional experience with llms and genai: rag, embeddings, vector databases, agentic ai frameworks mlflow, databricks model serving or unity catalog cloud experience (azure preferred; aws or gcp also valued) async python, message queues, event-driven architecture kubernetes, infrastructure as code (terraform, bicep) what we offer flexibility: enjoy the freedom of working from anywhere, and have a genuine say on our tools, tech, and solutions. stability: stable and long-term employment (employment contract, b2b). start-up culture: open communication, creative problem solving and a flat hierarchy. growth: skyrocket your career by exploring new territories – you can work on various projects related to big data and cloud. collaboration: be part of our diverse, passionate team, where every voice matters. work in a company full of well-coordinated people who do their work with passion and commitment."
   },
   "archived": true
  }
