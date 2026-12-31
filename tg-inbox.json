@@ -1948,7 +1948,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_4bba52a08409": {
@@ -16942,110 +16942,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_565827": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565827,
-  "date": "2026-12-31T14:23:33+00:00",
-  "link": "https://t.me/revacancy_global/565827",
-  "text": "🟪 Senior Data Engineering Manager (Snowflake, dbt & AWS) | 15 year(s) | Senior | Lead\n▫️ Aviva Canada | Insurance\n▫️ 130k - 160k USD Annually\n▫️ Canada | Markham\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, dbt, aws, python, sql, terraform, airflow, hadoop\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineering Manager (Snowflake, dbt & AWS) 15 year(s) Senior Lead",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/aviva-canada-senior-data-engineering-manager-snowflake-dbt-aws-780827",
-   "title": "Senior Data Engineering Manager (Snowflake, dbt & AWS)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "individually we are people, but together we are aviva. individually these are just words, but together they are our values – care, commitment, community, and confidence. we are looking for a collaborative and resourceful senior data engineering manager for our it data engineering delivery team at aviva canada. you are dedicated, naturally inquisitive and comfortable in a fast-paced environment. this role will be part of and a member of our information technology enterprise data services group. you will be responsible for leading the architecture, high level and low-level solution engineering design, analysis, and implementation in a successful and experienced team. you’ll be required to apply your depth of knowledge and expertise with both modern and legacy data platforms to develop data ecosystems that will meet business requirements and align with aviva’s enterprise architecture goals and standards. aviva has embarked on an exciting journey to modernize, craft, and build a next generation data platform snowflake to support the growing data needs of the business and to enable the capabilities of ai, and genai to drive business value. we embrace a culture challenging the status quo and constantly look to efficiently simplify processes, technology, and workflow. this role will be reporting into avp, data engineering. what you'll do you will be instrumental in shaping and delivering enterprise-scale data solutions. you’ll define the technical roadmap, drive data strategy, and lead the design and implementation of robust, scalable data pipelines. this role requires a strong blend of technical leadership, hands-on engineering, and cross-functional collaboration. key responsibilities: technical leadership: define and drive the data engineering strategy, standards, and best practices across the organization. solution design: develop high-level and low-level solution architectures, ensuring alignment with business and technical goals. data pipeline development: lead the design and implementation of high-performance data pipelines using tools like dbt core/cloud, ensuring scalability and maintainability. data modeling: design and review conceptual, logical, and physical data models to support business needs. code ownership: write and maintain clean, reusable code in sql, python, shell, and terraform. quality & governance: champion data quality, governance, and cataloging practices; create and review test plans to validate data solutions. issue resolution: perform root cause analysis and implement effective solutions for complex data issues. agile delivery: lead agile ceremonies, foster a delivery-focused approach, and ensure timely execution of data initiatives. mentorship: guide and mentor data engineers and project team members, elevating team capabilities and engineering excellence. collaboration: work closely with architects, designers, qa engineers, and delivery teams to ensure cohesive and customer-centric data products. documentation: produce and "
-  }
- },
- "1002129026036_565829": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565829,
-  "date": "2026-12-31T14:29:33+00:00",
-  "link": "https://t.me/revacancy_global/565829",
-  "text": "🟥 Data Engineer - Microsoft Fabric | 5 year(s) | Middle | IC\n▫️ Simon | Real estate\n▫️ United States of America | Indianapolis\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: microsoft_fabric, pyspark, tsql, python, power_bi, git, azure_devops\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer - Microsoft Fabric 5 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/simon-data-engineer-microsoft-fabric-780829",
-   "title": "Data Engineer - Microsoft Fabric",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job location: corporate indianapolis we are hiring a seasoned data engineer to extend and enhance the data foundation in microsoft fabric for simon property group and connect it with the applications and systems that run our leasing business. you will build and run the fabric pipelines, lakehouses and semantic models that hold leasing data, connect that structured data to the lease document corpus, integrate with other enterprise systems through apis, and make sure analysts, applications and ai agents are working from accurate, governed and current information. you will work closely with the lease modernization program lead, leasing subject-matter experts, information technology, bi team, application development teams and simon's technology partners. about lease modernization initiative simon is replacing fragmented data processes with a single, trusted source of information on microsoft fabric and you'd play a critical role in this highly visible and strategic initiative, specifically: data migration – ingesting lease abstracts, tenant, unit, rent schedule, recovery (cam, tax, insurance) and sales-reporting data from the legacy lease administration and erp systems. modernized data platform – a medallion (bronze/silver/gold) architecture in fabric with data quality, lineage and access controls. reporting enablement – certified semantic models for rent roll, lease expirations, occupancy, recoveries and lease accounting (asc 842), consumed in power bi. key responsibilities ingestion, integration and migration build and operate inbound and outbound data exchanges/pipelines between fabric and enterprise applications (such as crm) using apis, connectors, events or files, including authentication, retries, monitoring and data contracts agreed with application owners. plan and run lease data migration: source-to-target mapping, cleansing, deduplication, reconciliation to source and cutover support. implement incremental loads, change data capture and error handling for reliable daily operation. lakehouse and data modeling model leasing data (tenants, dbas, units, lease ids, commencement and termination dates, clause indicators) using a medallion (bronze, silver, gold) approach and power bi semantic models. build and maintain the entity-mapping \"truth table\" that reconciles tenant names, dbas, brands, store names, mall and property names, units and aliases across fabric and lease documents. write performant pyspark and t-sql; tune partitioning, file sizes and direct lake performance. reporting enablement deliver certified semantic models for leases, pipelines, rent, occupancy, sales. partner with bi developers and business users to define metrics and validate outputs against finance and lease admin records. expose curated, secure data to copilot studio and microsoft foundry agents, fabric data agents and power bi reports. quality, governance and operations build automated data quality checks and reconciliation reports; track and resolve data issues with "
-  }
- },
- "1002129026036_565854": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565854,
-  "date": "2026-12-31T14:35:26+00:00",
-  "link": "https://t.me/revacancy_global/565854",
-  "text": "🟪 Senior Data Engineer | 7 year(s) | Senior | IC\n▫️ Parsons | Defense and critical infrastructure technology\n▫️ 103.5k - 181.1k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: azure, snowflake, dbt, github, power_bi, sql\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 7 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/parsons-senior-data-engineer-780856",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "in a world of possibilities, pursue one with endless opportunities. imagine next! at parsons, you can imagine a career where you thrive, work with exceptional people, and be yourself. guided by our leadership vision of valuing people, embracing agility, and fostering growth, we cultivate an innovative culture that empowers you to achieve your full potential. unleash your talent and redefine what’s possible. job description: parsons is seeking a senior data engineer to help build, run and evolve our enterprise data platform. this is a hybrid role: you will own the platform that ingests, secures and serves our data, and you will build the data models on top of it. you'll work across azure data factory, snowflake, dbt and github to bring finance, project, hr and sales data from our core business systems into one trusted place. that platform feeds power bi reporting and a growing set of ai-assisted analytics tools. what you'll be doing: own and operate our azure data factory environments (dev, test, production), including factories, pipelines, triggers, linked services, datasets and parameterization across environments. build and maintain metadata-driven ingestion frameworks, so new sources and tables are onboarded through configuration instead of new pipeline code. manage secure connectivity to on-premises and cloud sources, including private endpoints, vnet and managed identity setups, with credentials in azure key vault. administer snowflake: roles and access control, warehouses and cost management, performance tuning, data sharing, and governance controls (tagging, masking and row-level security). maintain the engineering lifecycle in github: branching strategy, pull request review, and ci/cd pipelines (github actions) that build, test and promote changes across environments. design and build ingestion pipelines that land data from enterprise systems (erp and financial systems on sql server, salesforce, workday, oracle), rest apis and flat files into snowflake raw layers. model data in dbt through a layered (bronze, silver, gold) architecture, producing tested, documented dimensions, facts and reporting-ready products. build incremental and snapshot (scd2) patterns that preserve history and keep daily batch loads efficient and reliable. embed data quality through dbt tests and contracts, and validation checks at ingestion. develop semantic layers (for example snowflake semantic views) and support ai/agent-based analytics so natural-language questions return correct, well-governed answers. partner with stakeholders, analysts and report developers to turn business needs into clean, accessible data. review code and contribute to engineering standards and continuous improvement. what required skills you'll bring: bachelor’s or master’s degree in a technical or business discipline, or equivalent experience. 7+ years of experience in data engineering, architecture, software development, or related fields. hands-on experience administering azure data fa"
-  },
-  "archived": true
- },
- "1002129026036_565857": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565857,
-  "date": "2026-12-31T14:35:27+00:00",
-  "link": "https://t.me/revacancy_global/565857",
-  "text": "🟪 Data Engineer - Senior | 8 year(s) | Senior | IC\n▫️ Parsons | Defense and Government Services\n▫️ 134.1k - 241.4k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer - Senior 8 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/parsons-data-engineer-senior-780859",
-   "title": "Data Engineer - Senior",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "in a world of possibilities, pursue one with endless opportunities. imagine next! at parsons, you can imagine a career where you thrive, work with exceptional people, and be yourself. guided by our leadership vision of valuing people, embracing agility, and fostering growth, we cultivate an innovative culture that empowers you to achieve your full potential. unleash your talent and redefine what’s possible. job description: parsons is looking for an amazingly talented data engineer to join our team! what you'll be doing: analyzes requirements and develops and implements database architectures, data models, database technical designs, database interface specifications, and database implementations integrates external data systems into automated workflows flowing to / from databases and data warehouses develops data processing workflows to transform and validate data processing inputs implements role-based access controls, data protection, and audit logging -develop and maintain database documentation, data dictionaries, interfaces, standard operating procedures, and backup and recovery procedures applies system-engineer principals to lifecycle management, integration, testing, deployment, operations, and sustainment coordinates system integration, testing, troubleshooting, and technical acceptance provide technical recommendations regarding improvement to system architectures and design -develop and maintain user manuals, training materials, standard operating procedures, and technical documentation what required skills you'll bring: secret clearance a bachelor's degree in computer science, cybersecurity, information technology, criminal justice, or a related field (4 years of data engineering experience can be substituted for a degree) - a minimum of eight (8) years of database engineering or equivalent experience proven experience with or demonstratable knowledge of digital forensics techniques and processes security clearance requirement: an active secret security clearance is required for this position.​ this position is part of our federal solutions team. the federal solutions segment delivers resources to our us government customers that ensure the success of missions around the globe. our intelligent employees drive the state of the art as they provide services and solutions in the areas of defense, security, intelligence, infrastructure, and environmental. we promote a culture of excellence and close-knit teams that take pride in delivering, protecting, and sustaining our nation's most critical assets, from earth to cyberspace. throughout the company, our people are anticipating what’s next to deliver the solutions our customers need now. salary range: $134,100.00 - $241,400.00 we value our employees and want our employees to take care of their overall wellbeing, which is why we offer best-in-class benefits such as medical, dental, vision, paid time off, 401(k), life insurance, flexible work schedules, and holidays to fit your busy lifesty"
-  },
-  "archived": true
- },
  "w_fdccebde6ee9": {
   "source": "web",
   "title": "Senior Fullstack Data Analyst (Growth Intelligence)",
@@ -17078,49 +16974,92 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_565907": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565907,
-  "date": "2026-12-31T15:03:31+00:00",
-  "link": "https://t.me/revacancy_global/565907",
-  "text": "🟪 Lead Data Engineer | 8 year(s) | Senior | Lead\n▫️ Firstam | Financial services\n▫️ 129.3k - 172.3k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, spark, pyspark, mssql, git, github\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+ "1001454051708_1113": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1113,
+  "date": "2026-12-31T15:58:43+00:00",
+  "link": "https://t.me/dataeng_jobs/1113",
+  "text": "Senior Data Engineer (Databricks)\nTieto\n📍 Brno, South Moravian Region, Czechia\n🧰 Azure Data Factory · Snowflake · Databricks · Spark\nTieto is hiring a Senior Data Engineer in Brno, Czechia. The role focuses on designing and maintaining scalable data pipelines and ETL processes using Azure Data Factory, Snowflake, and Databricks. Responsibilities also include data architecture collaboration, CI/CD, infrastructure as code, and cross-team delivery.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (Databricks)"
+ },
+ "1001454051708_1114": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1114,
+  "date": "2026-12-31T15:59:43+00:00",
+  "link": "https://t.me/dataeng_jobs/1114",
+  "text": "Senior Data Engineer (Databricks)\nTieto\n📍 Ostrava, Czechia\n🧰 Azure Data Factory · Snowflake · Databricks · Spark\nThe role is a Senior Data Engineer position in Ostrava, Czechia, focused on designing, developing, and maintaining scalable data pipelines and data solutions. Responsibilities include ETL/ELT development, data storage and processing optimization, architecture collaboration, and applying CI/CD and infrastructure-as-code practices. Required skills include Azure Data Factory, Snowflake, Databricks…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer (Databricks)"
+ },
+ "1001454051708_1118": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1118,
+  "date": "2026-12-31T16:03:43+00:00",
+  "link": "https://t.me/dataeng_jobs/1118",
+  "text": "Senior Software Engineer, Data Governance (United States)\nTRM Labs\n📍 Remote (United States) · United States\n💰 US$230k–240k / year\n🧰 Iceberg · Spark\nTRM Labs is hiring a Senior Software Engineer, Data Governance for a remote United States role. The position focuses on building data governance and platform systems for petabyte-scale onchain and offchain data, including access control, lineage, catalog, data quality, and self-serve access. Required experience includes data engineering, Python, SQL, data modeling, and production work with open…\n🔗 View the job",
   "tags": [
    "remote"
   ],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Lead Data Engineer 8 year(s) Senior Lead",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/firstam-lead-data-engineer-780915",
-   "title": "Lead Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "the team you'll join first american home warranty helps homeowners feel more prepared for the unexpected through a wide range of home warranty products and services for home sellers, buyers, and real estate agents. join a team committed to helping consumers protect their savings from unexpected repair and replacement costs for important home systems and appliances. whether you work with homeowners, sales partners, service providers, operations, or internal teams, your work will help make homeownership easier to manage when customers need support most. along the way, you’ll have the freedom and support to innovate, collaborate, and grow professionally alongside people who genuinely care about your success.&#xa;&#xa; the impact you'll make the lead data engineer provides hands-on technical leadership for the design, development, deployment, and operation of data solutions that support analytics and reporting. this role connects business and reporting requirements to dimensional and semantic model designs, then works backward to define and deliver the source data, transformations, and engineering solutions needed to support them. working closely with data engineers, the data modeler, report developers, and business partners, the lead data engineer guides technical work, mentors team members, and helps ensure that data solutions are reliable, maintainable, and aligned with business needs.&#xa;&#xa; how you’ll contribute provide hands-on technical leadership in the design, development, testing, deployment, and support of data pipelines, transformations, and reusable engineering solutions. partner with report developers, the data modeler, business partners, and other team members to clarify requirements and translate them into data designs and engineering deliverables. collaborate on dimensional and semantic model designs, including reviewing facts, dimensions, relationships, grain, and shared dimensions across business processes. provide constructive peer review to help ensure models support intended reporting and analytical needs. work backward from reporting and model requirements to identify source data, dependencies, transformation logic, data structures, and work needed across the data platform, including the gold layer. lead engineering participation in sprint planning and execution, helping the team estimate work, manage dependencies, track progress, and address blockers. maintain visibility into planned and operational engineering work in jira, including progress, dependencies, blockers, and changes in scope. communicate risks and escalate decisions when needed. design and develop data engineering solutions using python, sql, spark, and pyspark, applying sound engineering practices to build reliable and maintainable data products. use git and github to manage source code, peer reviews, and version control. develop and improve ci/cd practices that support testing and deployment of data engineering solutions. coordinate and execute deployments a"
-  },
-  "archived": true
+  "title": "Senior Software Engineer, Data Governance (United States)"
  },
- "1001292405242_8245": {
-  "chat": "Python Job | Вакансии | Стажировки",
-  "chat_id": -1001292405242,
-  "msg_id": 8245,
-  "date": "2026-12-31T15:10:06+00:00",
-  "link": "https://t.me/job_python/8245",
-  "text": "#middle #200k #офис\n\nГазпром добыча Надым\nMiddle/middle+ fullstack-разработчик (Python / TypeScript)\nот 180 000 до 250 000 ₽\nПолная занятость\nФормат работы: офис (Санкт-Петербург)\n\n☑️ Наши пожелания к кандидатам\n-Коммерческий опыт разработки на Python от 5 лет (уровень middle/middle+)\n-Уверенное владение асинхронным Python и одним из веб-фреймворков (FastAPI, Litestar, aiohttp)\n-PostgreSQL: проектирование схемы, оптимизация запросов, миграции; - Frontend на TypeScript с React или Vue 3, сборка через Vite\n-Опыт работы с COM, CLI или API; - Python-стек анализа данных: NumPy, SciPy, pandas\n-Опыт работы с REST API как со стороны сервера, так и со стороны клиента\n-Опыт построения фоновых задач и очередей: таймауты, ретраи, восстановление после сбоя\n-Linux на уровне продвинутого пользователя: systemd, nginx, разбор логов, диагностика\n-Git, code review, работа в команде над общей кодовой базой\n-Умение работать с неполными требованиями и задавать уточняющие вопросы\n\n☑️ Будет плюсом\n-Временные ряды: TimescaleDB, ClickHouse или аналоги\n-Промышленная автоматизация, SCADA, историки данных, интеграция инженерного ПО\n-Нефтегазовая отрасль: добыча, подготовка газа, промысловая телеметрия, материальный баланс\n-Астра Linux, отечественные средства защиты информации, работа в изолированных контурах\n-Визуализация данных: Apache ECharts, D3, работа с SVG-мнемосхемами; Windows-разработка (для задач моста к Aspen HYSYS)\n\nКонтакты: vacancy@nadym-dobycha.gazprom.ru\n\nPython Job  в Telegram | в VK | в Max",
+ "1001454051708_1119": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1119,
+  "date": "2026-12-31T16:04:44+00:00",
+  "link": "https://t.me/dataeng_jobs/1119",
+  "text": "Senior Software Engineer, Data Governance (United States)\nTRM Labs\n📍 Remote (United States) · United States\n💰 US$230k–240k / year\n🧰 Iceberg · Spark\nTRM Labs is hiring a Senior Software Engineer for its Data Platform team to build data governance systems for onchain and offchain data at petabyte scale. The role covers access control, data protection, lineage, catalogs, data quality, and self-serve governance for engineers and AI agents. It is remote in the United States with a stated base salary range of USD 230,000 to USD 240,000.\n🔗 View the job",
   "tags": [
-   "ru-company"
+   "remote"
   ],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Газпром добыча Надым",
+  "title": "Senior Software Engineer, Data Governance (United States)"
+ },
+ "1001454051708_1120": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1120,
+  "date": "2026-12-31T16:05:44+00:00",
+  "link": "https://t.me/dataeng_jobs/1120",
+  "text": "Staff Software Engineer, Data Governance (United States)\nTRM Labs\n📍 Remote (United States) · United States\n💰 US$230k–240k / year\n🧰 Iceberg · Spark\nTRM Labs is hiring a Staff Software Engineer, Data Governance to build data platform governance systems for onchain and offchain data. The role covers access control, data protection, lineage, catalog, data quality, contracts, and self-serve governance for people and AI agents. It is a remote position for candidates in the United States with a stated base salary range of $230,000 to $240,000.\n🔗 View the job",
+  "tags": [
+   "contract",
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Staff Software Engineer, Data Governance (United States)"
+ },
+ "1001454051708_1121": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1121,
+  "date": "2026-12-31T16:06:44+00:00",
+  "link": "https://t.me/dataeng_jobs/1121",
+  "text": "Data Engineer (Mid-Senior)\nNorrin Oy\n📍 Remote · Hybrid · Helsinki, Uusimaa, Finland\n🧰 Databricks · Microsoft Fabric · Azure Data Factory · Synapse\nNorrin is hiring a mid-senior Data Engineer in Helsinki to design and build scalable data pipelines, integrations, and modern data platforms for client projects. The role uses Azure, Databricks, and Microsoft Fabric, and requires strong SQL, Python, PySpark, and data engineering experience. It is a hybrid position with remote flexibility and requires fluent Finnish and English.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer (Mid-Senior)",
   "archived": true
  }
 }
