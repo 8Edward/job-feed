@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 94 дн."
+   "why": "висит 95 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1209,7 +1209,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_213481c5409b": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1481,7 +1481,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "1002129026036_358704": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 100 дн."
+   "why": "висит 101 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -5909,20 +5909,6 @@
   "date": "2026-12-01T14:29:44.312000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/140034475 | RDP.RU | Senior/Tech Lead Data Engineer | Москва |  | posted: 2026-12-01",
-  "status": "new",
-  "fav": false
- },
- "w_2039ada150db": {
-  "source": "web",
-  "title": "Инженер данных и внутренних инструментов",
-  "company": "Adam Frost",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/140016153",
-  "date": "2026-12-01T11:56:02.856000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/140016153 | Adam Frost | Инженер данных и внутренних инструментов | Москва |  | posted: 2026-12-01",
   "status": "new",
   "fav": false
  },
@@ -16884,52 +16870,6 @@
   "source": "tg",
   "title": "Senior Analytics Engineer, Growth Alliance"
  },
- "1002129026036_565136": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565136,
-  "date": "2026-12-31T07:10:56+00:00",
-  "link": "https://t.me/revacancy_global/565136",
-  "text": "🟪 Software Engineer - Cloud Data Platform | 3 year(s) | Middle | IC\n▫️ Guidewire | Insurance software\n▫️ 86k - 164k USD Annually\n▫️ United States of America | San Mateo\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: java, scala, kafka, spark, flink, hadoop, kubernetes, aws\nTags: #purple #it #java\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Software Engineer - Cloud Data Platform 3 year(s) Middle IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/guidewire-software-engineer-cloud-data-platform-780045",
-   "title": "Software Engineer - Cloud Data Platform",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "summary join guidewire’s data platform and analytics team, a group dedicated to building and operating our enterprise-grade, cloud-native data platform that powers mission-critical insights for the world’s leading p&c insurers. we thrive on collaboration, innovation, and a culture that values curiosity and continuous learning. our team leverages the latest in big data and cloud technologies to deliver scalable, reliable, and secure solutions that drive measurable value for our customers. as a software engineer – data platform, you will play a pivotal role in designing and building next-generation, internet-scale data and analytics saas services. we are seeking a hands-on engineer with deep expertise in distributed systems, big data, and cloud-native architectures. this is an exciting opportunity to shape the future of guidewire’s data platform, solve complex engineering challenges, and mentor others while contributing to our mission of delivering transformative innovation and operational excellence. job description what you’ll do design, and implement high-performance, cloud-native data platform and analytics saas services that process billions of real-time data points. development of large-scale, distributed systems using modern big data technologies (kafka, hadoop, spark, flink, hive) and java/scala. drive the design and build of real-time stream processing systems and microservices, ensuring scalability, reliability, and data security. own and resolve complex code defects, and champion best practices in software development and system design. collaborate cross-functionally to deliver solutions aligned with guidewire’s focus on ai, cloud, and data platform adoption. emphasize team wins, strong communication, and agile delivery in a fast-paced environment. at guidewire, we foster a culture of curiosity, innovation, and responsible use of ai—empowering our teams to continuously leverage emerging technologies and data-driven insights to enhance productivity and outcomes. required demonstrated ability to embrace ai and apply it to your current role as well as data-driven insights to drive innovation, productivity, and continuous improvement. 3+ years’ experience in software engineering roles focused on data platforms or data engineering. deep expertise in java, with proficiency in designing and building large-scale distributed systems. strong understanding of distributed systems principles (consistency, availability, durability, reliability, fault-tolerance, consensus algorithms). advanced knowledge of algorithms, data structures, and performance optimization. experience with kubernetes, aws, docker, and infrastructure-as-code tools (terraform/cloudformation). proven ability to design and develop microservices and api-driven systems. excellent technical communication and mentoring skills. eagerness to learn new technologies and a passion for innovation. preferred bs or ms degree in computer science, mathematics, or related field (or equivalent expe"
-  }
- },
- "1002129026036_565137": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565137,
-  "date": "2026-12-31T07:10:57+00:00",
-  "link": "https://t.me/revacancy_global/565137",
-  "text": "🟪 Software Engineer III - Cloud Data Platform | 5 year(s) | Senior | IC\n▫️ Guidewire | Insurance software\n▫️ 132k - 228k USD Annually\n▫️ United States of America | San Mateo\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: java, scala, kafka, spark, flink, hadoop, hive, kubernetes\nTags: #purple #it #java\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Software Engineer III - Cloud Data Platform 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/guidewire-software-engineer-iii-cloud-data-platform-780046",
-   "title": "Software Engineer III - Cloud Data Platform",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "summary job description summary join guidewire’s data platform and analytics team, a group dedicated to building and operating our enterprise-grade, cloud-native data platform that powers mission-critical insights for the world’s leading p&c insurers. we thrive on collaboration, innovation, and a culture that values curiosity and continuous learning. our team leverages the latest in big data and cloud technologies to deliver scalable, reliable, and secure solutions that drive measurable value for our customers. as a software engineer – data platform, you will play a pivotal role in designing and building next-generation, internet-scale data and analytics saas services. we are seeking a hands-on engineer with deep expertise in distributed systems, big data, and cloud-native architectures. this is an exciting opportunity to shape the future of guidewire’s data platform, solve complex engineering challenges, and mentor others while contributing to our mission of delivering transformative innovation and operational excellence. job description what you’ll do architect, design, and implement high-performance, cloud-native data platform and analytics saas services that process billions of real-time data points. development of large-scale, distributed systems using modern big data technologies (kafka, hadoop, spark, flink, hive) and java/scala. drive the design and build of real-time stream processing systems and microservices, ensuring scalability, reliability, and data security. own and resolve complex code defects, and champion best practices in software development and system design. collaborate cross-functionally to deliver solutions aligned with guidewire’s focus on ai, cloud, and data platform adoption. emphasize team wins, strong communication, and agile delivery in a fast-paced environment. at guidewire, we foster a culture of curiosity, innovation, and responsible use of ai—empowering our teams to continuously leverage emerging technologies and data-driven insights to enhance productivity and outcomes. required demonstrated ability to embrace ai and apply it to your current role as well as data-driven insights to drive innovation, productivity, and continuous improvement. 5+ years’ experience in software engineering roles focused on data platforms or data engineering. deep expertise in java, with proficiency in designing and building large-scale distributed systems. strong understanding of distributed systems principles (consistency, availability, durability, reliability, fault-tolerance, consensus algorithms). advanced knowledge of algorithms, data structures, and performance optimization. experience with kubernetes, aws, docker, and infrastructure-as-code tools (terraform/cloudformation). proven ability to design and develop microservices and api-driven systems. excellent technical communication and mentoring skills. eagerness to learn new technologies and a passion for innovation. preferred bs or ms degree in computer science, mathematics, o"
-  }
- },
  "1002129026036_565313": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17137,5 +17077,80 @@
    "countries": [],
    "text": "at bloom energy, our vision for a world powered by clean, reliable, and affordable energy is more than just a dream—we’re making it reality. for over two decades, we’ve been at the forefront of the global energy transition, pioneering solutions that empower critical industries to thrive in a rapidly digitizing, energy-intensive world. from revolutionizing power for ai-driven data centers to ensuring resilience for hospitals, electric grids, manufacturing facilities, and utilities, our solid oxide fuel cell (sofc) and solid oxide electrolyzer (soec) technologies are redefining what’s possible by delivering energy abundance for all. with more than 30,000 fuel cell modules deployed worldwide, we are the trusted partner for fortune 100 companies and innovators alike. our cutting-edge solutions enable unparalleled “time-to-power” capabilities, reliability, and sustainability, ensuring our customers remain ahead in a world where soaring energy demand and intensifying energy scarcity are rapidly becoming the new norm. at bloom, we thrive on collaboration, bold thinking, and relentless innovation. we believe that, together, we can create a brighter, more sustainable future while tackling the most pressing challenges of the 21st century. at bloom energy, we are driving the future of clean, reliable, and affordable energy. we are seeking a sr. staff data engineer to support our manufacturing engineering center of excellence (coe) and multi-site manufacturing scaling initiatives. this role reports to the senior manager of metrology and data analytics and is based in fremont, ca . this is a fully on-site, in office role 5 days a week. role and responsibilities develop and maintain dashboards and visual analytics for manufacturing kpis, including yield, scrap, cost, quality, throughput, and equipment performance. partner with manufacturing, quality, operations, and data teams to define metrics and ensure reporting consistency across sites. build reusable visualizations and analytical tools using approved bi platforms. validate dashboard results against source systems and resolve data quality issues. collaborate with data architecture and engineering teams to leverage standardized data models and governance practices. apply security, access controls, and data protection requirements to reporting solutions. improve dashboard usability, performance, and scalability through continuous user feedback. document kpi definitions, business rules, data sources, and reporting limitations. support executive reviews and manufacturing ramp initiatives with actionable insights. travel to manufacturing sites as needed. skills and experience bachelor's degree in data analytics, computer science, engineering, or related field, or equivalent experience. 7+ years of experience developing dashboards and analytics solutions. strong sql skills and experience working with operational or manufacturing data. experience with power bi, tableau, looker, or similar bi platforms. ability to"
   }
+ },
+ "1002129026036_565465": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565465,
+  "date": "2026-12-31T09:09:55+00:00",
+  "link": "https://t.me/revacancy_global/565465",
+  "text": "🟪 Lead Engineer, Data Platform Engineering | 8 year(s) | Senior | Lead\n▫️ Chipotle | Restaurants\n▫️ 116k - 162.5k USD Annually\n▫️ United States of America | Columbus\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: terraform, azure_devops, azure, snowflake, databricks, dbt, fivetran, power_bi\nTags: #purple #it #sre\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Lead Engineer, Data Platform Engineering 8 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/chipotle-lead-engineer-data-platform-engineering-780419",
+   "title": "Lead Engineer, Data Platform Engineering",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "cultivate a better world food served fast does not have to be a typical fast-food experience. chipotle has always done things differently, both in and out of our restaurants. we are changing the face of fast food, starting conversations, and directly supporting efforts to shift the future of farming and food. we hope you will join us as we continue to learn, evolve, and shape what comes next on our mission to make better food accessible to everyone. the opportunity we are looking for a lead engineer, data platform engineering who will help make our next decade just as revolutionary as our past. if you're one of the super-talented who thrive on change, aren't afraid to take risks, love to make a difference, and want to cultivate a better world, you're the right fit. come grow with us. the lead data platform engineer for enterprise data at chipotle will be a hands-on technical leader driving the maturity, reliability, and security of our platforms. you will advance our terraform-based infrastructure-as-code and azure devops pipelines; establish and govern platform standards and guardrails (rbac, policy-as-code, change management); and build and operate services across our cloud and snowflake environments. you’ll implement platform and data observability and support data catalog/lineage, lead incident response and dr readiness, optimize cost and performance, and mentor and grow engineers. you will partner closely with data engineering, security, and enterprise architecture to modernize how we deploy, maintain, and scale our platforms. location this position will be based in our columbus, oh office 4 days per week (with work from home on friday). remote work is not available for this role. what you’ll do lead hands-on delivery and operations of azure landing zones, private networking (private endpoints), and data platform foundations using terraform across multiple subscriptions and regions. define and enforce platform standards, guardrails, and policy-as-code, and govern environment approvals in azure devops. build and maintain reusable, tested terraform modules and azure devops pipeline templates that enable self-service provisioning for azure and snowflake. establish observability and sre practices, including slos; lead incident response and disaster recovery readiness as a primary hands-on troubleshooter. implement data observability and cataloging (quality checks, lineage, metadata governance, access controls), integrated with ci/cd and platform guardrails. optimize cost, performance, and reliability across the data stack through budgets, alerts, right-sizing, and resource monitors. mentor engineers through design and code reviews while contributing to and coordinating delivery with data engineering and security teams. what you’ll bring to the table ba/bs and 8–10+ years of relevant experience, or an equivalent combination of education and experience preferred. expert terraform skills (module design, state strategy, testing, policy-as-code) with"
+  }
+ },
+ "1002129026036_565466": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565466,
+  "date": "2026-12-31T09:09:55+00:00",
+  "link": "https://t.me/revacancy_global/565466",
+  "text": "🟪 Senior Engineer, Analytics Engineering | 5 year(s) | Senior | IC\n▫️ Chipotle | Restaurants\n▫️ 99k - 138k USD Annually\n▫️ United States of America | Newport Beach\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, snowflake, power_bi, python\nTags: #purple #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Engineer, Analytics Engineering 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/chipotle-senior-engineer-analytics-engineering-780420",
+   "title": "Senior Engineer, Analytics Engineering",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "cultivate a better world food served fast does not have to be a typical fast-food experience. chipotle has always done things differently, both in and out of our restaurants. we are changing the face of fast food, starting conversations, and directly supporting efforts to shift the future of farming and food. we hope you will join us as we continue to learn, evolve, and shape what comes next on our mission to make better food accessible to everyone. the opportunity chipotle is building a modern analytics engineering function that serves as the foundation for enterprise analytics, data science, and ai-enabled decision-making. as senior analytics engineer, you will be a hands-on builder and owner of analytics-layer data products that turn curated enterprise data into trusted, reusable business insight. you will develop semantic models and the business context around them so dashboards, self-service analytics, and ai all draw on one consistent definition of the business, and build/manage ai agents that reason over governed business metrics. as the team expands into analytic applications, you will help design and build the next generation of interactive, data-driven tools for the business. you will partner closely with data science, data engineering, product & technology, and business teams to ensure that metrics are consistent, pipelines are reliable, and insights are delivered in a way that is performant, secure, and understandable to stakeholders across the enterprise. you will also use ai-assisted engineering tools to accelerate your work, mentor analysts and engineers, and serve as a go-to technical resource within your domain. location this position will be based in our newport beach, ca office 4 days per week (with work from home on friday). remote work is not available for this role. what you’ll do analytics engineering & data product development: design, build, and maintain shared analytics-layer datasets and views that support bi, ai, and analytic application use cases. translate business requirements into reusable, maintainable analytics logic built on curated enterprise data, applying secure-by-design access controls and tuning for performance and cost. semantic models, context engineering & metric governance: build and own semantic models for assigned business domains, including metric definitions, kpi logic, grain, polarity, and thresholds. apply context engineering to curate the business context ai agents rely on, including synonyms, business definitions, verified queries, and reference documents, so agents return accurate, consistent answers. implement semantic governance practices (certification, change control) to keep metric logic consistent across dashboards, self-service analytics, and ai agents. ai agents, orchestration & enablement: build, configure, and maintain ai agents, including instructions, tool selection, and routing across structured data, unstructured content, and custom tools. evaluate agent quality through test ques"
+  }
+ },
+ "1002129026036_565520": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565520,
+  "date": "2026-12-31T10:00:44+00:00",
+  "link": "https://t.me/revacancy_global/565520",
+  "text": "🟨 Data Engineer | 3 year(s) | Middle | IC\n▫️ Lean TECHniques | Software Development\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, pyspark, databricks, spark, azure, terraform\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 3 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/lean-techniques-data-engineer-780481",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "maybe you're bored and need a new challenge. or you're sick of all the bureaucracy and just want to focus on building kick-ass software. or maybe you are looking for a job where you can do really great work from anywhere. whatever the reason, we want you to know that lt is different. and not just air quotes \"different,\" but more like \"breathing easy for the first time in a long time\" different. it's a place where you can write your own story and make a difference along the way. at lt, you'll have the freedom and flexibility to do what you think needs to be done, and you'll get to do it while working alongside a team of other curious individuals who love a good challenge too. we're currently looking to add a data engineer to this nerd club of ours. if you're someone who has 3-5 or so years of building production-quality data pipelines with python and pyspark, we'd love to chat. here's what you can expect as a data engineer at lt: you'll work in an ai-assisted engineering workflow, where speed comes from agents and quality comes from guardrails. you'll join forces with 3-5 other team members to deliver high-quality, low-maintenance software solutions that help organizations cement their place in the digital economy. you'll help coach and guide client teams on the best approaches to modern software development in order to create scalable and maintainable applications. you'll use test-driven development practices to help write high-quality code. you'll continue to refine your craft and grow your skills through ongoing training, personal development and other learning opportunities that help you reach your goals. what you'll need: python and pyspark: 3-5 years writing production-quality, typed code, with test-driven development in pytest and linting with ruff. experience with uv or modern python packaging is a plus. databricks and spark: hands-on experience with structured streaming (auto loader, foreachbatch), delta lake, unity catalog, and databricks asset bundles. you can reason through idempotency, deduplication, and late-arriving data. databases: working knowledge of both sql and nosql. azure: experience building, deploying, and running cloud-hosted services, including azure container apps and event-driven messaging (event hubs or similar). you've also used infrastructure as code, preferably terraform. git and ci/cd: you're used to reviewed prs, automated gates, and yaml pipelines in github actions and azure devops. bonus points if you have: c#/.net: working knowledge, including api design and development. you can read, debug, and change an ingest api (contracts, models, serialization, and message publishing) on current .net releases. agentic engineering: day-to-day experience delivering with ai coding agents (claude code, copilot cli, or similar), with guardrails in place. lean techniques is a us-based employer with specific geographic and employment eligibility requirements. us-based work location this position requires employees to reside and "
+  },
+  "archived": true
  }
 }
