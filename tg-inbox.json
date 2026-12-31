@@ -9321,7 +9321,12 @@
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@nearskill/117708939924430808 | @nearskill | 💼 Job Opening! / Business Intelligence and Data Analyst 80 USD/hr, remote and part-time ✅ Building BI dashboards and KPI reports ✅… | mastodon.social |  | posted: 2026-12-01",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_eef0ce7b9579": {
   "source": "web",
@@ -17044,50 +17049,65 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_564617": {
+ "1002129026036_564679": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 564617,
-  "date": "2026-12-31T02:34:41+00:00",
-  "link": "https://t.me/revacancy_global/564617",
-  "text": "⬜️ Power BI Developer | IC\n▫️ Planet Technologies | IT services\n▫️ United States of America | Washington\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, power_platform\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "msg_id": 564679,
+  "date": "2026-12-31T03:03:39+00:00",
+  "link": "https://t.me/revacancy_global/564679",
+  "text": "🟥 Senior BI Developer | Senior | IC\n▫️ BAL\n▫️ United States of America | Dallas\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, power_bi, databricks\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Power BI Developer IC",
+  "title": "Senior BI Developer Senior IC",
   "archived": true,
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/planet-technologies-power-bi-developer-779439",
-   "title": "Power BI Developer",
+   "url": "https://app.rvc.global/vacancy/view/bal-senior-bi-developer-779513",
+   "title": "Senior BI Developer",
    "mode": "",
    "remote": null,
    "only": [],
    "countries": [],
-   "text": "planet technologies, the nation’s leading microsoft services provider to the public sector, is looking for a highly motivated individual to join our growing team as a power bi developer. in this role, you will be supporting impactful projects that benefit our country. in this role you will be using power bi and power platform tools to redevelop existing on-prem reports into automated and more efficient cloud-based products."
+   "text": "title: senior bi developer location: dallas the sr. business intelligence developer is a member of the business intelligence team and is responsible for designing, developing, and maintaining automated reporting solutions that improve operational efficiency, reporting accuracy, and scalability across the firm. this role partners with the business intelligence manager and other bi developers to streamline reporting processes, reduce manual effort, and enhance data accessibility through automation. the sr. bi developer leverages enterprise platforms, including sql-based data environments, power bi, databricks, agentic solutions, and other automation technologies to deliver reliable, timely, and consistent business reporting solutions."
   }
  },
- "1002129026036_564669": {
+ "1002129026036_564683": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
-  "msg_id": 564669,
-  "date": "2026-12-31T02:53:07+00:00",
-  "link": "https://t.me/revacancy_global/564669",
-  "text": "🟥 Senior Analytics Engineer | 5 year(s) | Senior | IC\n▫️ Circle K | Retail\n▫️ Poland | Warsaw\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: power_bi, dax, powerquery, sql, microsoft_fabric, databricks, snowflake\nTags: #red #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "msg_id": 564683,
+  "date": "2026-12-31T03:04:09+00:00",
+  "link": "https://t.me/revacancy_global/564683",
+  "text": "🟨 Data Engineer | 2 year(s) | Middle | IC\n▫️ Betsson Group | Online gambling\n▫️ Malta\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: snowflake, airflow, aws, iceberg, sql, kafka, python\nTags: #yellow #it #data_engineering\n\n👉 Contacts and Full Description",
   "tags": [],
   "status": "new",
   "fav": false,
   "source": "tg",
-  "title": "Senior Analytics Engineer 5 year(s) Senior IC",
+  "title": "Data Engineer 2 year(s) Middle IC",
   "archived": true,
   "orig": {
-   "url": "https://app.rvc.global/vacancy/view/circle-k-senior-analytics-engineer-779500",
-   "title": "Senior Analytics Engineer",
+   "url": "https://app.rvc.global/vacancy/view/betsson-group-data-engineer-779517",
+   "title": "Data Engineer",
    "mode": "",
    "remote": null,
    "only": [],
    "countries": [],
-   "text": "job description we are seeking a highly skilled and experienced senior bi engineer with expertise in microsoft technology to join our dynamic team. the ideal candidate will be responsible for designing, developing, and maintaining business intelligence solutions using microsoft tools and technologies. this role will involve collaborating with cross-functional teams to gather requirements, design data models, and implement scalable bi solutions to support business objectives. key responsibilities: 1. design and development of bi solutions: architect, design, and develop end-to-end business intelligence solutions using microsoft bi stack. design, develop, and maintain end-to-end business intelligence solutions. define data models, metrics, and kpis for reporting and analytics. leading efforts to design and optimize scalable multidimensional and tabular data models using ssas to support interactive analytics and reporting. proficient in dax, power query, sql, and graphical design of power bi presentation layer to create and design intuitive and interactive reports and dashboards using power bi to enable data-driven decisions. 2. project management and collaboration: manage the design of project deadlines, priorities, and deliverables using expertise. collaborate with other departments and teams to complete cross-departmental projects. excellent communication skills; must discuss requirements effectively with stakeholders. serve as a best practices resource for bi initiatives in the organization. conduct training and user-group sessions on modern bi tools and methodologies. mentoring and guiding junior team members on bi development best practices. 3. administration and documentation: monitor and administrate the power bi service capacities. troubleshoot, debug, and tune bi solutions (reports, cubes, and semantic models) to ensure optimal performance and reliability. experience defining bi framework models, semantic layers, and metadata repositories to support data governance and administration. responsible for documenting contents in a data warehouse and metadata storage. acts as the escalation point for power bi-related issues. creating technical documentation for bi tools. qualifications: bachelor’s degree in computer science, engineering, or related field. 5-7 years of experience designing and developing business intelligence solutions using microsoft bi stack. strong proficiency in sql, ssas/aas tabular modeling, dax, power bi, paginated reports, power bi gateway, service, and security. experience working with azure-based bi solutions, including azure sql, azure synapse, data factory, blob storages & data lakes. experience with power bi services, admin portal, and capacity governance. experience designing and querying snowflake databases and delivering analytics through power bi reports excellent problem-solving and analytical skills. strong communication and collaboration skills. hands-on experience with etl development and data integration. st"
+   "text": "title: data engineer location: malta the wow this role will contribute in designing and developing our platform to fulfil the business needs and to also improve our systems. within this capacity you will have the chance to design new data pipelines, maintain platforms hosted on data streams for batch and real-time loading and real-time visualisations. a taster of what you will be involved with: maintaining and evolving our existing data platform; building processes to ingest data from kafka, apis and databases using aws msk connect. development and maintenance of real-time data processing applications using frameworks like spark structured streaming and kafka streams. applying transformations to data streams; being involved in data modelling following standards e.g. inmon, kimball, data vault; ensuring data quality by verifying data consistency and accuracy; keeping up to date on research and development of new technologies and techniques to enhance our data platform; have an investigative mindset to be able to troubleshoot – thinking outside the box when it comes to troubleshooting problems and incident management; full ownership on projects and tasks assigned together with being able to work within a team; able to document well processes and perform knowledge sharing sessions what we are looking for: must haves: experience with modern cloud database technologies such as snowflake ; experience with orchestrating data pipelines using airflow ; experience with aws glue ; experience with apache iceberg; experience with sql , and data integration tools experience with any programming language like python or scala; knowledge on aws services like s3/lambda/api gateways/dms/rds; development experience in both microsoft , and linux/cloud environments; have strong analytical and problem-solving skills nice to have: familiar with data warehousing concepts and data modelling techniques such as inmon, kimball, data vault; familiar with aws services such as msk and emr; familiarity with containerization and orchestration technologies such as docker and kubernetes . familiarity with time-series or analytics databases such as elasticsearch ; familiar with data streaming using technologies such as kafka ; familiar with software versioning tools like git ; familiar with infrastructure scripting like terraform ; familiar with data monitoring and visualisation tools such as prometheus and grafana, cloudwatch ; scripting – powershell, unix scripting; at least 2 years experience in data engineering; excellent verbal and writing english communication skills; good learning mindset; able to set priorities and multitask what we offer much like riding a rollercoaster, sometimes life at betsson can be lightning fast with twists and turns but always fun! then again, what else would you expect from a business 75% millennial and 1700 strong, spread across 7 offices with 900 based out of our malta hq alone! we recognise it may not be for the faint-hearted, but if you’re a go-"
   }
+ },
+ "1001454051708_1109": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1109,
+  "date": "2026-12-31T03:32:31+00:00",
+  "link": "https://t.me/dataeng_jobs/1109",
+  "text": "Latin America Analytics Engineer I\nInfinite Lambda\n📍 Remote (Argentina, Brazil, Chile) · Brazil · Chile · +1 locations\n🧰 dbt · Git · Tableau · Looker\nThis remote Latin America analytics engineering role supports client engagements by designing and maintaining production dbt projects, analytics marts, and semantic layers. The engineer collaborates with BI teams and stakeholders to build reliable data models, implement data quality practices, and optimize cloud warehouse performance for dashboards and self-service analytics.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Latin America Analytics Engineer I"
  }
 }
