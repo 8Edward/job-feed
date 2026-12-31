@@ -17052,29 +17052,6 @@
   "source": "tg",
   "title": "Extract, Transform, and Load/Data Integration Developer"
  },
- "1002129026036_564337": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 564337,
-  "date": "2026-12-31T00:18:44+00:00",
-  "link": "https://t.me/revacancy_global/564337",
-  "text": "🟪 Sr. Data Engineer - Services Special Projects - Jobs - Careers at Apple | 10 year(s) | Senior | IC\n▫️ Apple | Technology\n▫️ 184.7k - 324.8k USD Annually\n▫️ United States of America | Cupertino\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: spark, kafka, flink, airflow, scala, java, python, aws\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Sr. Data Engineer - Services Special Projects - Jobs - Careers at Apple 10 year(s) Senior ",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/apple-sr-data-engineer-services-special-projects-jobs-careers-at-apple-779117",
-   "title": "Sr. Data Engineer - Services Special Projects - Jobs - Careers at Apple",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "at apple, great ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. our team is building a massive, real-time platform that transforms continuous streams of multimodal data (including structured, image, and log data) into an intelligent, searchable foundation. by enriching this data with language and embedding models, we power critical experiences for billions of apple customers across multiple downstream applications. we are seeking an experienced data engineer with deep expertise in etl/elt, data architecture, and applied ml pipelines to design, build, and operate this infrastructure. as a key member of the team, you will be responsible for creating the massively scalable pipelines that turn raw data into a trusted foundation, driving critical decision-making and operations across the entire system. build and implement batch and streaming etl/elt pipelines that ingest, process, and model data from diverse sources, including unstructured media and real-time event streams, ensuring high reliability, performance, and scalability. develop and maintain kafka-based ingestion and processing pipelines, ensuring reliable data delivery across services and into the data lake. build robust logical and physical data models with a focus on dimensional modeling, versioning, and storage patterns (e.g., parquet, orc) optimized for ingest, reporting, and operational use cases. define and enforce data quality checks, slas, and observability standards to ensure data is accurate, timely, versioned, and trusted by stakeholders. integrate and enrich raw signals with metadata and attribution to power downstream use cases such as analytics, billing, planning, and optimization. implement standard methodologies for data lineage, metadata management, schema governance, versioning, and security in alignment with apple's standards for data protection and privacy. deliver solutions that include logging, anomaly detection, data validation, cleaning, and transformation, with strong emphasis on monitoring, debuggability, and continuous improvement. work closely with ml engineers, data scientists, platform teams, and leadership to translate requirements into scalable, reliable data solutions. help advance the team's data stack, including tooling, frameworks, and standards for development, testing, deployment, and operations. masters degree 10+ years of experience in data engineering, including building and maintaining large-scale etl/elt data pipelines proficiency in data modeling, especially dimensional modeling, and designing schemas optimized for analytics and reporting experience with leveraging databases including sql/nosql databases (including postgres / cassandra / redis) strong experience with distributed data processing frameworks including apache spark strong experience with parallel processing frameworks: bigtable/hadoop strong software engineering fundamentals and proven experience with scala, java hands-on experience wi"
-  }
- },
  "w_73916bdfc4be": {
   "source": "web",
   "title": "⚡ Remote Data Engineer at MKS2 Technologies. ✅ Apply here: https:// jobicy.com/jobs/173616-data-en gineer-3",
@@ -17094,6 +17071,38 @@
    "dataengineering"
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117877930664712628 | @Remotely@mastodon.social | ⚡ Remote Data Engineer at MKS2 Technologies. ✅ Apply here: https:// jobicy.com/jobs/173616-data-en gineer-3 | mastodon.world |  | posted: 2026-12-30",
+  "status": "new",
+  "fav": false
+ },
+ "w_3db66a597bfc": {
+  "source": "web",
+  "title": "Аналитик данных, Ozon Select",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/139281759",
+  "date": "2026-12-31T01:35:52.833823+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2026-12-31",
+  "status": "new",
+  "fav": false
+ },
+ "w_16876032e5c9": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "ПАО МТС-Банк",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/724201952522534984",
+  "date": "2026-12-31T01:35:52.835409+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2026-12-31",
   "status": "new",
   "fav": false
  }
