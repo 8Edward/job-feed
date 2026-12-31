@@ -52,7 +52,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   },
   "archived": true
  },
@@ -17024,7 +17024,12 @@
   ],
   "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377 | Lamoda | Аналитик данных в закупки | Москва |  | posted: 2026-10-26",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 65 дн."
+  },
+  "archived": true
  },
  "w_720d72b699fb": {
   "source": "web",
@@ -17038,7 +17043,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-12-16",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 87 дн."
+  },
+  "archived": true
  },
  "w_80d04fbf583e": {
   "source": "web",
@@ -17052,7 +17062,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37560-senior-devops-engineer | Data Driven Lab | Senior DevOps Engineer | Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR |  | posted: 2026-12-14",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 84 дн."
+  },
+  "archived": true
  },
  "w_e7201517c347": {
   "source": "web",
@@ -17068,7 +17083,12 @@
   ],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank | Ozon Банк | Старший инженер данных, Ozon Банк | Удалённо · Москва |  | posted: 2026-12-09",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 87 дн."
+  },
+  "archived": true
  },
  "1002129026036_564958": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
