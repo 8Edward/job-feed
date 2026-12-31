@@ -541,7 +541,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_7ddc68c130da": {
@@ -586,7 +586,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_568fb7027cf3": {
@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 92 дн."
+   "why": "висит 93 дн."
   }
  },
  "w_82d342147843": {
@@ -5986,22 +5986,6 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/big-data-engineer--3633 | Lamoda | Big Data Engineer | Москва |  | posted: 2026-12-02",
-  "status": "new",
-  "fav": false
- },
- "w_fa63d511f6bf": {
-  "source": "web",
-  "title": "BI Platform & Infrastructure Engineer (DataOps/WinOps)",
-  "company": "Lamoda",
-  "location": "Москва",
-  "comp": "",
-  "site": "Lamoda",
-  "link": "https://job.lamoda.ru/vacancies/moskva/bi-platform-and-infrastructure-engineer-data-ops-win-ops--3628",
-  "date": "2026-12-01T10:23:42+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/bi-platform-and-infrastructure-engineer-data-ops-win-ops--3628 | Lamoda | BI Platform & Infrastructure Engineer (DataOps/WinOps) | Москва |  | posted: 2026-12-01",
   "status": "new",
   "fav": false
  },
@@ -16870,35 +16854,6 @@
   "source": "tg",
   "title": "Senior Analytics Engineer, Growth Alliance"
  },
- "1002129026036_565313": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565313,
-  "date": "2026-12-31T07:31:18+00:00",
-  "link": "https://t.me/revacancy_global/565313",
-  "text": "🟪 Data Engineer | 3 year(s) | Middle | IC\n▫️ Ameresco | Energy infrastructure\n▫️ 88.9k - 128.7k USD Annually\n▫️ United States of America | Framingham\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: postgresql, python\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 3 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ameresco-data-engineer-780249",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "ameresco, inc. (nyse: amrc) is a leading energy infrastructure company delivering integrated solutions that provide reliable power and modernize infrastructure. since 2000, we have served as a trusted partner to public and private sector customers across north america, the uk and europe, delivering over $15 billion in solutions and contracting more than 5 gw of energy resources . at ameresco, we integrate energy resources and modernize the built environment through innovative infrastructure solutions that improve reliability, optimize performance, strengthen resilience, and support long-term sustainability. join us in building the infrastructure that powers the future. explore opportunities to make a meaningful impact while growing your career with a company at the forefront of energy innovation. ameresco has an immediate opening for a data engineer . the data engineer builds and maintains the data integration, storage and transformation layer supporting the portfolio. the role serves as a core contributor to the migration of the organization’s cmms from a legacy mysql platform to a modern postgresql architecture, implementing data models supporting asset and work management, and share responsibility for integrations across approximately thirty-six third-party monitoring platforms. development and maintenance responsibilities are shared across the department. initial focus will be the cmms migration and the supporting data models, with the remaining responsibilities phased in as the platform matures. responsibilities: serve as a core contributor to the migration of the cmms platform from legacy mysql to postgresql, ensuring continuity of operations through the transition. implement and maintain the relational schema and data models supporting asset, equipment, work order and performance data, to the architecture established by the department. share responsibility for maintaining integrations across approximately thirty-six third-party monitoring and scada platforms, responding to vendor api changes, authentication failures and schema drift. build and maintain monitoring for data completeness, freshness and connector health, so gaps are detected before they affect operations or reporting. contribute to new platform integrations as the portfolio expands, working alongside the director on platform-specific mapping and validation. contribute to the design and implementation of the time-series storage and aggregation layer supporting performance, production and availability reporting. implement data quality, validation, reconciliation and exception-handling processes across the monitored fleet. work with the senior engineer to translate site performance and availability methodology into production code, including the logic behind exclusion determination and loss attribution. build automated test suites and validation datasets for contractually significant calculations. investigate and resolve data discrepancies across source platforms, and develop dat"
-  },
-  "archived": true
- },
  "1002074546081_824": {
   "chat": "Data Engineer Jobs",
   "chat_id": -1002074546081,
@@ -16911,104 +16866,6 @@
   "fav": false,
   "source": "tg",
   "title": "Другие наши JOB КАНАЛЫ"
- },
- "1002129026036_565352": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565352,
-  "date": "2026-12-31T07:50:00+00:00",
-  "link": "https://t.me/revacancy_global/565352",
-  "text": "🟩 Data Engineer | Junior | IC\n▫️ Athletics - Baseball Operations | Professional sports (baseball)\n▫️ United States of America | Las Vegas\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, snowflake, git\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer Junior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/athletics-baseball-operations-data-engineer-780290",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "title: data engineer location: las vegas, nevada, united states position: data engineer department: baseball administration reporting manager: director, data engineering & mlops status: full-time job classification: exempt location: las vegas, nv about the a's: the a's are a baseball team founded in 1901. they have a rich history, having won nine world series championships and 15 american league pennants. the a's are known for pioneering the \"moneyball\" approach to team-building, which focuses on using statistical analysis to identify undervalued players. in addition to their success on the field, the a's also have a positive and dynamic work culture. they have been recognized twice as the front office sports, best employers in sports. the a’s are defined by their core pillars of being dynamic, innovative, and inclusive. working for the a's offers the opportunity to be part of an innovative organization that values its employees and strives to create a positive work environment. description: the athletics are seeking an entry-level data engineer to help build and maintain the data systems that support baseball operations. working with experienced engineers, analysts, software developers, and baseball staff, you’ll help make data from mlb, external vendors, and internal coaching and scouting reports reliable, timely, and easy to use. this role will contribute to the migration from microsoft sql server to snowflake and help develop the athletics’ bronze, silver, and gold data layers. the role offers hands-on experience building pipelines, checking data quality, and supporting datasets used in baseball research, applications, and machine learning workflows. responsibilities: build, test, and maintain sql and python etl/elt pipelines that load mlb, vendor, coaching, and scouting data into snowflake, with guidance from experienced engineers. support assigned sql server migration tasks by documenting source mappings, updating transformations, comparing results across systems, and helping verify that reports, models, and applications work after cutover. help maintain bronze, silver, and gold data layers by preserving source records, reconciling player and team identifiers across providers, and preparing datasets for downstream users. monitor scheduled jobs and data quality alerts. investigate late, incomplete, or invalid feeds, document findings, and run approved backfills with guidance. help monitor snowflake query performance and warehouse usage, and learn how the team manages access and cost. work with analysts, developers, and baseball staff to understand dataset requirements, validate outputs, and document changes that affect their workflows. participate in code reviews, incorporate feedback, and keep pipeline documentation and recovery procedures current. other duties as assigned qualifications/requirements: bachelor’s degree in computer science, information systems, data engineering, or a related field, or equivalent practical experience. ability"
-  }
- },
- "1002129026036_565353": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565353,
-  "date": "2026-12-31T07:50:30+00:00",
-  "link": "https://t.me/revacancy_global/565353",
-  "text": "🟨 Digital Product Data Engineer | 3 year(s) | Middle | IC\n▫️ Nordic | Consulting\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: azure, mssql, tsql, power_bi, azure_devops, salesforce\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Digital Product Data Engineer 3 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/nordic-digital-product-data-engineer-780291",
-   "title": "Digital Product Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "make a difference. be happy. grow your career. digital product data engineer primary function/general purpose of position nordic consulting partners, inc., headquartered in madison, wi, has an opening available for a digital product data engineer . company headquartered in madison, wisconsin. residence and remote work permitted from anywhere within the u.s., travel less than 10% to company headquarters office and clients. duties: the digital product data engineer is responsible for building and operationalizing data necessary for team and client initiatives, following industry standard best practices and incorporating modern data management tools. the primary focus will be designing, building, managing, and optimizing data pipelines. key responsibilities collaborate with data analysts and other data consumers and application developers to optimize data pipelines, models, and algorithms for data quality, security, and governance, with an emphasis on production implementations that lead to productivity gains; solicit, understand, and ensure compliance with data governance and data security requirements while creating and improving integrated and reusable data pipelines to enable faster data access and improved time-to-solution for data integration and analytics initiatives; drive automation through use of innovative and modern tools, techniques, and architectures to partially or completely automate the data preparation and integration; minimize manual and error-prone processes to improve quality and productivity; educate and train on new data initiatives and how to address them; apply domain expertise in addressing new requirements and propose appropriate and innovative means of ingesting, preparation, integration, and operationalization to meet requirements; and support engineering communities of practice (cop) to expand influence and quality across the digital organization. skills and experience bachelor’s degree in information systems, mathematics, data management, computer science, or closely related (foreign equivalent degree accepted). 3 years of experience in each of the following: as a data engineer or closely related; designing, building, deploying, and troubleshooting data extract and load jobs using azure data factory; in microsoft sql server / managed sql instance implementation in azure, data modeling and design; building db objects, authoring and troubleshooting sql queries, stored procedures, and etl processes; writing complex t-sql queries, demonstrated knowledge of dml, ddl, triggers, common table expressions (cte), query tuning, and performance optimization; in foundational data management practices including: implementation and/or support activity of data hub architecture, and supporting processes of data operations, integration, and governance, and demonstrated ability to design, build, manage, and automate pipelines for data structures encompassing data transformation, data models, schemas, metadata, and workload management; wo"
-  },
-  "archived": true
- },
- "1002129026036_565417": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565417,
-  "date": "2026-12-31T08:32:05+00:00",
-  "link": "https://t.me/revacancy_global/565417",
-  "text": "🟥 Senior Manager, AI & Data Platform Engineering - Specialty Distribution | 8 year(s) | Senior | Lead\n▫️ Brown & Brown | Insurance brokerage\n▫️ United States of America | Plano\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: databricks, azure, python, sql, pyspark\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Manager, AI & Data Platform Engineering - Specialty Distribution 8 year(s) Senior L",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/brown-brown-senior-manager-ai-data-platform-engineering-specialty-distribution-780364",
-   "title": "Senior Manager, AI & Data Platform Engineering - Specialty Distribution",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "built on meritocracy, our unique company culture rewards self-starters and those who are committed to doing what is best for our customers. brown & brown is seeking a senior manager, ai & data platform engineering - specialty distribution to join our growing team in plano, tx! about brown & brown brown & brown, inc. is a leading global insurance brokerage and risk management firm, founded in 1939 and headquartered in daytona beach, florida. the company is recognized as one of the top insurance brokerages globally and has delivered sustained high growth over many years through a combination of strong organic performance and an active, disciplined acquisition strategy. operating through a decentralized and entrepreneurial model, brown & brown provides a broad range of insurance and risk solutions through two segments: retail and specialty distribution. the firm supports businesses, public sector organizations, and individuals across property & casualty, employee benefits, and personal insurance, combining the scale and financial strength of a global broker with locally empowered businesses, a strong ownership culture, and a continued focus on performance, integration, and long-term value creation. specialty distribution segment the specialty distribution segment, branded as arrowhead intermediaries, brings together industry-leading capabilities to form a global insurance distribution platform that offers deep specialization, scale and innovation across wholesale brokerage, program administration and specialty insurance. the organization includes more than 7,000 dedicated teammates and a collective portfolio exceeding $20 billion in premium placed. technology solutions vision: to be a premier technology team delivering best-in-class solutions with a business-first mindset mission: we deliver global, secure, innovative and reliable technology solutions that enhance customer experience, empower our teammates, and drive growth values: people-first, integrity, innovation, respect, grit, teamwork how you will contribute: the senior manager, ai & data platform engineering leads the specialty distribution ai & data platform engineering team and is accountable for the architecture, engineering standards, and hands-on delivery of enterprise-grade data and ai products on our databricks and azure platform. this role enables the business to consume trusted data, analytics, reporting, insights, automation, and ai solutions that improve decision-making, operational performance, customer experience, and growth. this role acts as a critical bridge between specialty distribution data and analytics products and the enterprise data platform teams, ensuring the line of business realizes full value from both. this is a player-coach role. this leader will lead a small team of approximately four engineers while spending roughly half of their time hands-on: designing the data platform architecture, building and reviewing pipelines and platform code, and delivering ai solut"
-  }
- },
- "1002129026036_565422": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565422,
-  "date": "2026-12-31T08:33:36+00:00",
-  "link": "https://t.me/revacancy_global/565422",
-  "text": "🟥 Senior Analytics Engineer - 12-month FTC | Senior | IC\n▫️ Lego | Toys and games\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, databricks, git\nTags: #red #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Analytics Engineer - 12-month FTC Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/lego-senior-analytics-engineer-12-month-ftc-780369",
-   "title": "Senior Analytics Engineer - 12-month FTC",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "job description as a senior analytics engineer at the lego group, you’ll play a key role in our digital transformation, migrating and modernising data pipelines onto lego nexus, our databricks-based data foundation. in this 12-month fixed-term role, you’ll combine hands-on engineering expertise with the opportunity to shape better ways of working, improve data quality and establish scalable engineering practices. your impact will go beyond delivering migrations, helping build a more reliable, efficient and future-ready data platform. we're pleased to share that we offer a hybrid working week arrangement called best of both , requiring 3 days in the office location and 2 days from home. the closing date for applications will be 8th january 2027 . no relocation or visa support is offered for this position. core responsibilities lead the continued migration and modernisation of data pipelines from legacy platforms onto lego nexus, ensuring reliable, high-quality delivery. design, develop and optimise scalable data pipelines using databricks and modern data engineering practices. improve data quality and reliability through robust testing, monitoring, validation and documentation. establish reusable engineering standards , frameworks and best practices to improve consistency, efficiency and maintainability. identify and reduce legacy dependencies , simplifying the data landscape and improving long-term platform performance. collaborate with engineering teams and stakeholders to embed improved processes, share knowledge and support adoption of the new technology foundation. drive continuous improvement , leaving behind sustainable solutions, stronger engineering capabilities and more efficient ways of working beyond the 12-month assignment. do you have what it takes? strong sql and data modelling expertise , with proven experience designing, transforming and maintaining scalable analytical data models. hands-on production data engineering experience , building, testing, troubleshooting and maintaining reliable data pipelines, with a strong focus on data quality. solid engineering practices , including git-based development, code reviews, automated testing and a commitment to writing clean, maintainable code. ownership and problem-solving skills , with the ability to understand complex data dependencies, work independently and deliver robust solutions from concept through to production. a collaborative and continuous improvement mindset , able to communicate effectively with technical and business stakeholders, challenge existing approaches and balance delivery priorities with opportunities to simplify and modernise. applications are reviewed on an ongoing basis. however, please note we do amend or withdraw our jobs and reserve the right to do so at any time, including prior to any advertised closing date. so, if you're interested in this role we encourage you to apply as soon as possible. what’s in it for you? here is what you can expect: family care "
-  }
  },
  "w_74dfb67766f7": {
   "source": "web",
@@ -17152,5 +17009,104 @@
    "text": "maybe you're bored and need a new challenge. or you're sick of all the bureaucracy and just want to focus on building kick-ass software. or maybe you are looking for a job where you can do really great work from anywhere. whatever the reason, we want you to know that lt is different. and not just air quotes \"different,\" but more like \"breathing easy for the first time in a long time\" different. it's a place where you can write your own story and make a difference along the way. at lt, you'll have the freedom and flexibility to do what you think needs to be done, and you'll get to do it while working alongside a team of other curious individuals who love a good challenge too. we're currently looking to add a data engineer to this nerd club of ours. if you're someone who has 3-5 or so years of building production-quality data pipelines with python and pyspark, we'd love to chat. here's what you can expect as a data engineer at lt: you'll work in an ai-assisted engineering workflow, where speed comes from agents and quality comes from guardrails. you'll join forces with 3-5 other team members to deliver high-quality, low-maintenance software solutions that help organizations cement their place in the digital economy. you'll help coach and guide client teams on the best approaches to modern software development in order to create scalable and maintainable applications. you'll use test-driven development practices to help write high-quality code. you'll continue to refine your craft and grow your skills through ongoing training, personal development and other learning opportunities that help you reach your goals. what you'll need: python and pyspark: 3-5 years writing production-quality, typed code, with test-driven development in pytest and linting with ruff. experience with uv or modern python packaging is a plus. databricks and spark: hands-on experience with structured streaming (auto loader, foreachbatch), delta lake, unity catalog, and databricks asset bundles. you can reason through idempotency, deduplication, and late-arriving data. databases: working knowledge of both sql and nosql. azure: experience building, deploying, and running cloud-hosted services, including azure container apps and event-driven messaging (event hubs or similar). you've also used infrastructure as code, preferably terraform. git and ci/cd: you're used to reviewed prs, automated gates, and yaml pipelines in github actions and azure devops. bonus points if you have: c#/.net: working knowledge, including api design and development. you can read, debug, and change an ingest api (contracts, models, serialization, and message publishing) on current .net releases. agentic engineering: day-to-day experience delivering with ai coding agents (claude code, copilot cli, or similar), with guardrails in place. lean techniques is a us-based employer with specific geographic and employment eligibility requirements. us-based work location this position requires employees to reside and "
   },
   "archived": true
+ },
+ "w_781bc97cc8c2": {
+  "source": "web",
+  "title": "Инженер данных",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/42128",
+  "date": "2026-12-31T10:42:59.846097+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/42128 | Wildberries (RWB) | Инженер данных | Удалённо · Москва |  | posted: 2026-12-31",
+  "status": "new",
+  "fav": false
+ },
+ "w_f8dbc2c85276": {
+  "source": "web",
+  "title": "Аналитик данных",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/38335",
+  "date": "2026-12-31T10:42:59.847051+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/38335 | Wildberries (RWB) | Аналитик данных | Москва |  | posted: 2026-12-31",
+  "status": "new",
+  "fav": false
+ },
+ "w_38d745a4f4d2": {
+  "source": "web",
+  "title": "Data / DWH / Data Engineer",
+  "company": "БизнесМатика",
+  "location": "Удалённо · от 270 000 до 320 000 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1558670/data-dwh-data-engineer",
+  "date": "2026-12-31T10:42:59.891913+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1558670/data-dwh-data-engineer | БизнесМатика | Data / DWH / Data Engineer | Удалённо · от 270 000 до 320 000 руб. |  | posted: 2026-12-31",
+  "status": "new",
+  "fav": false
+ },
+ "w_a4a853b519c4": {
+  "source": "web",
+  "title": "Senior Разработчик BI/ DWH",
+  "company": "ПРОКАТТ",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1558651/senior-razrabotchik-bi-dwh",
+  "date": "2026-12-31T10:42:59.892467+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1558651/senior-razrabotchik-bi-dwh | ПРОКАТТ | Senior Разработчик BI/ DWH | Удалённо |  | posted: 2026-12-31",
+  "status": "new",
+  "fav": false
+ },
+ "w_a433dee8b8d6": {
+  "source": "web",
+  "title": "Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit",
+  "company": "Jobgether",
+  "location": "Germany",
+  "comp": "",
+  "site": "Arbeitnow",
+  "link": "https://www.arbeitnow.com/jobs/companies/jobgether/cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833",
+  "date": "2026-12-31T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://www.arbeitnow.com/jobs/companies/jobgether/cloud-ai-data-engineer-databricks-remote-deutschlandweit-germany-487833 | Jobgether | Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit | Germany | posted: 2026-12-31",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false
+ },
+ "1002129026036_565566": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565566,
+  "date": "2026-12-31T10:58:00+00:00",
+  "link": "https://t.me/revacancy_global/565566",
+  "text": "🟪 Data Engineer Technical Lead | 5 year(s) | Senior | Lead\n▫️ Pnc | Financial Services\n▫️ 91k - 185.9k USD Annually\n▫️ United States of America | Strongsville, Pittsburgh\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: hadoop, spark, hive, trino, iceberg, airflow, python\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer Technical Lead 5 year(s) Senior Lead",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/pnc-data-engineer-technical-lead-780540",
+   "title": "Data Engineer Technical Lead",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "overview at pnc, our people are our greatest differentiator and competitive advantage in the markets we serve. we are all united in delivering the best experience for our customers. we work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. as a data engineer technical lead you can be based in pittsburgh pa or strongsville oh and report into a software engineering manager sr. ***pnc will not provide sponsorship for employment visas or participate in stem opt for this position.*** we are seeking an experienced data engineer technical lead to lead the design, build, and operation of data movement, control, and reconciliation pipelines within our on-premises d&a data ecosystem. you will guide a team of engineers delivering high-throughput, low-latency data services that connect relational data warehouses, legacy hadoop infrastructure, and modern on-premises lakehouse environments. you will set engineering standards that ensure high availability, strict enterprise security, and accurate, audited data movement across networks and private storage clusters, while partnering with architecture and product leadership to deliver business priorities through monthly releases. key responsibilities technical leadership & delivery provide technical leadership and mentorship to the data engineering team, setting direction for the evolution of data pipelines and control frameworks within the dna data ops ecosystem. partner with architecture leadership to shape the technical roadmap for all applications and ensure engineering and technical priorities are appropriately planned. work with product owners to prioritize and deliver business priorities on time through monthly releases. participate in requirements-gathering sessions, translate client needs into technical designs, and create, present, and obtain signoff on design documents. lead code reviews and proofs of concept that evaluate new technologies and improve the current platform. ensure compliance with architecture and technology standards, and manage exceptions and vulnerabilities. data movement & control engineering control and reconciliation frameworks: build automated, enterprise-wide data validation (source-to-target row count verification, checksum validation, threshold alerting, and schema evolution tracking) across internal networks. dual orchestration: implement and operate workflows that bridge enterprise job scheduling (control-m for batch and legacy workflows) with programmatic dag orchestration. auditability and lineage: maintain complete operational metadata, structural tracking, and end-to-end data lineage across all internal data movement paths to support regulatory compliance. lakehouse, catalog & query engineering catalog governance: implement and maintain the centralized rest catalog for apache iceberg tables, enforcing role-based access control (rbac) and credential sco"
+  }
  }
 }
