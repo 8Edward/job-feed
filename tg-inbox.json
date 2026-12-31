@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 100 дн."
+   "why": "висит 101 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_983610b51830": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "w_076b08a90289": {
@@ -16884,111 +16884,6 @@
   "source": "tg",
   "title": "Senior Analytics Engineer, Growth Alliance"
  },
- "w_6a7cfabf3cf3": {
-  "source": "web",
-  "title": "Аналитик данных Такси",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/32795",
-  "date": "2026-12-31T04:39:42.830112+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/32795 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 71 дн."
-  },
-  "archived": true
- },
- "w_b40fe09c2f0e": {
-  "source": "web",
-  "title": "Data analyst (Внутренний контроль)",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40199",
-  "date": "2026-12-31T04:39:42.830709+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 68 дн."
-  },
-  "archived": true
- },
- "w_3c2887f71bb7": {
-  "source": "web",
-  "title": "Data Analyst в Сортировочный Центр",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/39905",
-  "date": "2026-12-31T04:39:42.830980+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 87 дн."
-  },
-  "archived": true
- },
- "w_521a91fc41fd": {
-  "source": "web",
-  "title": "Data analyst в ПВЗ",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/36886",
-  "date": "2026-12-31T04:39:42.831532+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 55 дн."
-  },
-  "archived": true
- },
- "w_63abde86c7d4": {
-  "source": "web",
-  "title": "Аналитик данных (BI)",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40370",
-  "date": "2026-12-31T04:39:42.832207+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
  "w_429f21d9e425": {
   "source": "web",
   "title": "BI-аналитик в ПВЗ",
@@ -17002,86 +16897,6 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 87 дн."
-  },
-  "archived": true
- },
- "w_d7c9f067aef5": {
-  "source": "web",
-  "title": "Аналитик данных в закупки",
-  "company": "Lamoda",
-  "location": "Москва",
-  "comp": "",
-  "site": "Lamoda",
-  "link": "https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377",
-  "date": "2026-10-26T12:53:18+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377 | Lamoda | Аналитик данных в закупки | Москва |  | posted: 2026-10-26",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 65 дн."
-  },
-  "archived": true
- },
- "w_720d72b699fb": {
-  "source": "web",
-  "title": "Аналитик DWH",
-  "company": "МКБ",
-  "location": "Удалённо · Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35836-analitik-dwh",
-  "date": "2026-12-16T09:10:19.506304+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-12-16",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 87 дн."
-  },
-  "archived": true
- },
- "w_80d04fbf583e": {
-  "source": "web",
-  "title": "Senior DevOps Engineer",
-  "company": "Data Driven Lab",
-  "location": "Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37560-senior-devops-engineer",
-  "date": "2026-12-14T08:57:14.124354+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37560-senior-devops-engineer | Data Driven Lab | Senior DevOps Engineer | Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR |  | posted: 2026-12-14",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 84 дн."
-  },
-  "archived": true
- },
- "w_e7201517c347": {
-  "source": "web",
-  "title": "Старший инженер данных, Ozon Банк",
-  "company": "Ozon Банк",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank",
-  "date": "2026-12-09T09:10:16.622746+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank | Ozon Банк | Старший инженер данных, Ozon Банк | Удалённо · Москва |  | posted: 2026-12-09",
   "status": "new",
   "fav": false,
   "reality": {
@@ -17135,5 +16950,207 @@
    "countries": [],
    "text": "we’re looking for people who put their innovation to work to advance our success – and their own. join an organization that ensures a more secure world through connecting and protecting our customers with inventive electrical solutions. join nvent and help convert enterprise data into meaningful financial and operational insights that enable informed business decisions. you will work alongside various departments to build scalable reporting and analytics solutions while boosting data accuracy, consistency, and efficiency. **this is a hybrid role that works 4 days in office and 1 day at home in solon, ohio. ** what you will experience in this position: build, implement, maintain, and support enterprise data, reporting, and analytics solutions. carry out in-depth examinations of sales, financial, and operational data to offer actionable insights and assist in making informed business decisions. build and update data models to aid sales reporting, dashboards, and self-service analytics. employ advanced sql to query, analyze, and transform large datasets, including complex queries, aggregations, and window functions. work with data from snowflake, erp systems, and other source systems to understand data structures, relationships, and business logic. collaborate with sales, it, and other functional groups to collect business requirements and convert them into scalable data and analytics solutions. analyze business processes, systems, and data workflows to find opportunities for improvement, automation, and efficiency. develop and maintain data used for sales reporting and dashboards that support divisional leadership and other business collaborators. monitor and troubleshoot data to ensure the accuracy, integrity, security, and consistency of source data and reported results. gather, document, and validate business processes, data definitions, and data quality requirements to establish trusted data sources and reporting standards. maintain and improve existing data flows, pipelines, and reporting solutions, troubleshooting issues and implementing improvements as needed. manage multiple projects and priorities independently while collaborating with cross-functional and distributed team members. you have: bachelor's degree in data analytics, information systems, business analytics, computer science, or a related field, with relevant experience in analytics, financial reporting, process improvement, or data management. advanced proficiency in sql with experience crafting intricate queries, including joins, aggregations, subqueries, and window functions. experience developing and maintaining data models and working with large, complex datasets using sql-based databases, data warehouses, or cloud-based data platforms; snowflake experience is preferred. experience supporting sales, financial, or operational reporting and analytics using tableau or other business intelligence tools. proficient in microsoft excel with experience in data analysis and reporting"
   }
+ },
+ "1001292405242_8244": {
+  "chat": "Python Job | Вакансии | Стажировки",
+  "chat_id": -1001292405242,
+  "msg_id": 8244,
+  "date": "2026-12-31T07:10:02+00:00",
+  "link": "https://t.me/job_python/8244",
+  "text": "#middle #200k #гибрид\n\nГруппа компаний «Group4Media», Управляющая компания\nData Engineer (Python/SQL/ClickHouse)\nдо 200 000 ₽ за месяц, до вычета налогов\nОпыт работы: 3–6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: гибрид (Москва)\n\n☑️ Чем предстоит заниматься\n-Самостоятельно проектировать, разрабатывать и поддерживать ETL/ELT-пайплайны (Python, SQL, Airflow)\n-Оптимизировать запросы и хранение данных в ClickHouse (работа с большими объёмами, партицирование, материализованные представления)\n-Обеспечивать качество данных: внедрять проверки (data quality checks), мониторинг и алертинг\n-Поддерживать и развивать задачи по сбору данных и веб-аналитике\n-Участвовать в код-ревью, писать тесты и документацию\n-Взаимодействовать с веб-аналитиками и другими стейкхолдерами для уточнения требований и предложения технических решений\n\n☑️ Наши пожелания к кандидатам\n-Уверенный Python (понимание ООП, типизация, написание чистого и тестируемого кода)\n-Продвинутый SQL (оконные функции, CTE, понимание планов запросов и умение их оптимизировать)\n-Опыт промышленной эксплуатации пайплайнов в Airflow (написание DAGs, кастомные операторы/сенсоры, обработка ошибок)\n-Опыт работы с ClickHouse или другими колоночными СУБД (понимание движков таблиц, ключей сортировки)\n-Уверенное владение Git, понимание процессов CI/CD\n-Базовые навыки контейнеризации (Docker)\n-Базовые навыки работы в облаке (Yandex Cloud)\n-От 2 лет опыта в роли Data Engineer или смежной роли (Backend с упором на данные)\n-Высшее техническое образование или сильный бэкграунд в IT\n-Самостоятельность: умение довести задачу от постановки до продакшена с минимальным контролем\n-Проактивность: видите «узкое место» в пайплайне или качестве данных – предлагаете и реализуете решение\n-Умение ясно коммуницировать с аналитиками и бизнесом, переводя бизнес-требования в технические спецификации\n\nКонтакты: hr@group4m.ru\n\nPython Job  в Telegram | в VK | в Max",
+  "tags": [
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Группа компаний «Group4Media», Управляющая компания",
+  "archived": true
+ },
+ "1002129026036_565132": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565132,
+  "date": "2026-12-31T07:10:25+00:00",
+  "link": "https://t.me/revacancy_global/565132",
+  "text": "🟪 Senior Software Engineer - Data Platform and Analytics | 8 year(s) | Senior | IC\n▫️ Guidewire | Insurance technology\n▫️ 160k - 271k USD Annually\n▫️ United States of America | Exton\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, oracle, redshift, aws, java, springboot\nTags: #purple #it #db_admin\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Software Engineer - Data Platform and Analytics 8 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/guidewire-senior-software-engineer-data-platform-and-analytics-780041",
+   "title": "Senior Software Engineer - Data Platform and Analytics",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "summary our product development & operations (pdo) organization builds and runs the cloud platform that powers how p&c insurers around the world do business, with a strong focus on ai, cloud, and data platform adoption. you will join the data platform and analytics team, which delivers secure, scalable data services that enable mission-critical insights for our customers. we work in an inclusive, collaborative environment using modern cloud-native technologies to solve complex data and distributed systems problems. you will design, build, operate, and continuously improve database systems and data services. you will lead complex database work from design through production, improve performance and reliability, and partner with application, platform, and product teams to deliver secure, scalable customer value. job description what you’ll do analyze database behavior under realistic data volumes and concurrency; establish performance baselines, identify capacity risks, and implement durable improvements to latency, throughput, and resource utilization. improve database performance by diagnosing bottlenecks and tuning sql, execution plans, indexes where applicable, oracle schema and instance configurations, and redshift table design, distribution, sort keys, and workloads. operate and improve databases and data stores through monitoring, alerting, troubleshooting, incident response, and root-cause remediation. build, maintain, and improve automation for deploying and operating database infrastructure and related services in aws, including repeatable provisioning, configuration, validation, and safe rollout or rollback workflows. own substantial technical initiatives from discovery and design through implementation, testing, deployment, and ongoing support; communicate trade-offs and technical decisions clearly. identify, assess, prioritize, and remediate security vulnerabilities affecting systems and related components; apply patches or configuration fixes, validate remediation, and coordinate safe rollout. mentor engineers through design and code reviews, pairing, and practical guidance on database and software engineering standards. foster a culture of curiosity, innovation, and responsible use of ai—empowering our teams to continuously leverage emerging technologies and data-driven insights to enhance productivity and outcomes. what you’ll bring required experience supporting production systems in aws, including building or maintaining deployment automation for infrastructure and services using ci/cd and infrastructure-as-code practices. demonstrated ability to investigate database performance issues, interpret execution plans and system metrics, and deliver measurable, lasting improvements. expert sql skills and strong relational-database fundamentals, including schema and data-model design, query planning, indexing, transaction behavior, concurrency, and data integrity. strong hands-on experience with oracle, aws redshift, or another rdbms, in"
+  }
+ },
+ "1002129026036_565135": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565135,
+  "date": "2026-12-31T07:10:26+00:00",
+  "link": "https://t.me/revacancy_global/565135",
+  "text": "🟪 Software Architect - Data Platform and Analytics | 10 year(s) | Senior | IC\n▫️ Guidewire | Insurance software\n▫️ 184k - 312k USD Annually\n▫️ United States of America | Exton\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: java, sql, aws, springboot\nTags: #purple #it #solution_architect\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Architect - Data Platform and Analytics 10 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/guidewire-software-architect-data-platform-and-analytics-780044",
+   "title": "Software Architect - Data Platform and Analytics",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "summary our product development & operations (pdo) organization builds and runs the cloud platform that powers how p&c insurers around the world do business, with a strong focus on ai, cloud, and data platform adoption. you will join the data platform and analytics team, which delivers secure, scalable data services that enable mission-critical insights for our customers. we work in an inclusive, collaborative environment using modern cloud-native technologies to solve complex data and distributed systems problems. as an architect, you will shape scalable, business-ready data products for p&c insurers by connecting business needs with guidewire’s data studio capabilities. you will define architecture, curated datasets, and actionable insights while partnering across product development and product management to advance secure, reliable, cloud-based solutions. this is an opportunity to shape the future of insurance technology, working on projects that drive measurable value and efficiency for our customers and support guidewire’s mission to transform the industry through ai, cloud, and data platform adoption. job description what you’ll do translate business-user needs and p&c insurance use cases into scalable data products, curated datasets, analytical models, and actionable insights. establish data-product strategies, information models, semantic layers, metadata practices, and reusable patterns that support self-service analytics. partner with product managers, engineering teams, implementation teams, and customers to clarify outcomes, prioritize capabilities, and drive adoption. guide teams through design reviews, technical discovery, proof-of-concept work, and production delivery. communicate complex technical concepts clearly to both technical and nontechnical audiences. identify opportunities to use ai, automation, and advanced analytics to improve insurance workflows and customer outcomes. mentor engineers, promote sound engineering practices, and contribute to a culture of learning and continuous improvement. drive adoption of ai, cloud, and data platform capabilities, contributing to transformative innovation and operational excellence within product development and operations (pdo). support team members, fostering a culture of continuous learning and technical excellence. participate in the full software development lifecycle, from requirements gathering to deployment and monitoring. at guidewire, we foster a culture of curiosity, innovation, and responsible use of ai—empowering our teams to continuously leverage emerging technologies and data-driven insights to enhance productivity and outcomes. what you’ll bring required strong understanding of p&c insurance concepts, including policy, billing, claims, exposure, risk, and related operational data. hands-on experience with guidewire datahub, infocenter, data studio, or comparable insurance data and analytics technologies. demonstrated expertise in enterprise data engineering, including"
+  }
+ },
+ "1002129026036_565136": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565136,
+  "date": "2026-12-31T07:10:56+00:00",
+  "link": "https://t.me/revacancy_global/565136",
+  "text": "🟪 Software Engineer - Cloud Data Platform | 3 year(s) | Middle | IC\n▫️ Guidewire | Insurance software\n▫️ 86k - 164k USD Annually\n▫️ United States of America | San Mateo\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: java, scala, kafka, spark, flink, hadoop, kubernetes, aws\nTags: #purple #it #java\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer - Cloud Data Platform 3 year(s) Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/guidewire-software-engineer-cloud-data-platform-780045",
+   "title": "Software Engineer - Cloud Data Platform",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "summary join guidewire’s data platform and analytics team, a group dedicated to building and operating our enterprise-grade, cloud-native data platform that powers mission-critical insights for the world’s leading p&c insurers. we thrive on collaboration, innovation, and a culture that values curiosity and continuous learning. our team leverages the latest in big data and cloud technologies to deliver scalable, reliable, and secure solutions that drive measurable value for our customers. as a software engineer – data platform, you will play a pivotal role in designing and building next-generation, internet-scale data and analytics saas services. we are seeking a hands-on engineer with deep expertise in distributed systems, big data, and cloud-native architectures. this is an exciting opportunity to shape the future of guidewire’s data platform, solve complex engineering challenges, and mentor others while contributing to our mission of delivering transformative innovation and operational excellence. job description what you’ll do design, and implement high-performance, cloud-native data platform and analytics saas services that process billions of real-time data points. development of large-scale, distributed systems using modern big data technologies (kafka, hadoop, spark, flink, hive) and java/scala. drive the design and build of real-time stream processing systems and microservices, ensuring scalability, reliability, and data security. own and resolve complex code defects, and champion best practices in software development and system design. collaborate cross-functionally to deliver solutions aligned with guidewire’s focus on ai, cloud, and data platform adoption. emphasize team wins, strong communication, and agile delivery in a fast-paced environment. at guidewire, we foster a culture of curiosity, innovation, and responsible use of ai—empowering our teams to continuously leverage emerging technologies and data-driven insights to enhance productivity and outcomes. required demonstrated ability to embrace ai and apply it to your current role as well as data-driven insights to drive innovation, productivity, and continuous improvement. 3+ years’ experience in software engineering roles focused on data platforms or data engineering. deep expertise in java, with proficiency in designing and building large-scale distributed systems. strong understanding of distributed systems principles (consistency, availability, durability, reliability, fault-tolerance, consensus algorithms). advanced knowledge of algorithms, data structures, and performance optimization. experience with kubernetes, aws, docker, and infrastructure-as-code tools (terraform/cloudformation). proven ability to design and develop microservices and api-driven systems. excellent technical communication and mentoring skills. eagerness to learn new technologies and a passion for innovation. preferred bs or ms degree in computer science, mathematics, or related field (or equivalent expe"
+  }
+ },
+ "1002129026036_565137": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565137,
+  "date": "2026-12-31T07:10:57+00:00",
+  "link": "https://t.me/revacancy_global/565137",
+  "text": "🟪 Software Engineer III - Cloud Data Platform | 5 year(s) | Senior | IC\n▫️ Guidewire | Insurance software\n▫️ 132k - 228k USD Annually\n▫️ United States of America | San Mateo\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: java, scala, kafka, spark, flink, hadoop, hive, kubernetes\nTags: #purple #it #java\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Software Engineer III - Cloud Data Platform 5 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/guidewire-software-engineer-iii-cloud-data-platform-780046",
+   "title": "Software Engineer III - Cloud Data Platform",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "summary job description summary join guidewire’s data platform and analytics team, a group dedicated to building and operating our enterprise-grade, cloud-native data platform that powers mission-critical insights for the world’s leading p&c insurers. we thrive on collaboration, innovation, and a culture that values curiosity and continuous learning. our team leverages the latest in big data and cloud technologies to deliver scalable, reliable, and secure solutions that drive measurable value for our customers. as a software engineer – data platform, you will play a pivotal role in designing and building next-generation, internet-scale data and analytics saas services. we are seeking a hands-on engineer with deep expertise in distributed systems, big data, and cloud-native architectures. this is an exciting opportunity to shape the future of guidewire’s data platform, solve complex engineering challenges, and mentor others while contributing to our mission of delivering transformative innovation and operational excellence. job description what you’ll do architect, design, and implement high-performance, cloud-native data platform and analytics saas services that process billions of real-time data points. development of large-scale, distributed systems using modern big data technologies (kafka, hadoop, spark, flink, hive) and java/scala. drive the design and build of real-time stream processing systems and microservices, ensuring scalability, reliability, and data security. own and resolve complex code defects, and champion best practices in software development and system design. collaborate cross-functionally to deliver solutions aligned with guidewire’s focus on ai, cloud, and data platform adoption. emphasize team wins, strong communication, and agile delivery in a fast-paced environment. at guidewire, we foster a culture of curiosity, innovation, and responsible use of ai—empowering our teams to continuously leverage emerging technologies and data-driven insights to enhance productivity and outcomes. required demonstrated ability to embrace ai and apply it to your current role as well as data-driven insights to drive innovation, productivity, and continuous improvement. 5+ years’ experience in software engineering roles focused on data platforms or data engineering. deep expertise in java, with proficiency in designing and building large-scale distributed systems. strong understanding of distributed systems principles (consistency, availability, durability, reliability, fault-tolerance, consensus algorithms). advanced knowledge of algorithms, data structures, and performance optimization. experience with kubernetes, aws, docker, and infrastructure-as-code tools (terraform/cloudformation). proven ability to design and develop microservices and api-driven systems. excellent technical communication and mentoring skills. eagerness to learn new technologies and a passion for innovation. preferred bs or ms degree in computer science, mathematics, o"
+  }
+ },
+ "1002129026036_565313": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565313,
+  "date": "2026-12-31T07:31:18+00:00",
+  "link": "https://t.me/revacancy_global/565313",
+  "text": "🟪 Data Engineer | 3 year(s) | Middle | IC\n▫️ Ameresco | Energy infrastructure\n▫️ 88.9k - 128.7k USD Annually\n▫️ United States of America | Framingham\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: postgresql, python\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer 3 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/ameresco-data-engineer-780249",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "ameresco, inc. (nyse: amrc) is a leading energy infrastructure company delivering integrated solutions that provide reliable power and modernize infrastructure. since 2000, we have served as a trusted partner to public and private sector customers across north america, the uk and europe, delivering over $15 billion in solutions and contracting more than 5 gw of energy resources . at ameresco, we integrate energy resources and modernize the built environment through innovative infrastructure solutions that improve reliability, optimize performance, strengthen resilience, and support long-term sustainability. join us in building the infrastructure that powers the future. explore opportunities to make a meaningful impact while growing your career with a company at the forefront of energy innovation. ameresco has an immediate opening for a data engineer . the data engineer builds and maintains the data integration, storage and transformation layer supporting the portfolio. the role serves as a core contributor to the migration of the organization’s cmms from a legacy mysql platform to a modern postgresql architecture, implementing data models supporting asset and work management, and share responsibility for integrations across approximately thirty-six third-party monitoring platforms. development and maintenance responsibilities are shared across the department. initial focus will be the cmms migration and the supporting data models, with the remaining responsibilities phased in as the platform matures. responsibilities: serve as a core contributor to the migration of the cmms platform from legacy mysql to postgresql, ensuring continuity of operations through the transition. implement and maintain the relational schema and data models supporting asset, equipment, work order and performance data, to the architecture established by the department. share responsibility for maintaining integrations across approximately thirty-six third-party monitoring and scada platforms, responding to vendor api changes, authentication failures and schema drift. build and maintain monitoring for data completeness, freshness and connector health, so gaps are detected before they affect operations or reporting. contribute to new platform integrations as the portfolio expands, working alongside the director on platform-specific mapping and validation. contribute to the design and implementation of the time-series storage and aggregation layer supporting performance, production and availability reporting. implement data quality, validation, reconciliation and exception-handling processes across the monitored fleet. work with the senior engineer to translate site performance and availability methodology into production code, including the logic behind exclusion determination and loss attribution. build automated test suites and validation datasets for contractually significant calculations. investigate and resolve data discrepancies across source platforms, and develop dat"
+  },
+  "archived": true
+ },
+ "1002074546081_824": {
+  "chat": "Data Engineer Jobs",
+  "chat_id": -1002074546081,
+  "msg_id": 824,
+  "date": "2026-12-31T07:45:33+00:00",
+  "link": "https://t.me/data_engineer_jobs/824",
+  "text": "Другие наши JOB КАНАЛЫ\n\n🇨🇾 CYPRUS: Jobs: https://t.me/datajobs_cy, \nChat: https://t.me/data_engineers_cy\n🇵🇱 POLAND: @datajobs_poland\n🇬🇪 GEORGIA: @datajobsge\n🇰🇿 KAZAKHSTAN: @datajobs_kz\n🇺🇿 UZBEKISTAN: @datajobsuzb\n⛪️ BELARUS: @datajobsby\n🇦🇪 UAE: @datajobs_uae\n🇰🇬 KYRGYZSTAN: @datajobskg, чат: https://t.me/+4tBSGIcKRXU3ZjIy, сайт: kg.dataengineers.pro",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Другие наши JOB КАНАЛЫ"
+ },
+ "1002129026036_565352": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565352,
+  "date": "2026-12-31T07:50:00+00:00",
+  "link": "https://t.me/revacancy_global/565352",
+  "text": "🟩 Data Engineer | Junior | IC\n▫️ Athletics - Baseball Operations | Professional sports (baseball)\n▫️ United States of America | Las Vegas\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, python, snowflake, git\nTags: #green #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer Junior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/athletics-baseball-operations-data-engineer-780290",
+   "title": "Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: data engineer location: las vegas, nevada, united states position: data engineer department: baseball administration reporting manager: director, data engineering & mlops status: full-time job classification: exempt location: las vegas, nv about the a's: the a's are a baseball team founded in 1901. they have a rich history, having won nine world series championships and 15 american league pennants. the a's are known for pioneering the \"moneyball\" approach to team-building, which focuses on using statistical analysis to identify undervalued players. in addition to their success on the field, the a's also have a positive and dynamic work culture. they have been recognized twice as the front office sports, best employers in sports. the a’s are defined by their core pillars of being dynamic, innovative, and inclusive. working for the a's offers the opportunity to be part of an innovative organization that values its employees and strives to create a positive work environment. description: the athletics are seeking an entry-level data engineer to help build and maintain the data systems that support baseball operations. working with experienced engineers, analysts, software developers, and baseball staff, you’ll help make data from mlb, external vendors, and internal coaching and scouting reports reliable, timely, and easy to use. this role will contribute to the migration from microsoft sql server to snowflake and help develop the athletics’ bronze, silver, and gold data layers. the role offers hands-on experience building pipelines, checking data quality, and supporting datasets used in baseball research, applications, and machine learning workflows. responsibilities: build, test, and maintain sql and python etl/elt pipelines that load mlb, vendor, coaching, and scouting data into snowflake, with guidance from experienced engineers. support assigned sql server migration tasks by documenting source mappings, updating transformations, comparing results across systems, and helping verify that reports, models, and applications work after cutover. help maintain bronze, silver, and gold data layers by preserving source records, reconciling player and team identifiers across providers, and preparing datasets for downstream users. monitor scheduled jobs and data quality alerts. investigate late, incomplete, or invalid feeds, document findings, and run approved backfills with guidance. help monitor snowflake query performance and warehouse usage, and learn how the team manages access and cost. work with analysts, developers, and baseball staff to understand dataset requirements, validate outputs, and document changes that affect their workflows. participate in code reviews, incorporate feedback, and keep pipeline documentation and recovery procedures current. other duties as assigned qualifications/requirements: bachelor’s degree in computer science, information systems, data engineering, or a related field, or equivalent practical experience. ability"
+  }
+ },
+ "1002129026036_565353": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565353,
+  "date": "2026-12-31T07:50:30+00:00",
+  "link": "https://t.me/revacancy_global/565353",
+  "text": "🟨 Digital Product Data Engineer | 3 year(s) | Middle | IC\n▫️ Nordic | Consulting\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: azure, mssql, tsql, power_bi, azure_devops, salesforce\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Digital Product Data Engineer 3 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/nordic-digital-product-data-engineer-780291",
+   "title": "Digital Product Data Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United States of America"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "text": "make a difference. be happy. grow your career. digital product data engineer primary function/general purpose of position nordic consulting partners, inc., headquartered in madison, wi, has an opening available for a digital product data engineer . company headquartered in madison, wisconsin. residence and remote work permitted from anywhere within the u.s., travel less than 10% to company headquarters office and clients. duties: the digital product data engineer is responsible for building and operationalizing data necessary for team and client initiatives, following industry standard best practices and incorporating modern data management tools. the primary focus will be designing, building, managing, and optimizing data pipelines. key responsibilities collaborate with data analysts and other data consumers and application developers to optimize data pipelines, models, and algorithms for data quality, security, and governance, with an emphasis on production implementations that lead to productivity gains; solicit, understand, and ensure compliance with data governance and data security requirements while creating and improving integrated and reusable data pipelines to enable faster data access and improved time-to-solution for data integration and analytics initiatives; drive automation through use of innovative and modern tools, techniques, and architectures to partially or completely automate the data preparation and integration; minimize manual and error-prone processes to improve quality and productivity; educate and train on new data initiatives and how to address them; apply domain expertise in addressing new requirements and propose appropriate and innovative means of ingesting, preparation, integration, and operationalization to meet requirements; and support engineering communities of practice (cop) to expand influence and quality across the digital organization. skills and experience bachelor’s degree in information systems, mathematics, data management, computer science, or closely related (foreign equivalent degree accepted). 3 years of experience in each of the following: as a data engineer or closely related; designing, building, deploying, and troubleshooting data extract and load jobs using azure data factory; in microsoft sql server / managed sql instance implementation in azure, data modeling and design; building db objects, authoring and troubleshooting sql queries, stored procedures, and etl processes; writing complex t-sql queries, demonstrated knowledge of dml, ddl, triggers, common table expressions (cte), query tuning, and performance optimization; in foundational data management practices including: implementation and/or support activity of data hub architecture, and supporting processes of data operations, integration, and governance, and demonstrated ability to design, build, manage, and automate pipelines for data structures encompassing data transformation, data models, schemas, metadata, and workload management; wo"
+  },
+  "archived": true
  }
 }
