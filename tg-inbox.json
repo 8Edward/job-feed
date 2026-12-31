@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 91 дн."
+   "why": "висит 92 дн."
   }
  },
  "w_39d461b606b1": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 119 дн."
+   "why": "висит 120 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 93 дн."
+   "why": "висит 94 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 85 дн."
+   "why": "висит 86 дн."
   }
  },
  "1002129026036_476498": {
@@ -5898,25 +5898,6 @@
   "status": "new",
   "fav": false
  },
- "w_1a145f11cc11": {
-  "source": "web",
-  "title": "Senior/Tech Lead Data Engineer",
-  "company": "RDP.RU",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/140034475",
-  "date": "2026-12-01T14:29:44.312000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/140034475 | RDP.RU | Senior/Tech Lead Data Engineer | Москва |  | posted: 2026-12-01",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_2cd8110fbc70": {
   "source": "web",
   "title": "Snowflake & Databricks Data Engineer",
@@ -6121,25 +6102,6 @@
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37423-data-engineer | Компания скрыта | Data Engineer | Москва |  | posted: 2026-12-02",
   "status": "new",
   "fav": false
- },
- "w_a3c05d356ebf": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "getmatch agency",
-  "location": "Москва (м. Деловой центр)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37421-senior-data-engineer",
-  "date": "2026-12-01T11:05:31.469154+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37421-senior-data-engineer | getmatch agency | Senior Data Engineer | Москва (м. Деловой центр) |  | posted: 2026-12-01",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_b809f42b96ad": {
   "source": "web",
@@ -16922,100 +16884,6 @@
   "status": "new",
   "fav": false
  },
- "1002129026036_565466": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565466,
-  "date": "2026-12-31T09:09:55+00:00",
-  "link": "https://t.me/revacancy_global/565466",
-  "text": "🟪 Senior Engineer, Analytics Engineering | 5 year(s) | Senior | IC\n▫️ Chipotle | Restaurants\n▫️ 99k - 138k USD Annually\n▫️ United States of America | Newport Beach\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, snowflake, power_bi, python\nTags: #purple #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Engineer, Analytics Engineering 5 year(s) Senior IC",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/chipotle-senior-engineer-analytics-engineering-780420",
-   "title": "Senior Engineer, Analytics Engineering",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "cultivate a better world food served fast does not have to be a typical fast-food experience. chipotle has always done things differently, both in and out of our restaurants. we are changing the face of fast food, starting conversations, and directly supporting efforts to shift the future of farming and food. we hope you will join us as we continue to learn, evolve, and shape what comes next on our mission to make better food accessible to everyone. the opportunity chipotle is building a modern analytics engineering function that serves as the foundation for enterprise analytics, data science, and ai-enabled decision-making. as senior analytics engineer, you will be a hands-on builder and owner of analytics-layer data products that turn curated enterprise data into trusted, reusable business insight. you will develop semantic models and the business context around them so dashboards, self-service analytics, and ai all draw on one consistent definition of the business, and build/manage ai agents that reason over governed business metrics. as the team expands into analytic applications, you will help design and build the next generation of interactive, data-driven tools for the business. you will partner closely with data science, data engineering, product & technology, and business teams to ensure that metrics are consistent, pipelines are reliable, and insights are delivered in a way that is performant, secure, and understandable to stakeholders across the enterprise. you will also use ai-assisted engineering tools to accelerate your work, mentor analysts and engineers, and serve as a go-to technical resource within your domain. location this position will be based in our newport beach, ca office 4 days per week (with work from home on friday). remote work is not available for this role. what you’ll do analytics engineering & data product development: design, build, and maintain shared analytics-layer datasets and views that support bi, ai, and analytic application use cases. translate business requirements into reusable, maintainable analytics logic built on curated enterprise data, applying secure-by-design access controls and tuning for performance and cost. semantic models, context engineering & metric governance: build and own semantic models for assigned business domains, including metric definitions, kpi logic, grain, polarity, and thresholds. apply context engineering to curate the business context ai agents rely on, including synonyms, business definitions, verified queries, and reference documents, so agents return accurate, consistent answers. implement semantic governance practices (certification, change control) to keep metric logic consistent across dashboards, self-service analytics, and ai agents. ai agents, orchestration & enablement: build, configure, and maintain ai agents, including instructions, tool selection, and routing across structured data, unstructured content, and custom tools. evaluate agent quality through test ques"
-  }
- },
- "1002129026036_565520": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 565520,
-  "date": "2026-12-31T10:00:44+00:00",
-  "link": "https://t.me/revacancy_global/565520",
-  "text": "🟨 Data Engineer | 3 year(s) | Middle | IC\n▫️ Lean TECHniques | Software Development\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, pyspark, databricks, spark, azure, terraform\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 3 year(s) Middle IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/lean-techniques-data-engineer-780481",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "United States of America"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "text": "maybe you're bored and need a new challenge. or you're sick of all the bureaucracy and just want to focus on building kick-ass software. or maybe you are looking for a job where you can do really great work from anywhere. whatever the reason, we want you to know that lt is different. and not just air quotes \"different,\" but more like \"breathing easy for the first time in a long time\" different. it's a place where you can write your own story and make a difference along the way. at lt, you'll have the freedom and flexibility to do what you think needs to be done, and you'll get to do it while working alongside a team of other curious individuals who love a good challenge too. we're currently looking to add a data engineer to this nerd club of ours. if you're someone who has 3-5 or so years of building production-quality data pipelines with python and pyspark, we'd love to chat. here's what you can expect as a data engineer at lt: you'll work in an ai-assisted engineering workflow, where speed comes from agents and quality comes from guardrails. you'll join forces with 3-5 other team members to deliver high-quality, low-maintenance software solutions that help organizations cement their place in the digital economy. you'll help coach and guide client teams on the best approaches to modern software development in order to create scalable and maintainable applications. you'll use test-driven development practices to help write high-quality code. you'll continue to refine your craft and grow your skills through ongoing training, personal development and other learning opportunities that help you reach your goals. what you'll need: python and pyspark: 3-5 years writing production-quality, typed code, with test-driven development in pytest and linting with ruff. experience with uv or modern python packaging is a plus. databricks and spark: hands-on experience with structured streaming (auto loader, foreachbatch), delta lake, unity catalog, and databricks asset bundles. you can reason through idempotency, deduplication, and late-arriving data. databases: working knowledge of both sql and nosql. azure: experience building, deploying, and running cloud-hosted services, including azure container apps and event-driven messaging (event hubs or similar). you've also used infrastructure as code, preferably terraform. git and ci/cd: you're used to reviewed prs, automated gates, and yaml pipelines in github actions and azure devops. bonus points if you have: c#/.net: working knowledge, including api design and development. you can read, debug, and change an ingest api (contracts, models, serialization, and message publishing) on current .net releases. agentic engineering: day-to-day experience delivering with ai coding agents (claude code, copilot cli, or similar), with guardrails in place. lean techniques is a us-based employer with specific geographic and employment eligibility requirements. us-based work location this position requires employees to reside and "
-  },
-  "archived": true
- },
- "w_781bc97cc8c2": {
-  "source": "web",
-  "title": "Инженер данных",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/42128",
-  "date": "2026-12-31T10:42:59.846097+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/42128 | Wildberries (RWB) | Инженер данных | Удалённо · Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 64 дн."
-  },
-  "archived": true
- },
- "w_f8dbc2c85276": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/38335",
-  "date": "2026-12-31T10:42:59.847051+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/38335 | Wildberries (RWB) | Аналитик данных | Москва |  | posted: 2026-12-31",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 78 дн."
-  },
-  "archived": true
- },
  "w_38d745a4f4d2": {
   "source": "web",
   "title": "Data / DWH / Data Engineer",
@@ -17128,170 +16996,6 @@
    "countries": [],
    "text": "driving possibilities. position : ai data engineer status : full-time location : head office, richmond, british columbia department : business technology compensation: $90,000 - $130,000 per annum we believe in doing good for our customers and for ourselves. whether it’s launching the most anticipated model of the year or purchasing a vehicle for your next adventure, great people and relationships are at every turn with openroad. we are proud of our forward-thinking culture developed over 40 years of continuous improvement initiatives. openroad is one of the largest and fastest-growing automotive retail groups in the country (representing 21 brands across 41 locations) with a shared vision to become the national automotive leader in customer experience. as one of “canada’s best employers” and “best managed companies”, we are looking for team players who are excited to continually learn, work hard, and take ownership of their role. if you love the idea of joining an organization with unlimited possibilities to accelerate your career, then apply to openroad and grow with us today! a career at openroad means you’ll enjoy: opportunity to work with a variety of oem brands including audi, bmw, buick, cadillac, chevrolet, chrysler, dodge, gmc, honda, jaguar, jeep, land rover, lexus, mazda, mercedes-benz, mini, porsche, ram, rolls-royce, subaru, toyota, volkswagen exclusive perks and benefits, including a discounted vehicle purchasing program, rrsp matching, and referral bonuses comprehensive extended health and dental plan (applicable for full-time positions only) strong focus on training, development, and internal promotion opportunities be part of collaborative, friendly, and progressive work culture with an emphasis on transparency, innovation, relationship, and empowerment be part of a culture that celebrates you through employee recognition programs and engagement events what you will contribute as part of openroad's business technology team, you will have the opportunity to contribute to the organization's evolving ai and data strategy, develop innovative technology solutions and deliver meaningful business improvements across our automotive retail operations. you will work with modern cloud platforms, enterprise data systems and emerging ai technologies to help build a secure, scalable and intelligent technology ecosystem that supports openroad's continued growth and commitment to exceptional customer experiences. position overview openroad auto group is seeking a talented and innovative ai data engineer to join our business technology team. this role will be responsible for designing, developing, implementing and maintaining scalable and secure cloud-based data and artificial intelligence solutions across google cloud platform (gcp) and amazon web services (aws). the successful candidate will bring a strong foundation in data engineering, cloud technologies, backend software development and practical experience implementing generative ai solutio"
   }
- },
- "w_6fd7f365cf2e": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "X5 Tech",
-  "location": "Удалённо · Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37605-senior-data-engineer",
-  "date": "2026-12-17T06:02:15.488469+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37605-senior-data-engineer | X5 Tech | Senior Data Engineer | Удалённо · Россия |  | posted: 2026-12-17",
-  "status": "new",
-  "fav": false
- },
- "w_be3d2eb6b265": {
-  "source": "web",
-  "title": "Data Scientist / Data Analyst (Коммерция, Управление выгодой)",
-  "company": "X5 Tech",
-  "location": "Удалённо · Москва (м. Добрынинская), Москва, Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36761-data-scientist-data-analyst-kommertsiia",
-  "date": "2026-12-03T12:59:51.398934+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36761-data-scientist-data-analyst-kommertsiia | X5 Tech | Data Scientist / Data Analyst (Коммерция, Управление выгодой) | Удалённо · Москва (м. Добрынинская), Москва, Россия |  | posted: 2026-12-03",
-  "status": "new",
-  "fav": false
- },
- "w_17e6b9cf5ce6": {
-  "source": "web",
-  "title": "BI Developer",
-  "company": "Usetech",
-  "location": "Оман · 200000–340000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36321-bi-developer",
-  "date": "2026-12-28T09:10:20.967358+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36321-bi-developer | Usetech | BI Developer | Оман · 200000–340000 RUB |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false
- },
- "w_d1ecad65889a": {
-  "source": "web",
-  "title": "Разработчик хранилищ данных",
-  "company": "Сбер",
-  "location": "Москва (м. Ленинский проспект) · 140000–200000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh",
-  "date": "2026-12-21T09:10:24.875246+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34505-razrabotchik-khranilishch-dannykh | Сбер | Разработчик хранилищ данных | Москва (м. Ленинский проспект) · 140000–200000 RUB |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false
- },
- "w_ad2dd31efc39": {
-  "source": "web",
-  "title": "Senior Data Engineer for VLM Training Data (GigaChat Vision)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training",
-  "date": "2026-12-21T09:10:23.006814+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35275-senior-data-engineer-for-vlm-training | Сбер | Senior Data Engineer for VLM Training Data (GigaChat Vision) | Москва |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false
- },
- "w_0362ddb2c87c": {
-  "source": "web",
-  "title": "Data Engineer в команду GigaChat (TTS)",
-  "company": "Сбер",
-  "location": "Москва",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts",
-  "date": "2026-12-21T09:10:22.553851+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34783-data-engineer-v-komandu-gigachat-tts | Сбер | Data Engineer в команду GigaChat (TTS) | Москва |  | posted: 2026-12-21",
-  "status": "new",
-  "fav": false
- },
- "w_1bfa4ce43c95": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "Сбер",
-  "location": "Москва (м. Кутузовская) · 250000–275000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34504-data-analyst",
-  "date": "2026-12-20T09:10:16.864937+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34504-data-analyst | Сбер | Data Analyst | Москва (м. Кутузовская) · 250000–275000 RUB |  | posted: 2026-12-20",
-  "status": "new",
-  "fav": false
- },
- "w_ab13e15e3437": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Usetech",
-  "location": "Маскат (Оман) · 300000–340000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/36775-data-engineer",
-  "date": "2026-12-13T09:10:18.239150+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/36775-data-engineer | Usetech | Data Engineer | Маскат (Оман) · 300000–340000 RUB |  | posted: 2026-12-13",
-  "status": "new",
-  "fav": false
- },
- "w_e848bb97b358": {
-  "source": "web",
-  "title": "Руководитель команды Data Platform (Team Lead)",
-  "company": "MAGNIT TECH",
-  "location": "Москва (Савёловская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37524-rukovoditel-komandy-data-platform-team-lead",
-  "date": "2026-12-09T09:42:16.072270+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37524-rukovoditel-komandy-data-platform-team-lead | MAGNIT TECH | Руководитель команды Data Platform (Team Lead) | Москва (Савёловская) |  | posted: 2026-12-09",
-  "status": "new",
-  "fav": false
- },
- "w_875dd54a4af4": {
-  "source": "web",
-  "title": "Data Analyst (Middle+)",
-  "company": "МегаФон",
-  "location": "Москва (м. Маяковская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37142-data-analyst-middle",
-  "date": "2026-12-03T09:08:50.043374+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37142-data-analyst-middle | МегаФон | Data Analyst (Middle+) | Москва (м. Маяковская) |  | posted: 2026-12-03",
-  "status": "new",
-  "fav": false
- },
- "w_d64f723cae00": {
-  "source": "web",
-  "title": "Data Engineer (фулл-тайм офис, со знанием англ. яз.)",
-  "company": "Сбер",
-  "location": "Москва (м. Тульская)",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/34691-data-engineer-full-taim-ofis-so-znaniem",
-  "date": "2026-12-01T09:09:44.426349+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/34691-data-engineer-full-taim-ofis-so-znaniem | Сбер | Data Engineer (фулл-тайм офис, со знанием англ. яз.) | Москва (м. Тульская) |  | posted: 2026-12-01",
-  "status": "new",
-  "fav": false
  },
  "w_aa222f8b94bd": {
   "source": "web",
@@ -17406,7 +17110,12 @@
    "Wallis and Futuna"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 62 дн."
+  },
+  "archived": true
  },
  "w_d11f4b0033d8": {
   "source": "web",
@@ -17446,6 +17155,100 @@
    "Zimbabwe"
   ],
   "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 80 дн."
+  },
+  "archived": true
+ },
+ "w_a3c05d356ebf": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "getmatch agency",
+  "location": "Москва (м. Деловой центр)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37421-senior-data-engineer",
+  "date": "2026-12-10T07:33:32.793065+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37421-senior-data-engineer | getmatch agency | Senior Data Engineer | Москва (м. Деловой центр) |  | posted: 2026-12-10",
+  "status": "new",
   "fav": false
+ },
+ "1002129026036_565687": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565687,
+  "date": "2026-12-31T12:54:55+00:00",
+  "link": "https://t.me/revacancy_global/565687",
+  "text": "🟪 FedNow Sr Software Engineer - Data Platform | 8 year(s) | Senior | IC\n▫️ Federal Reserve Bank | Financial services\n▫️ 165.4k - 248.2k USD Annually\n▫️ United States of America | Boston, St. Louis, Cleveland, Philadelphia, Chicago, San Francisco, New York, Kansas City, Atlanta, Minneapolis, Dallas, Richmond\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: java, python, sql, linux, docker, aws, kafka, iceberg\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "FedNow Sr Software Engineer - Data Platform 8 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/federal-reserve-bank-fednow-sr-software-engineer-data-platform-780672",
+   "title": "FedNow Sr Software Engineer - Data Platform",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "company federal reserve bank of boston federal reserve financial services (frfs) delivers a suite of payments services to financial institutions via fedline® solutions, fednowsm, fedwire®, national settlement service (nss), fedcash®, fedach® (automated clearing house), and check services. we are currently leading a strategic effort to transform frfs to a national, enterprise-focused organization. through our evolved structure, we will meet the needs of the marketplace for new products and services more quickly, seek to provide a more robust and unified customer experience across our financial service offerings, and create new career growth opportunities for frfs staff. the federal reserve has developed a new interbank 24x7x365 real-time gross settlement (rtgs) service with integrated clearing functionality, called the fednow service. this service enables financial institutions to provide their customers with the ability to send and receive payments any time, any day, and have full access to those funds within seconds. this position is a unique opportunity to be part of this mission-critical federal reserve initiative that is transforming the payments landscape in the united states. this position offers a unique opportunity to contribute to a mission-critical federal reserve initiative that is helping transform the u.s. payments landscape. the position will be primarily on-site with residency commutable to one of our offices required a senior software engineer opportunity is available to help build, scale, and operate a modern cloud-based data platform supporting fednow. the role will focus on improving the reliability, scalability, performance, and cost efficiency of large-scale apache iceberg tables and the data pipelines that power them. it provides end-to-end ownership of complex engineering challenges, from diagnosing problems and evaluating alternatives to designing and implementing solutions and validating their impact in production. success in this role is less about matching every technology on a checklist and more about bringing strong engineering fundamentals, a deep understanding of data systems, sound technical judgment, curiosity, and a passion for solving complex problems at scale. candidates with strong software and data engineering foundations are encouraged to apply, even if they have not worked with every technology listed. the ability to learn, adapt, and apply strong engineering principles is highly valued. what will be expected of you- build, enhance, and maintain reliable, scalable data pipelines in accordance with fednow and federal reserve standards. optimize and maintain large-scale data lake tables, with a focus on reliability, performance, scalability, and cost efficiency. identify, troubleshoot, and resolve complex data quality, integrity, and correctness issues. evaluate technical approaches through experimentation and data-driven analysis to recommend and implement effective solutions. provide technical leadership an"
+  }
+ },
+ "1002129026036_565689": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565689,
+  "date": "2026-12-31T12:57:26+00:00",
+  "link": "https://t.me/revacancy_global/565689",
+  "text": "⬜️ People Insight & Data Quality Analyst | Middle | IC\n▫️ Haven Leisure | Hospitality/Leisure\n▫️ United Kingdom | Hemel Hempstead\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: workday, excel\nTags: #grey #hr #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "People Insight & Data Quality Analyst Middle IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/haven-leisure-people-insight-data-quality-analyst-780674",
+   "title": "People Insight & Data Quality Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "people insight and data quality analyst hemel hempstead (hybrid, 3 days a week in office) annual salary + bonus & benefits about the role at haven, our people services team supports thousands of team members across our 40 parks and in our central support centre. as we continue to improve our people services, systems and ways of working, we want to make it simpler and easier for our team members and leaders to get the support they need. we’re looking for an experienced data lead who is passionate about data quality, workforce analytics and using insights to drive better decision-making. you’ll join a people function that is evolving how it supports a large and varied workforce, you’ll be working closely with people services, payroll, people systems and wider people teams, you'll identify what reporting and insights different roles require, drive the automation of routine reporting, deliver meaningful analysis on key people metrics, and ensure high standards of data integrity. you'll also identify opportunities to improve people processes and reporting. our breath of fresh air values; do it with pride, bring the sunshine and dare to care, guide how we work: taking pride in getting things right, supporting each other and caring about every team member’s experience. what you’ll be doing people reporting strategy & automation identify what reporting and insights different roles and stakeholders need to do their jobs effectively assess current reporting processes and identify opportunities for automation and efficiency gains design and implement automated reporting solutions and self-service dashboards challenge existing reporting to ensure it remains relevant and valuable data quality & auditing carry out regular people data audits to ensure completeness, accuracy and integrity across people systems identify and investigate data anomalies, gaps and inconsistencies work with people services, payroll and people systems to resolve data quality issues support compliance with gdpr, audit requirements and internal governance standards workforce insight & analytics analyse key people metrics, including workforce, absence, turnover and people performance indicators identify trends and opportunities for improvement provide insight and recommendations to leadership and people services teams support evidence-based decision-making across the organisation people systems & process improvement work closely with the people systems lead to identify reporting and process improvement opportunities support testing and validation of new reports following system changes contribute to improved reporting processes and standards maintain the reporting library and manage new reporting requirements payroll reporting & audit produce payroll validation reports and reconciliation data, identifying automation opportunities support payroll audit activities by identifying discrepancies and exceptions work collaboratively with payroll to investigate and resolve data issues annual peop"
+  }
+ },
+ "1002129026036_565700": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 565700,
+  "date": "2026-12-31T13:07:28+00:00",
+  "link": "https://t.me/revacancy_global/565700",
+  "text": "🟨 Business & Data Analyst - UK | 3 year(s) | Middle | IC\n▫️ Five Sigma | InsurTech\n▫️ United Kingdom | London\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql\nTags: #yellow #it #remote #business_analyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Business & Data Analyst - UK 3 year(s) Middle IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/five-sigma-business-data-analyst-uk-780687",
+   "title": "Business & Data Analyst - UK",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "United Kingdom"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "text": "five sigma is an ai-native insurtech company transforming the insurance claims management industry. our cloud-based claims management platform enables insurance carriers and organizations to streamline operations, automate workflows, and make smarter, data-driven decisions. we are looking for a highly analytical and detail-oriented business & data analyst to join our global delivery team. you will work directly with uk-based insurance customers to translate complex business requirements and data into functional solutions within five sigma's claims management platform. this is a hands-on, customer-facing role combining business analysis, data investigation, functional solution design, and validation throughout the implementation lifecycle. key responsibilities business analysis & functional design lead discovery sessions with insurance customers to understand their claims operations, workflows, business rules, and challenges. translate business needs into detailed functional requirements, solution designs, and acceptance criteria. identify edge cases, business exceptions, and gaps in customer requirements. map business requirements to five sigma's platform capabilities and define appropriate configurations. partner with delivery managers and technical implementation teams to evaluate solution approaches. data analysis & integration analyze customer data structures, quality, and business meaning. own source-to-target data mappings, transformation rules, and reconciliation criteria. support data migrations, integrations, and reporting requirements. use sql to investigate datasets, identify inconsistencies, and validate results. ensure data accuracy and alignment with customer business processes. testing & validation define business test scenarios and expected outcomes. validate configurations, workflows, calculations, reports, and migrated data. supporttroubleshoot functional and data-related issues. ensure the delivered solution meets agreed business requirements. stakeholder collaboration collaborate with customers, delivery managers, product, and engineering teams. maintain clear documentation of requirements, mappings, decisions, and acceptance criteria. communicate complex findings to technical and non-technical stakeholders. remain actively involved from discovery through go-live. 3+ years of experience as a business analyst, business systems analyst, or business & data analyst in a saas or enterprise technology environment. experience in property & casualty (p&c) insurance, claims management, or insurance technology. familiarity with claims workflows, policy administration, and insurance data. experience with enterprise software implementations, data migration, and system integrations. proven ability to translate complex business processes into functional requirements and specifications. experience working directly with customers and cross-functional technical teams. strong analytical thinking, problem-solving skills, and attention to detail."
+  },
+  "archived": true
  }
 }
