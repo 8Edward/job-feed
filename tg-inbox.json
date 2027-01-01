@@ -17070,58 +17070,6 @@
    "fail": "HTTP Error 403: Forbidden"
   }
  },
- "1002129026036_568805": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 568805,
-  "date": "2027-01-01T19:14:59+00:00",
-  "link": "https://t.me/revacancy_global/568805",
-  "text": "⬜️ Data Analyst\n▫️ ShieldPay | Payments/Fintech\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, bigquery, python, git, looker\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Analyst",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/shieldpay-data-analyst-784251",
-   "title": "Data Analyst",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "impact and responsibilities we are looking for someone who knows their way around data and isn't afraid to take ownership. this isn't just about building reports or managing workflows. it's about creating a reliable, well-structured data platform that helps the business make smarter, more informed decisions. what you'll be doing data modelling ; building and maintaining data models for the business and customers based on transforming raw data inputs and stakeholder requirements. applying practices such as version control, peer review and release management. testing and ensuring data quality ; own the defining and writing of tests to ensure quality for production data models and reporting in bigquery and looker. documentation ; manage documenting of our data and reporting catalogue and processes for transforming data. owning documentation and diagramming of data flows from source to our data warehouse. enable self-service of our data through professional internal documentation. stakeholder communications ; working with internal stakeholders to meet shieldpay's data goal; gathering requirements from stakeholders, working with product to balance priorities, giving updates, and presenting data models and reports to non-technical stakeholders. alignment with engineering and devops ; work with devops and core dev team to introduce new data pipelines and etl for new data sources or alterations to existing flows. what we're looking for in you highly proficient in sql, with experience in the bigquery dialect and lookml being particularly desirable. proficiency in python or a similar scripting language, with the ability to apply scripting knowledge to technical challenges, including devops-related tasks. experience using data transformation frameworks to build and test modelled tables. experience in dimensional data modelling, combining application and reporting data sources to create fact and dimension tables. strong experience with gcp looker or similar business intelligence tools, such as amazon quicksight, is desirable. familiarity with best practices in source control, branch management, release management and peer reviews, with proficiency in git. experience writing data tests, implementing testing frameworks and validating data, alongside strong habits in documenting work while coding. experience using data monitoring and alerting tools, including investigating issues and identifying their root causes. experience creating data visualisations and developing business dashboards for both internal and external stakeholders. strong technical writing skills, with the ability to document data models and data flows for both technical and non-technical audiences. experience maintaining a data catalogue or dictionary to support self-service access to information is also desirable. excellent communication skills, with experience engaging internal stakeholders to gather requirements and present findings. ability to translate vague requests into clear data and m"
-  }
- },
- "1002129026036_568831": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 568831,
-  "date": "2027-01-01T20:56:12+00:00",
-  "link": "https://t.me/revacancy_global/568831",
-  "text": "🟥 Fleet Reliability Data Engineer | IC\n▫️ GE Vernova | Renewable energy\n▫️ 42.3k - 63.5k EUR Annually\n▫️ Spain | Barcelona, Madrid\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Fleet Reliability Data Engineer IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/ge-vernova-fleet-reliability-data-engineer-784281",
-   "title": "Fleet Reliability Data Engineer",
-   "mode": "",
-   "remote": true,
-   "only": [
-    "Spain"
-   ],
-   "countries": [
-    "Spain"
-   ],
-   "text": "job description summary who we are solar and storage solutions provides reliable, affordable, and dispatchable integration of renewable energy. as part of ge vernova, the business works with utilities and developers to combine renewable generation, efficient energy storage, power conversion systems, plant controls, and software to create a more predictable and resilient supply of renewable electricity. why we come to work our team is dedicated to making a difference and creating a more sustainable future for all. we foster a dynamic and inclusive work environment where everyone is valued and can thrive. we invite you to join a team that is using engineering, fleet knowledge, and data to improve the performance and reliability of renewable-energy assets around the world. position overview we are seeking a fleet reliability data engineer to join the fleet performance & analytics team within the fleet intelligence & reliability organization. this role will build and maintain the trusted data foundation required to understand the health, performance, reliability, and intervention history of ge vernova's global solar and storage installed fleet. the engineer will connect operational telemetry, alarms and events, asset hierarchy, equipment configuration, software versions, maintenance activities, component replacements, field interventions, failure records, and root cause analysis findings into reliable and scalable engineering datasets. the role will ensure that fleet data is complete, contextualized, traceable, and accessible for reliability analysis, performance monitoring, technical investigations, and predictive analytics. this role is distinct from a traditional enterprise data-engineering position. it requires strong data-engineering capability combined with an understanding of industrial assets, reliability concepts, and engineering workflows. the successful candidate will partner closely with reliability & rca, data analytics & ai, product engineering, controls, digital technology, quality, and field operations to convert fragmented fleet information into durable engineering intelligence. job description roles and responsibilities design, build, and maintain scalable data pipelines that ingest and integrate operational telemetry, alarms, events, maintenance records, field interventions, asset configuration, software versions, and engineering findings. develop and maintain a standardized fleet asset model and hierarchy covering sites, systems, equipment, assemblies, components, serial numbers, configurations, and relevant parent-child relationships. establish traceability for significant interventions, component replacements, repairs, configuration changes, software updates, and other lifecycle events affecting critical fleet equipment. create curated and reusable reliability datasets that support root cause analysis, failure trending, recurrence analysis, fleet exposure assessment, performance monitoring, and corrective-action validation. deve"
-  },
-  "archived": true
- },
  "w_d8b436bdf625": {
   "source": "web",
   "title": "⚡ Remote Senior Data Analyst, Supply at SeatGeek. ✅ Apply here: https:// jobicy.com/jobs/174378-senior- data-analyst-supply",
@@ -17143,5 +17091,43 @@
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117888383311982778 | @Remotely@mastodon.social | ⚡ Remote Senior Data Analyst, Supply at SeatGeek. ✅ Apply here: https:// jobicy.com/jobs/174378-senior- data-analyst-supply | mastodon.world |  | posted: 2027-01-01",
   "status": "new",
   "fav": false
+ },
+ "1002129026036_568873": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 568873,
+  "date": "2027-01-01T21:19:33+00:00",
+  "link": "https://t.me/revacancy_global/568873",
+  "text": "🟪 Data Engineer, Ground Network Engineering (Gateway) | IC\n▫️ SpaceX | Aerospace\n▫️ 140k - 200k USD Annually\n▫️ United States of America | Redmond\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, kubernetes, csharp, c++, angularjs, grafana, metabase\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer, Ground Network Engineering (Gateway) IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/spacex-data-engineer-ground-network-engineering-gateway-784331",
+   "title": "Data Engineer, Ground Network Engineering (Gateway)",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "title: data engineer, ground network engineering (gateway) location: redmond, wa spacex was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. today spacex is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on mars. data engineer, ground network engineering (gateway) this hybrid role sits at the intersection of data engineering, supply chain, and infrastructure operations to support the global deployment and critical operational reliability of starlink’s ground network. as we continue to scale, the data engineer will own the software systems, data pipelines, forecasting models, and logistics execution needed to make deploying and maintaining starlink infrastructure around the world fast, predictable, and reliable. this is not just a data role or an operations role, this is the person who will help us build a smarter, more automated, and more resilient global infrastructure system through software and data. responsibilities own end-to-end workflow deployment and optimization of starlink ground network processes develop and automate systems to optimize antenna, optical hardware, and critical spare part flow through inventory and logistics accounting for inventory stock levels, telemetry data, and predictive failure models build and maintain forecasting engines to predict hardware demand from deployment planning, team and program targets architect backend services, apis, and workflows to integrate planning, logistics, and inventory systems (warpdrive erp/mrp, 3 rd party logistics service provider’s apis) automate supply chain processes, including inventory syncs, order creation, kitting, shipment validation, and spares replenishment refactor and scale data ingestion and delivery systems to handle increased deployment volume and geographic expansion create tools and dashboards to track real-time metrics on shipments, inventory, deployment timelines, and reliability identify and resolve inefficiencies in material flow and logistics, developing standardized processes and key performance indicators develop and monitor performance metrics for build, deployment, and ongoing maintenance/reliability of the ground network hardware fleet (antennas, network/optical devices collaborate with cross-functional teams to translate engineering needs into system requirements and drive adoption support emergency deployments and incident response by managing critical operational and data workflows basic qualifications bachelor’s degree in engineering, computer science, or related field experience in python or sql preferred skills and experience experience with inventory systems, logistics workflows, and/or supply chain tooling proficient in c#, c++, or angular basic understanding of kubernetes concepts, including pods, services, deployments, and namespaces prior success in delivering strong data visualizations using tools such"
+  }
+ },
+ "1001454051708_1136": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1136,
+  "date": "2027-01-01T21:59:13+00:00",
+  "link": "https://t.me/dataeng_jobs/1136",
+  "text": "Senior Data Engineer\nEverforth, Cybercoders\n📍 Remote (United States) · United States\n💰 US$135k–190k / year\n🧰 Databricks · Delta Lake · Unity Catalog · Spark\nThis is a remote Senior Data Engineer role in the United States focused on building and operating secure, scalable data platforms for Medicare and Medicaid programs. The position involves designing large-scale batch and streaming pipelines with Apache Spark, Databricks, and AWS data services while enforcing HIPAA/HIPPA compliance and data governance. Responsibilities also include data modeling…\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer"
  }
 }
