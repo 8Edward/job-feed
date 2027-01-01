@@ -678,7 +678,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 93 дн."
+   "why": "висит 94 дн."
   }
  },
  "w_82d342147843": {
@@ -1848,7 +1848,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_5cd00a02dbdb": {
@@ -2012,36 +2012,6 @@
    "kind": "stale",
    "why": "висит 86 дн."
   }
- },
- "1002129026036_478118": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478118,
-  "date": "2026-11-18T16:07:06+00:00",
-  "link": "https://t.me/revacancy_global/478118",
-  "text": "🟥 QA Engineer - Core Database (remote) | Senior | IC\n▫️ Xata.io | Database software\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, golang, c++, git, linux, shell_scripting\nTags: #red #it #remote #qa_automation\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "QA Engineer - Core Database (remote) Senior IC"
- },
- "1002129026036_478119": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478119,
-  "date": "2026-11-18T16:07:06+00:00",
-  "link": "https://t.me/revacancy_global/478119",
-  "text": "🟥 QA Engineer - Core Database (remote) | Senior | IC\n▫️ Xata.io | Software Development\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, golang, c++, git, linux, shell_scripting\nTags: #red #it #remote #qa_automation\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "QA Engineer - Core Database (remote) Senior IC"
  },
  "1002129026036_478120": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -5585,7 +5555,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/140080167 | Adviva | Senior Data Engineer | Астана |  | posted: 2026-12-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_2cd8110fbc70": {
   "source": "web",
@@ -17036,27 +17011,6 @@
   "status": "new",
   "fav": false
  },
- "w_6c99ff91c09c": {
-  "source": "web",
-  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
-  "company": "@remoteornothing.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n3hv2n5i7u24",
-  "date": "2026-11-29T18:49:35.443000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n3hv2n5i7u24 | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2026-11-29",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 32 дн."
-  },
-  "archived": true
- },
  "1001454051708_1132": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -17126,6 +17080,28 @@
   "date": "2027-01-01T10:05:44.766970+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf | Смарт Геймс Девелопмент | Разработчик Vertica / Инженер данных (Node.js) |  |  | posted: 2027-01-01",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 71 дн."
+  },
+  "archived": true
+ },
+ "w_73b1035edd47": {
+  "source": "web",
+  "title": "EHS Safety Engineer - Data Center Infrastructure Engineering",
+  "company": "ByteDance",
+  "location": "Удалённо · только Thailand",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32267145",
+  "date": "2027-01-01T10:38:24.615000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32267145 | ByteDance | EHS Safety Engineer - Data Center Infrastructure Engineering | Удалённо · только Thailand |  | posted: 2027-01-01",
+  "countries": [
+   "Thailand"
+  ],
   "status": "new",
   "fav": false
  }
