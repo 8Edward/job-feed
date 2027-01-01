@@ -1948,7 +1948,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_4bba52a08409": {
@@ -2012,36 +2012,6 @@
    "kind": "stale",
    "why": "висит 87 дн."
   }
- },
- "1002129026036_478422": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478422,
-  "date": "2026-11-18T17:41:50+00:00",
-  "link": "https://t.me/revacancy_global/478422",
-  "text": "🟥 People Data Analyst | 1 year(s) | Middle | IC\n▫️ RVO Health | Health technology\n▫️ 75k - 95k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, r, tableau, power_bi, looker\nTags: #red #hr #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "People Data Analyst 1 year(s) Middle IC"
- },
- "1002129026036_478612": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478612,
-  "date": "2026-11-18T18:49:17+00:00",
-  "link": "https://t.me/revacancy_global/478612",
-  "text": "⬜️ Agentic AI, Data Engineer COA Accelerator\n▫️ Whizai | Clinical research and healthcare intelligence\n▫️ Madrid, Barcelona, Budapest, Lisbon, Warsaw, Athens, London\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql\nTags: #grey #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Agentic AI, Data Engineer COA Accelerator"
  },
  "1002129026036_478624": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -5548,25 +5518,6 @@
   "status": "new",
   "fav": false
  },
- "w_0605c09ecb2c": {
-  "source": "web",
-  "title": "Data Engineer Real-Time",
-  "company": "Pari",
-  "location": "Удалённо · Москва (м. Китай-город), Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37445-data-engineer-real-time",
-  "date": "2026-12-02T14:25:19.961172+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37445-data-engineer-real-time | Pari | Data Engineer Real-Time | Удалённо · Москва (м. Китай-город), Россия |  | posted: 2026-12-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_d8a955801a62": {
   "source": "web",
   "title": "Data engineer",
@@ -8073,25 +8024,6 @@
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37152-trading-data-analyst | Компания скрыта (Fintech) | Trading Data Analyst | Удалённо · Worldwide |  | posted: 2026-12-04",
   "status": "new",
   "fav": false
- },
- "w_3644ec5f3b01": {
-  "source": "web",
-  "title": "Аналитик данных (Коммерческая аналитика AdTech)",
-  "company": "MAGNIT TECH",
-  "location": "Удалённо · Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37441-analitik-dannykh-kommercheskaia-analitika-adtech",
-  "date": "2026-12-02T14:30:45.116137+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37441-analitik-dannykh-kommercheskaia-analitika-adtech | MAGNIT TECH | Аналитик данных (Коммерческая аналитика AdTech) | Удалённо · Россия |  | posted: 2026-12-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "1001928055327_977": {
   "chat": "Data Science 🛸 & ML Jobs за рубежом",
@@ -17083,33 +17015,6 @@
   "status": "new",
   "fav": false
  },
- "w_9ec1b5ab45af": {
-  "source": "web",
-  "title": "⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://…",
-  "company": "@Remotely@mastodon.social",
-  "location": "mastodon.world",
-  "comp": "",
-  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
-  "link": "https://mastodon.social/@Remotely/117855648332073862",
-  "date": "2026-12-27T01:21:17+00:00",
-  "tags": [
-   "remote",
-   "hiring",
-   "dataanalyst",
-   "datajobs",
-   "remotejobs",
-   "remotework",
-   "dataengineering"
-  ],
-  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117855648332073862 | @Remotely@mastodon.social | ⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://… | mastodon.world |  | posted: 2026-12-27",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 35 дн."
-  },
-  "archived": true
- },
  "w_3ca4b410933a": {
   "source": "web",
   "title": "Big Data Engineer",
@@ -17124,7 +17029,12 @@
   ],
   "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/big-data-engineer--3633 | Lamoda | Big Data Engineer | Москва |  | posted: 2026-12-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_efccce6dfbbb": {
   "source": "web",
@@ -17138,7 +17048,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37330-bi-analitik | МКБ | BI-аналитик | Москва (м. Деловой центр / м. Москва Сити / м. Тестовская) |  | posted: 2026-12-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 39 дн."
+  },
+  "archived": true
  },
  "w_caba2b1ee755": {
   "source": "web",
@@ -17154,7 +17069,12 @@
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5eeayevwv25 | @remote-work-app.bsky.social | Data Analyst- REMOTE | Bluesky |  | posted: 2026-12-23",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 88 дн."
+  },
+  "archived": true
  },
  "w_950f394f63e5": {
   "source": "web",
@@ -17168,7 +17088,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2027-01-01",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 42 дн."
+  },
+  "archived": true
  },
  "w_a871aa3bb451": {
   "source": "web",
@@ -17181,6 +17106,39 @@
   "date": "2027-01-01T15:06:34.364635+00:00",
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1470218/analitik-dwh-middle | Даталоад Ит | Аналитик DWH (middle) | Удалённо · от 140 000 до 140 000 руб. |  | posted: 2027-01-01",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 35 дн."
+  },
+  "archived": true
+ },
+ "w_3644ec5f3b01": {
+  "source": "web",
+  "title": "Аналитик данных (Коммерческая аналитика AdTech)",
+  "company": "MAGNIT TECH",
+  "location": "Удалённо · Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37441-analitik-dannykh-kommercheskaia-analitika-adtech",
+  "date": "2026-12-29T09:13:28.416216+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37441-analitik-dannykh-kommercheskaia-analitika-adtech | MAGNIT TECH | Аналитик данных (Коммерческая аналитика AdTech) | Удалённо · Россия |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_0605c09ecb2c": {
+  "source": "web",
+  "title": "Data Engineer Real-Time",
+  "company": "Pari",
+  "location": "Удалённо · Москва (м. Китай-город), Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37445-data-engineer-real-time",
+  "date": "2026-12-02T14:25:19.961172+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37445-data-engineer-real-time | Pari | Data Engineer Real-Time | Удалённо · Москва (м. Китай-город), Россия |  | posted: 2026-12-02",
   "status": "new",
   "fav": false
  }
