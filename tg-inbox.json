@@ -1742,7 +1742,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_74e769697eac": {
@@ -1788,7 +1788,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_7b0d8976a3d8": {
@@ -5355,25 +5355,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/140130325 | VK, Одноклассники | Инженер данных / Data Engineer в ОК | Москва |  | posted: 2026-12-03",
   "status": "new",
   "fav": false
- },
- "w_fd64040e23a2": {
-  "source": "web",
-  "title": "ML Engineer / Data Scientist (Uplift)",
-  "company": "Adviva",
-  "location": "Сербия",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/140094664",
-  "date": "2026-12-02T21:48:47.009000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/140094664 | Adviva | ML Engineer / Data Scientist (Uplift) | Сербия |  | posted: 2026-12-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_2cd8110fbc70": {
   "source": "web",
@@ -17089,23 +17070,50 @@
    "fail": "HTTP Error 403: Forbidden"
   }
  },
- "w_d86acb1614c1": {
-  "source": "web",
-  "title": "Senior/Middle Data Engineer",
-  "company": "Raiffeisen Bank",
-  "location": "Удалённо · UA",
-  "comp": "",
-  "site": "Djinni (IT, Украина и удалёнка)",
-  "link": "https://djinni.co/jobs/855141-senior-middle-data-engineer/",
-  "date": "2026-12-30T09:55:05.226142+00:00",
+ "1002129026036_568783": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 568783,
+  "date": "2027-01-01T19:03:55+00:00",
+  "link": "https://t.me/revacancy_global/568783",
+  "text": "🟪 Senior Data Engineer - Vice President | 8 year(s) | Senior | IC\n▫️ Citi | Banking and Financial Services\n▫️ 120.8k - 170.8k CAD Annually\n▫️ Canada | Mississauga\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, aws, snowflake, databricks, docker, terraform\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
   "tags": [],
-  "pipeline_line": "- [ ] https://djinni.co/jobs/855141-senior-middle-data-engineer/ | Raiffeisen Bank | Senior/Middle Data Engineer | Удалённо · UA |  | posted: 2026-12-30",
   "status": "new",
   "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 67 дн."
-  },
-  "archived": true
+  "source": "tg",
+  "title": "Senior Data Engineer - Vice President 8 year(s) Senior IC",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/citi-senior-data-engineer-vice-president-784225",
+   "title": "Senior Data Engineer - Vice President",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "as a senior data engineer, you will design and build the data pipelines that power analytics, regulatory reporting, and business decisions across citi. you will work closely with data architects, data scientists, product owners, and business stakeholders to deliver reliable data products on modern cloud platforms. this is a technical leadership role where you will set engineering standards, mentor engineers, and strengthen data quality and operational resilience across the team. responsibilities design, build, and maintain batch and near-real-time data pipelines as a senior data engineer, delivering reliable, high-quality data products for analytics, regulatory reporting, and business decision-making. build reusable, modular pipeline components and frameworks that accelerate delivery across engineering teams. develop and operate cloud-native data solutions on aws, using services such as s3, glue, lambda, emr, step functions, and iam. manage data workloads on snowflake and databricks, covering data modeling, performance tuning, and workload optimization. implement automated data quality checks, validation rules, and reconciliation processes that protect the integrity of critical datasets. maintain data lineage and documentation while applying ci/cd practices, including version control, automated testing, and deployment automation. participate in on-call rotation and incident response for production data systems, driving root-cause analysis to improve reliability. lead technical design discussions, mentor engineers through code reviews and pairing, and translate business requirements into scalable technical solutions. required qualifications & skills a bachelor's degree in computer science, engineering, information systems, or a related field, with 8+ years of experience in data engineering or software engineering, including at least 3 years in a senior or lead capacity. strong python skills for building data processing applications, automation scripts, and pipeline frameworks, using tools such as pyspark, pandas, and pytest. advanced sql skills for complex querying, performance tuning, and data modeling. hands-on experience with aws data and compute services, applying cloud-native design patterns to production workloads. practical experience with snowflake architecture, including data loading through snowpipe and copy, performance optimization, and security configuration. experience developing databricks notebooks and jobs, working with delta lake, and running spark-based processing at scale, backed by a track record of building production-grade etl/elt pipelines with automated data validation and reconciliation checks. familiarity with git, ci/cd tools such as jenkins, github actions, or gitlab ci, containerization with docker, and infrastructure-as-code using terraform or cloudformation. beneficial skills & qualifications experience with streaming technologies such as kafka, kinesis, or spark structured streaming. knowledge of data governance to"
+  }
+ },
+ "1002129026036_568805": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 568805,
+  "date": "2027-01-01T19:14:59+00:00",
+  "link": "https://t.me/revacancy_global/568805",
+  "text": "⬜️ Data Analyst\n▫️ ShieldPay | Payments/Fintech\n▫️ United Kingdom | London\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: sql, bigquery, python, git, looker\nTags: #grey #it #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Analyst",
+  "archived": true,
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/shieldpay-data-analyst-784251",
+   "title": "Data Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "impact and responsibilities we are looking for someone who knows their way around data and isn't afraid to take ownership. this isn't just about building reports or managing workflows. it's about creating a reliable, well-structured data platform that helps the business make smarter, more informed decisions. what you'll be doing data modelling ; building and maintaining data models for the business and customers based on transforming raw data inputs and stakeholder requirements. applying practices such as version control, peer review and release management. testing and ensuring data quality ; own the defining and writing of tests to ensure quality for production data models and reporting in bigquery and looker. documentation ; manage documenting of our data and reporting catalogue and processes for transforming data. owning documentation and diagramming of data flows from source to our data warehouse. enable self-service of our data through professional internal documentation. stakeholder communications ; working with internal stakeholders to meet shieldpay's data goal; gathering requirements from stakeholders, working with product to balance priorities, giving updates, and presenting data models and reports to non-technical stakeholders. alignment with engineering and devops ; work with devops and core dev team to introduce new data pipelines and etl for new data sources or alterations to existing flows. what we're looking for in you highly proficient in sql, with experience in the bigquery dialect and lookml being particularly desirable. proficiency in python or a similar scripting language, with the ability to apply scripting knowledge to technical challenges, including devops-related tasks. experience using data transformation frameworks to build and test modelled tables. experience in dimensional data modelling, combining application and reporting data sources to create fact and dimension tables. strong experience with gcp looker or similar business intelligence tools, such as amazon quicksight, is desirable. familiarity with best practices in source control, branch management, release management and peer reviews, with proficiency in git. experience writing data tests, implementing testing frameworks and validating data, alongside strong habits in documenting work while coding. experience using data monitoring and alerting tools, including investigating issues and identifying their root causes. experience creating data visualisations and developing business dashboards for both internal and external stakeholders. strong technical writing skills, with the ability to document data models and data flows for both technical and non-technical audiences. experience maintaining a data catalogue or dictionary to support self-service access to information is also desirable. excellent communication skills, with experience engaging internal stakeholders to gather requirements and present findings. ability to translate vague requests into clear data and m"
+  }
  }
 }
