@@ -16941,7 +16941,12 @@
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32248527 | Hivex | Data Engineer | Удалённо · весь мир |  | posted: 2027-01-01",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 80 дн."
+  },
+  "archived": true
  },
  "w_800b2ce9ae16": {
   "source": "web",
@@ -16956,7 +16961,12 @@
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32248505 | Hivex | Data Engineer | Удалённо · весь мир |  | posted: 2027-01-01",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 80 дн."
+  },
+  "archived": true
  },
  "w_96c50d37a6c5": {
   "source": "web",
@@ -16973,7 +16983,12 @@
   ],
   "pipeline_line": "- [ ] https://finder.work/vacancies/38315501 | Finder.work (удалёнка) | Senior Data Engineer (MedTech) | Удалённо |  | posted: 2027-01-01",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 32 дн."
+  },
+  "archived": true
  },
  "w_a2f0677a44c6": {
   "source": "web",
@@ -16990,7 +17005,12 @@
   ],
   "pipeline_line": "- [ ] https://finder.work/vacancies/38309349 | Finder.work (удалёнка) | Аналитик данных сейлз и маркетинг | Удалённо |  | posted: 2027-01-01",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 32 дн."
+  },
+  "archived": true
  },
  "w_e240dcde43db": {
   "source": "web",
@@ -17028,7 +17048,12 @@
   ],
   "pipeline_line": "- [ ] https://team.vk.company/vacancy/55034/ | VK · Дата-сервисы VK Tech | Старший инженер доступности баз данных | Удалённо · Москва |  | posted: 2027-01-01",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_9efa9030a215": {
   "source": "web",
@@ -17042,7 +17067,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1527019/data-quality-engineer-v-platformu-dannyx | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2027-01-01",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 76 дн."
+  },
+  "archived": true
  },
  "w_cff1403e6e62": {
   "source": "web",
@@ -17058,7 +17088,12 @@
   ],
   "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1554024/analitik-dannyx-gruppa-analitiki-kontaktnogo-czentra | Ozon | Аналитик данных, Группа аналитики контактного центра | Удалённо |  | posted: 2027-01-01",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 88 дн."
+  },
+  "archived": true
  },
  "1002129026036_566965": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17081,5 +17116,150 @@
    "countries": [],
    "text": "career area: technology, digital and data job description: your work shapes the world at caterpillar inc. when you join caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. we are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. we don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. together, we are building a better world, so we can all enjoy living in it. be part of what’s next in autonomous construction sites construction autonomy is one of the most complex challenges in applied ai, and at caterpillar, advancements in physical ai, simulation, sensing, and edge computing are turning things that once felt impossible—intelligent machines operating in dynamic jobsites—into reality. our connected ecosystem brings together massive volumes of high-quality data to create a foundation where engineers like you can build and deploy against. if this work motivates you, we invite you to join our team. in these roles, you’ll work at the intersection of the physical and digital worlds. you’ll help design and deliver intelligent systems that enable machines to perceive their environment, make informed decisions, and support safer, more productive operations. apply today to build the new era of construction autonomy at caterpillar. job summary: we are seeking a highly experienced principal software engineer to define and lead the system design of annotation and dataset quality systems that enable machine learning and ai for physical systems for autonomy. this role is responsible for designing the end-to-end system design for how raw sensor data is transformed into high-quality labeled datasets, ensuring that training data is accurate, consistent, and aligned to model needs. the principal software engineer will act as the technical authority for annotation and dataset quality, defining system design, standards, and engineering patterns that annotation and dataset quality engineering teams will implement and scale. this is a hands-on technical role, focused on solving complex challenges such as labeling consistency, ontology design, quality validation, human-in-the-loop workflows, and continuous dataset improvement. success in this role requires expertise in data-centric ai, annotation systems, and quality engineering, along with the ability to operate in ambiguous environments where requirements evolve based on model performance and real-world behavior. what you will do: data quality architecture & standards define data quality frameworks, standards, and acceptance criteria for ml datasets. establish scalable processes for data validation, monitoring, governance, and production readiness. quality feedback loops (data-centric ai) design feedback systems that connect model performance to annotation and data improvement priorities. drive active learning and continuous dataset optimi"
   }
+ },
+ "w_ff144ab3d65b": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "SimbirSoft",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168887",
+  "date": "2026-12-29T14:27:27+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168887 | SimbirSoft | Data Engineer | Удалённо |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_cf087904568d": {
+  "source": "web",
+  "title": "[IT] SOFTWARE ENGINEER - DATA | JUNIOR / MID",
+  "company": "Human Power BG",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32249825",
+  "date": "2027-01-01T01:57:46.559000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32249825 | Human Power BG | [IT] SOFTWARE ENGINEER - DATA / JUNIOR / MID | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "1001454051708_1122": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1122,
+  "date": "2027-01-01T03:15:54+00:00",
+  "link": "https://t.me/dataeng_jobs/1122",
+  "text": "Data Engineer\nNorthBay Solutions\n📍 Hybrid · Lahore, Punjab, Pakistan · Karachi, Pakistan · +1 locations\n🧰 dbt · Airflow · pandas · Spark\nThe Data Engineer will develop and maintain batch and streaming data pipelines using Python, SQL, dbt, Airflow, and related tools. The role also includes data validation, governed dataset preparation, pipeline troubleshooting, and deployment support. Work is offshore hybrid across Lahore, Karachi, and Islamabad in Pakistan.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer"
+ },
+ "1001454051708_1123": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1123,
+  "date": "2027-01-01T03:16:54+00:00",
+  "link": "https://t.me/dataeng_jobs/1123",
+  "text": "Data Engineer\nNorthBay Solutions\n📍 Hybrid · Karachi, Sindh, Pakistan · Lahore, Pakistan · +1 locations\n🧰 dbt · Airflow · pandas · Spark\nThe role is a hybrid Data Engineer position in Pakistan focused on building and maintaining batch and streaming data pipelines. It includes Python and SQL transformations, dbt and Airflow workflows, data validation, documentation, and support for PostgreSQL, MongoDB, Kafka, and vector-store operations. The posting requests 5–8 years of relevant experience and strong communication and delivery…\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer"
+ },
+ "1001454051708_1124": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1124,
+  "date": "2027-01-01T03:17:54+00:00",
+  "link": "https://t.me/dataeng_jobs/1124",
+  "text": "Data Engineer\nNorthBay Solutions\n📍 Hybrid · Islamabad, Islamabad, Pakistan · Lahore, Pakistan · +1 locations\n🧰 dbt · Airflow · pandas · Spark\nNorthBay Solutions is hiring a Data Engineer for hybrid work across Lahore, Karachi, and Islamabad in Pakistan. The role involves developing and maintaining batch and streaming data pipelines, data validation, testing, and platform support using Python, SQL, dbt, Airflow, Kafka, and related tools. It requires 5–8 years of relevant professional experience.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer",
+  "archived": true
+ },
+ "1001454051708_1125": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1125,
+  "date": "2027-01-01T03:18:54+00:00",
+  "link": "https://t.me/dataeng_jobs/1125",
+  "text": "Senior Data Engineer\nNorthBay Solutions\n📍 Hybrid · Karachi, Sindh, Pakistan · Lahore, Pakistan · +1 locations\n🧰 Spark · Kafka · PostgreSQL\nThe role is a Senior Data Engineer position based in Pakistan with an offshore hybrid setup across Lahore, Karachi, and Islamabad. It involves designing, building, and optimizing batch and streaming data pipelines using Spark, Kafka, PostgreSQL, and lakehouse or warehouse patterns. Responsibilities also include data contracts, schema evolution, data quality, lineage, observability, CI/CD…\n🔗 View the job",
+  "tags": [
+   "contract"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer",
+  "archived": true
+ },
+ "1001454051708_1126": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1126,
+  "date": "2027-01-01T03:19:54+00:00",
+  "link": "https://t.me/dataeng_jobs/1126",
+  "text": "Data Engineer\nNorthBay Solutions\n📍 Abu Dhabi, Abu Dhabi, United Arab Emirates\n🧰 dbt · Airflow · pandas · Spark\nThis onsite Data Engineer role in Abu Dhabi focuses on developing and maintaining batch and streaming data pipelines. The position uses Python, SQL, dbt, Airflow, Kafka, PostgreSQL, MongoDB, and related tools to ingest, transform, validate, and document governed datasets. It also includes testing, troubleshooting, deployment support, and collaboration within an enterprise data platform programme.\n🔗 View the job",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer"
+ },
+ "1001454051708_1127": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1127,
+  "date": "2027-01-01T03:20:54+00:00",
+  "link": "https://t.me/dataeng_jobs/1127",
+  "text": "Senior Data Engineer\nNorthBay Solutions\n📍 Hybrid · Islamabad, Islamabad, Pakistan · Lahore, Pakistan · +1 locations\n🧰 Spark · Kafka · PostgreSQL\nNorthBay Solutions is hiring a Senior Data Engineer for an offshore hybrid role across Lahore, Karachi, and Islamabad in Pakistan. The position focuses on designing, building, and optimizing reliable batch and streaming data pipelines using Spark, Kafka, PostgreSQL, and lakehouse patterns. Responsibilities also include data contracts, quality checks, lineage, observability, CI/CD, performance…\n🔗 View the job",
+  "tags": [
+   "contract"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer",
+  "archived": true
+ },
+ "1001454051708_1128": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1128,
+  "date": "2027-01-01T03:21:54+00:00",
+  "link": "https://t.me/dataeng_jobs/1128",
+  "text": "Senior Data Engineer\nNorthBay Solutions\n📍 Hybrid · Lahore, Punjab, Pakistan · Karachi, Pakistan · +1 locations\n🧰 Spark · Kafka · PostgreSQL\nNorthBay Solutions is hiring a Senior Data Engineer in Pakistan with offshore hybrid work across Lahore, Karachi, and Islamabad. The role focuses on designing and maintaining batch and streaming data pipelines using Spark, Kafka, PostgreSQL, and lakehouse storage patterns. It also involves data contracts, quality, lineage, observability, CI/CD, performance optimization, and mentoring junior…\n🔗 View the job",
+  "tags": [
+   "contract"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer",
+  "archived": true
+ },
+ "1001454051708_1129": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1129,
+  "date": "2027-01-01T03:22:54+00:00",
+  "link": "https://t.me/dataeng_jobs/1129",
+  "text": "Senior Data Engineer\nNorthBay Solutions\n📍 Abu Dhabi, Abu Dhabi, United Arab Emirates\n🧰 Spark · Kafka · PostgreSQL\nThe role is an onsite Senior Data Engineer position in Abu Dhabi supporting enterprise AI and data platform work. It involves designing, building, and optimizing batch and streaming pipelines using Spark, Kafka, PostgreSQL, and lakehouse patterns. The position also includes establishing data contracts, quality checks, lineage, CI/CD, documentation, mentoring, and incident leadership.\n🔗 View the job",
+  "tags": [
+   "contract"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer"
  }
 }
