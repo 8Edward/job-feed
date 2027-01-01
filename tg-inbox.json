@@ -17104,5 +17104,21 @@
   ],
   "status": "new",
   "fav": false
+ },
+ "w_25d0e76a7721": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n5m4czav6s22",
+  "date": "2026-12-26T22:00:35.282000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5m4czav6s22 | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-26",
+  "status": "new",
+  "fav": false
  }
 }
