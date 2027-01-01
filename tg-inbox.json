@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 92 дн."
+   "why": "висит 93 дн."
   }
  },
  "w_39d461b606b1": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 120 дн."
+   "why": "висит 121 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 94 дн."
+   "why": "висит 95 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 86 дн."
+   "why": "висит 87 дн."
   }
  },
  "1002129026036_478120": {
@@ -5528,39 +5528,6 @@
   "pipeline_line": "- [ ] https://hh.ru/vacancy/140094664 | Adviva | ML Engineer / Data Scientist (Uplift) | Сербия |  | posted: 2026-12-02",
   "status": "new",
   "fav": false
- },
- "w_a89a8e29d255": {
-  "source": "web",
-  "title": "Data Infrastructure Engineer",
-  "company": "Лаборатория Касперского",
-  "location": "Москва",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/140086650",
-  "date": "2026-12-02T15:55:10.616000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/140086650 | Лаборатория Касперского | Data Infrastructure Engineer | Москва |  | posted: 2026-12-02",
-  "status": "new",
-  "fav": false
- },
- "w_ff689dfab317": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "Adviva",
-  "location": "Астана",
-  "comp": "",
-  "site": "hh.ru",
-  "link": "https://hh.ru/vacancy/140080167",
-  "date": "2026-12-02T13:53:58.088000+03:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/140080167 | Adviva | Senior Data Engineer | Астана |  | posted: 2026-12-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
  },
  "w_2cd8110fbc70": {
   "source": "web",
@@ -17084,7 +17051,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 71 дн."
+   "why": "висит 72 дн."
   },
   "archived": true
  },
@@ -17118,6 +17085,161 @@
    "remote"
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5m4czav6s22 | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-26",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 88 дн."
+  },
+  "archived": true
+ },
+ "w_18a1eadf978c": {
+  "source": "web",
+  "title": "Collibra workflow Data Engineer",
+  "company": "PradeepIT Consulting Services Pvt Ltd",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32268432",
+  "date": "2027-01-01T11:33:40.255000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32268432 | PradeepIT Consulting Services Pvt Ltd | Collibra workflow Data Engineer | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_ea3bbe375d64": {
+  "source": "web",
+  "title": "MDM Data Analyst",
+  "company": "PradeepIT Consulting Services Pvt Ltd",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32268430",
+  "date": "2027-01-01T11:33:40.157000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32268430 | PradeepIT Consulting Services Pvt Ltd | MDM Data Analyst | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_ccf6aebabc26": {
+  "source": "web",
+  "title": "Cloud Expert: ETL",
+  "company": "PradeepIT Consulting Services Pvt Ltd",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32268408",
+  "date": "2027-01-01T11:33:38.922000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32268408 | PradeepIT Consulting Services Pvt Ltd | Cloud Expert: ETL | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_be9f08d6a979": {
+  "source": "web",
+  "title": "PowerBI Developer",
+  "company": "PradeepIT Consulting Services Pvt Ltd",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32268382",
+  "date": "2027-01-01T11:33:37.393000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32268382 | PradeepIT Consulting Services Pvt Ltd | PowerBI Developer | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_dddd198f51f8": {
+  "source": "web",
+  "title": "Senior BI Developer",
+  "company": "PradeepIT Consulting Services Pvt Ltd",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32268344",
+  "date": "2027-01-01T11:33:34.630000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32268344 | PradeepIT Consulting Services Pvt Ltd | Senior BI Developer | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_0317a0dbd826": {
+  "source": "web",
+  "title": "Power BI Developer (Paginated Reports)",
+  "company": "PradeepIT Consulting Services Pvt Ltd",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32268306",
+  "date": "2027-01-01T11:33:32.239000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32268306 | PradeepIT Consulting Services Pvt Ltd | Power BI Developer (Paginated Reports) | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_e77bdf7e5b64": {
+  "source": "web",
+  "title": "Data Quality Rule Developer",
+  "company": "PradeepIT Consulting Services Pvt Ltd",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32268260",
+  "date": "2027-01-01T11:33:29.554000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32268260 | PradeepIT Consulting Services Pvt Ltd | Data Quality Rule Developer | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_a197c8c8da03": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "PradeepIT Consulting Services Pvt Ltd",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32268251",
+  "date": "2027-01-01T11:33:28.903000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32268251 | PradeepIT Consulting Services Pvt Ltd | Data Engineer | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_be2a8b0a9330": {
+  "source": "web",
+  "title": "GCP Data Engineer",
+  "company": "PradeepIT Consulting Services Pvt Ltd",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32268242",
+  "date": "2027-01-01T11:33:27.853000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32268242 | PradeepIT Consulting Services Pvt Ltd | GCP Data Engineer | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_b1599371ecc7": {
+  "source": "web",
+  "title": "Principal Quality Engineer",
+  "company": "Data Edge",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32267833",
+  "date": "2027-01-01T11:20:35.907000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32267833 | Data Edge | Principal Quality Engineer | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
   "status": "new",
   "fav": false
  }
