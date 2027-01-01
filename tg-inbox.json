@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 118 дн."
+   "why": "висит 119 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -2012,120 +2012,6 @@
    "kind": "stale",
    "why": "висит 87 дн."
   }
- },
- "1002129026036_478120": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478120,
-  "date": "2026-11-18T16:07:06+00:00",
-  "link": "https://t.me/revacancy_global/478120",
-  "text": "🟥 QA Engineer - Core Database (remote) | Senior | IC\n▫️ Xata.io | Database software\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, golang, c++, git, linux, shell_scripting\nTags: #red #it #remote #qa_automation\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "QA Engineer - Core Database (remote) Senior IC"
- },
- "1002129026036_478121": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478121,
-  "date": "2026-11-18T16:07:37+00:00",
-  "link": "https://t.me/revacancy_global/478121",
-  "text": "🟥 QA Engineer - Core Database (remote) | Senior | IC\n▫️ Xata.io | Software\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, c++, git, linux, shell_scripting\nTags: #red #it #remote #qa_automation\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "QA Engineer - Core Database (remote) Senior IC"
- },
- "1001304726099_8628": {
-  "chat": "Job for Junior",
-  "chat_id": -1001304726099,
-  "msg_id": 8628,
-  "date": "2026-11-18T16:25:57+00:00",
-  "link": "https://t.me/jobforjunior/8628",
-  "text": "Junior Gameplay Engineer\nNordeus is a mobile games developer.\nStack: Unity, C#.\nHybrid (Belgrade, Serbia).\nJob description on LinkedIn.\n \nБольше вакансий в C#, .Net: @forcsharp",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Junior Gameplay Engineer"
- },
- "1001137236002_11167": {
-  "chat": "Job for Analysts & Data Scientists",
-  "chat_id": -1001137236002,
-  "msg_id": 11167,
-  "date": "2026-11-18T16:58:57+00:00",
-  "link": "https://t.me/foranalysts/11167",
-  "text": "Junior / Middle Data Analyst / Product Analyst\nв Grand Games — молодой технохолдинг из Казахстана, который создает онлайн мобильные игры, такие как Grand Mobile (ролевая RPG с открытым миром).\nУдалённая работа или офис (Алматы, Астана).\nИщет Максим Поташев, его пост на LinkedIn.\n \nБольше вакансий для junior-специалистов: @jobforjunior",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Junior / Middle Data Analyst / Product Analyst"
- },
- "1001304726099_8630": {
-  "chat": "Job for Junior",
-  "chat_id": -1001304726099,
-  "msg_id": 8630,
-  "date": "2026-11-18T16:59:57+00:00",
-  "link": "https://t.me/jobforjunior/8630",
-  "text": "Junior / Middle Data Analyst / Product Analyst\nв Grand Games — молодой технохолдинг из Казахстана, который создает онлайн мобильные игры, такие как Grand Mobile (ролевая RPG с открытым миром).\nУдалённая работа или офис (Алматы, Астана).\nИщет Максим Поташев, его пост на LinkedIn.\n \nБольше вакансий для аналитиков: @foranalysts",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Junior / Middle Data Analyst / Product Analyst"
- },
- "1002129026036_478394": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478394,
-  "date": "2026-11-18T17:37:15+00:00",
-  "link": "https://t.me/revacancy_global/478394",
-  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Transflo | Transportation and logistics software\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: redshift, aws, dbt, airflow, terraform, python, kafka, s3\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC"
- },
- "1002129026036_478399": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478399,
-  "date": "2026-11-18T17:37:48+00:00",
-  "link": "https://t.me/revacancy_global/478399",
-  "text": "🟪 Data Engineer or Principal Data Engineer | 2 year(s) | Middle | IC\n▫️ Ngc | Aerospace and Defense\n▫️ 81.5k - 176.5k USD Annually\n▫️ United States of America | Rancho Bernardo, Melbourne\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: python, sql, sqlalchemy, mssql, git, docker\nTags: #purple #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer or Principal Data Engineer 2 year(s) Middle IC"
- },
- "1002129026036_478406": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478406,
-  "date": "2026-11-18T17:38:57+00:00",
-  "link": "https://t.me/revacancy_global/478406",
-  "text": "🟪 Principal / Sr. Principal Data Management Systems Engineer | 5 year(s) | Senior | IC\n▫️ Ngc | Aerospace and Defense\n▫️ 112.5k - 211k USD Annually\n▫️ United States of America | Linthicum\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: python, r, scala\nTags: #purple #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Principal / Sr. Principal Data Management Systems Engineer 5 year(s) Senior IC"
  },
  "1002129026036_478422": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -5604,7 +5490,12 @@
   ],
   "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/big-data-engineer--3633 | Lamoda | Big Data Engineer | Москва |  | posted: 2026-12-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_0c713d14fb35": {
   "source": "web",
@@ -17036,25 +16927,6 @@
   "status": "new",
   "fav": false
  },
- "w_35ee2628998a": {
-  "source": "web",
-  "title": "Разработчик Vertica / Инженер данных (Node.js)",
-  "company": "Смарт Геймс Девелопмент",
-  "location": "",
-  "comp": "",
-  "site": "GeekJob (IT)",
-  "link": "https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf",
-  "date": "2027-01-01T10:05:44.766970+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://geekjob.ru/vacancy/6b2b8faa57650a8be70697cf | Смарт Геймс Девелопмент | Разработчик Vertica / Инженер данных (Node.js) |  |  | posted: 2027-01-01",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 72 дн."
-  },
-  "archived": true
- },
  "w_73b1035edd47": {
   "source": "web",
   "title": "EHS Safety Engineer - Data Center Infrastructure Engineering",
@@ -17071,27 +16943,6 @@
   ],
   "status": "new",
   "fav": false
- },
- "w_25d0e76a7721": {
-  "source": "web",
-  "title": "Data Analyst",
-  "company": "@remote-work-app.bsky.social",
-  "location": "Bluesky",
-  "comp": "",
-  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
-  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n5m4czav6s22",
-  "date": "2026-12-26T22:00:35.282000+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5m4czav6s22 | @remote-work-app.bsky.social | Data Analyst | Bluesky |  | posted: 2026-12-26",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 88 дн."
-  },
-  "archived": true
  },
  "w_18a1eadf978c": {
   "source": "web",
@@ -17240,6 +17091,28 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32267833 | Data Edge | Principal Quality Engineer | Удалённо · весь мир |  | posted: 2027-01-01",
   "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_9ec1b5ab45af": {
+  "source": "web",
+  "title": "⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://…",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117855648332073862",
+  "date": "2026-12-27T01:21:17+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117855648332073862 | @Remotely@mastodon.social | ⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://… | mastodon.world |  | posted: 2026-12-27",
   "status": "new",
   "fav": false
  }
