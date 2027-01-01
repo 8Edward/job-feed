@@ -975,7 +975,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_2488a2ab963c": {
@@ -1011,7 +1011,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_8456184ecd98": {
@@ -1047,7 +1047,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_b8e24b4bc5c6": {
@@ -1083,7 +1083,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_926accbe52d2": {
@@ -1130,7 +1130,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_fe72a8fe6731": {
@@ -17015,44 +17015,6 @@
   "status": "new",
   "fav": false
  },
- "w_950f394f63e5": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "ТехноНИКОЛЬ",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1442887/data-engineer",
-  "date": "2027-01-01T15:06:34.364298+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2027-01-01",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 42 дн."
-  },
-  "archived": true
- },
- "w_a871aa3bb451": {
-  "source": "web",
-  "title": "Аналитик DWH (middle)",
-  "company": "Даталоад Ит",
-  "location": "Удалённо · от 140 000 до 140 000 руб.",
-  "comp": "",
-  "site": "remote-job.ru (только удалёнка, РФ)",
-  "link": "https://remote-job.ru/vacancy/show/1470218/analitik-dwh-middle",
-  "date": "2027-01-01T15:06:34.364635+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1470218/analitik-dwh-middle | Даталоад Ит | Аналитик DWH (middle) | Удалённо · от 140 000 до 140 000 руб. |  | posted: 2027-01-01",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 35 дн."
-  },
-  "archived": true
- },
  "w_3644ec5f3b01": {
   "source": "web",
   "title": "Аналитик данных (Коммерческая аналитика AdTech)",
@@ -17066,48 +17028,6 @@
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37441-analitik-dannykh-kommercheskaia-analitika-adtech | MAGNIT TECH | Аналитик данных (Коммерческая аналитика AdTech) | Удалённо · Россия |  | posted: 2026-12-29",
   "status": "new",
   "fav": false
- },
- "w_0605c09ecb2c": {
-  "source": "web",
-  "title": "Data Engineer Real-Time",
-  "company": "Pari",
-  "location": "Удалённо · Москва (м. Китай-город), Россия",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37445-data-engineer-real-time",
-  "date": "2026-12-02T14:25:19.961172+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37445-data-engineer-real-time | Pari | Data Engineer Real-Time | Удалённо · Москва (м. Китай-город), Россия |  | posted: 2026-12-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
- "1002129026036_568633": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 568633,
-  "date": "2027-01-01T16:04:24+00:00",
-  "link": "https://t.me/revacancy_global/568633",
-  "text": "🟪 Data Engineer\n▫️ Booz Allen | Consulting\n▫️ 62k - 141k USD Annually\n▫️ United States of America\n\nOffice 🏢\nRequired languages: 🇬🇧\n\nSkills: python, sql, graphql, git, linux\nTags: #purple #it #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer",
-  "archived": true,
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/booz-allen-data-engineer-784060",
-   "title": "Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "data engineer the opportunity: ever-expanding technology like iot, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. as a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. we need a data professional like you to help our clients find answers in their data to impact important missions, from fraud detection to cancer research to national intelligence. as a data engineer at booz allen, you’ll use your skills and experience to help build advanced technology solutions and implement data engineering activities on some of the most mission-driven projects in the industry. you’ll develop and deploy the pipelines and platforms that organize and make disparate data meaningful. here, you’ll work with a multi-disciplinary team of analysts, data engineers, developers, and data consumers in a fast-paced and agile environment. you’ll sharpen your skills in analytical exploration and data examination while you support the assessment, design, development, and maintenance of scalable platforms for your clients. work with us to use data for good. join us. the world can’t wait. you have: experience with data engineering, pipeline development, data science, data analytics, machine learning, or software engineering experience with data migrations or etl operations experience with source control and collaboration software, including git or atlassian tools experience writing software in programming languages, including python knowledge of relational and non-relational database technologies, including sql or graphql knowledge of automation and scripting on linux or windows operating systems ability to obtain a secret clearance bachelor's degree nice if you have: experience deploying analytics workloads on a platform as a service (paas) and software as a service (saas), including aws emr, redshift, sagemaker, databricks, sql data warehouse, or machine learning service experience with distributed or parallel programming frameworks, including apache spark or nvidia cuda experience with infrastructure-as-code frameworks and services, including terraform or cloudformation experience developing and presenting complex technical information for technical and non-technical audiences and senior leaders experience developing and deploying large-scale batch and stream analytics pipelines experience working with integrated groups comprised of customer success managers, infrastructure engineers, data scientists, and software engineers experience with dod information systems master’s degree in cs, computer engineering, mathematics, data science, software engineering, electrical engineering, or physics cloud development certification such as aws solutions architect or azure certification information security certification such as security+ or cissp certification clearance: applicants selected will be subject to a security investigation an"
-  }
  },
  "w_9be1ba25895b": {
   "source": "web",
@@ -17136,6 +17056,60 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32271265 | StellarTech | Data Analyst | Удалённо · весь мир |  | posted: 2027-01-01",
   "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "1001913125963_5222": {
+  "chat": "Data Analyst Jobs",
+  "chat_id": -1001913125963,
+  "msg_id": 5222,
+  "date": "2027-01-01T18:01:54+00:00",
+  "link": "https://t.me/jobs_sql/5222",
+  "text": "Optum\nPosition: Data Engineering Analyst\nQualifications: Bachelor's Degree\nExperience: Freshers/ Experienced\nLocation: Bengaluru, India\n\n📌Apply Now: https://careers.unitedhealthgroup.com/job/bengaluru/data-engineering-analyst/34088/105147067744\n\n👉WhatsApp Channel: https://whatsapp.com/channel/0029VaI5CV93AzNUiZ5Tt226\n\n👉Telegram Link: https://t.me/addlist/4q2PYC0pH_VjZDk5\n\nLike for more job opportunities ❤️",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Optum",
+  "orig": {
+   "url": "https://careers.unitedhealthgroup.com/job/bengaluru/data-engineering-analyst/34088/105147067744",
+   "title": "Data Engineering Analyst",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. the work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, data and resources they need to feel their best. here, you will find a culture guided by inclusion, talented peers, comprehensive benefits and career development opportunities. come make an impact on the communities we serve as you help us advance health optimization on a global scale. join us to start caring. connecting. growing together. primary responsibilities: lead end-to-end analytics initiatives from requirements through delivery design and develop dashboards, reports, and kpi frameworks that drive business decisions analyze and interpret complex datasets to identify trends, opportunities, and risks ensure data quality, integrity, and governance across analytical solutions partner with business and technology teams to deliver scalable, data-driven solutions leverage databricks, cloud technologies, and ai-assisted tools to accelerate insight generation and productivity communicate findings and recommendations to business leaders and stakeholders comply with all applicable company policies, procedures, and business directives, changes including those relating to work location, team assignments, work schedules, and flexible work arrangements required qualifications: bachelor's degree in computer science, data science, business analytics, engineering, information technology, or a related field 1+ years of proficiency in sql and python experience with power bi, tableau, or similar visualization tools hands-on experience with databricks, spark/pyspark, and cloud data platforms experience translating business requirements into analytical solutions experience with microsoft fabric, azure data factory, and ai-assisted analytics tools experience with microsoft copilot, github copilot, or databricks assistant solid understanding of data modeling, data quality, governance, and analytics best practices proven excellent stakeholder management and communication skills preferred qualification: proven exposure to predictive analytics, statistical methods, and automation at unitedhealth group, our mission is to help people live healthier lives and make the health system work better for everyone. we believe everyone-of every race, gender, sexuality, age, location and income-deserves the opportunity to live their healthiest life. today, however, there are still far too many barriers to good health which are disproportionately experienced by people of color, historically marginalized groups and those with lower incomes. we are committed to mitigating our impact on the environment and enabling and delivering equitable care that addresses health disparities and improves health outcomes - an enterprise priority reflected in our mission."
+  }
+ },
+ "1001913125963_5224": {
+  "chat": "Data Analyst Jobs",
+  "chat_id": -1001913125963,
+  "msg_id": 5224,
+  "date": "2027-01-01T18:01:54+00:00",
+  "link": "https://t.me/jobs_sql/5224",
+  "text": "𝐓𝐄𝐋𝐔𝐒 𝐃𝐢𝐠𝐢𝐭𝐚𝐥\nPosition: Online Data Analyst\nQualifications: Bachelor’s/ Master’s Degree\nExperience: Entry level\nLocation: Remote\n\n📌Apply Now: https://jobs.telusdigital.com/jobs/17666512-online-data-analyst-odia-in\n\n👉WhatsApp Channel: https://whatsapp.com/channel/0029VaI5CV93AzNUiZ5Tt226\n\n👉Telegram Link: https://t.me/addlist/4q2PYC0pH_VjZDk5\n\nLike for more job opportunities ❤️",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "𝐓𝐄𝐋𝐔𝐒 𝐃𝐢𝐠𝐢𝐭𝐚𝐥",
+  "orig": {
+   "fail": "HTTP Error 403: Forbidden"
+  }
+ },
+ "w_d86acb1614c1": {
+  "source": "web",
+  "title": "Senior/Middle Data Engineer",
+  "company": "Raiffeisen Bank",
+  "location": "Удалённо · UA",
+  "comp": "",
+  "site": "Djinni (IT, Украина и удалёнка)",
+  "link": "https://djinni.co/jobs/855141-senior-middle-data-engineer/",
+  "date": "2026-12-30T09:55:05.226142+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://djinni.co/jobs/855141-senior-middle-data-engineer/ | Raiffeisen Bank | Senior/Middle Data Engineer | Удалённо · UA |  | posted: 2026-12-30",
   "status": "new",
   "fav": false
  }
