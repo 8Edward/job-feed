@@ -8927,7 +8927,12 @@
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@nearskill/117714718599784488 | @nearskill | 💼 Job Opening! / Business Intelligence and Data Analyst Begun / 80 USD/hr, remote ✅ 4+ years building BI dashboards and self-serve… | mastodon.social |  | posted: 2026-12-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_eef0ce7b9579": {
   "source": "web",
@@ -17040,7 +17045,12 @@
   ],
   "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/600 | 2ГИС | Data Quality Engineer в платформу данных | Удалённо |  | posted: 2027-01-01",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 76 дн."
+  },
+  "archived": true
  },
  "w_3abf2ec1621e": {
   "source": "web",
@@ -17056,7 +17066,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39733 | Wildberries (RWB) | Data Analyst в направление Cross-border | Удалённо · Москва |  | posted: 2027-01-01",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 36 дн."
+  },
+  "archived": true
  },
  "w_5f61a7ea273e": {
   "source": "web",
@@ -17071,6 +17086,169 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/risk-data-analyst-integrated-risk-management?utm_source=api | Banco Plata, S.A., Institución de Banca Múltiple | Risk Data Analyst [Integrated Risk Management] | Worldwide |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 60 дн."
+  },
+  "archived": true
+ },
+ "w_ea3f5c090c50": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Джетлин",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000167559",
+  "date": "2026-12-29T17:27:06+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167559 | Джетлин | Аналитик DWH | Удалённо |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_ddc14a35520b": {
+  "source": "web",
+  "title": "Backend-разработчик BItrix/PHP (cтажер)",
+  "company": "ИТ-компания «Лоция»",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000168358",
+  "date": "2026-12-29T10:28:04+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000168358 | ИТ-компания «Лоция» | Backend-разработчик BItrix/PHP (cтажер) | Удалённо |  | posted: 2026-12-29",
+  "status": "new",
+  "fav": false
+ },
+ "w_87d7dded3da3": {
+  "source": "web",
+  "title": "Data Analyst / Data Engineer (LLM/AI, Data)",
+  "company": "Top Selection",
+  "location": "Удалённо · от 240 000 до 250 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169259",
+  "date": "2026-12-28T23:30:28+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169259 | Top Selection | Data Analyst / Data Engineer (LLM/AI, Data) | Удалённо · от 240 000 до 250 000 ₽ |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_00fe6ed80716": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Top Selection",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000167921",
+  "date": "2026-12-28T11:27:32+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000167921 | Top Selection | Data Engineer | Удалённо |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_5eee22a900d5": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Top Selection",
+  "location": "Удалённо · от 190 000 до 200 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171101",
+  "date": "2026-12-28T01:52:45+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171101 | Top Selection | Data Engineer | Удалённо · от 190 000 до 200 000 ₽ |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_abf551a026fc": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "Top Selection",
+  "location": "Удалённо · от 190 000 до 210 000 ₽",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000171029",
+  "date": "2026-12-28T01:12:54+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000171029 | Top Selection | Аналитик DWH | Удалённо · от 190 000 до 210 000 ₽ |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false
+ },
+ "w_28c5e19813a3": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Лига Цифровой Экономики",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "Хабр Карьера (удалёнка)",
+  "link": "https://career.habr.com/vacancies/1000169529",
+  "date": "2026-12-25T16:27:18+03:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://career.habr.com/vacancies/1000169529 | Лига Цифровой Экономики | Data Engineer | Удалённо |  | posted: 2026-12-25",
+  "status": "new",
+  "fav": false
+ },
+ "w_8dad5ea0e4ce": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "EULER",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32256178",
+  "date": "2027-01-01T04:18:34.016000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32256178 | EULER | Data Engineer | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_e8ec41d1c9b5": {
+  "source": "web",
+  "title": "Data Analyst",
+  "company": "EULER",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32256177",
+  "date": "2027-01-01T04:18:33.955000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32256177 | EULER | Data Analyst | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_7d98a2de0275": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Dura Digital",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32255319",
+  "date": "2027-01-01T03:43:51.285000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32255319 | Dura Digital | Data Engineer | Удалённо · весь мир |  | posted: 2027-01-01",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_907afa0e38d9": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "LUZA Group",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32254971",
+  "date": "2027-01-01T03:34:41.885000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32254971 | LUZA Group | Data Engineer | Удалённо · весь мир |  | posted: 2027-01-01",
   "countries": [],
   "status": "new",
   "fav": false
