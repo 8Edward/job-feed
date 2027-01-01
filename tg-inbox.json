@@ -631,7 +631,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 93 дн."
+   "why": "висит 94 дн."
   }
  },
  "w_de5965393cfd": {
@@ -1570,7 +1570,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 108 дн."
+   "why": "висит 109 дн."
   }
  },
  "w_dcbcd2349a59": {
@@ -1640,7 +1640,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 99 дн."
+   "why": "висит 100 дн."
   }
  },
  "w_80f00f2c3abf": {
@@ -5476,27 +5476,6 @@
   "status": "new",
   "fav": false
  },
- "w_3ca4b410933a": {
-  "source": "web",
-  "title": "Big Data Engineer",
-  "company": "Lamoda",
-  "location": "Москва",
-  "comp": "",
-  "site": "Lamoda",
-  "link": "https://job.lamoda.ru/vacancies/moskva/big-data-engineer--3633",
-  "date": "2026-12-02T14:06:02+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/big-data-engineer--3633 | Lamoda | Big Data Engineer | Москва |  | posted: 2026-12-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 30 дн."
-  },
-  "archived": true
- },
  "w_0c713d14fb35": {
   "source": "web",
   "title": "ML Engineer / Data Scientist (Uplift)",
@@ -5581,7 +5560,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37445-data-engineer-real-time | Pari | Data Engineer Real-Time | Удалённо · Москва (м. Китай-город), Россия |  | posted: 2026-12-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_d8a955801a62": {
   "source": "web",
@@ -8102,7 +8086,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37441-analitik-dannykh-kommercheskaia-analitika-adtech | MAGNIT TECH | Аналитик данных (Коммерческая аналитика AdTech) | Удалённо · Россия |  | posted: 2026-12-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "1001928055327_977": {
   "chat": "Data Science 🛸 & ML Jobs за рубежом",
@@ -17113,6 +17102,85 @@
    "dataengineering"
   ],
   "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117855648332073862 | @Remotely@mastodon.social | ⚡ Remote Senior Forward Deployed Engineer — Data Engineering & AI at Oowlish Technology. ✅ Apply here: https://… | mastodon.world |  | posted: 2026-12-27",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 35 дн."
+  },
+  "archived": true
+ },
+ "w_3ca4b410933a": {
+  "source": "web",
+  "title": "Big Data Engineer",
+  "company": "Lamoda",
+  "location": "Москва",
+  "comp": "",
+  "site": "Lamoda",
+  "link": "https://job.lamoda.ru/vacancies/moskva/big-data-engineer--3633",
+  "date": "2026-12-02T14:06:02+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/big-data-engineer--3633 | Lamoda | Big Data Engineer | Москва |  | posted: 2026-12-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_efccce6dfbbb": {
+  "source": "web",
+  "title": "BI-аналитик",
+  "company": "МКБ",
+  "location": "Москва (м. Деловой центр / м. Москва Сити / м. Тестовская)",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37330-bi-analitik",
+  "date": "2026-12-23T09:10:18.613109+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37330-bi-analitik | МКБ | BI-аналитик | Москва (м. Деловой центр / м. Москва Сити / м. Тестовская) |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "w_caba2b1ee755": {
+  "source": "web",
+  "title": "Data Analyst- REMOTE",
+  "company": "@remote-work-app.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remote-work-app.bsky.social/post/3n5eeayevwv25",
+  "date": "2026-12-23T20:01:18.975000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remote-work-app.bsky.social/post/3n5eeayevwv25 | @remote-work-app.bsky.social | Data Analyst- REMOTE | Bluesky |  | posted: 2026-12-23",
+  "status": "new",
+  "fav": false
+ },
+ "w_950f394f63e5": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "ТехноНИКОЛЬ",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1442887/data-engineer",
+  "date": "2027-01-01T15:06:34.364298+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1442887/data-engineer | ТехноНИКОЛЬ | Data Engineer | Удалённо |  | posted: 2027-01-01",
+  "status": "new",
+  "fav": false
+ },
+ "w_a871aa3bb451": {
+  "source": "web",
+  "title": "Аналитик DWH (middle)",
+  "company": "Даталоад Ит",
+  "location": "Удалённо · от 140 000 до 140 000 руб.",
+  "comp": "",
+  "site": "remote-job.ru (только удалёнка, РФ)",
+  "link": "https://remote-job.ru/vacancy/show/1470218/analitik-dwh-middle",
+  "date": "2027-01-01T15:06:34.364635+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://remote-job.ru/vacancy/show/1470218/analitik-dwh-middle | Даталоад Ит | Аналитик DWH (middle) | Удалённо · от 140 000 до 140 000 руб. |  | posted: 2027-01-01",
   "status": "new",
   "fav": false
  }
