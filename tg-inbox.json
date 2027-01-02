@@ -87,7 +87,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 91 дн."
+   "why": "висит 92 дн."
   }
  },
  "w_36c66ab44e45": {
@@ -310,7 +310,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 121 дн."
+   "why": "висит 122 дн."
   }
  },
  "w_6a479ff7e1b5": {
@@ -903,7 +903,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 91 дн."
+   "why": "висит 92 дн."
   }
  },
  "w_5ff991716ded": {
@@ -1604,7 +1604,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_6e66812ccd02": {
@@ -1866,7 +1866,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_0e51a2d01ed6": {
@@ -2010,7 +2010,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "1002129026036_485998": {
@@ -16940,26 +16940,6 @@
   "source": "tg",
   "title": "Lead Data Engineer"
  },
- "w_b7d5b408ff39": {
-  "source": "web",
-  "title": "Data Engineer",
-  "company": "Hivex",
-  "location": "Worldwide",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api",
-  "date": "2027-01-02T11:22:55.685960+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2027-01-02",
-  "countries": [],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 81 дн."
-  },
-  "archived": true
- },
  "w_a065689e2d28": {
   "source": "web",
   "title": "Senior Data Engineer",
@@ -17076,27 +17056,6 @@
   "reality": {
    "kind": "stale",
    "why": "висит 61 дн."
-  },
-  "archived": true
- },
- "w_e718e8366dab": {
-  "source": "web",
-  "title": "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)",
-  "company": "Agoda (офис в Бангкоке)",
-  "location": "Bangkok",
-  "comp": "",
-  "site": "Agoda (офис в Бангкоке)",
-  "link": "https://job-boards.greenhouse.io/agoda/jobs/8194692",
-  "date": "2026-12-28T03:14:58-05:00",
-  "tags": [
-   "офис_бангкок"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/8194692 | Agoda (офис в Бангкоке) | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) | Bangkok |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 89 дн."
   },
   "archived": true
  },
