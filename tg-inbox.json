@@ -290,7 +290,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 102 дн."
+   "why": "висит 103 дн."
   }
  },
  "w_fe7b0675bf61": {
@@ -1818,7 +1818,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_983610b51830": {
@@ -2011,28 +2011,6 @@
   "reality": {
    "kind": "stale",
    "why": "висит 87 дн."
-  }
- },
- "1002129026036_480947": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 480947,
-  "date": "2026-11-19T07:15:32+00:00",
-  "link": "https://t.me/revacancy_global/480947",
-  "text": "🟥 Senior Data Engineer | 5 year(s) | Senior | IC\n▫️ Payrails | Payments software\n▫️ Germany | Berlin\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: python, sql, postgresql, snowflake, bigquery, airflow, docker, kubernetes\nTags: #red #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/payrails-senior-data-engineer-681604",
-   "title": "Senior Data Engineer",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "about payrails payrails is a global payment software company helping leading enterprises to take control of their payment operations and maximize performance. with deep experience in the payments space and firsthand knowledge of merchants' challenges, we’ve seen how fragmented, complex, and inefficient these systems can become. now, we are setting a new industry standard for how enterprises around the world manage and optimize payments, with more control, visibility and flexibility than ever before. our vision is to reimagine payments from the ground up. we are building a deeply integrated meta layer that spans the entire payment lifecycle with a modular architecture. this helps us give leading brands building blocks to craft solutions to most complex operational challenges, tailor seamless customer experiences and grow their business. we are backed by some of the world’s top investors including andreessen horowitz , hv capital , eqt ventures and general catalyst , who share our mission to simplify payment complexity globally. at payrails, we’re committed to building a team of exceptional people - not just talented, but driven to build, solve, and deliver at the highest level. excellence isn’t just a value here; it’s a way of working. we believe that great people thrive in environments where there’s trust, clarity, and shared purpose. we work openly and collaboratively, with deep respect for each other’s craft. everyone is encouraged to understand the bigger picture - what we’re building, why it matters, and what stands in the way. when people have that context, they move faster, take ownership, and make better decisions. we care about creating a culture where people feel inspired to do their best work and a deep sense of responsibility to help us bring our vision to life. success at payrails means staying focused on the problems that matter most, and executing with purpose. your team at payrails, data is at the core of everything we do. we don’t just analyze data; we turn it into actionable insights that fuel smarter decision-making and drive the future of our products. as we continue to revolutionize the payments industry we are seeking an exceptional senior data engineer to help us in our mission. our tech team offers you the chance to work alongside a group of highly ambitious and knowledgeable engineers, while being faced with complex problems that affect customers on a global scale. how you will make an impact work alongside a talented team of analysts, data scientists and engineers to build data products and services that meet business requirements. design, develop and maintain robust, scalable and observable batch and real-time data pipelines. architect, build and maintain the data infrastructure at payrails. advocate for and implement data governance and security best practices. contribute to tooling that improves data quality, ci/cd workflows, and data observability. collaborate with cross-functional teams to understand requirements and"
   }
  },
  "1001137236002_11169": {
@@ -17128,31 +17106,48 @@
   "status": "new",
   "fav": false
  },
- "w_f05966a45293": {
-  "source": "web",
-  "title": "Дата-инженер",
-  "company": "Selecty",
-  "location": "Удалённо · Россия · 250000–370000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37452-data-inzhener",
-  "date": "2026-12-03T06:01:32.937369+00:00",
+ "1001454051708_1138": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1138,
+  "date": "2027-01-02T06:57:40+00:00",
+  "link": "https://t.me/dataeng_jobs/1138",
+  "text": "Scientific Data Architect\nTetraScience\n📍 Hybrid · Copenhagen, Capital Region of Denmark, Denmark\nTetraScience is hiring a Scientific Data Architect in Copenhagen to design and implement reusable scientific data models and solutions on the Tetra Data Platform. The role involves Python parser development, lab software API integrations, instrument data interrogation, and building visualizations or applications with stakeholders. It requires onsite work three to four days per week, up to 25%…\n🔗 View the job",
   "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37452-data-inzhener | Selecty | Дата-инженер | Удалённо · Россия · 250000–370000 RUB |  | posted: 2026-12-03",
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Scientific Data Architect"
+ },
+ "w_3db66a597bfc": {
+  "source": "web",
+  "title": "Аналитик данных, Ozon Select",
+  "company": "Ozon",
+  "location": "Москва",
+  "comp": "",
+  "site": "Ozon",
+  "link": "https://hh.ru/vacancy/139281759",
+  "date": "2027-01-02T07:17:23.945644+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2027-01-02",
   "status": "new",
   "fav": false
  },
- "w_66e48c059f2f": {
+ "w_16876032e5c9": {
   "source": "web",
-  "title": "Senior Software Engineer (Data Pipeline Team)",
-  "company": "Amplitude",
-  "location": "San Francisco",
+  "title": "Аналитик данных",
+  "company": "ПАО МТС-Банк",
+  "location": "Москва",
   "comp": "",
-  "site": "Amplitude",
-  "link": "https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807",
-  "date": "2026-11-30T18:42:32.295000+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807 | Amplitude | Senior Software Engineer (Data Pipeline Team) | San Francisco |  | posted: 2026-11-30",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/724201952522534984",
+  "date": "2027-01-02T07:17:23.947315+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2027-01-02",
   "status": "new",
   "fav": false
  }
