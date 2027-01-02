@@ -2013,36 +2013,6 @@
    "why": "висит 87 дн."
   }
  },
- "1002129026036_478912": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478912,
-  "date": "2026-11-18T19:46:55+00:00",
-  "link": "https://t.me/revacancy_global/478912",
-  "text": "🟥 Senior Database Reliability Engineer | 10 year(s) | Senior | IC\n▫️ Qualys | Information Security\n▫️ North America | Raleigh\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: oracle, python, ansible\nTags: #red #it #remote #db_admin\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Database Reliability Engineer 10 year(s) Senior IC"
- },
- "1002129026036_478954": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478954,
-  "date": "2026-11-18T19:54:43+00:00",
-  "link": "https://t.me/revacancy_global/478954",
-  "text": "🟪 Senior Data Engineer (AWS & Databricks) | 5 year(s) | Senior | IC\n▫️ Gdit | Information technology and government services\n▫️ 111.1k - 150.3k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: aws, databricks, spark, pyspark, python, sql\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data Engineer (AWS & Databricks) 5 year(s) Senior IC"
- },
  "1002129026036_478986": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17143,6 +17113,126 @@
    "remote"
   ],
   "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n63pxkddjb2t | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "1001454051708_1137": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1137,
+  "date": "2027-01-02T03:38:18+00:00",
+  "link": "https://t.me/dataeng_jobs/1137",
+  "text": "Data Engineering Manager\nSpokeo\n📍 Remote (United States) · Pasadena, United States\n🧰 Spark · Hadoop · Hive · Kafka\nSpokeo seeks a Data Engineering Manager to lead data engineers in building a scalable analytics platform and data solutions for business intelligence. The role covers data pipelines, ETL, integration, modeling, data quality, governance, and AWS-based architecture. It is a remote-first position for candidates located in specified US states.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineering Manager"
+ },
+ "w_90b0c0cc29ec": {
+  "source": "web",
+  "title": "test Senior Data Engineer",
+  "company": "VORKIS",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32288026",
+  "date": "2027-01-02T03:48:34.746000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32288026 | VORKIS | test Senior Data Engineer | Удалённо · весь мир |  | posted: 2027-01-02",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_56f88b524b85": {
+  "source": "web",
+  "title": "Big Data Engineer",
+  "company": "VORKIS",
+  "location": "Удалённо · весь мир · $138–193k / год",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32288011",
+  "date": "2027-01-02T03:48:31.537000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32288011 | VORKIS | Big Data Engineer | Удалённо · весь мир · $138–193k / год |  | posted: 2027-01-02",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_41047a1b8a60": {
+  "source": "web",
+  "title": "Financial Markets Data Analyst",
+  "company": "VORKIS",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32288000",
+  "date": "2027-01-02T03:48:30.223000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32288000 | VORKIS | Financial Markets Data Analyst | Удалённо · весь мир |  | posted: 2027-01-02",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_ad12a18fde41": {
+  "source": "web",
+  "title": "Senior Market Data Engineer",
+  "company": "VORKIS",
+  "location": "Удалённо · весь мир · $139–190k / год",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32287999",
+  "date": "2027-01-02T03:48:30.102000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32287999 | VORKIS | Senior Market Data Engineer | Удалённо · весь мир · $139–190k / год |  | posted: 2027-01-02",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_2427849200fa": {
+  "source": "web",
+  "title": "Software Engineer — Data Engineering",
+  "company": "VORKIS",
+  "location": "Удалённо · весь мир · $42–54k / год",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32287983",
+  "date": "2027-01-02T03:48:28.276000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32287983 | VORKIS | Software Engineer — Data Engineering | Удалённо · весь мир · $42–54k / год |  | posted: 2027-01-02",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_e3655d3ccdf8": {
+  "source": "web",
+  "title": "Temporary - Data Quality",
+  "company": "SmartLogix",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32287154",
+  "date": "2027-01-02T03:22:18.196000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32287154 | SmartLogix | Temporary - Data Quality | Удалённо · весь мир |  | posted: 2027-01-02",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_c6de62e0dca5": {
+  "source": "web",
+  "title": "Data Engineer – SSIS Migration Project",
+  "company": "SmartLogix",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32287151",
+  "date": "2027-01-02T03:22:17.850000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32287151 | SmartLogix | Data Engineer – SSIS Migration Project | Удалённо · весь мир |  | posted: 2027-01-02",
+  "countries": [],
   "status": "new",
   "fav": false
  }
