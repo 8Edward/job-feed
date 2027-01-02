@@ -1175,7 +1175,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 91 дн."
+   "why": "висит 92 дн."
   }
  },
  "w_fa265d92c5fb": {
@@ -1434,7 +1434,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   }
  },
  "w_6af19ea3a1cc": {
@@ -1660,7 +1660,7 @@
   "fav": true,
   "reality": {
    "kind": "stale",
-   "why": "висит 119 дн."
+   "why": "висит 120 дн."
   }
  },
  "w_17b5ba0c6ffb": {
@@ -1896,7 +1896,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 88 дн."
+   "why": "висит 89 дн."
   }
  },
  "w_a027fbfe54ea": {
@@ -4976,7 +4976,12 @@
   "tags": [],
   "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37466-senior-ml-engineer-senior-data | Компания скрыта | Senior ML Engineer / Senior Data Scientist (LLM, GenAI, RAG) | Москва (Деловой центр) |  | posted: 2026-12-03",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 30 дн."
+  },
+  "archived": true
  },
  "w_b809f42b96ad": {
   "source": "web",
@@ -16940,28 +16945,6 @@
   "source": "tg",
   "title": "Lead Data Engineer"
  },
- "w_a065689e2d28": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "JBHired",
-  "location": "Thailand",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/jbhired/jobs/senior-data-engineer-9173046992?utm_source=api",
-  "date": "2027-01-02T11:22:55.686163+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/jbhired/jobs/senior-data-engineer-9173046992?utm_source=api | JBHired | Senior Data Engineer | Thailand |  | posted: 2027-01-02",
-  "countries": [
-   "Thailand"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 89 дн."
-  },
-  "archived": true
- },
  "w_ecc2266c7d6d": {
   "source": "web",
   "title": "Data Engineer",
@@ -17055,7 +17038,7 @@
   "fav": false,
   "reality": {
    "kind": "stale",
-   "why": "висит 61 дн."
+   "why": "висит 62 дн."
   },
   "archived": true
  },
@@ -17178,5 +17161,36 @@
   "pipeline_line": "- [ ] https://mastodon.social/@nearskill/117892111185018512 | @nearskill | 💼 Job Opening! / MLE Bench Data Analyst Remote contract. Pay discussed during screening. ✅ Python and SQL analysis of ML datasets ✅… | mastodon.social |  | posted: 2027-01-02",
   "status": "new",
   "fav": false
+ },
+ "1002129026036_569569": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 569569,
+  "date": "2027-01-02T14:18:54+00:00",
+  "link": "https://t.me/revacancy_global/569569",
+  "text": "🟥 Senior Analytics Engineer | 5 year(s) | Senior | IC\n▫️ Level Access | Accessibility technology\n▫️ 92k - 100k USD Annually\n▫️ North America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: dbt, databricks, sql, salesforce\nTags: #red #it #remote #dataanalyst\n\n👉 Contacts and Full Description",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Analytics Engineer 5 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/level-access-senior-analytics-engineer-785132",
+   "title": "Senior Analytics Engineer",
+   "mode": "",
+   "remote": true,
+   "only": [
+    "Canada",
+    "United States of America"
+   ],
+   "countries": [
+    "Canada",
+    "United States of America"
+   ],
+   "text": "title: senior analytics engineer location: remote level access is hiring a senior analytics engineer to own the data products that power trusted reporting, business decisions and ai experiences at level. with an initial focus on gtm and revenue , y ou will translate commercial data into reliable models, certified metrics and a governed semantic layer that people and ai agents can use consistently. you will work directly with senior leaders and data champions across the company. our senior data engineer owns the databricks platform, etl pipelines and operations. your focus is the analytics layer: business modeling in dbt, metric implementation, semantic definitions and business-facing data products. you will partner closely on source requirements and upstream issues. what you will do you own the path from raw commercial data to certified metrics and kpis that a person or an ai agent can act on. own commercial data models . design, build and maintain dbt models on databricks for go-to-market and revenue data. start with pipeline, bookings and subscriptions, then expand into other business domains as the company grows. turn business definitions into certified metrics. own the full catalog of go-to-market, revenue and customer metrics, from bookings and retention to pipeline, forecast, customer health and efficiency. work with business leaders to drive alignment across each definition and its edge cases. add new metrics as the business asks new questions. maintain the semantic layer . build and maintain databricks metric views, the data dictionary and model documentation in unity catalog, so every certified metric has one definition used everywhere. make commercial data ai-ready. curate the catalog, descriptions and verified queries the ai agent reads over mcp and maintain a revenue regression question set that measures agent accuracy as models change. protect data quality. apply dbt model contracts and tests to certified models. define freshness, volume and anomaly checks, maintain model lineage and work with the senior data engineer to resolve upstream issues. enable predictive analytics. supply governed revenue, contract and subscription features to machine learning models, alerts and ai agents. deliver business-facing analytics . o wn gtm and revenue forecasting datasets and bi feeds. translate stakeholder questions into reusable data products and prioritize work with business partners. raise engineering standards. review dbt code, establish modeling conventions and mentor peers. use ai-assisted tools for sql, tests, and documentation while holding generated work to production standards. what you bring these are required. we are hiring for depth in modeling and business judgment. production modeling. 5+ years building production data models in analytics or data engineering, ideally with a gtm, revops or saas revenue focus, including at least 3 years in dbt: incremental models, snapshots, macros, tests, documentation and ci with state-based deferr"
+  },
+  "archived": true
  }
 }
