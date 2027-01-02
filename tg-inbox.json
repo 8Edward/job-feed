@@ -177,7 +177,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 93 дн."
+   "why": "висит 94 дн."
   }
  },
  "w_39d461b606b1": {
@@ -723,7 +723,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 95 дн."
+   "why": "висит 96 дн."
   }
  },
  "w_3abb5d3e5d4f": {
@@ -2012,21 +2012,6 @@
    "kind": "stale",
    "why": "висит 87 дн."
   }
- },
- "1003810034743_1693": {
-  "chat": "Аналитика Вакансии | Analytics Job",
-  "chat_id": -1003810034743,
-  "msg_id": 1693,
-  "date": "2026-11-20T15:18:01+00:00",
-  "link": "https://t.me/analytics_vacancies/1693",
-  "text": "#data #remote \n\nBI-аналитик в МОНЕТА\n\n➡️ Необходимые скиллы:\n\n— Опыт работы BI-аналитиком, data-аналитиком или бизнес-аналитиком от 3 лет\n— Опыт работы в Clickhouse\n— Уверенное владение SQL, умение писать оптимизированные запросы к БД\n— Опыт работы с BI-инструментами (Power BI, Tableau, Qlik, Looker или аналогичными)\n— Опыт проверки качества данных, работы с большими объемами, умение находить ошибки и аномалии\n— Навыки визуализации данных, умение доносить выводы через дашборды и презентации\n— Опыт взаимодействия с бизнес-заказчиками: сбор требований, перевод их в технические спецификации\n— Знать основы проектирования и работы с корпоративными хранилищами и озерами данных (Data WareHouse, Data Lake), а также ETL/ELT-процессов\n— Знакомство с инструментами катологизации данных, например Open Metadata\n— Навыки разработки технической документации\n\n➡️ Будет плюсом:\n\n— Опыт работы/понимание Data Vault, Anchor modeling, ActivitySchema\n— Понимание архитектурной модели DataMesh\n— Знакомство с инструментами обеспечения качества данных, например, Informatica Data Quality, Talend Open Studio for Data Quality и другие подобные системы\n— Знание нотаций моделирования данных, в т.ч. процессные, например, Data Flow Diagram, а также Entity-Relationship model с целью описания зависимостей между справочниками информационных систем\n— Знание принципов построения витрин данных и многомерных моделей (star schema, snowflake schema)\n\n➡️ Условия:\n\n— Формат работы: удаленный\n— Вилка: от 120 000 до 150 000 ₽\n\n➡️ Отклик:\n\nСсылка на hh",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "BI-аналитик в МОНЕТА"
  },
  "1002129026036_485998": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -16882,111 +16867,6 @@
   "status": "new",
   "fav": false
  },
- "w_b40fe09c2f0e": {
-  "source": "web",
-  "title": "Data analyst (Внутренний контроль)",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40199",
-  "date": "2027-01-02T08:18:11.966184+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2027-01-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 71 дн."
-  },
-  "archived": true
- },
- "w_3c2887f71bb7": {
-  "source": "web",
-  "title": "Data Analyst в Сортировочный Центр",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/39905",
-  "date": "2027-01-02T08:18:11.966419+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2027-01-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 89 дн."
-  },
-  "archived": true
- },
- "w_521a91fc41fd": {
-  "source": "web",
-  "title": "Data analyst в ПВЗ",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/36886",
-  "date": "2027-01-02T08:18:11.966929+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2027-01-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 57 дн."
-  },
-  "archived": true
- },
- "w_63abde86c7d4": {
-  "source": "web",
-  "title": "Аналитик данных (BI)",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/40370",
-  "date": "2027-01-02T08:18:11.967530+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2027-01-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 80 дн."
-  },
-  "archived": true
- },
- "w_429f21d9e425": {
-  "source": "web",
-  "title": "BI-аналитик в ПВЗ",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/36877",
-  "date": "2027-01-02T08:18:11.967772+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2027-01-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 89 дн."
-  },
-  "archived": true
- },
  "1001483488834_2902": {
   "chat": "Data jobs — вакансии по data science, анализу данных, аналитике, искусственному интеллекту",
   "chat_id": -1001483488834,
@@ -17032,213 +16912,6 @@
   "status": "new",
   "fav": false
  },
- "w_781bc97cc8c2": {
-  "source": "web",
-  "title": "Инженер данных",
-  "company": "Wildberries (RWB)",
-  "location": "Удалённо · Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/42128",
-  "date": "2027-01-02T10:20:02.806510+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/42128 | Wildberries (RWB) | Инженер данных | Удалённо · Москва |  | posted: 2027-01-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 66 дн."
-  },
-  "archived": true
- },
- "w_f8dbc2c85276": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "Wildberries (RWB)",
-  "location": "Москва",
-  "comp": "",
-  "site": "Wildberries (RWB)",
-  "link": "https://career.rwb.ru/vacancies/38335",
-  "date": "2027-01-02T10:20:02.807347+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/38335 | Wildberries (RWB) | Аналитик данных | Москва |  | posted: 2027-01-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 80 дн."
-  },
-  "archived": true
- },
- "w_aa222f8b94bd": {
-  "source": "web",
-  "title": "BI Analyst",
-  "company": "Fountain Forward",
-  "location": "American Samoa, Anguilla, Antigua and Barbuda, Argentina +95",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/fountain-forward/jobs/bi-analyst?utm_source=api",
-  "date": "2027-01-02T10:20:02.815641+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/fountain-forward/jobs/bi-analyst?utm_source=api | Fountain Forward | BI Analyst | American Samoa, Anguilla, Antigua and Barbuda, Argentina +95 |  | posted: 2027-01-02",
-  "countries": [
-   "American Samoa",
-   "Anguilla",
-   "Antigua and Barbuda",
-   "Argentina",
-   "Aruba",
-   "Australia",
-   "Bahamas",
-   "Bangladesh",
-   "Barbados",
-   "Belize",
-   "Bermuda",
-   "Bhutan",
-   "Bolivia",
-   "Bonaire, Sint Eustatius and Saba",
-   "Brazil",
-   "British Indian Ocean Territory",
-   "Brunei Darussalam",
-   "Cambodia",
-   "Cayman Islands",
-   "Chile",
-   "China",
-   "Christmas Island",
-   "Cocos (Keeling) Islands",
-   "Colombia",
-   "Costa Rica",
-   "Cuba",
-   "Dominica",
-   "Dominican Republic",
-   "Ecuador",
-   "El Salvador",
-   "Falkland Islands (Malvinas)",
-   "Fiji",
-   "French Polynesia",
-   "Grenada",
-   "Guam",
-   "Guatemala",
-   "Guyana",
-   "Haiti",
-   "Honduras",
-   "Hong Kong",
-   "India",
-   "Indonesia",
-   "Jamaica",
-   "Japan",
-   "Kiribati",
-   "Lao People's Democratic Republic",
-   "Macao",
-   "Malaysia",
-   "Maldives",
-   "Marshall Islands",
-   "Mexico",
-   "Micronesia, Federated States of",
-   "Mongolia",
-   "Montserrat",
-   "Myanmar",
-   "Nauru",
-   "Nepal",
-   "New Caledonia",
-   "New Zealand",
-   "Nicaragua",
-   "Niue",
-   "Norfolk Island",
-   "Northern Mariana Islands",
-   "Pakistan",
-   "Palau",
-   "Panama",
-   "Papua New Guinea",
-   "Paraguay",
-   "Peru",
-   "Philippines",
-   "Pitcairn",
-   "Puerto Rico",
-   "Russian Federation",
-   "Saint Kitts and Nevis",
-   "Saint Lucia",
-   "Saint Vincent and the Grenadines",
-   "Samoa",
-   "Singapore",
-   "Solomon Islands",
-   "South Georgia and the South Sandwich Islands",
-   "South Korea",
-   "Sri Lanka",
-   "Suriname",
-   "Taiwan",
-   "Thailand",
-   "Timor-Leste",
-   "Tokelau",
-   "Tonga",
-   "Trinidad and Tobago",
-   "Turks and Caicos Islands",
-   "Tuvalu",
-   "United States Minor Outlying Islands",
-   "Uruguay",
-   "Vanuatu",
-   "Venezuela",
-   "Vietnam",
-   "Virgin Islands, British",
-   "Virgin Islands, U.S.",
-   "Wallis and Futuna"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 64 дн."
-  },
-  "archived": true
- },
- "w_d11f4b0033d8": {
-  "source": "web",
-  "title": "Senior BI DATA ANALYST Manhattan WMS, MAWM.",
-  "company": "Kapres Technology, S.L.",
-  "location": "Argentina, Bangladesh, Brazil, Bulgaria +20",
-  "comp": "",
-  "site": "Himalayas: открыто для Таиланда",
-  "link": "https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-bi-data-analyst-manhattan-wms-mawm?utm_source=api",
-  "date": "2027-01-02T10:20:02.815868+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-bi-data-analyst-manhattan-wms-mawm?utm_source=api | Kapres Technology, S.L. | Senior BI DATA ANALYST Manhattan WMS, MAWM. | Argentina, Bangladesh, Brazil, Bulgaria +20 |  | posted: 2027-01-02",
-  "countries": [
-   "Argentina",
-   "Bangladesh",
-   "Brazil",
-   "Bulgaria",
-   "Colombia",
-   "Côte d'Ivoire",
-   "Egypt",
-   "India",
-   "Indonesia",
-   "Kenya",
-   "Lebanon",
-   "Malaysia",
-   "Mexico",
-   "Morocco",
-   "Panama",
-   "Peru",
-   "Philippines",
-   "South Africa",
-   "Thailand",
-   "Turkey",
-   "Uganda",
-   "Ukraine",
-   "Vietnam",
-   "Zimbabwe"
-  ],
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 82 дн."
-  },
-  "archived": true
- },
  "1001454051708_1139": {
   "chat": "Data Engineering Jobs",
   "chat_id": -1001454051708,
@@ -17280,7 +16953,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/hivex/jobs/data-engineer-2315119875?utm_source=api | Hivex | Data Engineer | Worldwide |  | posted: 2027-01-02",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 81 дн."
+  },
+  "archived": true
  },
  "w_a065689e2d28": {
   "source": "web",
@@ -17297,7 +16975,12 @@
    "Thailand"
   ],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 89 дн."
+  },
+  "archived": true
  },
  "w_ecc2266c7d6d": {
   "source": "web",
@@ -17312,7 +16995,12 @@
   "pipeline_line": "- [ ] https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api | RevenueBase Inc | Data Engineer | Worldwide |  | posted: 2027-01-02",
   "countries": [],
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 89 дн."
+  },
+  "archived": true
  },
  "w_2848878ec8ca": {
   "source": "web",
@@ -17384,97 +17072,12 @@
    "Wallis and Futuna"
   ],
   "status": "new",
-  "fav": false
- },
- "w_627a43198ffe": {
-  "source": "web",
-  "title": "Data Engineering Director",
-  "company": "OKX (APAC, часть remote)",
-  "location": "APAC",
-  "comp": "",
-  "site": "OKX (APAC, часть remote)",
-  "link": "https://job-boards.greenhouse.io/okx/jobs/7693151003",
-  "date": "2026-08-07T05:33:06-04:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7693151003 | OKX (APAC, часть remote) | Data Engineering Director | APAC |  | posted: 2026-08-07",
-  "status": "new",
-  "fav": false
- },
- "w_b782fb18efec": {
-  "source": "web",
-  "title": "Senior Data Engineer",
-  "company": "OKX (APAC, часть remote)",
-  "location": "Hong Kong, Hong Kong SAR",
-  "comp": "",
-  "site": "OKX (APAC, часть remote)",
-  "link": "https://job-boards.greenhouse.io/okx/jobs/7686177003",
-  "date": "2026-08-07T05:33:06-04:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7686177003 | OKX (APAC, часть remote) | Senior Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-08-07",
-  "status": "new",
-  "fav": false
- },
- "w_a5da05773ae8": {
-  "source": "web",
-  "title": "Senior Market & Trading Data Engineer",
-  "company": "OKX (APAC, часть remote)",
-  "location": "Hong Kong, Hong Kong SAR",
-  "comp": "",
-  "site": "OKX (APAC, часть remote)",
-  "link": "https://job-boards.greenhouse.io/okx/jobs/7673457003",
-  "date": "2026-09-30T03:35:06-04:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/okx/jobs/7673457003 | OKX (APAC, часть remote) | Senior Market & Trading Data Engineer | Hong Kong, Hong Kong SAR |  | posted: 2026-09-30",
-  "status": "new",
-  "fav": false
- },
- "w_ea90f5b42d72": {
-  "source": "web",
-  "title": "Engineering Manager - Data Platform",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Home based - Worldwide",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/5667860",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5667860 | Canonical (Home based, весь мир) | Engineering Manager - Data Platform | Home based - Worldwide |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false
- },
- "w_63ca98deec3c": {
-  "source": "web",
-  "title": "Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Home based - Worldwide",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/5703396",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/5703396 | Canonical (Home based, весь мир) | Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics | Home based - Worldwide |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false
- },
- "w_aae21ca084dd": {
-  "source": "web",
-  "title": "Python Engineer - Data Center Hardware Integration (Taipei)",
-  "company": "Canonical (Home based, весь мир)",
-  "location": "Office Based - Taipei, Taiwan",
-  "comp": "",
-  "site": "Canonical (Home based, весь мир)",
-  "link": "https://job-boards.greenhouse.io/canonical/jobs/4536726",
-  "date": "2026-08-05T18:23:33-04:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://job-boards.greenhouse.io/canonical/jobs/4536726 | Canonical (Home based, весь мир) | Python Engineer - Data Center Hardware Integration (Taipei) | Office Based - Taipei, Taiwan |  | posted: 2026-08-05",
-  "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 61 дн."
+  },
+  "archived": true
  },
  "w_e718e8366dab": {
   "source": "web",
@@ -17489,6 +17092,131 @@
    "офис_бангкок"
   ],
   "pipeline_line": "- [ ] https://job-boards.greenhouse.io/agoda/jobs/8194692 | Agoda (офис в Бангкоке) | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) | Bangkok |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 89 дн."
+  },
+  "archived": true
+ },
+ "1001454051708_1141": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1141,
+  "date": "2027-01-02T11:23:15+00:00",
+  "link": "https://t.me/dataeng_jobs/1141",
+  "text": "Senior Data Engineer\nДжетлин\n📍 Remote\n🧰 PostgreSQL · SQL Server · Redis · Cassandra\nThe posting seeks a Senior Data Engineer for a remote role focused on designing data architecture, building ETL/ELT pipelines, and optimizing OLAP/OLTP storage. Responsibilities include Apache Airflow DAG development, streaming processing with Apache Flink, batch processing with Apache Spark, SQL optimization, data quality, CDC, and technical documentation. The role requires 4 or more years of…\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer"
+ },
+ "1001454051708_1142": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1142,
+  "date": "2027-01-02T11:30:17+00:00",
+  "link": "https://t.me/dataeng_jobs/1142",
+  "text": "Data Engineer / Python Developer\nSM Lab\n📍 Remote · Hybrid · Moscow, Russia\n🧰 Airflow · PostgreSQL · Oracle Database · Redis\nSM Lab is hiring a Data Engineer / Python Developer for an AI solutions team to build internal product-data services and automate workflows for product data, deduplication, AI labeling, and content generation. The role involves developing and maintaining ETL/ELT pipelines, preparing datasets for model training and evaluation, and implementing data quality monitoring. The position is available in…\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer / Python Developer"
+ },
+ "1001454051708_1143": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1143,
+  "date": "2027-01-02T11:30:25+00:00",
+  "link": "https://t.me/dataeng_jobs/1143",
+  "text": "Data Engineer\nSimbirSoft\n📍 Remote · Kazan\n🧰 Greenplum · ClickHouse · Airflow · PostgreSQL\nSimbirSoft is recruiting a Data Engineer for a partner's corporate data warehouse project. The role involves data pipelines, ETL/ELT development, warehouse performance optimization, data quality infrastructure, and some BI visualization. It requires 5+ years of experience with Greenplum or other MPP databases, ClickHouse, Airflow, SQL, and Python.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Engineer"
+ },
+ "1001454051708_1144": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1144,
+  "date": "2027-01-02T11:30:29+00:00",
+  "link": "https://t.me/dataeng_jobs/1144",
+  "text": "Data Warehouse Developer\nДжетлин\n📍 Remote\n🧰 SQL · Git · Greenplum · Jira\nThe company is hiring a Data Warehouse Developer to design and develop analytical data models, write complex SQL, and prototype data marts. The role also involves gathering business requirements, defining data exchange interfaces, and working with existing ETL processes. It is a remote position focused on retail analytics.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Data Warehouse Developer"
+ },
+ "1001454051708_1145": {
+  "chat": "Data Engineering Jobs",
+  "chat_id": -1001454051708,
+  "msg_id": 1145,
+  "date": "2027-01-02T11:30:32+00:00",
+  "link": "https://t.me/dataeng_jobs/1145",
+  "text": "Scala Big Data Developer\nГНИВЦ\n📍 Remote (Russia) · Hybrid · Moscow, Russia\n🧰 Spark · Hadoop · Kafka · SQL\nThe role is a Scala Big Data Developer responsible for building and maintaining ETL and streaming pipelines using Spark, Java, and the Hadoop ecosystem. It includes data integration with HDFS, Hive, HBase, Oracle, PostgreSQL, Kafka, and ClickHouse, as well as Spark job and cluster performance optimization. Work can be onsite, hybrid, or fully remote within Russia.\n🔗 View the job",
+  "tags": [
+   "remote"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Scala Big Data Developer"
+ },
+ "w_6e945e9c241c": {
+  "source": "web",
+  "title": "⚡ Remote Data Analyst at Veeam Software. ✅ Apply here: https:// jobicy.com/jobs/174646-data-an alyst",
+  "company": "@Remotely@mastodon.social",
+  "location": "mastodon.world",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@Remotely/117892161129610406",
+  "date": "2027-01-02T12:06:58+00:00",
+  "tags": [
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@Remotely/117892161129610406 | @Remotely@mastodon.social | ⚡ Remote Data Analyst at Veeam Software. ✅ Apply here: https:// jobicy.com/jobs/174646-data-an alyst | mastodon.world |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_2b0cc2192067": {
+  "source": "web",
+  "title": "💼 Job Opening! | MLE Bench Data Analyst Remote contract. Pay discussed during screening. ✅ Python and SQL analysis of ML datasets ✅…",
+  "company": "@nearskill",
+  "location": "mastodon.social",
+  "comp": "",
+  "site": "Mastodon: посты #hiring (аналитика, удалёнка)",
+  "link": "https://mastodon.social/@nearskill/117892111185018512",
+  "date": "2027-01-02T11:54:16.709000+00:00",
+  "tags": [
+   "contract",
+   "remote",
+   "hiring",
+   "dataanalyst",
+   "datajobs",
+   "remotejobs",
+   "remotework",
+   "dataengineering"
+  ],
+  "pipeline_line": "- [ ] https://mastodon.social/@nearskill/117892111185018512 | @nearskill | 💼 Job Opening! / MLE Bench Data Analyst Remote contract. Pay discussed during screening. ✅ Python and SQL analysis of ML datasets ✅… | mastodon.social |  | posted: 2027-01-02",
   "status": "new",
   "fav": false
  }
