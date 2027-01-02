@@ -2013,21 +2013,6 @@
    "why": "висит 87 дн."
   }
  },
- "1002129026036_478903": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 478903,
-  "date": "2026-11-18T19:44:23+00:00",
-  "link": "https://t.me/revacancy_global/478903",
-  "text": "🟪 Data Engineer | 2 year(s) | Middle | IC\n▫️ Cotiviti | Healthcare\n▫️ 78k - 120k USD Annually\n▫️ United States of America\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, oracle, mssql, vertica, etl, jira, excel\nTags: #purple #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 2 year(s) Middle IC"
- },
  "1002129026036_478912": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17114,43 +17099,6 @@
   "status": "new",
   "fav": false
  },
- "w_d1e018847def": {
-  "source": "web",
-  "title": "Data Analyst (Python) - Remote Work",
-  "company": "BairesDev",
-  "location": "Удалённо · Chile",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4505810378",
-  "date": "2026-12-28T00:00:00+00:00",
-  "tags": [
-   "remote"
-  ],
-  "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4505810378 | BairesDev | Data Analyst (Python) - Remote Work | Удалённо · Chile |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 63 дн."
-  },
-  "archived": true
- },
- "w_e62702eeaba0": {
-  "source": "web",
-  "title": "Data Engineer в команду SMT",
-  "company": "2ГИС",
-  "location": "Удалённо",
-  "comp": "",
-  "site": "2ГИС",
-  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
-  "date": "2027-01-02T02:17:12.250693+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2027-01-02",
-  "status": "new",
-  "fav": false
- },
  "w_f84aa6b4f19c": {
   "source": "web",
   "title": "#1022 - Senior Data Engineer (Databricks and BI)",
@@ -17163,6 +17111,38 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32285765 | Venon Solutions | #1022 - Senior Data Engineer (Databricks and BI) | Удалённо · весь мир |  | posted: 2027-01-02",
   "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_d79873695888": {
+  "source": "web",
+  "title": "AWS Data Engineer (Senior) (Freelancer)",
+  "company": "Mactores",
+  "location": "APAC",
+  "comp": "",
+  "site": "Jobicy",
+  "link": "https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer",
+  "date": "2027-01-01T00:00:00+00:00",
+  "pipeline_line": "- [ ] https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer | Mactores | AWS Data Engineer (Senior) (Freelancer) | APAC | posted: 2027-01-01",
+  "tags": [
+   "part-time"
+  ],
+  "status": "new",
+  "fav": false
+ },
+ "w_e9727b5663b4": {
+  "source": "web",
+  "title": "✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts:",
+  "company": "@remoteornothing.bsky.social",
+  "location": "Bluesky",
+  "comp": "",
+  "site": "Bluesky: посты о найме (аналитика, удалёнка)",
+  "link": "https://bsky.app/profile/remoteornothing.bsky.social/post/3n63pxkddjb2t",
+  "date": "2027-01-02T03:02:01.107000+00:00",
+  "tags": [
+   "remote"
+  ],
+  "pipeline_line": "- [ ] https://bsky.app/profile/remoteornothing.bsky.social/post/3n63pxkddjb2t | @remoteornothing.bsky.social | ✨ New Remote Role: Senior Analytics Engineer 🏢 Mercury is hiring! 📍 USA Only 👇 Apply here: 🔔 Get Instant Telegram alerts: | Bluesky |  | posted: 2027-01-02",
   "status": "new",
   "fav": false
  }
