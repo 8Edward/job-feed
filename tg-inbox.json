@@ -17114,25 +17114,6 @@
   "status": "new",
   "fav": false
  },
- "w_a1b73e000ac2": {
-  "source": "web",
-  "title": "Data Analyst Sr - E3",
-  "company": "Lockheed Martin",
-  "location": "Удалённо · Fort Worth, TX",
-  "comp": "",
-  "site": "LinkedIn: открытые страницы (удалёнка, неделя)",
-  "link": "https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504771331",
-  "date": "2026-12-28T00:00:00+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://www.linkedin.com/jobs/view/data-analyst-sr-e3-at-lockheed-martin-4504771331 | Lockheed Martin | Data Analyst Sr - E3 | Удалённо · Fort Worth, TX |  | posted: 2026-12-28",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 70 дн."
-  },
-  "archived": true
- },
  "w_d1e018847def": {
   "source": "web",
   "title": "Data Analyst (Python) - Remote Work",
@@ -17146,6 +17127,42 @@
    "remote"
   ],
   "pipeline_line": "- [ ] https://cl.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4505810378 | BairesDev | Data Analyst (Python) - Remote Work | Удалённо · Chile |  | posted: 2026-12-28",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 63 дн."
+  },
+  "archived": true
+ },
+ "w_e62702eeaba0": {
+  "source": "web",
+  "title": "Data Engineer в команду SMT",
+  "company": "2ГИС",
+  "location": "Удалённо",
+  "comp": "",
+  "site": "2ГИС",
+  "link": "https://job.2gis.ru/vacancies/data_science_ai/161",
+  "date": "2027-01-02T02:17:12.250693+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.2gis.ru/vacancies/data_science_ai/161 | 2ГИС | Data Engineer в команду SMT | Удалённо |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_f84aa6b4f19c": {
+  "source": "web",
+  "title": "#1022 - Senior Data Engineer (Databricks and BI)",
+  "company": "Venon Solutions",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32285765",
+  "date": "2027-01-02T01:46:59.107000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32285765 | Venon Solutions | #1022 - Senior Data Engineer (Databricks and BI) | Удалённо · весь мир |  | posted: 2027-01-02",
+  "countries": [],
   "status": "new",
   "fav": false
  }
