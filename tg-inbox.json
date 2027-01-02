@@ -132,7 +132,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 92 дн."
+   "why": "висит 93 дн."
   }
  },
  "w_35b69ee3fe14": {
@@ -768,7 +768,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 96 дн."
+   "why": "висит 97 дн."
   }
  },
  "w_e64702cb7744": {
@@ -1299,7 +1299,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_b464e746e6c3": {
@@ -1344,7 +1344,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 89 дн."
+   "why": "висит 90 дн."
   }
  },
  "w_aec3dec8e97f": {
@@ -1696,7 +1696,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 102 дн."
+   "why": "висит 103 дн."
   }
  },
  "w_2bde5d8b37bc": {
@@ -2011,224 +2011,6 @@
   "reality": {
    "kind": "stale",
    "why": "висит 87 дн."
-  }
- },
- "1002129026036_481358": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 481358,
-  "date": "2026-11-19T12:44:25+00:00",
-  "link": "https://t.me/revacancy_global/481358",
-  "text": "🟨 Snowflake Data Engineer | 3 year(s) | Middle | IC\n▫️ Energy\n▫️ Germany\n\nRemote 📡\nRequired languages: 🇬🇧 🇩🇪\n\nSkills: snowflake, sql, dbt, git, ci/cd\nTags: #yellow #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Snowflake Data Engineer 3 year(s) Middle IC",
-  "orig": {
-   "none": true
-  }
- },
- "1002129026036_481501": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 481501,
-  "date": "2026-11-19T13:40:17+00:00",
-  "link": "https://t.me/revacancy_global/481501",
-  "text": "🟥 Snowflake Data Engineer | 3 year(s) | Senior | IC\n▫️ Interexy\n▫️ Germany\n\nRemote 📡\nRequired languages: 🇩🇪 🇬🇧\n\nSkills: snowflake, sql, dbt, git, ci/cd\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Snowflake Data Engineer 3 year(s) Senior IC",
-  "orig": {
-   "none": true
-  }
- },
- "1002129026036_482710": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 482710,
-  "date": "2026-11-19T19:33:26+00:00",
-  "link": "https://t.me/revacancy_global/482710",
-  "text": "🟪 Test Automation Engineer, Project Sunrise - Orbital Data Centers | 5 year(s) | Senior | IC\n▫️ Blue Origin | Aerospace\n▫️ 110.9k - 169.4k USD Annually\n▫️ United States of America | Denver, Hutto, Huntsville, Reston\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: python, labview\nTags: #purple #research_and_development #relocation #qa_automation\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Test Automation Engineer, Project Sunrise - Orbital Data Centers 5 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/blue-origin-test-automation-engineer-project-sunrise-orbital-data-centers-683657",
-   "title": "Test Automation Engineer, Project Sunrise - Orbital Data Centers",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "application close date: applications will be accepted on an ongoing basis until the requisition is closed. at blue origin, we envision millions of people living and working in space for the benefit of earth. we’re working to develop reusable, safe, and low-cost space vehicles and systems within a culture of safety, collaboration, and inclusion. join our team of problem solvers as we add new chapters to the history of spaceflight! this role is part of advanced concepts and enterprise engineering (ace), supporting blue origin’s mission of millions of people living and working in space for the benefit of earth. the team fosters innovation and drives engineering workflows of the future, shared solutions and standards, simplicity and lower costs, and manufacturable design. about the program project sunrise is designing and building orbital data centers — spacecraft that run ai compute workloads on 100% solar power in orbit. this is a first-of-kind program at the intersection of spacecraft engineering and hyperscale gpu infrastructure, housed within blue origin. we are building the team from scratch and need people who can operate at the frontier of both domains. about the role project sunrise intends to test every unit the same way every time, with more than 80% of acceptance test execution running fully automated and without operator judgment, and the evidence from each run has to be trustworthy enough to release flight hardware on. you will build the framework that makes that possible: the test sequencing layer, the instrument and ground support equipment abstraction, the results capture, and the run orchestration that sit underneath every automated acceptance test. this is a software and test-infrastructure role. the test engineers for the spacecraft and for the compute system write the procedures and the automated test content. you own the framework they run on and the tools they use to author that content. the framework has to run on both the spacecraft electrical ground support equipment (egse) and the compute system test bench, so a test written once behaves the same way on either. you will work closely with the test engineers, the test data analyst who consumes the data your framework captures. key responsibilities · architect the automated test framework for production acceptance testing, with a target of more than 80% of test execution running fully automated and without operator judgment · build the test sequencing layer (the test executive): step ordering, limit checking, branching, retries, safe abort, and recovery of the hardware to a known safe state when a run is interrupted · build an abstraction layer for instruments and egse, so test content does not depend on a specific power supply, electronic load, data acquisition unit, or simulator and bench hardware can be replaced without rewriting tests · make one framework run on both the spacecraft egse and the compute system test bench, with shared services and bench-specific drivers, so "
-  }
- },
- "1002129026036_482781": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 482781,
-  "date": "2026-11-19T19:46:00+00:00",
-  "link": "https://t.me/revacancy_global/482781",
-  "text": "🟥 Senior Data/Product Analyst DIA Analytics Platform (all genders) | 4 year(s) | Senior | IC\n▫️ Zalando | E-commerce\n▫️ Germany | Berlin\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: sql, bigquery, redshift, python, dbt, airflow\nTags: #red #it #relocation #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Senior Data/Product Analyst DIA Analytics Platform (all genders) 4 year(s) Senior IC",
-  "orig": {
-   "url": "https://app.rvc.global/vacancy/view/zalando-senior-data-product-analyst-dia-analytics-platform-all-genders-683740",
-   "title": "Senior Data/Product Analyst DIA Analytics Platform (all genders)",
-   "mode": "",
-   "remote": null,
-   "only": [],
-   "countries": [],
-   "text": "the role & the team as a senior data/product analyst, you will play a crucial role in shaping and delivering data products that meet the needs of various product domains within our organization. you will be responsible for ensuring that these products adhere to agreed standards and leverage cutting-edge technology. your expertise will help coordinate and enforce best practices, enabling stakeholders to perform self-service analytics and reporting efficiently. in this position you will be closely collaborating with product managers, embedded product analysts and data engineers. if you are passionate about building advanced data products and working with leading technology, we would love to hear from you! while being closely connected to your stakeholders, you will benefit from working in a team of data and product analysts who share similar challenges across the company. this will allow you to learn and develop your skills in a collaborative and supportive environment. inclusive by design at zalando, our vision is to be the starting point for fashion - one that is inclusive by design. we only assess candidates based on qualifications, merit, and business needs. we welcome applications from people of all gender identities, sexual orientations, personal expressions, racial identities, ethnicities, religious beliefs, and disability statuses. we only want to know why you’re great for this role, so please avoid including your picture, age, and marital status in your cv as well. we want to provide you with a great candidate experience. please feel free to inform us of any accommodations you may need, so we can best support and assist you throughout the hiring process. do.better - our diversity & inclusion strategy: our employee resource groups: where your expertise is needed produce overarching data products for use across product domains, ensuring alignment with agreed standards and technology coordinate and enforce best practices in the production of data products, tailored to meet stakeholders’ specific needs empower embedded product analysts and their stakeholders to utilize self-service analytics and reporting tools, including the maintenance of these tools maintain trust in our data products by defining and implementing customized data quality tests streamline central reporting initiatives originating from embedded product analytics teams, ensuring consistency and efficiency continuously assess the impact of our data products and make necessary adjustments to enhance their effectiveness what we’re looking for have 4+ years of relevant working experience in a data-intensive analytics role where you learned how to work with raw data, such as in analyticsops, digital analytics, product analytics, or business intelligence, preferably in e-commerce ba/bs or master's degree in a quantitative field such as statistics, computer science, mathematics, data science or similar have experience working with a diverse range of stakeholders and have excellent com"
-  }
- },
- "1001292405242_8129": {
-  "chat": "Python Job | Вакансии | Стажировки",
-  "chat_id": -1001292405242,
-  "msg_id": 8129,
-  "date": "2026-11-20T07:10:06+00:00",
-  "link": "https://t.me/job_python/8129",
-  "text": "#senior #300k #удаленка\n\nAYA Group\nPython developer\nот 300 000 до 350 000 ₽ за месяц, на руки\nОпыт работы: более 6 лет\nПолная занятость\nГрафик: 5/2\nФормат работы: удалённо\n\n☑️ Чем предстоит заниматься\n-Разработка и развитие асинхронной микросервисной платформы на Python/FastAPI для highload fintech/acquiring\n-Разработка отказоустойчивой бизнес-логики в распределённой системе: очереди, ретраи, идемпотентность, конкурентный доступ, консистентность данных\n-Участие в развитии платёжного ядра: ордера, транзакции, маршрутизация платёжных флоу, экспериментальные алгоритмы матчинга и автозачисления\n-Тесное взаимодействие с командами тестирования, аналитики и смежными backend-командами\n\n☑️ Наши пожелания к кандидатам\n-Уверенное владение Python 3.12+ и опыт промышленной разработки микросервисов\n-Сильный опыт работы с асинхронным Python: asyncio, асинхронные HTTP-клиенты, очереди, фоновые процессы\n-Уверенное владение SQL и опыт работы с PostgreSQL / MySQL-совместимыми СУБД, понимание транзакционности, блокировок, индексов, миграций\n-Опыт работы с Redis\n-Опыт использования очередей сообщений (RabbitMQ, Kafka)\n-Опыт работы с FastAPI, Django, Flask, etc\n-Уверенное владение Git (опыт работы с gitlab)\n-Опыт проектирования и поддержки интеграций с внешними API: нестабильные контрагенты, таймауты, ретраи, ошибки, callback/webhook flow\n-Понимание принципов отказоустойчивости, идемпотентности, observability и диагностики проблем в распределённых системах\n-Опыт использования Docker (создание dockerfile и запуск контейнера), docker-compose\n-Опыт построения многопоточных приложений c замками и флагами, опыт работы с системой библиотек aio-libs\n-Опыт работы с библиотекой celery, библиотекой socketio\n-Опыт работы с сабпроцессами и систем-юнитами\n-Умение проектировать логику задач, декомпозировать сложные флоу и выбирать подходящие технические решения\n-Готовность работать в распределённой команде, брать ответственность за свои зоны и участвовать в code review\n\n☑️ Будет плюсом\n-Опыт работы в платёжном, fintech или highload-домене\n-Опыт работы с Sentry, OpenTelemetry, метриками и трассировкой\n-Опыт работы с kubernetes и helm-конфигами\n-Опыт работы с newSQL решениями для хранения и обработки BigData (TIDB)\n\nКонтакты: hr@ayagroup.pro\n\nPython Job  в Telegram | в VK | в Max",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "AYA Group"
- },
- "1002129026036_484889": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 484889,
-  "date": "2026-11-20T09:26:36+00:00",
-  "link": "https://t.me/revacancy_global/484889",
-  "text": "🟥 Data Engineer | 8 year(s) | Senior | IC\n▫️ İndustrial\n▫️ 5700 - 6600 USD Monthly\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: python, sql, snowflake, pyspark, pandas, aws, langchain, langgraph\nTags: #red #it #remote #data_engineering\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Data Engineer 8 year(s) Senior IC",
-  "orig": {
-   "none": true
-  }
- },
- "1001483488834_2852": {
-  "chat": "Data jobs — вакансии по data science, анализу данных, аналитике, искусственному интеллекту",
-  "chat_id": -1001483488834,
-  "msg_id": 2852,
-  "date": "2026-11-20T09:59:58+00:00",
-  "link": "https://t.me/datajob/2852",
-  "text": "Короткая пауза между вакансиями: последний шанс зарегистрироваться на AI Analytics Week. Заявки принимают только до 22 ноября.\n\nAI Analytics Week — бесплатный онлайн-интенсив Школы анализа данных Яндекса о том, как аналитикам и ML-инженера автоматизировать работу с помощью ИИ-агентов. С 23 по 27 ноября на реальных кейсах Яндекса разберут:\n\n→ как использовать ИИ-агентов для работы с данными, проверки гипотез, прогнозов\n→ как устроена агентная система, которая связывает отдельные решения в единый пайплайн\n→ как сохранять контроль над результатами работы агента\n\nЛекции будут в предзаписи на YouTube и VK с возможностью задать вопросы. Для участия нужны знания SQL, Python, базовой статистики и основ ML.\n\nОсталось всего несколько дней, успейте подать заявку по ссылке до 22 ноября.",
-  "tags": [
-   "ru-company"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Короткая пауза между вакансиями: последний шанс зарегистрироваться на AI Analytics Week. З"
- },
- "1003810034743_1689": {
-  "chat": "Аналитика Вакансии | Analytics Job",
-  "chat_id": -1003810034743,
-  "msg_id": 1689,
-  "date": "2026-11-20T11:03:19+00:00",
-  "link": "https://t.me/analytics_vacancies/1689",
-  "text": "#middle #data #remote\n\nАналитик данных в команду Спецтехники в Авито\n\n➡️ Необходимые скиллы:\n\n— Уверенный SQL и практика построения витрин данных\n— Самостоятельное проведение исследований: от вопроса к данным до рекомендаций\n— Понимание продуктовых метрик и способов оценки изменений\n— Планирование и разбор A/B-тестов, применение статистических методов\n— Умение понятно представлять выводы продуктовой команде и бизнесу\n\n➡️ Будет плюсом:\n\n— Применение AI-агентов для аналитических задач\n\n➡️ Условия:\n\n— Формат работы: удаленный\n\n➡️ Отклик:\n\nСсылка на LinkedIn",
-  "tags": [
-   "remote",
-   "ru-company"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Аналитик данных в команду Спецтехники в Авито"
- },
- "1001205373966_2187": {
-  "chat": "Вакансии для продактов и проджектов",
-  "chat_id": -1001205373966,
-  "msg_id": 2187,
-  "date": "2026-11-20T11:21:01+00:00",
-  "link": "https://t.me/product_jobs/2187",
-  "text": "Вакансия: Product Owner направления «Зрительский опыт» (кластер «Медиа»)\nКомпания: «Золотое Яблоко»\nФормат работы: полная занятость, офис/гибрид/удалённо в зависимости от локации, РФ\nЗП: обсуждается индивидуально (у нас есть грейды)\n\n🔸Чуть-чуть вводных про вакансию\nВ e-commerce-медиа «Золотого Яблока» требуется Product Owner направления «Зрительский опыт». Задача — помогать пользователям находить интересный контент, с удовольствием смотреть его и возвращаться к любимым авторам и новым публикациям. Короткие видео остаются важной частью продукта, а по мере расширения форматов предстоит развивать и другие способы находить и потреблять контент.\n\n🔸Что мы ждем от тебя:\n– Опыт в роли владельца продукта от 5 лет\n– Опыт самостоятельного управления контентным продуктом или его зрительским направлением — от изучения потребностей пользователей до запуска решений и оценки результата\n– Опыт развития контентного продукта: соцсети, медиа или видеосервиса. Важно уметь развивать разные форматы и показывать, какие решения повысили вовлечённость пользователей\n– Понимание того, как люди находят контент, выбирают, что смотреть или читать, и возвращаются к ленте\n– Понимание того, как строятся ленты, работают персонализация и ранжирование. Умение ставить задачи команде рекомендаций и вместе оценивать качество выдачи\n– Понимание того, как доставка видео, плеер и предзагрузка влияют на качество просмотра и затраты\n– Опыт пользовательских исследований, проверки прототипов и A/B-тестов; умение корректно интерпретировать результаты\n– Самостоятельность в управлении направлением и умение договариваться с дизайном, аналитикой, разработкой и смежными командами\n\n🔸Будет преимуществом:\n– Опыт развития коротких видео\n– Понимание авторской экосистемы: инструментов публикации, вознаграждений и монетизации\n– Опыт работы с модерацией, безопасностью контента и защитой от накруток\n– Опыт соединения контентного и покупательского опыта, а также координации нескольких команд\n\n🔸Чем предстоит заниматься:\n– Формировать стратегию, цели и план развития зрительского опыта\n– Исследовать потребности пользователей и находить возможности роста\n– Управлять бэклогом, приоритетами и ожиданиями заинтересованных сторон\n– Проверять гипотезы и оценивать результаты запущенных изменений\n– Вместе с дизайном и разработкой улучшать ленты, плеер и качество воспроизведения\n– Совместно со специалистами по персонализации развивать рекомендации, а с направлением производства — определять потребности зрителей в контенте\n– Определять продуктовые метрики и требования к аналитике, принимать решения на основе данных\n– Развивать весь путь зрителя: от первого знакомства с контентом до регулярных возвращений к ленте и выбора товаров\n– Работать над переходами от контента к товарам и покупкам\n\n🔸Что мы готовы предложить:\n– Официальное трудоустройство и персональное предложение по заработной плате\n– График 5/2, 8-часовой рабочий день\n– ДМС со стоматологией\n– Помощь карьерного консультанта для выбора индивидуального направления развития\n– Стильный и уютный офис в центре Москвы, частичная компенсация питания при работе из офиса\n– Открытый диалог с топ-менеджерами и дружный коллектив\n– Изучение английского с преподавателем, компенсация обучений и участие в конференциях\n– Корпоративная скидка в «Золотое Яблоко», бонусы и акции от партнёров\n– Масштабные корпоративы, книжные и спортивные сообщества, неформальные встречи\n– Никаких ограничений по дресс-коду и внешнему виду — мы уважаем твою индивидуальность\n\nСсылка для подробного ознакомления с вакансией:\nhttps://job.goldapple.ru/vacancy/6afc085fe55fc637ab793dd3-product-manager-na-klaster-media\n\n🔸Как откликнуться:\nПиши в лс @HR_GA_Ivan",
-  "tags": [
-   "part-time",
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Вакансия: Product Owner направления «Зрительский опыт» (кластер «Медиа»)",
-  "orig": {
-   "fail": "HTTP Error 503: Service Temporarily Unavailable"
-  }
- },
- "1002129026036_485577": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 485577,
-  "date": "2026-11-20T14:32:45+00:00",
-  "link": "https://t.me/revacancy_global/485577",
-  "text": "🟥 Database Reliability Engineer - Core Team | 5 year(s) | Senior | IC\n▫️ Xata.io | Database software\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: clickhouse, sql, python, shell, c++, aws, azure, gcp\nTags: #red #it #remote #sre\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Database Reliability Engineer - Core Team 5 year(s) Senior IC",
-  "orig": {
-   "none": true
-  }
- },
- "1002129026036_485582": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 485582,
-  "date": "2026-11-20T14:33:15+00:00",
-  "link": "https://t.me/revacancy_global/485582",
-  "text": "🟥 QA Engineer - Core Database (remote) | Senior | IC\n▫️ Xata.io | Database software\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: sql, python, c++, git, linux, shell_scripting\nTags: #red #research_and_development #remote #qa_automation\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "QA Engineer - Core Database (remote) Senior IC",
-  "orig": {
-   "none": true
-  }
- },
- "1002129026036_485961": {
-  "chat": "RVC | Global | IT Job - Remote & Relocation",
-  "chat_id": -1002129026036,
-  "msg_id": 485961,
-  "date": "2026-11-20T15:07:52+00:00",
-  "link": "https://t.me/revacancy_global/485961",
-  "text": "🟨 Analytics Engineer | 3 year(s) | Middle | IC\n▫️ SRS Distribution | Distribution\n▫️ United States of America | McKinney\n\nRemote 📡\nRequired languages: 🇬🇧\n\nSkills: snowflake, sql, power_bi, excel, python\nTags: #yellow #finance #remote #dataanalyst\n\n👉 Contacts and Full Description",
-  "tags": [
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Analytics Engineer 3 year(s) Middle IC",
-  "orig": {
-   "none": true
   }
  },
  "1003810034743_1693": {
@@ -17077,48 +16859,6 @@
   "source": "tg",
   "title": "Scientific Data Architect"
  },
- "w_3db66a597bfc": {
-  "source": "web",
-  "title": "Аналитик данных, Ozon Select",
-  "company": "Ozon",
-  "location": "Москва",
-  "comp": "",
-  "site": "Ozon",
-  "link": "https://hh.ru/vacancy/139281759",
-  "date": "2027-01-02T07:17:23.945644+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2027-01-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 89 дн."
-  },
-  "archived": true
- },
- "w_16876032e5c9": {
-  "source": "web",
-  "title": "Аналитик данных",
-  "company": "ПАО МТС-Банк",
-  "location": "Москва",
-  "comp": "",
-  "site": "МТС",
-  "link": "https://job.mts.ru/vacancy/724201952522534984",
-  "date": "2027-01-02T07:17:23.947315+00:00",
-  "tags": [
-   "ru-company"
-  ],
-  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2027-01-02",
-  "status": "new",
-  "fav": false,
-  "reality": {
-   "kind": "stale",
-   "why": "висит 57 дн."
-  },
-  "archived": true
- },
  "1002129026036_569441": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
   "chat_id": -1002129026036,
@@ -17171,7 +16911,12 @@
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 63 дн."
+  },
+  "archived": true
  },
  "w_c465fab30a07": {
   "source": "web",
@@ -17187,7 +16932,12 @@
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 89 дн."
+  },
+  "archived": true
  },
  "w_df77986062f9": {
   "source": "web",
@@ -17203,7 +16953,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40550 | Wildberries (RWB) | Data Engineer | Удалённо · |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 89 дн."
+  },
+  "archived": true
  },
  "w_2b4fbe2daabc": {
   "source": "web",
@@ -17219,7 +16974,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 66 дн."
+  },
+  "archived": true
  },
  "w_580e173d0091": {
   "source": "web",
@@ -17235,7 +16995,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 79 дн."
+  },
+  "archived": true
  },
  "w_3e1d7045d6d9": {
   "source": "web",
@@ -17251,7 +17016,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 79 дн."
+  },
+  "archived": true
  },
  "w_6a7cfabf3cf3": {
   "source": "web",
@@ -17267,7 +17037,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/32795 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 73 дн."
+  },
+  "archived": true
  },
  "w_b40fe09c2f0e": {
   "source": "web",
@@ -17283,7 +17058,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 70 дн."
+  },
+  "archived": true
  },
  "w_3c2887f71bb7": {
   "source": "web",
@@ -17299,7 +17079,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 89 дн."
+  },
+  "archived": true
  },
  "w_521a91fc41fd": {
   "source": "web",
@@ -17315,7 +17100,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 57 дн."
+  },
+  "archived": true
  },
  "w_63abde86c7d4": {
   "source": "web",
@@ -17331,7 +17121,12 @@
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 80 дн."
+  },
+  "archived": true
  },
  "w_429f21d9e425": {
   "source": "web",
@@ -17346,6 +17141,86 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 89 дн."
+  },
+  "archived": true
+ },
+ "1001483488834_2902": {
+  "chat": "Data jobs — вакансии по data science, анализу данных, аналитике, искусственному интеллекту",
+  "chat_id": -1001483488834,
+  "msg_id": 2902,
+  "date": "2027-01-02T08:40:12+00:00",
+  "link": "https://t.me/datajob/2902",
+  "text": "💻 Инженер данных — Analytics Engineering\nГород: Москва, Москва-Сити\n\nOzon Банк\nКоманда Analytics Engineering развивает витрины и пайплайны банковских продуктов, мониторинг и качество данных.\n\nТребования:\n— От 1,5 лет работы дата-инженером в высоконагруженных системах\n— SQL и Python\n— ClickHouse, Spark, Hadoop/Trino и Kafka\n— Airflow, тестирование, Git, CI/CD и мониторинг\n— Готовность участвовать в дежурствах\n\n➡️ Вакансия и отклик на hh.ru.\n\n📍 Навигация: База знаний • Задачи • Собеседования",
+  "tags": [
+   "ru-company"
+  ],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Инженер данных — Analytics Engineering"
+ },
+ "w_d7c9f067aef5": {
+  "source": "web",
+  "title": "Аналитик данных в закупки",
+  "company": "Lamoda",
+  "location": "Москва",
+  "comp": "",
+  "site": "Lamoda",
+  "link": "https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377",
+  "date": "2026-10-26T12:53:18+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.lamoda.ru/vacancies/moskva/analitik-dannykh-v-zakupki--3377 | Lamoda | Аналитик данных в закупки | Москва |  | posted: 2026-10-26",
+  "status": "new",
+  "fav": false
+ },
+ "w_720d72b699fb": {
+  "source": "web",
+  "title": "Аналитик DWH",
+  "company": "МКБ",
+  "location": "Удалённо · Россия",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35836-analitik-dwh",
+  "date": "2026-12-16T09:10:19.506304+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35836-analitik-dwh | МКБ | Аналитик DWH | Удалённо · Россия |  | posted: 2026-12-16",
+  "status": "new",
+  "fav": false
+ },
+ "w_80d04fbf583e": {
+  "source": "web",
+  "title": "Senior DevOps Engineer",
+  "company": "Data Driven Lab",
+  "location": "Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37560-senior-devops-engineer",
+  "date": "2026-12-14T08:57:14.124354+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37560-senior-devops-engineer | Data Driven Lab | Senior DevOps Engineer | Удалённо · Грузия, Сербия, Испания, Армения, Казахстан · 4000–5000 EUR |  | posted: 2026-12-14",
+  "status": "new",
+  "fav": false
+ },
+ "w_e7201517c347": {
+  "source": "web",
+  "title": "Старший инженер данных, Ozon Банк",
+  "company": "Ozon Банк",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank",
+  "date": "2026-12-09T09:10:16.622746+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/35727-starshii-inzhener-dannykh-ozon-bank | Ozon Банк | Старший инженер данных, Ozon Банк | Удалённо · Москва |  | posted: 2026-12-09",
   "status": "new",
   "fav": false
  }
