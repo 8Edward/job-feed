@@ -813,7 +813,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 100 дн."
+   "why": "висит 101 дн."
   }
  },
  "w_21438d9126b0": {
@@ -858,7 +858,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 105 дн."
+   "why": "висит 106 дн."
   }
  },
  "w_c2e21f2cc64f": {
@@ -1978,7 +1978,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 87 дн."
+   "why": "висит 88 дн."
   }
  },
  "w_076b08a90289": {
@@ -2012,48 +2012,6 @@
    "kind": "stale",
    "why": "висит 87 дн."
   }
- },
- "1001137236002_11169": {
-  "chat": "Job for Analysts & Data Scientists",
-  "chat_id": -1001137236002,
-  "msg_id": 11169,
-  "date": "2026-11-19T08:13:58+00:00",
-  "link": "https://t.me/foranalysts/11169",
-  "text": "Джуниор / Миддл Специалист по аналитике и разработке данных\nв О!Банк — цифровой коммерческий банк Кыргызстана.\nОфис (Бишкек).\nИщет Айдарбек Эгембердиев, его пост на LinkedIn.\n \nБольше вакансий для junior-специалистов: @jobforjunior",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Джуниор / Миддл Специалист по аналитике и разработке данных"
- },
- "1001304726099_8632": {
-  "chat": "Job for Junior",
-  "chat_id": -1001304726099,
-  "msg_id": 8632,
-  "date": "2026-11-19T08:14:58+00:00",
-  "link": "https://t.me/jobforjunior/8632",
-  "text": "Джуниор / Миддл Специалист по аналитике и разработке данных\nв О!Банк — цифровой коммерческий банк Кыргызстана.\nОфис (Бишкек).\nИщет Айдарбек Эгембердиев, его пост на LinkedIn.\n\nБольше вакансий для аналитиков: @foranalysts",
-  "tags": [],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Джуниор / Миддл Специалист по аналитике и разработке данных"
- },
- "1001601022378_1948": {
-  "chat": "Data Science Jobs",
-  "chat_id": -1001601022378,
-  "msg_id": 1948,
-  "date": "2026-11-19T11:31:22+00:00",
-  "link": "https://t.me/datascienceml_jobs/1948",
-  "text": "Dd#вакансия #удаленнаяработа #fulltime #remote #Data #Analyst #DA #Аналитик #Данных #Middle+ #Senior\n\nПозиция: Аналитик данных (Middle+/Senior)\nВилка: 240 000 на руки\nЗанятость: полная, с 9:00 до 18:00 по московскому времени\nФормат работы: Удаленный\nЛокация: РФ\nОформление: ИП\nКомпания: MobileUp\n\nИщем инженера данных на стыке DWH-инженерии и планирования спроса. Вы будете строить аналитические витрины и ETL-процессы под Demand Planning, обеспечивать качество данных и мастер-данных, участвовать в прогнозировании и внедрении MDM. \n\nЗадачи:\n- Анализ источников: наличие и полнота данных и полей.\n- Маппинг полей между источниками и целевыми таблицами по потокам Open Orders, Primary Orders, Offtakes.\n- Контроль качества данных, поиск аномалий, подготовка выгрузок для внешних вендоров.\n- Процессный анализ (Offtake): причины проблем, узкие места и риски обновления данных в источнике.\n- Контроль Master Data и консистентность в DP и SNP.\n- Data Stewardship в Data Lake IBP (стандарты, порядок, актуальность).\n- Участие во внедрении MDM.\n\nПожелания к кандидату:\n- DWH: проектирование Data Marts; реляционные модели (связи, иерархии, справочники, детализация).\n- ETL: Apache Airflow, Kafka, Spark.\n- SQL: продвинутый (сложные JOIN, оконные функции, оптимизация).\n- Python: обработка данных и аналитика.\n- Data Quality: проверка целостности, выявление расхождений.\n- Demand Planning: исторические данные, статпрогнозы; методы — регрессия, ансамбли, скользящие средние; метрики — MAE, RMSE, MAPE, WAPE, bias; анализ отклонений факт/прогноз.\n\nДля откликов @anndry",
-  "tags": [
-   "contract",
-   "remote"
-  ],
-  "status": "new",
-  "fav": false,
-  "source": "tg",
-  "title": "Dd +"
  },
  "1002129026036_481358": {
   "chat": "RVC | Global | IT Job - Remote & Relocation",
@@ -17133,7 +17091,12 @@
   ],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139281759 | Ozon | Аналитик данных, Ozon Select | Москва |  | posted: 2027-01-02",
   "status": "new",
-  "fav": false
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 89 дн."
+  },
+  "archived": true
  },
  "w_16876032e5c9": {
   "source": "web",
@@ -17148,6 +17111,241 @@
    "ru-company"
   ],
   "pipeline_line": "- [ ] https://job.mts.ru/vacancy/724201952522534984 | ПАО МТС-Банк | Аналитик данных | Москва |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false,
+  "reality": {
+   "kind": "stale",
+   "why": "висит 57 дн."
+  },
+  "archived": true
+ },
+ "1002129026036_569441": {
+  "chat": "RVC | Global | IT Job - Remote & Relocation",
+  "chat_id": -1002129026036,
+  "msg_id": 569441,
+  "date": "2027-01-02T07:49:19+00:00",
+  "link": "https://t.me/revacancy_global/569441",
+  "text": "🟪 Senior Data Engineer | 4 year(s) | Senior | IC\n▫️ EliseAI | Artificial Intelligence\n▫️ 240k - 300k USD Annually\n▫️ United States of America | New York City, San Francisco\n\nOffice 🏢 | Relocation ✈️\nRequired languages: 🇬🇧\n\nSkills: python, postgresql, snowflake, dbt, airflow, aws\nTags: #purple #it #relocation #data_engineering\n\n👉 Contacts and Full Description",
+  "tags": [],
+  "status": "new",
+  "fav": false,
+  "source": "tg",
+  "title": "Senior Data Engineer 4 year(s) Senior IC",
+  "orig": {
+   "url": "https://app.rvc.global/vacancy/view/eliseai-senior-data-engineer-784966",
+   "title": "Senior Data Engineer",
+   "mode": "",
+   "remote": null,
+   "only": [],
+   "countries": [],
+   "text": "about eliseai at eliseai, we're improving the industries that matter most: housing and healthcare. everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. by integrating ai agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone. housing : we simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team—bringing everything they need for their home into one place. healthcare : we make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork. with eliseai, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. we recently raised a $350 million funding round at a $4 billion valuation led by andreessen horowitz (a16z) and bessemer venture partners to accelerate this mission. learn more about our engineering, product, and research teams and how we build at eliseai here . about the role as a senior data engineer, you will be a crucial member of our engineering team, driving our mission to leverage data as a strategic asset. you’ll work closely with cross-functional teams, including product, operations, and analytics, to build out the data infrastructure that powers our decision-making processes. your work will directly impact how we develop products, optimize our operations, and deliver value to our customers. key responsibilities we are seeking a skilled and experienced senior data engineer to join our team. the ideal candidate will completely own our data pipeline, playing a crucial role in designing, implementing, and maintaining our data infrastructure and etl pipelines. in addition, in this role, you’ll lead the engineering team in making sure all code processes produce meaningful data that is stored in a performant manner. this data process is integral in powering client facing reporting as well as informing internal decisions and strategy. core objectives the role involves building and maintaining high-quality data solutions and large-scale data pipelines that process vast amounts of data optimize data flow and collection for cross-functional teams design core data objects and models for the entire company implement and maintain data quality checks and monitoring systems develop client-facing reporting solutions additionally, the position supports data-driven decision-making through the creation of metrics datasets and dashboards engineers will collaborate across teams to optimize and improve data quality while delivering user-centric experiences requirements technical skills 4+ years of professional experience in data engineering programming proficiency in python experience with postgresql or other relational databases proven experience in data modeling and database design experience with etl"
+  }
+ },
+ "w_a38a642a77df": {
+  "source": "web",
+  "title": "Senior Data Engineer",
+  "company": "Loka, Inc",
+  "location": "Удалённо · весь мир",
+  "comp": "",
+  "site": "AgileFluent (работа за рубежом, удалёнка)",
+  "link": "https://jobboard.agilefluent.ru/jobs/32295267",
+  "date": "2027-01-02T07:34:24.434000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32295267 | Loka, Inc | Senior Data Engineer | Удалённо · весь мир |  | posted: 2027-01-02",
+  "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_cc7fc1ea38b5": {
+  "source": "web",
+  "title": "Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы]",
+  "company": "ООО МТС Веб Сервисы",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/722771772289581355",
+  "date": "2027-01-02T08:18:11.962797+00:00",
+  "tags": [
+   "contract",
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/722771772289581355 | ООО МТС Веб Сервисы | Ведущий Инженер по данным (Data Engineer) [CVM B2B, МТС Веб Сервисы] | Москва |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_c465fab30a07": {
+  "source": "web",
+  "title": "PHP-разработчик Bitrix24",
+  "company": "ПАО МГТС",
+  "location": "Москва",
+  "comp": "",
+  "site": "МТС",
+  "link": "https://job.mts.ru/vacancy/624857696176182816",
+  "date": "2027-01-02T08:18:11.964255+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://job.mts.ru/vacancy/624857696176182816 | ПАО МГТС | PHP-разработчик Bitrix24 | Москва |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_df77986062f9": {
+  "source": "web",
+  "title": "Data Engineer",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40550",
+  "date": "2027-01-02T08:18:11.964703+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40550 | Wildberries (RWB) | Data Engineer | Удалённо · |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_2b4fbe2daabc": {
+  "source": "web",
+  "title": "SOC Engineer ETL",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо ·",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40361",
+  "date": "2027-01-02T08:18:11.964938+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40361 | Wildberries (RWB) | SOC Engineer ETL | Удалённо · |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_580e173d0091": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40730",
+  "date": "2027-01-02T08:18:11.965194+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40730 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_3e1d7045d6d9": {
+  "source": "web",
+  "title": "Data Engineer/Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40731",
+  "date": "2027-01-02T08:18:11.965406+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40731 | Wildberries (RWB) | Data Engineer/Такси | Удалённо · Москва |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_6a7cfabf3cf3": {
+  "source": "web",
+  "title": "Аналитик данных Такси",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/32795",
+  "date": "2027-01-02T08:18:11.965636+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/32795 | Wildberries (RWB) | Аналитик данных Такси | Удалённо · Москва |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_b40fe09c2f0e": {
+  "source": "web",
+  "title": "Data analyst (Внутренний контроль)",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40199",
+  "date": "2027-01-02T08:18:11.966184+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40199 | Wildberries (RWB) | Data analyst (Внутренний контроль) | Удалённо · Москва |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_3c2887f71bb7": {
+  "source": "web",
+  "title": "Data Analyst в Сортировочный Центр",
+  "company": "Wildberries (RWB)",
+  "location": "Удалённо · Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/39905",
+  "date": "2027-01-02T08:18:11.966419+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/39905 | Wildberries (RWB) | Data Analyst в Сортировочный Центр | Удалённо · Москва |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_521a91fc41fd": {
+  "source": "web",
+  "title": "Data analyst в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36886",
+  "date": "2027-01-02T08:18:11.966929+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36886 | Wildberries (RWB) | Data analyst в ПВЗ | Москва |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_63abde86c7d4": {
+  "source": "web",
+  "title": "Аналитик данных (BI)",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/40370",
+  "date": "2027-01-02T08:18:11.967530+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/40370 | Wildberries (RWB) | Аналитик данных (BI) | Москва |  | posted: 2027-01-02",
+  "status": "new",
+  "fav": false
+ },
+ "w_429f21d9e425": {
+  "source": "web",
+  "title": "BI-аналитик в ПВЗ",
+  "company": "Wildberries (RWB)",
+  "location": "Москва",
+  "comp": "",
+  "site": "Wildberries (RWB)",
+  "link": "https://career.rwb.ru/vacancies/36877",
+  "date": "2027-01-02T08:18:11.967772+00:00",
+  "tags": [
+   "ru-company"
+  ],
+  "pipeline_line": "- [ ] https://career.rwb.ru/vacancies/36877 | Wildberries (RWB) | BI-аналитик в ПВЗ | Москва |  | posted: 2027-01-02",
   "status": "new",
   "fav": false
  }
