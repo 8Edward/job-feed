@@ -52,7 +52,7 @@
   },
   "reality": {
    "kind": "stale",
-   "why": "висит 90 дн."
+   "why": "висит 91 дн."
   },
   "archived": true
  },
@@ -5258,20 +5258,6 @@
   "date": "2026-12-06T12:11:00.356000+03:00",
   "tags": [],
   "pipeline_line": "- [ ] https://hh.ru/vacancy/139976078 | ROSSKO | Аналитик-разработчик DWH | Москва | 240 000–290 000 ₽ | posted: 2026-12-06",
-  "status": "new",
-  "fav": false
- },
- "w_f05966a45293": {
-  "source": "web",
-  "title": "Дата-инженер",
-  "company": "Selecty",
-  "location": "Удалённо · Россия · 250000–370000 RUB",
-  "comp": "",
-  "site": "getmatch (IT, много удалёнки)",
-  "link": "https://getmatch.ru/vacancies/37452-data-inzhener",
-  "date": "2026-12-03T06:01:32.937369+00:00",
-  "tags": [],
-  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37452-data-inzhener | Selecty | Дата-инженер | Удалённо · Россия · 250000–370000 RUB |  | posted: 2026-12-03",
   "status": "new",
   "fav": false
  },
@@ -17139,6 +17125,34 @@
   "tags": [],
   "pipeline_line": "- [ ] https://jobboard.agilefluent.ru/jobs/32289163 | Runello | KPI and Data analyst | Удалённо · весь мир |  | posted: 2027-01-02",
   "countries": [],
+  "status": "new",
+  "fav": false
+ },
+ "w_f05966a45293": {
+  "source": "web",
+  "title": "Дата-инженер",
+  "company": "Selecty",
+  "location": "Удалённо · Россия · 250000–370000 RUB",
+  "comp": "",
+  "site": "getmatch (IT, много удалёнки)",
+  "link": "https://getmatch.ru/vacancies/37452-data-inzhener",
+  "date": "2026-12-03T06:01:32.937369+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://getmatch.ru/vacancies/37452-data-inzhener | Selecty | Дата-инженер | Удалённо · Россия · 250000–370000 RUB |  | posted: 2026-12-03",
+  "status": "new",
+  "fav": false
+ },
+ "w_66e48c059f2f": {
+  "source": "web",
+  "title": "Senior Software Engineer (Data Pipeline Team)",
+  "company": "Amplitude",
+  "location": "San Francisco",
+  "comp": "",
+  "site": "Amplitude",
+  "link": "https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807",
+  "date": "2026-11-30T18:42:32.295000+00:00",
+  "tags": [],
+  "pipeline_line": "- [ ] https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807 | Amplitude | Senior Software Engineer (Data Pipeline Team) | San Francisco |  | posted: 2026-11-30",
   "status": "new",
   "fav": false
  }
